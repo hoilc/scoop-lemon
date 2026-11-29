@@ -1,12 +1,12 @@
 {
-    "version": "0.12.3",
+    "version": "0.13.0",
     "description": "Exploring each layer in a docker image.",
     "homepage": "https://github.com/vicanso/diving-rs",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vicanso/diving-rs/releases/download/v0.12.3/diving-windows.exe#/diving.exe",
-            "hash": "090eca3b65449f298a20502e0276d82ece1de5645e3ec620e696eea562b4f156"
+            "url": "https://github.com/vicanso/diving-rs/releases/download/v0.13.0/diving-windows.exe#/diving.exe",
+            "hash": "03cbe5790f9f53db476cbdb7f665e5a27ef4640dd4bfc0bf2ff4e1cc142bd9a8"
         }
     },
     "bin": "diving.exe",
