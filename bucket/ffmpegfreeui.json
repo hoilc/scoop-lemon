@@ -1,16 +1,16 @@
 {
-    "version": "6.6.0",
+    "version": "6.6.1",
     "description": "FFmpegFreeUI（简称 3FUI）是在 Windows 上的 FFmpeg 的专业交互外壳，收录大量参数，界面美观，交互友好",
     "homepage": "https://github.com/Lake1059/FFmpegFreeUI",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Lake1059/FFmpegFreeUI/releases/download/6.6.0/FFmpegFreeUI.x64.exe#/FFmpegFreeUI.exe",
-            "hash": "af67ad23a391abfe3e73e6ae589155a1da1797e8d5048a5ac58f2acb4fea3fe1"
+            "url": "https://github.com/Lake1059/FFmpegFreeUI/releases/download/6.6.1/FFmpegFreeUI.x64.exe#/FFmpegFreeUI.exe",
+            "hash": "17ce1a74d077a844f3c1c19c6bb40ffc00a55d5e8acf881a95a3b8f30921f6bd"
         },
         "arm64": {
-            "url": "https://github.com/Lake1059/FFmpegFreeUI/releases/download/6.6.0/FFmpegFreeUI.arm64.exe#/FFmpegFreeUI.exe",
-            "hash": "4fd2ca43fab0dc2549a2b21c45a445ae9ba7e8a490928ee8ed079cb67a61d2e9"
+            "url": "https://github.com/Lake1059/FFmpegFreeUI/releases/download/6.6.1/FFmpegFreeUI.arm64.exe#/FFmpegFreeUI.exe",
+            "hash": "28a12a6efb9bff7cb3b719d2abea9ea0f12aabcdd9ff628f1756f1a1de026718"
         }
     },
     "bin": "FFmpegFreeUI.exe",
