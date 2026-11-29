@@ -1,12 +1,12 @@
 {
-    "version": "0.6.0",
+    "version": "0.7.1",
     "description": "A free and open-source, cross-platform voxel volume editor with scripting and animation support.",
     "homepage": "https://github.com/vengi-voxel/vengi",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vengi-voxel/vengi/releases/download/v0.6.0/win-voxedit.zip",
-            "hash": "9f9b59cd73955274c7b3d9c18dbff1878c3a317738d158defc1d84e5bfa1fe52"
+            "url": "https://github.com/vengi-voxel/vengi/releases/download/v0.7.1/win-voxedit.zip",
+            "hash": "fb869698f7e5d1573362a88bb7f59e7431f9fe8b931e3abbb98907d1401391e3"
         }
     },
     "extract_dir": "voxedit",
