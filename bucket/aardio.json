@@ -1,10 +1,10 @@
 {
-    "version": "46.44.0",
+    "version": "46.44.1",
     "description": "aardio 编程语言，专注于桌面软件快速开发",
     "homepage": "https://www.aardio.com/",
     "license": "Freeware",
     "url": "https://d.aardio.com/ide/aardio.7z",
-    "hash": "bbd4199b6c05b074a6de06178bfe6e0a404435bc11654d9c18f8ad1ebf5cb3c3",
+    "hash": "eb69b3c697f100fd9fd508423bd54c58bed7be76f9fd9819cdc035c65348bb80",
     "bin": "aardio.exe",
     "shortcuts": [
         [
