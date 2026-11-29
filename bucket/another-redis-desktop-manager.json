@@ -1,17 +1,17 @@
 {
-    "version": "1.7.4",
+    "version": "1.7.5",
     "description": "A fast and stable redis desktop manager.",
     "homepage": "https://github.com/qishibo/AnotherRedisDesktopManager",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/qishibo/AnotherRedisDesktopManager/releases/download/v1.7.4/Another-Redis-Desktop-Manager-win-1.7.4-x64.exe#/dl.7z",
-            "hash": "a7f9788dda0bf9d6c52f9df1e2e6d43d9823540f2aacfe3632a4956db5091a41",
+            "url": "https://github.com/qishibo/AnotherRedisDesktopManager/releases/download/v1.7.5/Another-Redis-Desktop-Manager-win-1.7.5-x64.exe#/dl.7z",
+            "hash": "93b3ebd099c9dc395a76953e5961a891573298f0d48e1befe2e9bfb57383e270",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
         },
         "arm64": {
-            "url": "https://github.com/qishibo/AnotherRedisDesktopManager/releases/download/v1.7.4/Another-Redis-Desktop-Manager-win-1.7.4-arm64.exe#/dl.7z",
-            "hash": "ee54c5e02fe10abec22e844e883ae5068115ce3933227f4ab4b113ef39141431",
+            "url": "https://github.com/qishibo/AnotherRedisDesktopManager/releases/download/v1.7.5/Another-Redis-Desktop-Manager-win-1.7.5-arm64.exe#/dl.7z",
+            "hash": "3b7e020df1c176342d0bd050ed68b892a5fe03116429e66d232445a0013a9d25",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\""
         }
     },
