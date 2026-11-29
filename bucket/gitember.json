@@ -1,12 +1,12 @@
 {
-    "version": "3.6.0",
+    "version": "3.7.0",
     "description": "A free, open-source Git GUI client with advanced search, diff and repository management features.",
     "homepage": "https://github.com/iazarny/gitember",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gitember.org/Gitember-3.6.0.zip",
-            "hash": "a67a46ffc2f18efc76d7b5277a18d73edbc4316b9c75426649f9fc5bf34aecaa"
+            "url": "https://gitember.org/Gitember-3.7.0.zip",
+            "hash": "0298f02da645de7a96beecfd97a26a5e35fcf645fc82330cb4f9ed98b2b693fa"
         }
     },
     "extract_dir": "Gitember",
