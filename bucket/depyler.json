@@ -1,16 +1,16 @@
 {
-    "version": "4.1.1",
+    "version": "4.1.3",
     "description": "Energy-efficient Python-to-Rust transpiler with progressive verification capabilities.",
     "homepage": "https://github.com/paiml/depyler",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/depyler-4.1.1/depyler-4.1.1-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "a8bf2e507ad57c2ece46b6c785066359849c2364ea81e557d944a8ffdad9867c"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/depyler-4.1.3/depyler-4.1.3-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "f424dac664911a35ad8da68d503be4c461a5f281d53cf6dfa70e9fe9b53d03b4"
         },
         "arm64": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/depyler-4.1.1/depyler-4.1.1-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "209680fd2c2dd326c62d135cda79e9916809c74754c43059bd947a3ed02803f9"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/depyler-4.1.3/depyler-4.1.3-aarch64-pc-windows-msvc.tar.gz",
+            "hash": "f30c498def182e1d85111ea0393077131f9513817ca37f3f330b77b50af9b703"
         }
     },
     "bin": "depyler.exe",
