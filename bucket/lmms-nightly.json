@@ -1,16 +1,16 @@
 {
-    "version": "1.3.0-alpha.2.49+8a4d610",
+    "version": "1.3.0-alpha.2.50+7ecfabe",
     "description": "(Nightly Build) A free, open source, multiplatform digital audio workstation.",
     "homepage": "https://lmms.io/",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://lmms.io/download/artifact/15290997671#/dl.7z",
-            "hash": "6598bd788ad1fea16cf8c63d6928cc32d0a57fbb0a08cec97c8a6aa9a027bed3"
+            "url": "https://lmms.io/download/artifact/15300799748#/dl.7z",
+            "hash": "62a68215f1211e67d1f2e90aced853e697907b33c0cedf48c3e41bf0fff5a658"
         },
         "arm64": {
-            "url": "https://lmms.io/download/artifact/15291176495#/dl.7z",
-            "hash": "b30a915ba168ac4f8b7035791c07910d2b8090f9ae57541428c9b636d515c587"
+            "url": "https://lmms.io/download/artifact/15300963090#/dl.7z",
+            "hash": "39dab86355254127713d0c74c75e73f46e28b9f492dc7c21d1dc7ff0fceb12ac"
         }
     },
     "post_install": "Remove-Item \"$dir\\uninst*\", \"$dir\\`$*\" -Force -Recurse -ErrorAction SilentlyContinue",
