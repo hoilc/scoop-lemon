@@ -1,16 +1,16 @@
 {
-    "version": "1.2.95",
+    "version": "1.3.01",
     "description": "A lightweight, powerful file organizer. | 轻量强大的文件收纳管理工具",
     "homepage": "https://pogget.vilinko.com/",
     "license": "Freeware",
     "architecture": {
         "64bit": {
             "url": "https://down1.vilinko.com/download/pogget.zip",
-            "hash": "931571c2b75d5735971f5a6475a203aac3cead751c1757a34073890f7c96c136"
+            "hash": "9bd04b77a34ac70e0a0f8185b9c5855d0b87b4057e1373a562d01da7ad54c624"
         },
         "arm64": {
             "url": "https://down1.vilinko.com/download/pogget_arm64.zip",
-            "hash": "6052e58fb7b4ca77e0154546d4b3410a6d4fee1dae23052c8ed687a3b0f74f10"
+            "hash": "3dbb65797c6a7c7554a1f3a5ae8125a6d77cb8e3009892623070f8a354e546de"
         }
     },
     "shortcuts": [
