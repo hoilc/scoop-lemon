@@ -1,12 +1,12 @@
 {
-    "version": "0.26.3",
+    "version": "0.26.4",
     "description": "Utilities that complement Hickory DNS.",
     "homepage": "https://hickory-dns.org/",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/hickory-util-0.26.3/hickory-util-0.26.3-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "d384d2472283f619cf68345342316066ecf4e40880420f22925d247e8a98bab0"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/hickory-util-0.26.4/hickory-util-0.26.4-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "9fed444937bc5d5411067cff0f01d7f0d8f0a09c2a452a9e53f5052a06e50848"
         }
     },
     "bin": [
