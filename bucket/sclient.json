@@ -1,16 +1,16 @@
 {
-    "version": "1.5.1",
+    "version": "1.6.0",
     "description": "Secure Client for exposing TLS (aka SSL) secured services as plain-text connections locally. Also ideal for multiplexing a single port with multiple protocols using SNI.",
     "homepage": "https://github.com/therootcompany/sclient",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/therootcompany/sclient/releases/download/v1.5.1/sclient_1.5.1_windows_amd64v2.zip",
-            "hash": "a0b51b64f899471850df25e04a3525db2d418be4f98c532f0c59374ff5216fb0"
+            "url": "https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_windows_amd64v2.zip",
+            "hash": "a7ebe9f3114edbe2c212a92c61ab5ebd5eaf6a68d7346b53ea1e33d5b46d6034"
         },
         "arm64": {
-            "url": "https://github.com/therootcompany/sclient/releases/download/v1.5.1/sclient_1.5.1_windows_arm64.zip",
-            "hash": "88ef2681f68924effcef969ebe6f6ffcaf52f837119517f37d0fd4860caa6e24"
+            "url": "https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_windows_arm64.zip",
+            "hash": "460a6bb93a8d4742676642a2ffe8fe8ef6a71ac6f1dbb049a71fb81defaa4cc5"
         }
     },
     "bin": "sclient.exe",
