@@ -1,12 +1,12 @@
 {
-    "version": "0.18.0",
+    "version": "0.18.1",
     "description": "A simple command line notebook for programmers.",
     "homepage": "https://www.getdnote.com/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dnote/dnote/releases/download/cli-v0.18.0/dnote_0.18.0_windows_amd64.tar.gz",
-            "hash": "fe1733c6ca7ddb15b9248ffad38450a1256de7f4c64d9b8bf2b6e2782eef28a3"
+            "url": "https://github.com/dnote/dnote/releases/download/cli-v0.18.1/dnote_0.18.1_windows_amd64.tar.gz",
+            "hash": "a2443e6ede8dc81d8fef12a6b10be69f46b43c9b237d233416b95926bc9e09cd"
         }
     },
     "bin": "dnote.exe",
