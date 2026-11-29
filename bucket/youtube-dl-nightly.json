@@ -1,10 +1,10 @@
 {
-    "version": "2026.11.06",
+    "version": "2026.11.29",
     "description": "Nightly builds for youtube-dl, A command-line program to download videos from YouTube.com and other video sites",
     "homepage": "https://github.com/ytdl-org/youtube-dl",
     "license": "Unlicense",
-    "url": "https://github.com/ytdl-org/ytdl-nightly/releases/download/2026.11.06/youtube-dl.exe",
-    "hash": "8865fd3c554baee2b372ed7bc5c912c55a9b01ab35449813835ba9e1754fe0d1",
+    "url": "https://github.com/ytdl-org/ytdl-nightly/releases/download/2026.11.29/youtube-dl.exe",
+    "hash": "acc6a61a763a742e1c4772f8e86c948ab65486110de141ea9e175734dcbaeb6b",
     "bin": "youtube-dl.exe",
     "checkver": {
         "github": "https://github.com/ytdl-org/ytdl-nightly"
