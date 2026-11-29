@@ -1,5 +1,5 @@
 {
-    "version": "0.4.0",
+    "version": "0.5.0",
     "description": "SuperDB is an analytics database that puts JSON and relational tables on equal footing.",
     "homepage": "https://superdb.org",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/brimdata/super/releases/download/v0.4.0/super-v0.4.0.windows-amd64.zip",
-            "hash": "d38e48e106a146442e669ddca819525202f2d5c7a18dca8588aa0c8d83c87177"
+            "url": "https://github.com/brimdata/super/releases/download/v0.5.0/super-v0.5.0.windows-amd64.zip",
+            "hash": "ea2e1c3d28e2d627619b822463bb45e63b891f78738022412daedfeee7df8d29"
         },
         "arm64": {
-            "url": "https://github.com/brimdata/super/releases/download/v0.4.0/super-v0.4.0.windows-arm64.zip",
-            "hash": "eef233bdd32eefe52614c1873e4d275d33a61a6384332a61e3ece62146ec0e8e"
+            "url": "https://github.com/brimdata/super/releases/download/v0.5.0/super-v0.5.0.windows-arm64.zip",
+            "hash": "5557803b6f90af26dd62e4f9d7f05adbda33d9e06c560ab9fb71fffa68676dde"
         }
     },
     "bin": "super.exe",
