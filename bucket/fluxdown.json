@@ -1,16 +1,16 @@
 {
-    "version": "0.6.9",
+    "version": "0.6.10-rc.1",
     "description": "A blazing fast, multi-protocol download manager. | 极速多协议下载管理器",
     "homepage": "https://fluxdown.zerx.dev/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.9/FluxDown-0.6.9-windows-x64-portable.zip",
-            "hash": "e7aa449b606d1f9700f9a10baf7ef7e0e7fd3d322bf893ce132cc808bdc41880"
+            "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.10-rc.1/FluxDown-0.6.10-rc.1-windows-x64-portable.zip",
+            "hash": "adbf9bdeab065c3fddec76ab40c5d3e221f5a3c35220dd8542b4284139cdb3e7"
         },
         "arm64": {
-            "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.9/FluxDown-0.6.9-windows-arm64-portable.zip",
-            "hash": "34d820b8b51c66d600dfa68f0d9e34c2562d9d454f514541b39c2884b3d1119e"
+            "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.10-rc.1/FluxDown-0.6.10-rc.1-windows-arm64-portable.zip",
+            "hash": "b40b86f73f12349a91363fb665ba14b35398ad8ab67223841cb3c17f517f1a19"
         }
     },
     "shortcuts": [
