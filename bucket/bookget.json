@@ -1,12 +1,12 @@
 {
-    "version": "25.0701",
+    "version": "26.1130",
     "description": "数字图书馆下载工具",
     "homepage": "https://github.com/deweizhu/bookget",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/deweizhu/bookget/releases/download/v25.0701/bookget.exe",
-            "hash": "6b87b5b012a97df17da725464d359ed34a2a3580590aa788c9750674f6ae074c"
+            "url": "https://github.com/deweizhu/bookget/releases/download/v26.1130/bookget.exe",
+            "hash": "b6a992718b2f00249a6d82b68b250c17536305905953cb3f5ae0e5ea1e1e0ece"
         }
     },
     "bin": "bookget.exe",
