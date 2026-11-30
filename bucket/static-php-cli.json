@@ -1,12 +1,12 @@
 {
-    "version": "2.8.5",
+    "version": "3.0.0",
     "description": "static-php-cli (spc) is a powerful tool designed for building static, standalone PHP runtime with popular extensions.",
     "homepage": "https://github.com/crazywhalecc/static-php-cli",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/crazywhalecc/static-php-cli/releases/download/2.8.5/spc-windows-x64.exe#/spc.exe",
-            "hash": "425b54ab857e21409c1fd9b818899ffebabd1e2817ef0a0ed5ae8a3d9f5b463b"
+            "url": "https://github.com/crazywhalecc/static-php-cli/releases/download/3.0.0/spc-windows-x64.exe#/spc.exe",
+            "hash": "b0e8a749cfb55cb4e5c4ce0a15231b85e315dd1b2cddb05cfeb097cc5297da24"
         }
     },
     "bin": "spc.exe",
