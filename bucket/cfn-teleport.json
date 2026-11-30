@@ -1,16 +1,16 @@
 {
-    "version": "0.52.9",
+    "version": "0.52.10",
     "description": "A command-line tool which can move CloudFormation resources between stacks.",
     "homepage": "https://github.com/udondan/cfn-teleport",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/udondan/cfn-teleport/releases/download/v0.52.9/cfn-teleport-x86_64-pc-windows-msvc-v0.52.9.exe#/cfn-teleport.exe",
-            "hash": "993ede019dff1cb11e76ca5393a2c2be581ef2b66dbd1ee1e1836792e0ae304c"
+            "url": "https://github.com/udondan/cfn-teleport/releases/download/v0.52.10/cfn-teleport-x86_64-pc-windows-msvc-v0.52.10.exe#/cfn-teleport.exe",
+            "hash": "ad3e71fd226dc78761b661c8b3fa435be75171a0e6dca46a8ea8d7bd551ba8ac"
         },
         "32bit": {
-            "url": "https://github.com/udondan/cfn-teleport/releases/download/v0.52.9/cfn-teleport-i686-pc-windows-msvc-v0.52.9.exe#/cfn-teleport.exe",
-            "hash": "af55ef631ee527cff03911d13b31ced53b7763ef085efb6bfea8ebe365acbf1c"
+            "url": "https://github.com/udondan/cfn-teleport/releases/download/v0.52.10/cfn-teleport-i686-pc-windows-msvc-v0.52.10.exe#/cfn-teleport.exe",
+            "hash": "16bc59114219e0c7c284c10c02fa843d01f5059d1103357ded93bc72975b4e98"
         }
     },
     "bin": "cfn-teleport.exe",
