@@ -1,16 +1,16 @@
 {
-    "version": "7.5.3.4400",
+    "version": "7.5.3.4600",
     "description": "A state-of-the-art,multi-platform web browser that offers users a seamless browsing and sharing experience.",
     "homepage": "https://www.maxthon.com/",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://pub.mxfast.net/file/mx-pub/inst/win/7.5.3.4400/maxthon_portable_7.5.3.4400_beta_x64.zip",
-            "hash": "6682520e110bc8871bb5895045f922d15b2aaa6c174994344781b7a47065557f"
+            "url": "https://pub.mxfast.net/file/mx-pub/inst/win/7.5.3.4600/maxthon_portable_7.5.3.4600_x64.zip",
+            "hash": "564e85d00390397f1c5bef588597131a278cecdae828d6007a61d060a39c0551"
         },
         "32bit": {
-            "url": "https://pub.mxfast.net/file/mx-pub/inst/win/7.5.3.4400/maxthon_portable_7.5.3.4400_beta_x86.zip",
-            "hash": "7e1aa9584b322ce0de5ee43bfb686466f6f665d1b39fd673323caeb173147b75"
+            "url": "https://pub.mxfast.net/file/mx-pub/inst/win/7.5.3.4600/maxthon_portable_7.5.3.4600_x86.zip",
+            "hash": "3cf92f03d7194e92f9490bc76929a21ed66bd20c87ace443d674db206b22983a"
         }
     },
     "shortcuts": [
