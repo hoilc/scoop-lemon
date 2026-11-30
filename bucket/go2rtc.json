@@ -17,6 +17,7 @@
             "hash": "0e5daf970a17f146e8a5a31466e06e47f7d3f63a09bb5b1caf2a8427b0c2f911"
         }
     },
+    "pre_install": "Get-ChildItem \"$dir\" 'go2rtc?*.exe' | Select-Object -First 1 | Rename-Item -NewName 'go2rtc.exe'",
     "bin": "go2rtc.exe",
     "checkver": "github",
     "autoupdate": {
