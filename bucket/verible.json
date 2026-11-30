@@ -1,13 +1,13 @@
 {
-    "version": "0.0-4302-gc6b29d62",
+    "version": "0.0-4306-g230db676",
     "description": "A suite of SystemVerilog developer tools, including a parser, style-linter, formatter and language server.",
     "homepage": "https://github.com/chipsalliance/verible",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chipsalliance/verible/releases/download/v0.0-4302-gc6b29d62/verible-v0.0-4302-gc6b29d62-win64.zip",
-            "extract_dir": "verible-v0.0-4302-gc6b29d62-win64",
-            "hash": "b91628715c19e66571116ccea6c1aa699291d257cbcf49b6b318c29371fafded"
+            "url": "https://github.com/chipsalliance/verible/releases/download/v0.0-4306-g230db676/verible-v0.0-4306-g230db676-win64.zip",
+            "extract_dir": "verible-v0.0-4306-g230db676-win64",
+            "hash": "b91f7c4a5f8826c7b4165ab34e98dcf79418dc90d19dd5ef408aa8b380f1a47c"
         }
     },
     "bin": [
