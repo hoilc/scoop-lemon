@@ -1,10 +1,10 @@
 {
-    "version": "3.5.2",
+    "version": "3.5.2.1",
     "description": "No!! MeiryoUI is a Windows system font setting tool on Windows 8.1/10.",
     "homepage": "http://tatsu.life.coocan.jp/MySoft/WinCust/index.html",
     "license": "MIT",
-    "url": "https://github.com/Tatsu-syo/noMeiryoUI/releases/download/TAG-3.5.2/noMeiryoUI3.5.2.zip",
-    "hash": "16b8a2d39e28af5cc8eb6db4bea091e9e259cb6c19c3662afb5717dfcda03dea",
+    "url": "https://github.com/Tatsu-syo/noMeiryoUI/releases/download/TAG-3.5.2.1/noMeiryoUI3.5.2.zip",
+    "hash": "55fbe31e8d7e30c3831491aee92afa49afbed1173ea0b03494fb6669533e9828",
     "shortcuts": [
         [
             "noMeiryoUI.exe",
