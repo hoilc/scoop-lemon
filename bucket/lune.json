@@ -1,12 +1,12 @@
 {
-    "version": "0.11.1",
+    "version": "0.11.2",
     "description": "A standalone Luau runtime.",
     "homepage": "https://lune-org.github.io/docs",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lune-org/lune/releases/download/v0.11.1/lune-0.11.1-windows-x86_64.zip",
-            "hash": "83f1dc29d9e35c494907521f2ca6561f6c204fdf6f1b06525d2e9fdd1e6b4301"
+            "url": "https://github.com/lune-org/lune/releases/download/v0.11.2/lune-0.11.2-windows-x86_64.zip",
+            "hash": "6d57c0becb358e5865abc60a5b8c442f4a48e3882439c6e7c39f24216b623790"
         }
     },
     "bin": "lune.exe",
