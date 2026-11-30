@@ -1,12 +1,12 @@
 {
-    "version": "1.30.4",
+    "version": "2.4.0",
     "description": "A Helm 3 alternative that manages Helm Charts and deploys them to Kubernetes.",
     "homepage": "https://github.com/werf/nelm",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://tuf.nelm.sh/targets/releases/1.30.4/windows-amd64/bin/nelm.exe",
-            "hash": "c51f7ab502c0158a94b8bafb6b7a40a8a901d16f514a135dac9ab1d8a63bf3a0"
+            "url": "https://tuf.nelm.sh/targets/releases/2.4.0/windows-amd64/bin/nelm.exe",
+            "hash": "e530640a9e41b266db2c96ce738811e5b09c5e30661cd35ef1df988edf55db3e"
         }
     },
     "bin": "nelm.exe",
