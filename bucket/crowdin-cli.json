@@ -1,12 +1,12 @@
 {
-    "version": "5.6.0",
+    "version": "5.6.1",
     "description": "A command-line client for the Crowdin API.",
     "homepage": "https://crowdin.github.io/crowdin-cli/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/crowdin/crowdin-cli/releases/download/5.6.0/crowdin.exe",
-            "hash": "2c2789ee8959bfa899112b888c2ce110ce219d61c4eea5d1b7c47008b20536ce"
+            "url": "https://github.com/crowdin/crowdin-cli/releases/download/5.6.1/crowdin.exe",
+            "hash": "cddf67695819aa8dfa1f26b27532c9c485fa24b0d233f04ae35ce1abfdfbaf58"
         }
     },
     "bin": "crowdin.exe",
