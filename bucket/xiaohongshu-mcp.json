@@ -1,17 +1,17 @@
 {
-    "version": "2.7.6",
+    "version": "2.8.0",
     "description": "MCP for 小红书 / xiaohongshu.com",
     "homepage": "https://github.com/xpzouying/xiaohongshu-mcp",
     "license": "Freeware",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/xpzouying/xiaohongshu-mcp/releases/download/v2.7.6/xiaohongshu-mcp-windows-amd64.exe#/xiaohongshu-mcp.exe",
-                "https://github.com/xpzouying/xiaohongshu-mcp/releases/download/v2.7.6/xiaohongshu-login-windows-amd64.exe#/xiaohongshu-login.exe"
+                "https://github.com/xpzouying/xiaohongshu-mcp/releases/download/v2.8.0/xiaohongshu-mcp-windows-amd64.exe#/xiaohongshu-mcp.exe",
+                "https://github.com/xpzouying/xiaohongshu-mcp/releases/download/v2.8.0/xiaohongshu-login-windows-amd64.exe#/xiaohongshu-login.exe"
             ],
             "hash": [
-                "c42aa6197da5396f8d913d577cdc713cbc05c3d25be97993c1252833632b38ca",
-                "fb8b98d3aafdfb483d14d8ff5b5c171f581e3981109a18f830ac6e154211d53b"
+                "b687e45f5368c419b8657f93e3247bbec49cd6b11a71c6629b128365f53e54b2",
+                "d1038eca3624c9b308dc65eb25ccba5c047d7346613a54c52463e61dcd4f13a1"
             ]
         }
     },
