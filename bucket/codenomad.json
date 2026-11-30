@@ -1,12 +1,12 @@
 {
-    "version": "1.2.0",
+    "version": "1.2.1",
     "description": "CodeNomad transforms OpenCode from a terminal tool into a premium desktop workspace.",
     "homepage": "https://github.com/NeuralNomadsAI/CodeNomad",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v1.2.0/CodeNomad-Electron-windows-x64-1.2.0.zip",
-            "hash": "a0652ce0eea18f74457a2afa3b3554bbc3d4cd7107a49f24a209d2a5602792a0"
+            "url": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v1.2.1/CodeNomad-Electron-windows-x64-1.2.1.zip",
+            "hash": "b891ee59e6bee24d7300f861f01dc76a45a791fe83ae3cc658c2a4a58d29a5c8"
         }
     },
     "shortcuts": [
