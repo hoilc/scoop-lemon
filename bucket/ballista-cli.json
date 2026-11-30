@@ -1,16 +1,16 @@
 {
-    "version": "55.0.0",
+    "version": "56.0.0",
     "description": "A CLI for Ballista, the distributed query engine powered by Apache DataFusion.",
     "homepage": "https://datafusion.apache.org/ballista",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/ballista-cli-55.0.0/ballista-cli-55.0.0-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "071bc92db9d94e49f4f163e51b9484786fc1bae367fd5af580b63a71c9ce0bcb"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/ballista-cli-56.0.0/ballista-cli-56.0.0-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "22c406679f1de568efd4fe60a12bfbeab58644594c6affb0b8cdc49d0a55c3e3"
         },
         "arm64": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/ballista-cli-55.0.0/ballista-cli-55.0.0-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "5f1cad8e8d32c0832bf723307d841bdb2baf3eef5b2acb3de52bcedf2b714128"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/ballista-cli-56.0.0/ballista-cli-56.0.0-aarch64-pc-windows-msvc.tar.gz",
+            "hash": "ed051fa9dd64b8b76a023bf343df7f0c7c10d0262c47c86b543ab3973ca40332"
         }
     },
     "bin": "ballista-cli.exe",
