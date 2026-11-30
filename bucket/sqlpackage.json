@@ -1,12 +1,12 @@
 {
-    "version": "170.4.83.3",
+    "version": "170.6.60.2",
     "description": "A command-line utility that automates the database development tasks by exposing some of the public Data-Tier Application Framework (DacFx) APIs.",
     "homepage": "https://aka.ms/sqlpackage-ref",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://download.microsoft.com/download/46a13f8c-5548-42fb-b547-7e69ebc3fcca/sqlpackage-win-x64-en-170.4.83.3.zip",
-            "hash": "f1c80c38a6c4e55fe2b8787de9119ee52313b900a05873be9d0084102344666a"
+            "url": "https://download.microsoft.com/download/2d070c54-99e2-41fb-a006-fc9f614a4c61/sqlpackage-win-x64-en-170.6.60.2.zip",
+            "hash": "189c38604bb443d2b10f4ba0b13dd0354fc81a56c4bd689a3d8fc07bc659e41a"
         }
     },
     "bin": "sqlpackage.exe",
