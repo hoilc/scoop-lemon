@@ -1,12 +1,12 @@
 {
-    "version": "2026.11.22",
+    "version": "2026.11.29",
     "description": "A proof-oriented programming language.",
     "homepage": "https://fstar-lang.org",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/FStarLang/FStar/releases/download/v2026.11.22/fstar-v2026.11.22-Windows_NT-x86_64.zip",
-            "hash": "4613fdbe6c93d822523e221e4aa9d8b704be14488da6f59f96bc211c9505e872"
+            "url": "https://github.com/FStarLang/FStar/releases/download/v2026.11.29/fstar-v2026.11.29-Windows_NT-x86_64.zip",
+            "hash": "67a61e233a6d01f8ad4b9d0d1cace43b3bc682fdf60dba071213fe52ac4907ab"
         }
     },
     "extract_dir": "fstar",
