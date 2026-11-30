@@ -1,16 +1,16 @@
 {
-    "version": "b5757-ef4fe76",
+    "version": "b5785-7959f6c",
     "description": "(Thireus's Build / CUDA 13) ik_llama.cpp is a fork of llama.cpp with better CPU and hybrid GPU/CPU performance.",
     "homepage": "https://github.com/ikawrakow/ik_llama.cpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/Thireus/ik_llama.cpp/releases/download/main-b5757-ef4fe76/ik_llama-main-b5757-ef4fe76-bin-win-cuda-13.3-x64-avx2.zip",
-                "https://github.com/Thireus/ik_llama.cpp/releases/download/main-b5757-ef4fe76/ik_llama-cudart-main-b5757-ef4fe76-bin-win-cuda-13.3-x64-avx2.zip"
+                "https://github.com/Thireus/ik_llama.cpp/releases/download/main-b5785-7959f6c/ik_llama-main-b5785-7959f6c-bin-win-cuda-13.3-x64-avx2.zip",
+                "https://github.com/Thireus/ik_llama.cpp/releases/download/main-b5785-7959f6c/ik_llama-cudart-main-b5785-7959f6c-bin-win-cuda-13.3-x64-avx2.zip"
             ],
             "hash": [
-                "dd3e4fdc38f3ad6f7d95dbb03ce4ce141cebbf381eaa12f8f154bc37dd4b1afb",
+                "90c79c2bc3b76e2785ed31c396dd2a3e0c97ea09637d263316b13516d3d2fd70",
                 "1462a050eb4c684921ba51dcc4cc488a036674c3e73e9945ee705b854808d03e"
             ]
         }
