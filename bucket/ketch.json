@@ -1,16 +1,16 @@
 {
-    "version": "0.21.1",
+    "version": "0.22.0",
     "description": "A fast, stateless CLI for web search and scrape.",
     "homepage": "https://chain.sh/ketch/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/1broseidon/ketch/releases/download/v0.21.1/ketch_0.21.1_windows_x86_64.zip",
-            "hash": "ce3abd8f42ddb393e0e6af9252a4c96de8341bb15cfeb526ea460e4491fa7fbe"
+            "url": "https://github.com/1broseidon/ketch/releases/download/v0.22.0/ketch_0.22.0_windows_x86_64.zip",
+            "hash": "c20a4b90b09c6a9a136f7f0557bddb7ca02d44b40777c86fda9b516a2a7c8e67"
         },
         "arm64": {
-            "url": "https://github.com/1broseidon/ketch/releases/download/v0.21.1/ketch_0.21.1_windows_arm64.zip",
-            "hash": "44cdc659fae799f8a85af727e50613b3998e20a979bc50167726ae60dabf0963"
+            "url": "https://github.com/1broseidon/ketch/releases/download/v0.22.0/ketch_0.22.0_windows_arm64.zip",
+            "hash": "0c59759c49680985d5b84bd652350ebbca5c0475b28c995646ed3f14bad73df0"
         }
     },
     "bin": "ketch.exe",
