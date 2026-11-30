@@ -1,12 +1,12 @@
 {
-    "version": "6275",
+    "version": "6283",
     "description": "(Nightly Build) A personal finance manager developed by KDE.",
     "homepage": "https://kmymoney.org/",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/office/kmymoney/master/windows/kmymoney-master-6275-windows-cl-msvc2022-x86_64.7z",
-            "hash": "c468d15fc93cd76b872690045be64188642d89d31a35946fa937feb6dd6bfb10"
+            "url": "https://cdn.kde.org/ci-builds/office/kmymoney/master/windows/kmymoney-master-6283-windows-cl-msvc2022-x86_64.7z",
+            "hash": "9445c979c6549846fc6d571ef3a6d8e8526af4c0ff4a67114b75eafb5790e39a"
         }
     },
     "shortcuts": [
