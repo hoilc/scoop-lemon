@@ -1,12 +1,12 @@
 {
-    "version": "0.60.0",
+    "version": "0.61.0",
     "description": "A fast viewer for CSV/Parquet files and databases such as DuckDB, SQLite, PostgreSQL, MySQL, Clickhouse, etc.",
     "homepage": "https://github.com/l1xnan/duckling",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/l1xnan/duckling/releases/download/v0.60.0/Duckling_0.60.0_x64-setup.exe#/dl.7z",
-            "hash": "e8c97a69459f92580b90fe81671c2e38a050625f6996e3bda0311f7c02990233"
+            "url": "https://github.com/l1xnan/duckling/releases/download/v0.61.0/Duckling_0.61.0_x64-setup.exe#/dl.7z",
+            "hash": "811717fc3ba4504de0c65c95796153af729d9c21ed6d2cd21060782a112ddc27"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninst*\" -Force -Recurse",
