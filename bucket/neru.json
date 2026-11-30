@@ -1,16 +1,16 @@
 {
-    "version": "1.63.0",
+    "version": "1.64.0",
     "description": "A tool to navigate your entire screen without touching the mouse.",
     "homepage": "https://github.com/y3owk1n/neru",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/y3owk1n/neru/releases/download/v1.63.0/neru-windows-amd64.zip",
-            "hash": "251e07e0e640d88bfdea4c700e4984d52ea8526337645b690eaaf4a5c0f58d8b"
+            "url": "https://github.com/y3owk1n/neru/releases/download/v1.64.0/neru-windows-amd64.zip",
+            "hash": "e8e03629a5b6c18617264a4a718ffc248e17e96d60744c3f0b34f9fd198737c6"
         },
         "arm64": {
-            "url": "https://github.com/y3owk1n/neru/releases/download/v1.63.0/neru-windows-arm64.zip",
-            "hash": "d86e26aeda0419f4544b7cdd6f1200b815b60110432c61a2ce7979f446fb7c8c"
+            "url": "https://github.com/y3owk1n/neru/releases/download/v1.64.0/neru-windows-arm64.zip",
+            "hash": "c586ae543cf87d2be9fc004bcced49dc26e800787248e624865c9bf1e4103c11"
         }
     },
     "extract_dir": "bin",
