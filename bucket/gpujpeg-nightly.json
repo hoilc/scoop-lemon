@@ -1,12 +1,12 @@
 {
-    "version": "b246-20261113-42d553d",
+    "version": "b249-20261130-e53a5af",
     "description": "(Continuous Build) A console application for NVIDIA GPUs for high-performance JPEG image encoding and decoding.",
     "homepage": "https://github.com/CESNET/GPUJPEG",
     "license": "BSD-2-Clause",
     "architecture": {
         "64bit": {
             "url": "https://github.com/CESNET/GPUJPEG/releases/download/continuous/GPUJPEG-Windows-all.zip",
-            "hash": "d63569f83aaab3a866cfc909833494d0a7cd6d5ad69270af8d3b78bec97646dc"
+            "hash": "8b9b2d6179f3ab314ad559453d32db774cd07907d744a80cf6509e6bcc26e70e"
         }
     },
     "extract_dir": "GPUJPEG",
