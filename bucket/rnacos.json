@@ -1,20 +1,20 @@
 {
-    "version": "0.8.8",
+    "version": "0.8.9",
     "description": "r-nacos is Nacos server re-implemented in Rust.",
     "homepage": "https://github.com/heqingpan/rnacos",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nacos-group/r-nacos/releases/download/v0.8.8/rnacos-x86_64-pc-windows-msvc-v0.8.8.zip",
-            "hash": "33218593e45014486c080b108b1ff49440e741d7aced0947e746317e8b2e07fc"
+            "url": "https://github.com/nacos-group/r-nacos/releases/download/v0.8.9/rnacos-x86_64-pc-windows-msvc-v0.8.9.zip",
+            "hash": "5ae86320b193d47da616e43b8993db716db579b1b4ca4f4438b44c93bcaaad1b"
         },
         "32bit": {
-            "url": "https://github.com/nacos-group/r-nacos/releases/download/v0.8.8/rnacos-i686-pc-windows-msvc-v0.8.8.zip",
-            "hash": "e12a233f3d5e11043c3d75040698be6b54a709ff35cf992b7927f5834e2d8bb8"
+            "url": "https://github.com/nacos-group/r-nacos/releases/download/v0.8.9/rnacos-i686-pc-windows-msvc-v0.8.9.zip",
+            "hash": "af6fcefcd97f1a36c28bac2ebe694870cd049c561d6896defc5491921a247f6f"
         },
         "arm64": {
-            "url": "https://github.com/nacos-group/r-nacos/releases/download/v0.8.8/rnacos-aarch64-pc-windows-msvc-v0.8.8.zip",
-            "hash": "eb92417924a7bf9687a10121df3bd6ce9d5fce7d74af75f52bbe7c9bb1a02211"
+            "url": "https://github.com/nacos-group/r-nacos/releases/download/v0.8.9/rnacos-aarch64-pc-windows-msvc-v0.8.9.zip",
+            "hash": "50899ea9495c6225d127adfaf085258c4a9863c00f08dca6d84452b4af83c5be"
         }
     },
     "bin": "rnacos.exe",
