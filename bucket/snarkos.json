@@ -1,12 +1,12 @@
 {
-    "version": "4.13.1",
+    "version": "5.0.0",
     "description": "A decentralized operating system for zero-knowledge applications.",
     "homepage": "https://github.com/ProvableHQ/snarkOS",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ProvableHQ/snarkOS/releases/download/v4.13.1/aleo-v4.13.1-x86_64-pc-windows-msvc.zip",
-            "hash": "d374b05f8062b4853c95acec5c0c5139afe078d5c549bfcb5f7e964b833bb0c7"
+            "url": "https://github.com/ProvableHQ/snarkOS/releases/download/v5.0.0/aleo-v5.0.0-x86_64-pc-windows-msvc.zip",
+            "hash": "36cd614da21fedb6d77a727f12836d4722fe6574ec595dd9c5efb66647425e85"
         }
     },
     "bin": "snarkos.exe",
