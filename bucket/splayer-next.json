@@ -1,17 +1,17 @@
 {
-    "version": "1.2.1-beta.3",
+    "version": "1.2.1",
     "description": "跨平台桌面音乐播放器，支持丰富歌词与多种音频格式 | A desktop music player with rich lyric support and wide audio format compatibility.",
     "homepage": "https://github.com/SPlayer-Dev/SPlayer-Next",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SPlayer-Dev/SPlayer-Next/releases/download/v1.2.1-beta.3/SPlayer-Next-1.2.1-beta.3-x64-setup.exe#/dl.7z",
-            "hash": "a9daa174a1b473b76c7e879448794630ee62cbf01daf2cb1f3c8562f4514aaa6",
+            "url": "https://github.com/SPlayer-Dev/SPlayer-Next/releases/download/v1.2.1/SPlayer-Next-1.2.1-x64-setup.exe#/dl.7z",
+            "hash": "9bb0a1a0a5604e46143c832353b696416ab29e3bc5497e3b68acf26e6e879927",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
         },
         "arm64": {
-            "url": "https://github.com/SPlayer-Dev/SPlayer-Next/releases/download/v1.2.1-beta.3/SPlayer-Next-1.2.1-beta.3-arm64-setup.exe#/dl.7z",
-            "hash": "60254ae6c5e306ae36962fa209499b37149ffb87e2092735990704487b04c5d0",
+            "url": "https://github.com/SPlayer-Dev/SPlayer-Next/releases/download/v1.2.1/SPlayer-Next-1.2.1-arm64-setup.exe#/dl.7z",
+            "hash": "011feee1864000486eabeeea5fa5044e30974fe7aa95075c1f131338dec93d42",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\""
         }
     },
