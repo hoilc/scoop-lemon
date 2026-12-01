@@ -1,16 +1,16 @@
 {
-    "version": "0.32.1",
+    "version": "0.32.2",
     "description": "A Prometheus exporter for Windows machines.",
     "homepage": "https://github.com/prometheus-community/windows_exporter",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.1/windows_exporter-0.32.1-amd64.exe#/windows_exporter.exe",
-            "hash": "da0e3d3bd45a32feed3ae966225a2892cf3fdbc0918cf6ea4971befa17295dea"
+            "url": "https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.2/windows_exporter-0.32.2-amd64.exe#/windows_exporter.exe",
+            "hash": "e2f758a1f5a320986aecc80acbe8ae29e7cfd6c177d41c431ba48bb2cc9fa04f"
         },
         "arm64": {
-            "url": "https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.1/windows_exporter-0.32.1-arm64.exe#/windows_exporter.exe",
-            "hash": "686e204d169c25d1060d3197bfd11478bfe7ce667d9c0910ee90ceb6271dc58d"
+            "url": "https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.2/windows_exporter-0.32.2-arm64.exe#/windows_exporter.exe",
+            "hash": "8879daaeb45dacf1a66f22b6eab469192e5803f2c302016542e1a7a4283f782a"
         }
     },
     "bin": "windows_exporter.exe",
