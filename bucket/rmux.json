@@ -1,13 +1,13 @@
 {
-    "version": "0.10.0",
+    "version": "0.11.0",
     "description": "An async, typed terminal multiplexer engine written in Rust.",
     "homepage": "https://rmux.io/",
     "license": "Apache-2.0|MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Helvesec/rmux/releases/download/v0.10.0/rmux-0.10.0-windows-x86_64.zip",
-            "extract_dir": "rmux-0.10.0-windows-x86_64",
-            "hash": "e315e2d51d927ba9621732812c0f932c862d05f4b677dbf3cab76f0d27372a70"
+            "url": "https://github.com/Helvesec/rmux/releases/download/v0.11.0/rmux-0.11.0-windows-x86_64.zip",
+            "extract_dir": "rmux-0.11.0-windows-x86_64",
+            "hash": "bfe6fc05b5adfdc50106844efa8643e4aeae081f41780257eaefd77f083e0614"
         }
     },
     "bin": "rmux.exe",
