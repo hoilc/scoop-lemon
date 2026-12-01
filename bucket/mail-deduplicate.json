@@ -1,16 +1,16 @@
 {
-    "version": "9.7.1",
+    "version": "9.7.2",
     "description": "A CLI to deduplicate mails from mail boxes.",
     "homepage": "https://kdeldycke.github.io/mail-deduplicate",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kdeldycke/mail-deduplicate/releases/download/v9.7.1/mdedup-9.7.1-windows-x64.exe#/mdedup.exe",
-            "hash": "cd73cfb99726ec2083901130f9f0f9da34d0a67eccd74396c689e9962a67bca9"
+            "url": "https://github.com/kdeldycke/mail-deduplicate/releases/download/v9.7.2/mdedup-9.7.2-windows-x64.exe#/mdedup.exe",
+            "hash": "0699111a739ee0fab40ad31681ab408a84e66715be75e7986b218c214cd91258"
         },
         "arm64": {
-            "url": "https://github.com/kdeldycke/mail-deduplicate/releases/download/v9.7.1/mdedup-9.7.1-windows-arm64.exe#/mdedup.exe",
-            "hash": "8354d0cbb6312a9ed4ed4af2a6e0ca668e1edb1ffa8208d67d219e70393833d4"
+            "url": "https://github.com/kdeldycke/mail-deduplicate/releases/download/v9.7.2/mdedup-9.7.2-windows-arm64.exe#/mdedup.exe",
+            "hash": "50efebc00c19ae7eb316c1cff9fcf2b5d7269e392eac292a623d9b119dd92fc6"
         }
     },
     "bin": "mdedup.exe",
