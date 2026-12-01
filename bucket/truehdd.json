@@ -1,16 +1,16 @@
 {
-    "version": "0.6.3",
+    "version": "0.7.0",
     "description": "A tool for inspecting and decoding Dolby TrueHD bitstreams.",
     "homepage": "https://github.com/truehdd/truehdd",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/truehdd/truehdd/releases/download/0.6.3/truehdd-0.6.3-x86_64-pc-windows-msvc.zip",
-            "hash": "34657a2c7d97779badc123929ee9ad055ef09366857d67eb40289948fbd0d555"
+            "url": "https://github.com/truehdd/truehdd/releases/download/0.7.0/truehdd-0.7.0-x86_64-pc-windows-msvc.zip",
+            "hash": "ce4af510c2954f5d33f4b5784c7b4bf6153cafa4a0504cde6ede2eaa7f3633e8"
         },
         "arm64": {
-            "url": "https://github.com/truehdd/truehdd/releases/download/0.6.3/truehdd-0.6.3-aarch64-pc-windows-msvc.zip",
-            "hash": "f65ea40e8fc701ea82858007a74cfd9d360fb2bdb3a8fe627da08868669c76d9"
+            "url": "https://github.com/truehdd/truehdd/releases/download/0.7.0/truehdd-0.7.0-aarch64-pc-windows-msvc.zip",
+            "hash": "32e5c594ea897d8e6b2d0ba3837bb0429868c578310a243942efb0c146ef076a"
         }
     },
     "bin": "truehdd.exe",
