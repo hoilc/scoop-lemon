@@ -1,12 +1,12 @@
 {
-    "version": "0.18.0",
+    "version": "0.18.1",
     "description": "The official game launcher for Veloren, an action-adventure role-playing game set in a vast fantasy world.",
     "homepage": "https://veloren.net/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gitlab.com/veloren/airshipper/-/releases/v0.18.0/downloads/binaries/windows-client-x86_64#/airshipper.exe",
-            "hash": "3bbb11a2f4d2a30a9d43b0a6cc4fd29d8690e1fbd804a2b7c664a661d317459a"
+            "url": "https://gitlab.com/veloren/airshipper/-/releases/v0.18.1/downloads/binaries/windows-client-x86_64#/airshipper.exe",
+            "hash": "4a1c126f6291a272422a4080650b6500ca5ba4934f1a159c5ea9664de97bf513"
         }
     },
     "bin": "airshipper.exe",
