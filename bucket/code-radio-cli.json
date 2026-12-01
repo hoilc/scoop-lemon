@@ -1,16 +1,16 @@
 {
-    "version": "1.0.6",
+    "version": "1.0.7",
     "description": "A command line music radio client for https://coderadio.freecodecamp.org, written in Rust.",
     "homepage": "https://github.com/JasonWei512/code-radio-cli",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/JasonWei512/code-radio-cli/releases/download/v1.0.6/code-radio-1.0.6-windows-x64.exe#/code-radio.exe",
-            "hash": "5cf1b2c022cfad6180dba4c4e351adf351c3a755e7b33653383dba67a4d880d5"
+            "url": "https://github.com/JasonWei512/code-radio-cli/releases/download/v1.0.7/code-radio-1.0.7-windows-x64.exe#/code-radio.exe",
+            "hash": "035c0b36b2b4c84c5d7705816124163c60c486e8d0c4b9e90ade57916f35515e"
         },
         "arm64": {
-            "url": "https://github.com/JasonWei512/code-radio-cli/releases/download/v1.0.6/code-radio-1.0.6-windows-arm64.exe#/code-radio.exe",
-            "hash": "8e9e788667cca0a00b55140c1c8df92293c49bcf101d70e897225d9dc98a07bf"
+            "url": "https://github.com/JasonWei512/code-radio-cli/releases/download/v1.0.7/code-radio-1.0.7-windows-arm64.exe#/code-radio.exe",
+            "hash": "ac4d46fa755093a6856ac40750638cbe390df998195ce35e8dfb5fdaf053d8c8"
         }
     },
     "bin": "code-radio.exe",
