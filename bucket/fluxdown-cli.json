@@ -1,18 +1,18 @@
 {
-    "version": "0.6.10-rc.1",
+    "version": "0.6.10-rc.2",
     "description": "An aria2c-style command-line client for FluxDown. | aria2c 风格的 FluxDown 命令行客户端",
     "homepage": "https://fluxdown.zerx.dev/docs/en/api/cli/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.10-rc.1/FluxDown-CLI-0.6.10-rc.1-windows-x64.zip",
-            "extract_dir": "fluxdown-cli-0.6.10-rc.1-windows-x64",
-            "hash": "6db118003b3c1aa9a9c31fd3a069c391b1226663eb9f3441d8408235ac07f581"
+            "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.10-rc.2/FluxDown-CLI-0.6.10-rc.2-windows-x64.zip",
+            "extract_dir": "fluxdown-cli-0.6.10-rc.2-windows-x64",
+            "hash": "1fc4d5c91875002a9cc4d46dccd0ccfc0f7efc53bae07dacd2cef2dc185647a9"
         },
         "arm64": {
-            "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.10-rc.1/FluxDown-CLI-0.6.10-rc.1-windows-arm64.zip",
-            "extract_dir": "fluxdown-cli-0.6.10-rc.1-windows-arm64",
-            "hash": "58b63886e019c3a1e974df13db06e702bb16f8fcfd29617f9fd277113283650d"
+            "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.10-rc.2/FluxDown-CLI-0.6.10-rc.2-windows-arm64.zip",
+            "extract_dir": "fluxdown-cli-0.6.10-rc.2-windows-arm64",
+            "hash": "bdb6be81cd5ce2da418a26cb10c0b0a0ea68af71aee00d0c66d46b974cbc1332"
         }
     },
     "bin": "fluxdown.exe",
