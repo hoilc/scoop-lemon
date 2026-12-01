@@ -1,12 +1,12 @@
 {
-    "version": "0.6.0",
+    "version": "0.6.1",
     "description": "A simple, lightweight desktop client for Pi Coding Agent.",
     "homepage": "https://github.com/hsingjui/pilo",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hsingjui/pilo/releases/download/v0.6.0/Pilo-Portable-0.6.0-windows-x86_64.zip",
-            "hash": "ca0b07fbecd27c85fd10d40d9349a21e82d7602bcaf0c90922a6c8c40e1748de"
+            "url": "https://github.com/hsingjui/pilo/releases/download/v0.6.1/Pilo-Portable-0.6.1-windows-x86_64.zip",
+            "hash": "4cfe1fe775b53438d7a5c2cef834a59d77c2d26f57f7f1c741443412a8358b2c"
         }
     },
     "extract_dir": "Pilo",
