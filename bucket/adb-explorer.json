@@ -1,16 +1,16 @@
 {
-    "version": "1.1.26110",
+    "version": "1.1.26120",
     "description": "An interface to ADB that allows browsing, transferring, and editing of files with ease, in a modern and fluent Windows app, built in WPF.",
     "homepage": "https://github.com/Alex4SSB/ADB-Explorer",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Alex4SSB/ADB-Explorer/releases/download/v1.1.26110/ADB_Explorer_1.1.26110_x64.7z",
-            "hash": "c6828d94afbe2fc1d1abb0f14be682bf165d473062339826bd899d48fb15bf2d"
+            "url": "https://github.com/Alex4SSB/ADB-Explorer/releases/download/v1.1.26120/ADB_Explorer_1.1.26120_x64.7z",
+            "hash": "9d16cde8f14d5f7454d1b101b8fe67d0a59c10d79b19c38643b3f90e709a1bf9"
         },
         "arm64": {
-            "url": "https://github.com/Alex4SSB/ADB-Explorer/releases/download/v1.1.26110/ADB_Explorer_1.1.26110_ARM64.7z",
-            "hash": "d2265b7dad5b883660d8b0fcee774378835a2ed4ec73c7392f1f0a19b4741036"
+            "url": "https://github.com/Alex4SSB/ADB-Explorer/releases/download/v1.1.26120/ADB_Explorer_1.1.26120_ARM64.7z",
+            "hash": "a8202004f49172dd3cea2ab1837ce8f44cfa1b72b04e8680428acf7ba4499031"
         }
     },
     "shortcuts": [
