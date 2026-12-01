@@ -1,12 +1,12 @@
 {
-    "version": "0.8.3",
+    "version": "0.9.0",
     "description": "A CLI tool for receiving OpenTelemetry traces on your local machine.",
     "homepage": "https://github.com/CtrlSpice/otel-desktop-viewer",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CtrlSpice/otel-desktop-viewer/releases/download/v0.8.3/otel-desktop-viewer_windows_amd64.zip",
-            "hash": "5917f3950d5b326d93526d7ed95b9555c4e2c51bf9cf48afb3eedd24eb922d97"
+            "url": "https://github.com/CtrlSpice/otel-desktop-viewer/releases/download/v0.9.0/otel-desktop-viewer_windows_amd64.zip",
+            "hash": "a277e25905a2d7ebe83443157ab0100565c154d1237c350149ecd51fef617b1c"
         }
     },
     "bin": "otel-desktop-viewer.exe",
