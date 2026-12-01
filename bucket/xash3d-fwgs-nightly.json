@@ -1,16 +1,16 @@
 {
-    "version": "0.20261130.1117",
+    "version": "0.20261201.1914",
     "description": "(Nightly Version) A game engine, aimed to provide compatibility with Half-Life Engine and extend it, as well as to give game developers well known workflow.",
     "homepage": "https://github.com/FWGS/xash3d-fwgs",
     "license": "Freeware",
     "architecture": {
         "64bit": {
             "url": "https://github.com/FWGS/xash3d-fwgs/releases/download/continuous/xash3d-fwgs-win32-amd64.7z",
-            "hash": "87957048d2117178051819212796afeb410b5c6df7141854bb9c7c35b8269121"
+            "hash": "4cf2ecf20ed3f424864b3905825923188b4c45672793bb8bfaef2f1ed3a064ca"
         },
         "32bit": {
             "url": "https://github.com/FWGS/xash3d-fwgs/releases/download/continuous/xash3d-fwgs-win32-i386.7z",
-            "hash": "e11e71bea7cfb61397870cb73d914e7d39f95029d14dbedd41ecf97fdaf2192e"
+            "hash": "2cbe3c1fb2585e9ff46383a7e41bb11da972d1632743fac43d99200956bd19d2"
         }
     },
     "shortcuts": [
