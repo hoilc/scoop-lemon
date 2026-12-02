@@ -1,12 +1,12 @@
 {
-    "version": "1.00",
+    "version": "1.01",
     "description": "An easy to use GUI, experimental image optimizer (PNG, JPEG, APNG) designed to be used for web context.",
     "homepage": "https://css-ig.net/pinga",
     "license": "Freeware",
     "architecture": {
         "64bit": {
             "url": "https://css-ig.net/bin/pinga.zip",
-            "hash": "7c3e554eefb9bd5115412d619599bb8c9fca37cf7ed1f862eaece8a5a167afae"
+            "hash": "cc4c772aa5406b54c340339e34f100615789a587365a1bd42eb938df8c9574e5"
         }
     },
     "installer": {
