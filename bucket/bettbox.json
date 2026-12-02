@@ -5,12 +5,12 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.3/Bettbox-1.20.3-windows-amd64-setup.exe",
-            "hash": "ec4598ec6584397274067cd80966d1cd0c076cc7a85d5d512bb353b628523e2c"
+            "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.3/Bettbox-1.20.3-windows-amd64-standard-setup.exe",
+            "hash": "83565c6ae0458dcf9db7fa445017d5638092e44fd0f88a16e8cf715a995b6121"
         },
         "arm64": {
-            "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.3/Bettbox-1.20.3-windows-arm64-setup.exe",
-            "hash": "ca88a1ad2d314dd8f4fa211c674aaef4ec945e514f1c4e4faddff98a7ed820d6"
+            "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.3/Bettbox-1.20.3-windows-arm64-standard-setup.exe",
+            "hash": "abe599c888bbbf7b012c453c9b9d55171d2c960dd827d4ee68f59577125fcb4d"
         }
     },
     "innosetup": true,
@@ -20,15 +20,17 @@
             "Bettbox"
         ]
     ],
+    "persist": "portable",
     "pre_uninstall": "if (Get-Service -Name 'BettboxHelperService' -ErrorAction SilentlyContinue | Where-Object { $_.Status -eq 'Running' }) { info \"If file locks prevent uninstallation, run 'sudo sc stop BettboxHelperService' and 'sudo sc delete BettboxHelperService' manually.\" }",
+    "post_uninstall": "if ($cmd -eq 'uninstall') { Get-ScheduledTask -TaskName 'Bettbox', 'Bettbox Portable' -ErrorAction SilentlyContinue | Unregister-ScheduledTask -Confirm:$false -ErrorAction SilentlyContinue }",
     "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/appshubcc/Bettbox/releases/download/v$version/Bettbox-$version-windows-amd64-setup.exe"
+                "url": "https://github.com/appshubcc/Bettbox/releases/download/v$version/Bettbox-$version-windows-amd64-standard-setup.exe"
             },
             "arm64": {
-                "url": "https://github.com/appshubcc/Bettbox/releases/download/v$version/Bettbox-$version-windows-arm64-setup.exe"
+                "url": "https://github.com/appshubcc/Bettbox/releases/download/v$version/Bettbox-$version-windows-arm64-standard-setup.exe"
             }
         }
     }
