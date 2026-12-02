@@ -1,11 +1,11 @@
 {
-    "version": "5.1.9",
+    "version": "5.3.30",
     "description": "发票闪印是一款方便用于打印PDF发票的辅助工具，无需安装阅读器",
     "homepage": "https://printpdf.github.io",
     "license": "Freeware",
     "url": "https://github.com/PrintPDF/PrintPDF.github.io/releases/download/PrintPDF/PrintPDF.7z",
-    "hash": "ec36b5e945c7101a67a95b60b4a7ca58a7329a2fef21312e7fd87fc859534cf8",
-    "extract_dir": "发票闪印5.1.9",
+    "hash": "6564f5bfdbc4b9fd0b956b2142faa29b6812d66c41b0450489e9005ad7546f1a",
+    "extract_dir": "发票闪印5.3.30",
     "bin": "PrintPDF.exe",
     "shortcuts": [
         [
