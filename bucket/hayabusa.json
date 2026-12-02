@@ -1,20 +1,20 @@
 {
-    "version": "4.5.0",
+    "version": "4.5.1",
     "description": "A sigma-based threat hunting and fast forensics timeline generator for Windows event logs.",
     "homepage": "https://github.com/Yamato-Security/hayabusa",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Yamato-Security/hayabusa/releases/download/v4.5.0/hayabusa-4.5.0-win-x64-live-response.zip",
-            "hash": "afd233c659b29f018f923ae6dd8423df76165c53adc0ce5fb9c7f158ddfc34a6"
+            "url": "https://github.com/Yamato-Security/hayabusa/releases/download/v4.5.1/hayabusa-4.5.1-win-x64-live-response.zip",
+            "hash": "061f1836b85c0d0fea5e6b86256d3eb002857cd057b746b3aade9cf05accd6d3"
         },
         "32bit": {
-            "url": "https://github.com/Yamato-Security/hayabusa/releases/download/v4.5.0/hayabusa-4.5.0-win-x86-live-response.zip",
-            "hash": "6930fd9b6a6a538931cfafcab95895d2740475d5ea9274359e5699f92580686d"
+            "url": "https://github.com/Yamato-Security/hayabusa/releases/download/v4.5.1/hayabusa-4.5.1-win-x86-live-response.zip",
+            "hash": "669c4f002a40bede88023553add94ca00dcd9d9630f68a1df4aba9e604e6192c"
         },
         "arm64": {
-            "url": "https://github.com/Yamato-Security/hayabusa/releases/download/v4.5.0/hayabusa-4.5.0-win-aarch64-live-response.zip",
-            "hash": "ff73c0f67688a3e2fdc855b79a3347ea3eb84ff45e4dd5301f1a4ce04f435d36"
+            "url": "https://github.com/Yamato-Security/hayabusa/releases/download/v4.5.1/hayabusa-4.5.1-win-aarch64-live-response.zip",
+            "hash": "1bdf5ac9db106588ded60ce7d2654a01946acbbbc3a3d323d342026502a39577"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'hayabusa-*.exe' | Select-Object -First 1 | Rename-Item -NewName 'hayabusa.exe'",
