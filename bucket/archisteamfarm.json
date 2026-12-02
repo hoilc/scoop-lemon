@@ -1,12 +1,12 @@
 {
-    "version": "6.3.11.7",
+    "version": "7.0.0.11",
     "description": "C# application with primary purpose of idling Steam cards from multiple accounts simultaneously.",
     "homepage": "https://github.com/JustArchiNET/ArchiSteamFarm",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/JustArchiNET/ArchiSteamFarm/releases/download/6.3.11.7/ASF-win-x64.zip",
-            "hash": "sha512:95d8b91c944fd7c47e6dae71d89b65ee81cb219689fd67fe91da665297b7da32ee567c8ebb96b7b7a653b2ea43ed62e8d176b53d0f7e078309443802d2bd7167"
+            "url": "https://github.com/JustArchiNET/ArchiSteamFarm/releases/download/7.0.0.11/ASF-win-x64.zip",
+            "hash": "sha512:b02ac3a85968d44c2c30b1163f3bbf0c96db0c7274aec7aadeb3e61188dd4714449d74a5df4691a4b10c5236f6491443b79ce0bdce0da79c090a0f3091bef80e"
         }
     },
     "suggest": {
