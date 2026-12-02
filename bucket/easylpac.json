@@ -1,12 +1,12 @@
 {
-    "version": "0.9.3",
+    "version": "0.9.4",
     "description": "A GUI LPA for managing eSIMs on removable eUICCs.",
     "homepage": "https://github.com/creamlike1024/EasyLPAC",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/creamlike1024/EasyLPAC/releases/download/v0.9.3/easylpac-0.9.3-windows-amd64.exe#/EasyLPAC.exe",
-            "hash": "ca3c3ffca004b0138c798894c4e39ab00bf09bf81eda1bed3898fe62391ec7d1"
+            "url": "https://github.com/creamlike1024/EasyLPAC/releases/download/v0.9.4/easylpac-0.9.4-windows-amd64.exe#/EasyLPAC.exe",
+            "hash": "3d2177631739fa554ab7589a5b85aa2362e2dbba2d978dc0a434aa59b1e66000"
         }
     },
     "shortcuts": [
