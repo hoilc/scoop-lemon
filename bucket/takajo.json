@@ -1,12 +1,12 @@
 {
-    "version": "2.16.1",
+    "version": "2.17.0",
     "description": "A fast forensics analyzer for Hayabusa results written in Nim.",
     "homepage": "https://github.com/Yamato-Security/takajo",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Yamato-Security/takajo/releases/download/v2.16.1/takajo-2.16.1-win-x64.zip",
-            "hash": "28ac8c547190080dfc2e0dde8c59e0933b54e54738e3403af00cee6408f60a1c"
+            "url": "https://github.com/Yamato-Security/takajo/releases/download/v2.17.0/takajo-2.17.0-win-x64.zip",
+            "hash": "007518ee501fead8cee82cc584495b7b2cd186c67449e1ea45af0ab8442a1c35"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'takajo-*.exe' | Select-Object -First 1 | Rename-Item -NewName 'takajo.exe'",
