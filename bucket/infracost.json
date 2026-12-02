@@ -1,12 +1,12 @@
 {
-    "version": "0.10.51",
+    "version": "0.10.52",
     "description": "Infracost shows cloud cost estimates for Terraform.",
     "homepage": "https://infracost.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/infracost/infracost/releases/download/v0.10.51/infracost-windows-amd64.zip",
-            "hash": "f2b6d290d8e4214bfb23ed3b7fd85324dfe0552c689b1920ff0f7f70d374dd9d"
+            "url": "https://github.com/infracost/infracost/releases/download/v0.10.52/infracost-windows-amd64.zip",
+            "hash": "189717dc9970bc7095cd715f5d24270e099389971de2d453843f80c4a448b66c"
         }
     },
     "bin": "infracost.exe",
