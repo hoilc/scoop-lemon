@@ -1,12 +1,12 @@
 {
-    "version": "2.7.4",
+    "version": "2.7.5",
     "description": "A CLI companion for AI agents with 200+ commands across 33+ Datadog products.",
     "homepage": "https://github.com/DataDog/pup",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DataDog/pup/releases/download/v2.7.4/pup_2.7.4_Windows_x86_64.zip",
-            "hash": "2962c7f6ffa28edfad3b93f70906f2b6a5a93633359be533e7f8cb5121488476"
+            "url": "https://github.com/DataDog/pup/releases/download/v2.7.5/pup_2.7.5_Windows_x86_64.zip",
+            "hash": "7d2e7f97e35798cc6b28d714eead1f6b1153e3007d3d361bc40de07ee25340aa"
         }
     },
     "bin": "pup.exe",
