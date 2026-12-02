@@ -1,16 +1,16 @@
 {
-    "version": "9.41",
+    "version": "9.44",
     "description": "A simple but at the same time beautiful desktop clock with alpha transparency and different textures.",
     "homepage": "https://softwareok.com/?seite=Freeware/TheAeroClock",
     "license": "Freeware",
     "architecture": {
         "64bit": {
             "url": "https://softwareok.com/Download/TheAeroClock_x64.zip",
-            "hash": "d0f984953a1fc752149800b67cabf2d6215c087e16a06095a0c834ab123878d8"
+            "hash": "82e1a2dd1cf41a0756a6df024ff704d0701e72c8d63976db81b970048d27d47b"
         },
         "32bit": {
             "url": "https://softwareok.com/Download/TheAeroClock.zip",
-            "hash": "5499cee2f923a4bee42c42dadd6e36200b813cb43436cac535e0b1f26f3513cb"
+            "hash": "d6cd1573da8e22a2dd501cdf1205502d3f6e70161de52704523ed589074db283"
         }
     },
     "shortcuts": [
