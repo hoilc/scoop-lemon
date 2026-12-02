@@ -1,16 +1,16 @@
 {
-    "version": "1.29.0",
+    "version": "1.30.0",
     "description": "A command-line tool for the Kong Konnect API and AI Platform that provides developer and AI agent friendly capabilities for managing Konnect resources programmatically.",
     "homepage": "https://developer.konghq.com/kongctl/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Kong/kongctl/releases/download/v1.29.0/kongctl_windows_amd64.zip",
-            "hash": "409662bcd346c88bc305307fca5e7d1b9b041845a795f6dc39954bae1664b2cf"
+            "url": "https://github.com/Kong/kongctl/releases/download/v1.30.0/kongctl_windows_amd64.zip",
+            "hash": "de0212667d39ee005656a10967a82e3e58b69978f642a5dc62523c733ca04a58"
         },
         "arm64": {
-            "url": "https://github.com/Kong/kongctl/releases/download/v1.29.0/kongctl_windows_arm64.zip",
-            "hash": "58e7139dbdfba0ba0bbf74a0d6a2f3ec50a6ca6121fd3a0a4ba674a531267c5e"
+            "url": "https://github.com/Kong/kongctl/releases/download/v1.30.0/kongctl_windows_arm64.zip",
+            "hash": "69ba9144ee61cd0094dfe90667cde05fe7931d3253ca838714325059fac08ce2"
         }
     },
     "bin": "kongctl.exe",
