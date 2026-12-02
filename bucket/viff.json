@@ -1,13 +1,13 @@
 {
-    "version": "0.4.10",
+    "version": "0.4.11",
     "description": "A lightweight, native Git and Subversion desktop client built with Go and Viva.",
     "homepage": "https://github.com/1lck/viff",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/1lck/viff/releases/download/v0.4.10/viff-v0.4.10-windows-amd64.zip",
-            "hash": "1808be5bbfd9ba9224a8a49b495597881c429f25506b8f26d7401dee1966a17b",
-            "extract_dir": "viff-v0.4.10-windows-amd64"
+            "url": "https://github.com/1lck/viff/releases/download/v0.4.11/viff-v0.4.11-windows-amd64.zip",
+            "hash": "7c5d89410a8ab83b42e250d30ccf3c580a9750930c669dea0df68bce287ba2e9",
+            "extract_dir": "viff-v0.4.11-windows-amd64"
         }
     },
     "bin": "viff.exe",
