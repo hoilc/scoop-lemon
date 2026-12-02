@@ -1,16 +1,16 @@
 {
-    "version": "5.34.0",
+    "version": "5.34.1",
     "description": "Set current window on top, make it dark, apply transpareny, shrink it, and more!",
     "homepage": "https://windowtop.info/",
     "license": "Shareware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/WindowTop/WindowTop-App/releases/download/5.34/WindowTop.5.34.0.x64.-.portable.zip",
-            "hash": "9b2f0776e5f5c5db8d482d6b7e367222bd019ef4fb5570bcf6bec78963d32e0c"
+            "url": "https://github.com/WindowTop/WindowTop-App/releases/download/5.34/WindowTop.5.34.1.x64.-.portable.zip",
+            "hash": "9411f9e937f94c2ae9d9ad82b7285b4135c2e556b5e3a5844daaf312c2b4c27c"
         },
         "arm64": {
-            "url": "https://github.com/WindowTop/WindowTop-App/releases/download/5.34/WindowTop.5.34.0.arm64.-.portable.zip",
-            "hash": "2f37e7f24c3feb531c11e25b54d76199bf4be74aa1d31d7d491872b95c32524f"
+            "url": "https://github.com/WindowTop/WindowTop-App/releases/download/5.34/WindowTop.5.34.1.arm64.-.portable.zip",
+            "hash": "4629bf8676c820fcb52723de650eaa27b0d9f88593b0633b8279e627cdfe7a77"
         }
     },
     "shortcuts": [
