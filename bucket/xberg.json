@@ -1,12 +1,12 @@
 {
-    "version": "1.5.4",
+    "version": "1.5.5",
     "description": "A document intelligence CLI for extracting text, metadata, images, and structured data from 100+ file formats.",
     "homepage": "https://docs.xberg.io",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xberg-io/xberg/releases/download/v1.5.4/xberg-cli-x86_64-pc-windows-msvc.zip",
-            "hash": "916d7178eaad177da6da8895331763beababff986b86eaf66ff1312aba5c5131",
+            "url": "https://github.com/xberg-io/xberg/releases/download/v1.5.5/xberg-cli-x86_64-pc-windows-msvc.zip",
+            "hash": "007f2eb429d982bd1d5858ca5599c23f544bff922dc3e37996eb77e315be3d6b",
             "extract_dir": "xberg-cli-x86_64-pc-windows-msvc"
         }
     },
