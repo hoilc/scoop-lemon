@@ -1,12 +1,12 @@
 {
-    "version": "3.8.5",
+    "version": "3.8.6",
     "description": "简单、无中转的内网穿透",
     "homepage": "https://gitee.com/konyshe/goodlink",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gitee.com/konyshe/goodlink/releases/download/v3.8.5/goodlink-windows-amd64.zip",
-            "hash": "70057a9f9b946cd64885640e2306385c7018dbd13779794c4d023d699e8ab246"
+            "url": "https://gitee.com/konyshe/goodlink/releases/download/v3.8.6/goodlink-windows-amd64.zip",
+            "hash": "e1552792b3b3d55c3baf21d96dc403cb5bd72c4aa0c07eeb0b38be409dfb9dd4"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'goodlink?*.exe' | Select-Object -First 1 | Rename-Item -NewName 'goodlink.exe'",
