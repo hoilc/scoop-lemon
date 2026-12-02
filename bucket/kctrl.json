@@ -1,12 +1,12 @@
 {
-    "version": "0.61.0",
+    "version": "0.61.1",
     "description": "A CLI tool which helps users to observe and interact custom resources surfaced by kapp-controller effectively.",
     "homepage": "https://carvel.dev/kapp-controller/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/carvel-dev/kapp-controller/releases/download/v0.61.0/kctrl-windows-amd64.exe#/kctrl.exe",
-            "hash": "e6c540166c2829d2e9748bacac89f3a656a185671700bbeed397a66b381262fb"
+            "url": "https://github.com/carvel-dev/kapp-controller/releases/download/v0.61.1/kctrl-windows-amd64.exe#/kctrl.exe",
+            "hash": "6cc15b27875ddab22a849860b36acf5361b0a5685017d05a7ae26c525ad55509"
         }
     },
     "bin": "kctrl.exe",
