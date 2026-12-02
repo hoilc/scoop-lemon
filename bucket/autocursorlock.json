@@ -1,12 +1,12 @@
 {
-    "version": "2.3.1",
+    "version": "2.4.0",
     "description": "Locks the cursor to a specified window while the window is in focus.",
     "homepage": "https://github.com/James-LG/AutoCursorLock",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/James-LG/AutoCursorLock/releases/download/v2.3.1/autocursorlock-v2.3.1.zip",
-            "hash": "f2ebcc1a1bb584e338d1e579ef27d813e2abb7fca879a3dae2567fe5db98ad84"
+            "url": "https://github.com/James-LG/AutoCursorLock/releases/download/v2.4.0/autocursorlock-v2.4.0.zip",
+            "hash": "712925375a00443c3f9aa08529f3204abbf79071f06bfc96c912890783359055"
         }
     },
     "shortcuts": [
