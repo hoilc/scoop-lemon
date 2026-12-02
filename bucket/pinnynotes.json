@@ -1,12 +1,12 @@
 {
-    "version": "1.18.0",
+    "version": "1.18.1",
     "description": "Pinny Notes is a sticky note application with a button to \"pin\" a note making it always on top above other windows.",
     "homepage": "https://github.com/63BeetleSmurf/PinnyNotes",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/63BeetleSmurf/PinnyNotes/releases/download/v1.18.0/PinnyNotes-Portable-1.18.0-x64.zip",
-            "hash": "4cd54d60123bd13e3ebd2938aa9a70f7a205a7e561ef08cc227a3c32798e4287"
+            "url": "https://github.com/63BeetleSmurf/PinnyNotes/releases/download/v1.18.1/PinnyNotes-Portable-1.18.1-x64.zip",
+            "hash": "7bd154a85ebf990019ead10becb712bfa0f96a42ad8aad10423b6b5d7433dae9"
         }
     },
     "extract_dir": "Pinny Notes",
