@@ -1,12 +1,12 @@
 {
-    "version": "1.17.1",
+    "version": "1.18.0",
     "description": "CLI for Percona Everest, a cloud-native database platform to deploy and manage enterprise-grade PostgreSQL, MongoDB and MySQL database clusters.",
     "homepage": "https://docs.percona.com/everest/index.html",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/percona/everest/releases/download/v1.17.1/everestctl.exe",
-            "hash": "28eb190c666f87e7ec53ea49420bfbae5f1ebbf95725c2aa729ecf109afaf8be"
+            "url": "https://github.com/percona/everest/releases/download/v1.18.0/everestctl.exe",
+            "hash": "6a885f2c7ff2ea42db56c51c6ede16e1d08f3f7fc4eb65e5baffdcc860ebe90f"
         }
     },
     "bin": "everestctl.exe",
