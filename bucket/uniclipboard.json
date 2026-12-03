@@ -1,37 +1,44 @@
 {
-    "version": "1.6.2",
+    "version": "2.1.0-build.9",
     "description": "A privacy-first, cross-device clipboard synchronization tool.",
     "homepage": "https://uniclipboard.app/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/UniClipboard/UniClipboard/releases/download/v1.6.2/UniClipboard_1.6.2_x64-portable.zip",
-            "hash": "e6452c48eef4341488fecc4065357daf3b49a86aab4cc2aabf274192b5630848"
+            "url": "https://github.com/UniClipboard/UniClipboard/releases/download/desktop/v2.1.0-build.9/uniclipboard-2.1.0-build.9-windows-amd64-portable.zip",
+            "hash": "51f8730370092590e85f6b4d0dba89cb7e1562a28ac86d3afc373e296762a4f6"
         },
         "arm64": {
-            "url": "https://github.com/UniClipboard/UniClipboard/releases/download/v1.6.2/UniClipboard_1.6.2_arm64-portable.zip",
-            "hash": "c50952fb8a290af6c930afa85110f9d8b11d8279de07cc5b0623ec82c51874ae"
+            "url": "https://github.com/UniClipboard/UniClipboard/releases/download/desktop/v2.1.0-build.9/uniclipboard-2.1.0-build.9-windows-arm64-portable.zip",
+            "hash": "8537e67a604fb50af6937c5c9fb984a3fa54c94db03ed3e0bfd8967aecae37c9"
         }
     },
+    "bin": [
+        "unic.exe",
+        "unicd.exe"
+    ],
     "shortcuts": [
         [
-            "UniClipboard.exe",
+            "unic-desktop.exe",
             "UniClipboard"
         ]
     ],
     "persist": "data",
-    "post_uninstall": "if ($purge) { Remove-Item \"$env:LOCALAPPDATA\\app.uniclipboard.desktop\" -Force -Recurse -ErrorAction SilentlyContinue }",
     "checkver": {
-        "github": "https://github.com/UniClipboard/UniClipboard"
+        "url": "https://github.com/UniClipboard/UniClipboard/releases/latest/download/release-manifest.json",
+        "regex": "uniclipboard-([\\d.]+-build\\.\\d+)-windows"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/UniClipboard/UniClipboard/releases/download/v$version/UniClipboard_$version_x64-portable.zip"
+                "url": "https://github.com/UniClipboard/UniClipboard/releases/download/desktop/v$version/uniclipboard-$version-windows-amd64-portable.zip"
             },
             "arm64": {
-                "url": "https://github.com/UniClipboard/UniClipboard/releases/download/v$version/UniClipboard_$version_arm64-portable.zip"
+                "url": "https://github.com/UniClipboard/UniClipboard/releases/download/desktop/v$version/uniclipboard-$version-windows-arm64-portable.zip"
             }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
         }
     }
 }
