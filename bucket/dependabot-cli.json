@@ -1,12 +1,12 @@
 {
-    "version": "1.97.0",
+    "version": "1.98.0",
     "description": "A tool for testing and debugging Dependabot update jobs.",
     "homepage": "https://github.com/dependabot/cli",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dependabot/cli/releases/download/v1.97.0/dependabot-v1.97.0-windows-amd64.zip",
-            "hash": "6dad58d40f6bdb73ffa79326af4ea5c0c4314b24057a1a9becefec83c51e7461"
+            "url": "https://github.com/dependabot/cli/releases/download/v1.98.0/dependabot-v1.98.0-windows-amd64.zip",
+            "hash": "34f477e00a7f685522fe71988503db325ab0ff6aa0fb6f0ecda6a8039510e6d7"
         }
     },
     "bin": "dependabot.exe",
