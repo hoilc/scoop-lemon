@@ -1,16 +1,16 @@
 {
-    "version": "0.31.0",
+    "version": "0.32.0",
     "description": "A LaTeX language server, formatter, and linter.",
     "homepage": "https://badness.dev",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jolars/badness/releases/download/v0.31.0/badness-x86_64-pc-windows-msvc.zip",
-            "hash": "27786fe48fa256f9a58685114de299555d0109e21f6fc2f928cf3be7c3bc0291"
+            "url": "https://github.com/jolars/badness/releases/download/v0.32.0/badness-x86_64-pc-windows-msvc.zip",
+            "hash": "e425f2d6dd1a6409f5fb1eb0c9b113375947fc7b934c3f76816064829efdf351"
         },
         "arm64": {
-            "url": "https://github.com/jolars/badness/releases/download/v0.31.0/badness-aarch64-pc-windows-msvc.zip",
-            "hash": "de3a06857b91c8f79c751312e51f2d6d6b2b41fd3fa941c7a85d636bfd74c904"
+            "url": "https://github.com/jolars/badness/releases/download/v0.32.0/badness-aarch64-pc-windows-msvc.zip",
+            "hash": "2e5573e6e84a5ec007f4a3614e4ca5fc042ef026fd92233b96a65d860e29eb28"
         }
     },
     "bin": "badness.exe",
