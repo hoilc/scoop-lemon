@@ -1,16 +1,16 @@
 {
-    "version": "0.23.0",
+    "version": "0.24.0",
     "description": "The CLI for Axiom, a log management and analytics solution.",
     "homepage": "https://axiom.co",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/axiomhq/cli/releases/download/v0.23.0/axiom_0.23.0_windows_amd64.zip",
-            "hash": "fae6fd4c30544fa6eedf764ff208f85fce49f589ee7cea2c3e99191447f25a23"
+            "url": "https://github.com/axiomhq/cli/releases/download/v0.24.0/axiom_0.24.0_windows_amd64.zip",
+            "hash": "63640eb81599cd59d3267586916e869bf26c44fcd9c9c3a56847bbb5ec21d714"
         },
         "32bit": {
-            "url": "https://github.com/axiomhq/cli/releases/download/v0.23.0/axiom_0.23.0_windows_386.zip",
-            "hash": "1b5f25251e5605fd718104bffc221c451bc33ce506400216eaefd136e4f896a1"
+            "url": "https://github.com/axiomhq/cli/releases/download/v0.24.0/axiom_0.24.0_windows_386.zip",
+            "hash": "dc85233754f3f777410d47ec006747b1b2b80d2310ac10f3decfbab3c7e7a7a0"
         }
     },
     "bin": "axiom.exe",
