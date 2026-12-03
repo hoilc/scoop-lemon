@@ -1,0 +1,38 @@
+{
+    "version": "0.7.0",
+    "description": "A fast, native replacement for the Windows Task Manager with a live taskbar meter.",
+    "homepage": "https://github.com/dofastted/rtm",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/dofastted/rtm/releases/download/v0.7.0/rtm-0.7.0-windows-x64-portable.zip",
+            "hash": "67a90cb5ef2fb52bec7ef7659e9388533666dd4b5f9d69edfb24248911ab683b"
+        },
+        "arm64": {
+            "url": "https://github.com/dofastted/rtm/releases/download/v0.7.0/rtm-0.7.0-windows-arm64-portable.zip",
+            "hash": "4e5e67d3b0f4c36ca928a64c47ea42bb8d0a8935aa95310997991bb9c18fd225"
+        }
+    },
+    "bin": "rtm.exe",
+    "shortcuts": [
+        [
+            "rtm.exe",
+            "Rust Task Manager"
+        ]
+    ],
+    "notes": "Replacing Windows Task Manager with the portable version is not recommended.",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/dofastted/rtm/releases/download/v$version/rtm-$version-windows-x64-portable.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/dofastted/rtm/releases/download/v$version/rtm-$version-windows-arm64-portable.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
