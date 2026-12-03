@@ -1,25 +1,26 @@
 {
-    "version": "25.5.5.0.3",
+    "version": "25.6.5-3.13",
     "description": "A high-performance embeddable Python 3 runtime for Java.",
     "homepage": "https://www.graalvm.org/python/",
     "license": "UPL-1.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/oracle/graalpython/releases/download/graal-25.5.5.0.3/graalpy3.13-25.5.5.0.3-windows-amd64.zip",
-            "extract_dir": "graalpy3.13-25.5.5.0.3-windows-amd64",
-            "hash": "a510fbf94fa6b5cbe671d02245aa638f8be467627bf2b6b958efffba3504f566"
+            "url": "https://github.com/oracle/graalpython/releases/download/graal-25.6.5/graalpy3.13-25.6.5-windows-amd64.zip",
+            "extract_dir": "graalpy3.13-25.6.5-windows-amd64",
+            "hash": "a8f61b6939a4db2dd29285cae4e33f753a8a5e8f041a8ceb85a97f27b7938f9f"
         }
     },
     "bin": "bin\\graalpy.exe",
     "checkver": {
-        "url": "https://repo1.maven.org/maven2/org/graalvm/polyglot/python/maven-metadata.xml",
-        "regex": "<latest>([\\d.]+)</latest>"
+        "url": "https://api.github.com/repos/oracle/graalpython/releases/latest",
+        "regex": "graalpy(?<python>[\\d.]+)-(?<main>[\\d.]+)-windows-amd64\\.zip(?:\"|$)",
+        "replace": "${main}-${python}"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/oracle/graalpython/releases/download/graal-$version/graalpy3.13-$version-windows-amd64.zip",
-                "extract_dir": "graalpy3.13-$version-windows-amd64"
+                "url": "https://github.com/oracle/graalpython/releases/download/graal-$matchMain/graalpy$matchPython-$matchMain-windows-amd64.zip",
+                "extract_dir": "graalpy$matchPython-$matchMain-windows-amd64"
             }
         },
         "hash": {
