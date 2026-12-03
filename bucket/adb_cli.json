@@ -1,12 +1,12 @@
 {
-    "version": "4.0.0",
+    "version": "4.0.1",
     "description": "Android Debug Bridge (ADB) client implementation in pure Rust.",
     "homepage": "https://github.com/cocool97/adb_client",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cocool97/adb_client/releases/download/v4.0.0/adb_cli-windows.exe#/adb_cli.exe",
-            "hash": "a2d2e659a88b3c50f1335d1d8263665ed3335347ec58dab1e2e0bc13e07ee6c2"
+            "url": "https://github.com/cocool97/adb_client/releases/download/v4.0.1/adb_cli-windows.exe#/adb_cli.exe",
+            "hash": "ed4f8fd6d6c84541d7e8293cd35f89cf45c96607efd146c4e923c1879a692c0b"
         }
     },
     "bin": "adb_cli.exe",
