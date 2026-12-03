@@ -1,16 +1,14 @@
 {
-    "version": "3.8.5",
+    "version": "3.8.6",
     "description": "A feature-rich free astronomy software developed by KDE.",
     "homepage": "https://kstars.kde.org/",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://www.indilib.org/jdownloads/kstars/kstars-3.8.5.exe#/dl.7z",
-            "hash": "643c62e6f6e37142f96ecc17f5851b0323744379310dc19d7dc06a36b0e7961e"
+            "url": "https://cdn.kde.org/ci-builds/education/kstars/stable-3.8.6/windows/kstars-stable-3.8.6-11111-windows-cl-msvc2022-x86_64.7z",
+            "hash": "c321c80cffe5e1a3416ee7fe108f32778a783f3a4d3771f107ebe97022ea6ff0"
         }
     },
-    "pre_install": "Get-ChildItem \"$dir\" 'kstars-*.7z' | Select-Object -First 1 -ExpandProperty FullName | Expand-7zipArchive -Destination \"$dir\" -Removal",
-    "post_install": "Remove-Item \"$dir\\uninstall*\", \"$dir\\`$*\" -Force -Recurse -ErrorAction SilentlyContinue",
     "shortcuts": [
         [
             "bin\\kstars.exe",
@@ -20,12 +18,12 @@
     "notes": "KStars is NOT portable.",
     "checkver": {
         "url": "https://kstars.kde.org/download/windows/",
-        "regex": "kstars-([\\d.]+).exe"
+        "regex": "kstars-stable-([\\d.]+)-(?<build>\\d+)-windows"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://www.indilib.org/jdownloads/kstars/kstars-$version.exe#/dl.7z"
+                "url": "https://cdn.kde.org/ci-builds/education/kstars/stable-$version/windows/kstars-stable-$version-$matchBuild-windows-cl-msvc2022-x86_64.7z"
             }
         },
         "hash": {
