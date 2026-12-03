@@ -1,10 +1,10 @@
 {
-    "version": "1.27.4",
+    "version": "1.27.5",
     "description": "A free, high-performance photo and video organizer for Windows.",
     "homepage": "https://diffractor.com/",
     "license": "LGPL-2.1-or-later",
-    "url": "https://github.com/diffractor/diffractor/releases/download/v1.27.4/diffractor.zip",
-    "hash": "042aa1042237f3dffed50186246c3cf20aaf7883749e184f3c5cbb4bf07d5797",
+    "url": "https://github.com/diffractor/diffractor/releases/download/v1.27.5/diffractor.zip",
+    "hash": "bfd066186cb05d030fc0caa89d30f7721a2323d2b0e0ad4c5ca7346ad371f7b8",
     "architecture": {
         "64bit": {
             "shortcuts": [
