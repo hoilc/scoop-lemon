@@ -1,12 +1,12 @@
 {
-    "version": "6.3.7",
+    "version": "6.3.8",
     "description": "An open-source API debugging and stress testing tool inspired by Postman and a simplified JMeter, optimized for developers with a clean UI and powerful features.",
     "homepage": "https://github.com/lakernote/easy-postman",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lakernote/easy-postman/releases/download/v6.3.7/EasyPostman-6.3.7-windows-x64-portable.zip",
-            "hash": "7d75339bf37d5fd353fff1e63285fcc259fbea4bda0326cdf3c7d24b95cc4e46"
+            "url": "https://github.com/lakernote/easy-postman/releases/download/v6.3.8/EasyPostman-6.3.8-windows-x64-portable.zip",
+            "hash": "68d2958d06fbca077fcad6fcb9ac25a29c4791ebab645b8fcab0007224adcc36"
         }
     },
     "extract_dir": "EasyPostman",
