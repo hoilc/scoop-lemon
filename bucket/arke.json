@@ -21,6 +21,19 @@
         ]
     ],
     "persist": "data",
+    "pre_uninstall": [
+        "if ($cmd -eq 'uninstall') {",
+        "    $service = Get-Service -Name 'ArkeIndex' -ErrorAction SilentlyContinue",
+        "    if ($service -and !(is_admin)) {",
+        "        abort \"The Arke search service requires administrator rights. Please run 'sudo scoop uninstall arke'.\"",
+        "    }",
+        "    if ($service -or (Test-Path -LiteralPath 'HKCU:\\Software\\Classes\\CLSID\\{8F3B6C21-4E7A-4D2B-9C5E-A1D04F7E3340}\\LocalServer32')) {",
+        "        if (!(Invoke-ExternalCommand \"$dir\\arke.exe\" -ArgumentList @('--uninstall', '--keep-settings'))) {",
+        "            abort 'Failed to clean up Arke. Uninstallation has been stopped.'",
+        "        }",
+        "    }",
+        "}"
+    ],
     "checkver": "github",
     "autoupdate": {
         "architecture": {
