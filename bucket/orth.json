@@ -1,11 +1,11 @@
 {
-    "version": "99.3.0",
+    "version": "100.0.0",
     "description": "A CLI helper for ort, a suite of tools to automate software compliance checks.",
     "homepage": "https://oss-review-toolkit.org/",
     "license": "Apache-2.0",
-    "url": "https://github.com/oss-review-toolkit/ort/releases/download/99.3.0/orth-99.3.0.zip",
-    "hash": "9888cc4e4255bf364044000c6e200f6fd467ed18194d89c9b3910b471c583974",
-    "extract_dir": "orth-99.3.0",
+    "url": "https://github.com/oss-review-toolkit/ort/releases/download/100.0.0/orth-100.0.0.zip",
+    "hash": "b9151a5c13772f689b40aa2ae6092086bbd086c8642f5fd6957f1a772bd06b56",
+    "extract_dir": "orth-100.0.0",
     "bin": "bin\\orth.bat",
     "suggest": {
         "JDK 21+": [
