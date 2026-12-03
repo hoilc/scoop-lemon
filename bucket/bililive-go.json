@@ -1,20 +1,20 @@
 {
-    "version": "0.9.0-rc.1",
+    "version": "0.9.0-rc.2",
     "description": "一个支持多种直播平台的直播录制工具",
     "homepage": "https://github.com/bililive-go/bililive-go",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bililive-go/bililive-go/releases/download/v0.9.0-rc.1/bililive-windows-amd64.zip",
-            "hash": "1e70491d62d917b555c81e183685cb1a4c5c7965433d22df15eb020acb846b17"
+            "url": "https://github.com/bililive-go/bililive-go/releases/download/v0.9.0-rc.2/bililive-windows-amd64.zip",
+            "hash": "24414c8a92c5719251e1cd361e20a577dc6c90d1fa43b6f7b94d753a17d292be"
         },
         "32bit": {
-            "url": "https://github.com/bililive-go/bililive-go/releases/download/v0.9.0-rc.1/bililive-windows-386.zip",
-            "hash": "bcec14d0566562673c6045d0b44873b5c8f275ce2e626274f17495c7214d5349"
+            "url": "https://github.com/bililive-go/bililive-go/releases/download/v0.9.0-rc.2/bililive-windows-386.zip",
+            "hash": "3c4925f60ab50b79b5c109b1bef8382c468b3f1a2fada9f2471dfc92ec3b3eb6"
         },
         "arm64": {
-            "url": "https://github.com/bililive-go/bililive-go/releases/download/v0.9.0-rc.1/bililive-windows-arm64.zip",
-            "hash": "ffba661413dfd8c21c24b4911f0d43e22869c8c237eb4237c2bf675a5f3908fd"
+            "url": "https://github.com/bililive-go/bililive-go/releases/download/v0.9.0-rc.2/bililive-windows-arm64.zip",
+            "hash": "89484bf6a7e98719d5fbb297c4913830843784684b01137eedd396ab47dddc93"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'bililive-*.exe' | Select-Object -First 1 | Rename-Item -NewName 'bililive.exe'",
