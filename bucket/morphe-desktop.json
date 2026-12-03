@@ -1,10 +1,10 @@
 {
-    "version": "2.6.1",
+    "version": "2.6.2",
     "description": "Morphe Desktop is a command-line and GUI application that uses Morphe Patcher to patch Android apps.",
     "homepage": "https://github.com/MorpheApp/morphe-desktop",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/MorpheApp/morphe-desktop/releases/download/v2.6.1/morphe-desktop-2.6.1-all.jar#/morphe-desktop.jar",
-    "hash": "acf9a0e8bf446500456a8225de638eedff7771177032181e0e1e4174f7633a12",
+    "url": "https://github.com/MorpheApp/morphe-desktop/releases/download/v2.6.2/morphe-desktop-2.6.2-all.jar#/morphe-desktop.jar",
+    "hash": "14bb2853a3130b6201611bd00ab62ee0e31e85f526bee4e7aab5c9b75e6db61c",
     "pre_install": [
         "Set-Content -Encoding ASCII -Path \"$dir\\morphe-desktop.bat\" -Value '@start javaw.exe -jar \"%~dp0morphe-desktop.jar\"'",
         "Set-Content -Encoding ASCII -Path \"$dir\\morphe-cli.bat\" -Value \"@java -jar `\"%~dp0morphe-desktop.jar`\" %*\""
