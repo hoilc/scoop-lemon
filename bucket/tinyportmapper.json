@@ -1,20 +1,14 @@
 {
-    "version": "20200818.0",
+    "version": "20261129.0",
     "description": "A lightweight high-performance port mapping/forwarding utility using epoll, supports both TCP and UDP.",
     "homepage": "https://github.com/wangyu-/tinyPortMapper",
     "license": "MIT",
-    "url": "https://github.com/wangyu-/tinyPortMapper/releases/download/20200818.0/tinymapper_binaries.tar.gz",
-    "hash": "baa5987d3122a14c3752dbbf1cee5f47f0dc147b527771dc60986261dd54eadb",
-    "pre_install": [
-        "Get-ChildItem -Path \"$dir\" | Where-Object { $_.Name -NotLike '*.exe' } | Remove-Item -Recurse",
-        "Get-ChildItem \"$dir\" '*.exe' | ForEach-Object { Rename-Item $_.Fullname ($_.Name -Replace 'tinymapper','tinyportmapper') }"
-    ],
-    "bin": [
-        "tinyportmapper.exe",
-        "tinyportmapper_wepoll.exe"
-    ],
+    "url": "https://github.com/wangyu-/tinyPortMapper/releases/download/20261129.0/tinymapper_wepoll.exe.tar.gz",
+    "hash": "080ec3b4c10309e30c60403f2d358b75c95b2a3d58440b9ba97e76462bbc5194",
+    "pre_install": "Get-ChildItem \"$dir\" 'tinymapper?*.exe' | Select-Object -First 1 | Rename-Item -NewName 'tinyportmapper.exe'",
+    "bin": "tinyportmapper.exe",
     "checkver": "github",
     "autoupdate": {
-        "url": "https://github.com/wangyu-/tinyPortMapper/releases/download/$version/tinymapper_binaries.tar.gz"
+        "url": "https://github.com/wangyu-/tinyPortMapper/releases/download/$version/tinymapper_wepoll.exe.tar.gz"
     }
 }
