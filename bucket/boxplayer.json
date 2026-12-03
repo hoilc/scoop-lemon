@@ -6,14 +6,13 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.1/boxplayer-6.0.1-win-x64.exe#/dl.7z",
-            "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
             "hash": "83365eaa6c8ebb4bc8c5d31c021f1fa3089ff68a8d45fc29003756bd4a6268b0"
         }
     },
-    "post_install": "Remove-Item \"$dir\\`$*\", \"$dir\\resources\\app-update.yml\"  -Force -Recurse -ErrorAction SilentlyContinue",
+    "post_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
     "shortcuts": [
         [
-            "BoxPlayer.exe",
+            "boxplayer.exe",
             "BoxPlayer"
         ]
     ],
