@@ -1,5 +1,5 @@
 {
-    "version": "1.117",
+    "version": "1.118",
     "description": "Kindle Create is a free desktop application that helps you turn a completed manuscript into a professional looking eBook.",
     "homepage": "https://www.amazon.com/Kindle-Create/b?node=18292298011",
     "license": {
@@ -9,7 +9,7 @@
     "architecture": {
         "64bit": {
             "url": "https://d2bzeorukaqrvt.cloudfront.net/KindleCreateInstaller.exe#/dl.7z",
-            "hash": "d5bc39e59565d2d289bb7ec9079c2c38f32db4b051ed757b181d3cae9caed745"
+            "hash": "41f1a5a45852f6b69f01c3f929d225827f81dd325072e3e65a2875ee2778751d"
         }
     },
     "shortcuts": [
