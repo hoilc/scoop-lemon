@@ -1,19 +1,19 @@
 {
-    "version": "4.4.6",
+    "version": "4.5.0",
     "description": "An imperative, statically-typed programming language built for writing private applications.",
     "homepage": "https://leo-lang.org/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/ProvableHQ/leo/releases/download/leo-lang-v4.4.6/leo-lang-v4.4.6-x86_64-pc-windows-msvc.zip",
-                "https://github.com/ProvableHQ/leo/releases/download/leo-fmt-v4.4.6/leo-fmt-v4.4.6-x86_64-pc-windows-msvc.zip",
-                "https://github.com/ProvableHQ/leo/releases/download/leo-lsp-v4.4.6/leo-lsp-v4.4.6-x86_64-pc-windows-msvc.zip"
+                "https://github.com/ProvableHQ/leo/releases/download/leo-lang-v4.5.0/leo-lang-v4.5.0-x86_64-pc-windows-msvc.zip",
+                "https://github.com/ProvableHQ/leo/releases/download/leo-fmt-v4.5.0/leo-fmt-v4.5.0-x86_64-pc-windows-msvc.zip",
+                "https://github.com/ProvableHQ/leo/releases/download/leo-lsp-v4.5.0/leo-lsp-v4.5.0-x86_64-pc-windows-msvc.zip"
             ],
             "hash": [
-                "10fda780f4a7b6f618e91be0109edc46df5286b3515a6241b056ba1781e256dd",
-                "6b69fadd84e2f508d89bcd0257843487b32ec3146635ca02e2f7b67f8f9e65c4",
-                "62d64197008bc724f52c5e8b9f0dce098829740b3adb14fd55fdb90d4a422ff7"
+                "7e7cfa79593f686fca4b60d8d356b80752731384abd82f75a4ff30c1e277f9c7",
+                "8f121888b934fedaf32493af98f7b23750bbfe8a5ff49e638e4a3ae0e091ae29",
+                "ef18d08dc91b2d72d30bd903f0f0f5032869bbf9cfbcfc74b2ad5cce39e07580"
             ]
         }
     },
