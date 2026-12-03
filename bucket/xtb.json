@@ -1,0 +1,29 @@
+{
+    "version": "6.8.0",
+    "description": "A semiempirical extended tight-binding program package.",
+    "homepage": "https://github.com/grimme-lab/xtb",
+    "license": "LGPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/grimme-lab/xtb/releases/download/v6.8.0/xtb-6.8.0-windows-x86_64-openblas.zip",
+            "hash": "abd7f74d60908925a7e88a030f83d448253ff4e087451f9b13aeda755eb7b98d"
+        }
+    },
+    "extract_dir": "stage",
+    "bin": [
+        "bin\\xtb.exe",
+        "bin\\cpx.exe"
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/grimme-lab/xtb/releases/download/v$version/xtb-$version-windows-x86_64-openblas.zip"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256",
+            "regex": "$sha256"
+        }
+    }
+}
