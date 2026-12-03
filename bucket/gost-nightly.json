@@ -1,20 +1,20 @@
 {
-    "version": "3.3.3-nightly.20261027",
+    "version": "3.3.4-nightly.20261203",
     "description": "GO Simple Tunnel - a simple tunnel written in golang.",
     "homepage": "https://gost.run/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/go-gost/gost/releases/download/v3.3.3-nightly.20261027/gost_3.3.3-nightly.20261027_windows_amd64.zip",
-            "hash": "f8def2dbb3e3eb78f706252f975a58205b371887439694dc27bd94359d0e9b80"
+            "url": "https://github.com/go-gost/gost/releases/download/v3.3.4-nightly.20261203/gost_3.3.4-nightly.20261203_windows_amd64.zip",
+            "hash": "ac3d4662548edbb5d7e24a181e0670a2c58f5298a02a59c0dbff0142b18ce517"
         },
         "32bit": {
-            "url": "https://github.com/go-gost/gost/releases/download/v3.3.3-nightly.20261027/gost_3.3.3-nightly.20261027_windows_386.zip",
-            "hash": "ee890675830f1e25dccbe1a2a83e63109d46b859332aa9312675d6d90677507a"
+            "url": "https://github.com/go-gost/gost/releases/download/v3.3.4-nightly.20261203/gost_3.3.4-nightly.20261203_windows_386.zip",
+            "hash": "5eead0b9e07b011cfeed38e28ab2d8f4aa2056da115fc429ccefa3d710cae19c"
         },
         "arm64": {
-            "url": "https://github.com/go-gost/gost/releases/download/v3.3.3-nightly.20261027/gost_3.3.3-nightly.20261027_windows_arm64.zip",
-            "hash": "88b607d3c89f38833ddee611e6e542605ddb6d81617355b193b5404b20a714a8"
+            "url": "https://github.com/go-gost/gost/releases/download/v3.3.4-nightly.20261203/gost_3.3.4-nightly.20261203_windows_arm64.zip",
+            "hash": "b16307a796be534119c6295b1f3c932348fac1f70fff8d35a1d4d35557f2f28b"
         }
     },
     "bin": "gost.exe",
