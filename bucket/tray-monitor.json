@@ -1,10 +1,10 @@
 {
-    "version": "2.6.0",
+    "version": "2.7.1",
     "description": "Battery percentage & cpu/memory/network load as plots in system tray.",
     "homepage": "https://github.com/strayge/tray-monitor",
     "license": "MIT",
-    "url": "https://github.com/strayge/tray-monitor/releases/download/v2.6.0/tray_monitor_binaries.zip",
-    "hash": "ff5f1a9884376e46c9d0230eb6e6823ef91553fb12d13a5d4be6f7f76bf48fad",
+    "url": "https://github.com/strayge/tray-monitor/releases/download/v2.7.1/tray_monitor_binaries.zip",
+    "hash": "a87f974c35413f1cfe50bdf40dd44414077c6c7cfbddacf271727f48728659b2",
     "shortcuts": [
         [
             "BatteryIcon.exe",
