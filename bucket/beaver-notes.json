@@ -1,31 +1,44 @@
 {
-    "version": "4.4.0",
+    "version": "5.0.1",
     "description": "Beaver Notes is an open-source note taking app built for Privacy and Efficiency.",
     "homepage": "https://www.beavernotes.com/",
     "license": "MIT",
-    "url": "https://github.com/Beaver-Notes/Beaver-Notes/releases/download/4.4.0/Beaver-Notes-Setup-4.4.0.exe#/dl.7z",
-    "hash": "7740ac572802f88a58b88095d8f65a48a7ea7577c175480e835282ef30fa1de5",
     "architecture": {
         "64bit": {
-            "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
+            "url": "https://github.com/Beaver-Notes/Beaver-Notes/releases/download/v5.0.1/Beaver.Notes-5.0.1-portable-windows-x64.zip",
+            "hash": "8d154fafff9d578a6d4eb9a6b6c509bc1a1e5e33103ca995bf59f98dbd9dd65f"
         },
         "arm64": {
-            "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\""
+            "url": "https://github.com/Beaver-Notes/Beaver-Notes/releases/download/v5.0.1/Beaver.Notes-5.0.1-portable-windows-arm64.zip",
+            "hash": "a46ffae242c38d2e3d794963bb7549dd693d71a18f2c207960de6faf3e2888d7"
         }
     },
-    "post_install": "Remove-Item \"$dir\\`$*\", \"$dir\\resources\\app-update.yml\" -Force -Recurse -ErrorAction SilentlyContinue",
+    "pre_install": "if (!(Test-Path \"$dir\\.portable\")) { Set-Content -Encoding ASCII -Path \"$dir\\.portable\" -Value $null }",
+    "post_install": [
+        "if ($cmd -eq 'update' -and (Test-Path \"$persist_dir\\User Data\")) {",
+        "    warn \"When upgrading from v4, back up your old data, then choose 'Locate Beaver Notes portable data folder' during onboarding and select:\"",
+        "    warn \"$persist_dir\\User Data\"",
+        "    warn 'The old data directory is not migrated or deleted automatically.'",
+        "}"
+    ],
     "shortcuts": [
         [
-            "Beaver-notes.exe",
-            "Beaver Notes",
-            "--user-data-dir=\"User Data\""
+            "beaver-notes.exe",
+            "Beaver Notes"
         ]
     ],
-    "persist": "User Data",
+    "persist": "data",
     "checkver": {
         "github": "https://github.com/Beaver-Notes/Beaver-Notes"
     },
     "autoupdate": {
-        "url": "https://github.com/Beaver-Notes/Beaver-Notes/releases/download/$version/Beaver-Notes-Setup-$version.exe#/dl.7z"
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Beaver-Notes/Beaver-Notes/releases/download/v$version/Beaver.Notes-$version-portable-windows-x64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/Beaver-Notes/Beaver-Notes/releases/download/v$version/Beaver.Notes-$version-portable-windows-arm64.zip"
+            }
+        }
     }
 }
