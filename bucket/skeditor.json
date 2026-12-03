@@ -1,18 +1,15 @@
 {
-    "version": "2.9.3",
+    "version": "3.0.1",
     "description": "An app for editing Skript files.",
     "homepage": "https://github.com/SkEditorTeam/SkEditor",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SkEditorTeam/SkEditor/releases/download/v2.9.3/Windows-x64.zip",
-            "hash": "93cbee5eae30ca8c99b7a1f4611aecd4f8b3a09941a773244ddb9a5fc303e580"
-        },
-        "arm64": {
-            "url": "https://github.com/SkEditorTeam/SkEditor/releases/download/v2.9.3/Windows-arm64.zip",
-            "hash": "b47141bae50222c9b45d8b25d42a17af2763d3f49b4998a3e42d6f2187f58309"
+            "url": "https://github.com/SkEditorTeam/SkEditor/releases/download/v3.0.1/Windows-x64.zip",
+            "hash": "2b2e2dcab9fde9290528b60e5f82cf1b4cfcbe9463eccaefdd900c45973535e8"
         }
     },
+    "extract_dir": "SkEditor",
     "shortcuts": [
         [
             "SkEditor.exe",
@@ -26,9 +23,6 @@
         "architecture": {
             "64bit": {
                 "url": "https://github.com/SkEditorTeam/SkEditor/releases/download/v$version/Windows-x64.zip"
-            },
-            "arm64": {
-                "url": "https://github.com/SkEditorTeam/SkEditor/releases/download/v$version/Windows-arm64.zip"
             }
         }
     }
