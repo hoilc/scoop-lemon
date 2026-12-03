@@ -1,0 +1,51 @@
+{
+    "version": "0.11.1",
+    "description": "A fast, GPU-rendered file explorer for Windows built with Rust and GPUI.",
+    "homepage": "https://github.com/Koimsurai/Arke",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Koimsurai/Arke/releases/download/v0.11.1/arke-0.11.1.exe#/arke.exe",
+            "hash": "d1c06c73bbbe98b679481990f6e91b36a04fc3e5724e892dc57ca838e1ec1b4c"
+        },
+        "arm64": {
+            "url": "https://github.com/Koimsurai/Arke/releases/download/v0.11.1/arke-0.11.1-arm64.exe#/arke.exe",
+            "hash": "1d04d0c9319dc70b2f50da78ba3b8dfb6f9f0c15ec7db076e52ef3c757842919"
+        }
+    },
+    "bin": "arke.exe",
+    "shortcuts": [
+        [
+            "arke.exe",
+            "Arke"
+        ]
+    ],
+    "persist": "data",
+    "pre_uninstall": [
+        "if ($cmd -eq 'uninstall') {",
+        "    $service = Get-Service -Name 'ArkeIndex' -ErrorAction SilentlyContinue",
+        "    if ($service -and !(is_admin)) {",
+        "        abort \"The Arke search service requires administrator rights. Please run 'sudo scoop uninstall arke'.\"",
+        "    }",
+        "    if ($service -or (Test-Path -LiteralPath 'HKCU:\\Software\\Classes\\CLSID\\{8F3B6C21-4E7A-4D2B-9C5E-A1D04F7E3340}\\LocalServer32')) {",
+        "        if (!(Invoke-ExternalCommand \"$dir\\arke.exe\" -ArgumentList @('--uninstall', '--keep-settings'))) {",
+        "            abort 'Failed to clean up Arke. Uninstallation has been stopped.'",
+        "        }",
+        "    }",
+        "}"
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Koimsurai/Arke/releases/download/v$version/arke-$version.exe#/arke.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/Koimsurai/Arke/releases/download/v$version/arke-$version-arm64.exe#/arke.exe"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}
