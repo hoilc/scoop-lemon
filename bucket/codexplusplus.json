@@ -1,12 +1,12 @@
 {
-    "version": "2.9.2",
+    "version": "2.9.3",
     "description": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable.",
     "homepage": "https://github.com/BigPizzaV3/CodexPlusPlus",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.2/CodexPlusPlus-2.9.2-windows-x64-setup.exe#/dl.7z",
-            "hash": "d914528ea767f6c418814c2d628d9626bf8d6836bf7404d03b02740adea9786f"
+            "url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.3/CodexPlusPlus-2.9.3-windows-x64-setup.exe#/dl.7z",
+            "hash": "710da88de4598963757a54a13a59a2b02575e3f4271857a842d2510489dbd2cd"
         }
     },
     "shortcuts": [
