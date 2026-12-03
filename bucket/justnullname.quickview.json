@@ -1,16 +1,16 @@
 {
-    "version": "6.40.1.1",
+    "version": "6.59.2.1",
     "description": "A fast Windows image viewer combining a borderless geek UI with GPU-accelerated Direct2D rendering and multi-threaded JXL/AVIF decoding.",
     "homepage": "https://github.com/justnullname/QuickView",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/justnullname/QuickView/releases/download/v6.40.1.1/QuickView_v6.40.1.1_X64.zip",
-            "hash": "3dbcce26e7375bd4196a5a43077e084ccb0f8b6afded8fbe030bf64e18fd99a0"
+            "url": "https://github.com/justnullname/QuickView/releases/download/v6.59.2.1/QuickView_v6.59.2.1_AMD64.zip",
+            "hash": "4daa1d5ea9fc890e9657a07aab3f60127d4c4ee99e5601e380ec065b9e301f79"
         },
         "arm64": {
-            "url": "https://github.com/justnullname/QuickView/releases/download/v6.40.1.1/QuickView_v6.40.1.1_ARM64.zip",
-            "hash": "839b194c8e84efb6fe2da1fbb54da6436b26bed90628c7b81742cfde9d756a60"
+            "url": "https://github.com/justnullname/QuickView/releases/download/v6.59.2.1/QuickView_v6.59.2.1_ARM64.zip",
+            "hash": "12e8dd793c14afdc8c6c66f4e5c33587d37373f93b984221473b6b2b5933721f"
         }
     },
     "bin": "QuickView.exe",
@@ -22,14 +22,17 @@
     ],
     "pre_install": "if (!(Test-Path \"$persist_dir\\QuickView.ini\")) { Set-Content -Encoding ASCII -Path \"$dir\\QuickView.ini\" -Value '[General]', 'PortableMode=1', 'CheckUpdates=0' }",
     "persist": "QuickView.ini",
-    "checkver": "github",
+    "checkver": {
+        "url": "https://api.github.com/repos/justnullname/QuickView/releases/latest",
+        "regex": "/releases/download/v([\\d.]+)/QuickView_v(?<fileversion>[\\d.]+)_AMD64\\.zip"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/justnullname/QuickView/releases/download/v$version/QuickView_v$version_X64.zip"
+                "url": "https://github.com/justnullname/QuickView/releases/download/v$version/QuickView_v$matchFileversion_AMD64.zip"
             },
             "arm64": {
-                "url": "https://github.com/justnullname/QuickView/releases/download/v$version/QuickView_v$version_ARM64.zip"
+                "url": "https://github.com/justnullname/QuickView/releases/download/v$version/QuickView_v$matchFileversion_ARM64.zip"
             }
         }
     }
