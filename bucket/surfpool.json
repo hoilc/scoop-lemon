@@ -1,12 +1,12 @@
 {
-    "version": "1.8.0",
+    "version": "1.9.0",
     "description": "A local Solana development environment and drop-in replacement for solana-test-validator.",
     "homepage": "https://surfpool.run",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/solana-foundation/surfpool/releases/download/v1.8.0/surfpool-windows-x64.tar.gz",
-            "hash": "bf34d320c58cf0223afa1463bbdcd0a2ff474fa71eb208c088b0e146b0fc5536"
+            "url": "https://github.com/solana-foundation/surfpool/releases/download/v1.9.0/surfpool-windows-x64.tar.gz",
+            "hash": "bc2dc36255d6a9dba71357ae642af773e1fb2d473ef707d78649f28cc7c394c3"
         }
     },
     "bin": "surfpool.exe",
