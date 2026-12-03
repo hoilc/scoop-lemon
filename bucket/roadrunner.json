@@ -1,13 +1,13 @@
 {
-    "version": "3.3.1",
+    "version": "3.3.2",
     "description": "A high-performance PHP application server, process manager written in Go and powered with plugins.",
     "homepage": "https://docs.roadrunner.dev/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/roadrunner-server/roadrunner/releases/download/v3.3.1/roadrunner-3.3.1-windows-amd64.zip",
-            "extract_dir": "roadrunner-3.3.1-windows-amd64",
-            "hash": "c459e3a898844b9a82842a0368a3f0164b2e1361bfaa7d9a8f774147e5c23a15"
+            "url": "https://github.com/roadrunner-server/roadrunner/releases/download/v3.3.2/roadrunner-3.3.2-windows-amd64.zip",
+            "extract_dir": "roadrunner-3.3.2-windows-amd64",
+            "hash": "816fa1de85ed31e9b601e04c2f77706cd957dbae4c51f6df3215ee28507336f4"
         }
     },
     "bin": "rr.exe",
