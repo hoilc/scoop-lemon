@@ -1,18 +1,18 @@
 {
-    "version": "8.796.11",
+    "version": "8.797.12",
     "description": "The command-line interface for the Vespa AI search platform.",
     "homepage": "https://vespa.ai",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vespa-engine/vespa/releases/download/v8.796.11/vespa-cli_8.796.11_windows_amd64.zip",
-            "hash": "efabb9aeeffb686fdec81fa57e34081cfb9dfd45aa646392d3f59a207a68bb6d",
-            "extract_dir": "vespa-cli_8.796.11_windows_amd64\\bin"
+            "url": "https://github.com/vespa-engine/vespa/releases/download/v8.797.12/vespa-cli_8.797.12_windows_amd64.zip",
+            "hash": "67156da3e1ddaf6bacebb3d96255854b037d3ee14bfe45c9bf95ae6e59f92c17",
+            "extract_dir": "vespa-cli_8.797.12_windows_amd64\\bin"
         },
         "32bit": {
-            "url": "https://github.com/vespa-engine/vespa/releases/download/v8.796.11/vespa-cli_8.796.11_windows_386.zip",
-            "hash": "a7a2ceb9deb95b0eed9b8df0591c4d79e3d59c05354b7f77f748160ecfce7128",
-            "extract_dir": "vespa-cli_8.796.11_windows_386\\bin"
+            "url": "https://github.com/vespa-engine/vespa/releases/download/v8.797.12/vespa-cli_8.797.12_windows_386.zip",
+            "hash": "0726e29e8397250dcad73d3138c260677a37c689d5475f0f361323e8b99ace53",
+            "extract_dir": "vespa-cli_8.797.12_windows_386\\bin"
         }
     },
     "bin": "vespa.exe",
