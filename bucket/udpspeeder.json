@@ -1,20 +1,14 @@
 {
-    "version": "20230206.0",
+    "version": "20261202.0",
     "description": "A tunnel which improves your network quality on a high-latency lossy link by using Forward Error Correction.",
     "homepage": "https://github.com/wangyu-/UDPspeeder",
     "license": "MIT",
-    "url": "https://github.com/wangyu-/UDPspeeder/releases/download/20230206.0/speederv2_binaries.tar.gz",
-    "hash": "b64dd376a948995cb5da17d8eb171338ccd0553b9380e5164f8cb5ac4131bcaa",
-    "pre_install": [
-        "Get-ChildItem -Path \"$dir\" | Where-Object { $_.Name -NotLike '*.exe' } | Remove-Item -Recurse",
-        "Get-ChildItem \"$dir\" '*.exe' | ForEach-Object { Rename-Item $_.Fullname ($_.Name -Replace 'speederv2','udpspeeder') }"
-    ],
-    "bin": [
-        "udpspeeder.exe",
-        "udpspeeder_wepoll.exe"
-    ],
+    "url": "https://github.com/wangyu-/UDPspeeder/releases/download/20261202.0/speederv2_wepoll.exe.tar.gz",
+    "hash": "3d2e79d4886de86c6e4146d5493bf10e588507da0ff6c24c2ed463d9cfc43b20",
+    "pre_install": "Get-ChildItem \"$dir\" 'speederv2?*.exe' | Select-Object -First 1 | Rename-Item -NewName 'udpspeeder.exe'",
+    "bin": "udpspeeder.exe",
     "checkver": "github",
     "autoupdate": {
-        "url": "https://github.com/wangyu-/UDPspeeder/releases/download/$version/speederv2_binaries.tar.gz"
+        "url": "https://github.com/wangyu-/UDPspeeder/releases/download/$version/speederv2_wepoll.exe.tar.gz"
     }
 }
