@@ -1,12 +1,12 @@
 {
-    "version": "4.1.0",
+    "version": "4.2.0",
     "description": "A command line tool which is designed to write, test and deploy high-quality smart contracts to the Stacks blockchain and Bitcoin.",
     "homepage": "https://github.com/stx-labs/clarinet",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/stx-labs/clarinet/releases/download/v4.1.0/clarinet-windows-x64.zip",
-            "hash": "965c5011e85d2e5f56269fe00c8a54f04c364f9c36fca26a6f276fa7d93defe6"
+            "url": "https://github.com/stx-labs/clarinet/releases/download/v4.2.0/clarinet-windows-x64.zip",
+            "hash": "b5531131e8626480f9b7257285042974146a41bd75d5efe5bd7b23afc8102b25"
         }
     },
     "bin": "clarinet.exe",
