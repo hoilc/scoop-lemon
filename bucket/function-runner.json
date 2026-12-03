@@ -1,12 +1,12 @@
 {
-    "version": "9.2.3",
+    "version": "9.2.4",
     "description": "A simple CLI which allows you to run Wasm Functions intended for the Shopify Functions infrastructure.",
     "homepage": "https://github.com/Shopify/function-runner",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Shopify/function-runner/releases/download/v9.2.3/function-runner-x86_64-windows-v9.2.3.gz",
-            "hash": "017e6e47698ec4ae522f0c830db23de69d7664aec2f457d8c21d3d9d92f56ed0"
+            "url": "https://github.com/Shopify/function-runner/releases/download/v9.2.4/function-runner-x86_64-windows-v9.2.4.gz",
+            "hash": "2884cee65277516985a80c1b9290e4bcda1f2aa9725558a2bfa8396385ceebcd"
         }
     },
     "bin": "function-runner.exe",
