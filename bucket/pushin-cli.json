@@ -5,21 +5,20 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://pushin.eu/pjullrich/pushin-cli/archive/v0.3.8.tar.gz",
-            "extract_dir": "pushin-cli-v0.3.8\\dist\\windows-x86_64",
-            "hash": "b9221ba70c66ad4bd423cf2ff7bb459ba2a4b1b6988b904ddd0b79f75f9227e8"
+            "url": "https://pushin.eu/pjullrich/pushin-cli/releases/download/v0.3.8/pun-v0.3.8-windows-x86_64.zip",
+            "hash": "b6d11f85134bac70abe1ddcd449173a79f91a3427e64b7ffd4aabf8380ca7fc9"
         }
     },
     "bin": "pun.exe",
     "checkver": {
-        "url": "https://pushin.eu/pjullrich/pushin-cli/changelog",
-        "regex": "\"\\[?([\\d.]+)\\]?\\s*-\\s*\\d{4}-\\d{2}-\\d{2}\""
+        "url": "https://api.pushin.eu/api/v1/repos/pjullrich/pushin-cli/releases/latest",
+        "jsonpath": "$.tag_name",
+        "regex": "v([\\d.]+)"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://pushin.eu/pjullrich/pushin-cli/archive/v$version.tar.gz",
-                "extract_dir": "pushin-cli-v$version\\dist\\windows-x86_64"
+                "url": "https://pushin.eu/pjullrich/pushin-cli/releases/download/v$version/pun-v$version-windows-x86_64.zip"
             }
         }
     }
