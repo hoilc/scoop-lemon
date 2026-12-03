@@ -1,12 +1,12 @@
 {
-    "version": "5.0.0",
+    "version": "5.0.1",
     "description": "A command-line interface (CLI) for running commands on Red Hat Advanced Cluster Security for Kubernetes (RHACS).",
     "homepage": "https://www.stackrox.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://mirror.openshift.com/pub/rhacs/assets/5.0.0/bin/Windows/roxctl.exe",
-            "hash": "3f8be5178295540d3a253e282c58614a7c020f4e5bd43b56bab16ecd5399e47e"
+            "url": "https://mirror.openshift.com/pub/rhacs/assets/5.0.1/bin/Windows/roxctl.exe",
+            "hash": "44772e5a7c79ea4322129de2f58b668a25123126e864ce2d7aad2e8ef18f3dcb"
         }
     },
     "bin": "roxctl.exe",
