@@ -1,12 +1,12 @@
 {
-    "version": "2.12.5",
+    "version": "2.12.6",
     "description": "Feels like Cloud Foundry. Runs on Kubernetes.",
     "homepage": "https://kf.dev/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://storage.googleapis.com/kf-releases/v2.12.5/kf-windows.exe#/kf.exe",
-            "hash": "e3228b15451774cf00f875d3c825430d81282794b1803190ca8f9d3454ec9e14"
+            "url": "https://storage.googleapis.com/kf-releases/v2.12.6/kf-windows.exe#/kf.exe",
+            "hash": "e20e720440b77ff177004e43dfed43bf1b9077cc60fc977903e96cc1be6bde38"
         }
     },
     "bin": "kf.exe",
