@@ -6,10 +6,10 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/oracle/graalpython/releases/download/graal-25.6.5/graalpy3.13-community-25.6.5-windows-amd64.zip",
-            "extract_dir": "graalpy-community3.13-25.6.5-windows-amd64",
             "hash": "4d413fa5326a8907ea57bc12e5c24fc808eb0386c3cd4d6abb773e2ddd08631f"
         }
     },
+    "pre_install": "Get-ChildItem \"$dir\" \"graalpy*\" -Directory | Get-ChildItem -Force | Move-Item -Destination \"$dir\\\"",
     "bin": "bin\\graalpy.exe",
     "checkver": {
         "url": "https://api.github.com/repos/oracle/graalpython/releases/latest",
@@ -19,8 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/oracle/graalpython/releases/download/graal-$matchMain/graalpy$matchPython-community-$matchMain-windows-amd64.zip",
-                "extract_dir": "graalpy-community$matchPython-$matchMain-windows-amd64"
+                "url": "https://github.com/oracle/graalpython/releases/download/graal-$matchMain/graalpy$matchPython-community-$matchMain-windows-amd64.zip"
             }
         },
         "hash": {
