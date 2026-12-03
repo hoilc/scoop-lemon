@@ -1,25 +1,24 @@
 {
-    "version": "2026-11-15-f25da45",
+    "version": "2026-11-30-67e986d",
     "description": "(Nightly Build) A fast, friendly, functional language.",
     "homepage": "https://roc-lang.org/",
     "license": "UPL-1.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/roc-lang/nightlies/releases/download/nightly-2026-11-15-f25da45/roc_nightly-windows_x86_64-2026-11-15-f25da45.zip",
-            "hash": "1951dfcb816bee7f04e3e0b064e14b189a9812c4f1925febf54863a2d21ca0d1",
-            "extract_dir": "roc_nightly-windows_x86_64-2026-11-15-f25da45"
+            "url": "https://github.com/roc-lang/nightlies/releases/download/nightly-2026-11-30-67e986d/roc_nightly-windows_x86_64-2026-11-30-67e986d.zip",
+            "hash": "c9ccd699bca9c1019bfb0aa51bc2241a2005520f1c4c5dfda0b56bf6311d1dfd",
+            "extract_dir": "roc_nightly-windows_x86_64-2026-11-30-67e986d"
         }
     },
     "bin": "roc.exe",
     "checkver": {
-        "url": "https://roc-lang.org/install_roc.ps1",
-        "regex": "(?sm)\\$VersionDate\\s*=\\s*\"(?<date>[^\"]+)\".*?\\$BuildId\\s*=\\s*\"(?<commit>[^\"]+)\".*?/releases/download/(?<tag>[^/\"]+)\"",
-        "replace": "${date}-${commit}"
+        "url": "https://github.com/roc-lang/nightlies/releases.atom",
+        "regex": "Repository/\\d+/nightly-(\\d{4}-\\d{2}-\\d{2}-[0-9a-f]+)<"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/roc-lang/nightlies/releases/download/$matchTag/roc_nightly-windows_x86_64-$version.zip",
+                "url": "https://github.com/roc-lang/nightlies/releases/download/nightly-$version/roc_nightly-windows_x86_64-$version.zip",
                 "extract_dir": "roc_nightly-windows_x86_64-$version"
             }
         }
