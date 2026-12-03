@@ -1,12 +1,12 @@
 {
-    "version": "1.40.0",
+    "version": "1.40.1",
     "description": "A developer CLI that accelerates the time it takes for you to get started on Azure.",
     "homepage": "https://aka.ms/azure-dev/devhub",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://azuresdkartifacts.z5.web.core.windows.net/azd/standalone/release/1.40.0/azd-windows-amd64.zip",
-            "hash": "5f1d61615706b2d37d65d51d0e9cacba4a9d72604d36f10eb3e2e8a134bb70eb"
+            "url": "https://azuresdkartifacts.z5.web.core.windows.net/azd/standalone/release/1.40.1/azd-windows-amd64.zip",
+            "hash": "ddf5ca4f3727dc910ea181145e1c1a4cb08e275511c31486af8c4c362ba2b677"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'azd-*.exe' | Select-Object -First 1 | Rename-Item -NewName 'azd.exe'",
