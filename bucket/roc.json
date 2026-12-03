@@ -1,0 +1,25 @@
+{
+    "version": "0.1.0",
+    "description": "A fast, friendly, functional language.",
+    "homepage": "https://roc-lang.org/",
+    "license": "UPL-1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/roc-lang/roc/releases/download/0.1.0/roc-windows_x86_64-0.1.0.zip",
+            "hash": "32ec57fc3a22303877043b6e0a8a45d10700624abb8ff3ddee180cb176d259ae",
+            "extract_dir": "roc-windows_x86_64-0.1.0"
+        }
+    },
+    "bin": "roc.exe",
+    "checkver": {
+        "github": "https://github.com/roc-lang/roc"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/roc-lang/roc/releases/download/$version/roc-windows_x86_64-$version.zip",
+                "extract_dir": "roc-windows_x86_64-$version"
+            }
+        }
+    }
+}
