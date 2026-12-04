@@ -1,12 +1,12 @@
 {
-    "version": "2.0.4",
+    "version": "2.1.0",
     "description": "A nginx log explorer that tells you about it in pretty tables in your console, storing and polluting nothing.",
     "homepage": "https://dystroy.org/rhit/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://dystroy.org/rhit/download/rhit_2.0.4.zip",
-            "hash": "e8cbf53fbfcf088cfe720055ae79fd78f5dfffa7b878ae7de5907f463c2c9081"
+            "url": "https://dystroy.org/rhit/download/rhit_2.1.0.zip",
+            "hash": "1c4ef185c964504c904c4d1499f3fbc2098b80b3b81c574c05d2b2de1141d076"
         }
     },
     "extract_dir": "build\\x86_64-pc-windows-gnu",
