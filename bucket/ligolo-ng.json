@@ -1,27 +1,27 @@
 {
-    "version": "0.9.2",
+    "version": "0.9.3",
     "description": "An advanced, yet simple, tunneling/pivoting tool that uses a TUN interface.",
     "homepage": "https://docs.ligolo.ng",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/nicocha30/ligolo-ng/releases/download/v0.9.2/ligolo-ng_proxy_0.9.2_windows_amd64.zip",
-                "https://github.com/nicocha30/ligolo-ng/releases/download/v0.9.2/ligolo-ng_agent_0.9.2_windows_amd64.zip"
+                "https://github.com/nicocha30/ligolo-ng/releases/download/v0.9.3/ligolo-ng_proxy_0.9.3_windows_amd64.zip",
+                "https://github.com/nicocha30/ligolo-ng/releases/download/v0.9.3/ligolo-ng_agent_0.9.3_windows_amd64.zip"
             ],
             "hash": [
-                "992d7186f7eed691cfd59332ff18b263bf390f4f6e631660c77bce0d2b94bb0b",
-                "bf1e02df68f5bbae9fb8da65f423f0da1537381298730d943cc7dc2fa95cdd39"
+                "8622ff70312524a225524e946cf714715c72686d0392377f9c7c43f3baa7d5de",
+                "c90118d87cbd0ba30e02367b8f6e7433bdafd9313b13b1a5c932364b29fd238f"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/nicocha30/ligolo-ng/releases/download/v0.9.2/ligolo-ng_proxy_0.9.2_windows_arm64.zip",
-                "https://github.com/nicocha30/ligolo-ng/releases/download/v0.9.2/ligolo-ng_agent_0.9.2_windows_arm64.zip"
+                "https://github.com/nicocha30/ligolo-ng/releases/download/v0.9.3/ligolo-ng_proxy_0.9.3_windows_arm64.zip",
+                "https://github.com/nicocha30/ligolo-ng/releases/download/v0.9.3/ligolo-ng_agent_0.9.3_windows_arm64.zip"
             ],
             "hash": [
-                "6abf1ffbbad3ebbbbe54341933f8daad9fb97a3d3989b1072524f743006d0598",
-                "bdafeea11473633de4e8aef8ac8a1a5c648b31012946be870bff9f613c693eb1"
+                "76ccc00984564050411f71df322356049cf1570f5fc1bb538a8a9d21aee0551a",
+                "a1dc78b912417b813fcd75ef52fc655ac94272b06fc7a14966f6745ab6d42271"
             ]
         }
     },
