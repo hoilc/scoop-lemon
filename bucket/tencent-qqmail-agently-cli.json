@@ -1,16 +1,16 @@
 {
-    "version": "1.0.18",
+    "version": "1.0.19",
     "description": "QQ 邮箱 Agent Mail 命令行工具，支持发送、回复、转发、搜索、读取邮件、下载附件、管理收件箱",
     "homepage": "https://agent.qq.com/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://registry.npmmirror.com/@tencent-qqmail/agently-cli-win32-x64/-/agently-cli-win32-x64-1.0.18.tgz",
-            "hash": "f28918d2b2d33a5bae9b65f055a07caa2129b1736f8f2323217afd4bd94da51f"
+            "url": "https://registry.npmmirror.com/@tencent-qqmail/agently-cli-win32-x64/-/agently-cli-win32-x64-1.0.19.tgz",
+            "hash": "436f24e2af024442421992944f5cdd544aca69fb4955080411b0e2b7269b1cef"
         },
         "arm64": {
-            "url": "https://registry.npmmirror.com/@tencent-qqmail/agently-cli-win32-arm64/-/agently-cli-win32-arm64-1.0.18.tgz",
-            "hash": "d6c7d27f74ee8168f1ce37286b309697e36ff1028a6bda38cadfbca4eedc2a1d"
+            "url": "https://registry.npmmirror.com/@tencent-qqmail/agently-cli-win32-arm64/-/agently-cli-win32-arm64-1.0.19.tgz",
+            "hash": "30e2a1638f58792332e422752331454b0e34cbd2c4217dc5865ddbc4d1aee277"
         }
     },
     "extract_dir": "package\\bin",
