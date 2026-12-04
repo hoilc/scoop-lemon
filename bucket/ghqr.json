@@ -1,17 +1,17 @@
 {
-    "version": "0.7.0",
+    "version": "0.7.1",
     "description": "A CLI tool that analyzes GitHub enterprises, organizations, and repositories to ensure compliance with GitHub best practices and security recommendations.",
     "homepage": "https://microsoft.github.io/ghqr/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/microsoft/ghqr/releases/download/v.0.7.0/ghqr-win-amd64.zip",
-            "hash": "a206745eac9b93faa4cf6a7a102df3bb4e227e7bfcaab45b97198a95fffba952",
+            "url": "https://github.com/microsoft/ghqr/releases/download/v.0.7.1/ghqr-win-amd64.zip",
+            "hash": "5d8513353c49d6fd421670a15ef9e842f631799c39609f30a1e4f0db75bb21e5",
             "extract_dir": "bin\\windows_amd64"
         },
         "arm64": {
-            "url": "https://github.com/microsoft/ghqr/releases/download/v.0.7.0/ghqr-win-arm64.zip",
-            "hash": "9bd3c74b70b2c05477d5eb40b93db94e855bdc4116f6378d8be3e2b3c54dab63",
+            "url": "https://github.com/microsoft/ghqr/releases/download/v.0.7.1/ghqr-win-arm64.zip",
+            "hash": "727727f379e1572b7749e9f6a3b621d374a6e6e1ce0f8ca3b4e0c14bd22e4e71",
             "extract_dir": "bin\\windows_arm64"
         }
     },
