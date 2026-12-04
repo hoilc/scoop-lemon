@@ -1,16 +1,16 @@
 {
-    "version": "0.45.17",
+    "version": "0.45.18",
     "description": "The official CLI of Infisical for secret management.",
     "homepage": "https://infisical.com/docs/cli/overview",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Infisical/cli/releases/download/v0.45.17/cli_0.45.17_windows_amd64.zip",
-            "hash": "0ca8926671b7ae6650e791db50d619438766bcbb8d3d3ca3815dc83b29e161c0"
+            "url": "https://github.com/Infisical/cli/releases/download/v0.45.18/cli_0.45.18_windows_amd64.zip",
+            "hash": "f73bfd4115c22bfa96e50b6c3d8ccb7a74ce1b950d34dbe6aca205b184d8422f"
         },
         "arm64": {
-            "url": "https://github.com/Infisical/cli/releases/download/v0.45.17/cli_0.45.17_windows_arm64.zip",
-            "hash": "7bf4cd04766cba100b9d5315313dade65748a8c7de4b55f24709c34cc070fdce"
+            "url": "https://github.com/Infisical/cli/releases/download/v0.45.18/cli_0.45.18_windows_arm64.zip",
+            "hash": "311fc6c2ed53ceca538e74b961fc1770bd5ce2c9fa2e54fd1f3119ac1e956a72"
         }
     },
     "bin": "infisical.exe",
