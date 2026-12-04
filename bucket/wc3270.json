@@ -1,5 +1,5 @@
 {
-    "version": "4.6alpha1",
+    "version": "4.6alpha2",
     "description": "The Windows console version of x3270, an IBM 3270 terminal emulator for the X Window System and Windows.",
     "homepage": "http://x3270.bgp.nu/",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "http://prdownloads.sourceforge.net/x3270/wc3270-4.6alpha1-noinstall-64.zip",
-            "hash": "b0bb8da355fbed667c36c889097d8df4d49fe14e0f9accf818392fb8ceb5486f"
+            "url": "http://prdownloads.sourceforge.net/x3270/wc3270-4.6alpha2-noinstall-64.zip",
+            "hash": "514db5814b449665b69364b0d0ffc35e4b72a982d9acc670ad86850be296d835"
         },
         "32bit": {
-            "url": "http://prdownloads.sourceforge.net/x3270/wc3270-4.6alpha1-noinstall-32.zip",
-            "hash": "47cd0847e67218760c86d839359940dd513372293a6e87bdf9e5b80068ec47f7"
+            "url": "http://prdownloads.sourceforge.net/x3270/wc3270-4.6alpha2-noinstall-32.zip",
+            "hash": "f371f42b87373af7371a9591b4931f77755ff514b76beba908b03c3e6426fcac"
         }
     },
     "bin": [
