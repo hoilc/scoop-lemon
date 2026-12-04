@@ -1,16 +1,16 @@
 {
-    "version": "0.57.5",
+    "version": "0.57.6",
     "description": "A diagnostic tool that makes it easier to understand the state of a Kubernetes cluster by running a set of Kubernetes conformance tests and other plugins in an accessible and non-destructive manner.",
     "homepage": "https://sonobuoy.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.5/sonobuoy_0.57.5_windows_amd64.tar.gz",
-            "hash": "041500d35af9720cb8e0ec3584b32243e6555c1e7413caadf9ddb8c336354f63"
+            "url": "https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_windows_amd64.tar.gz",
+            "hash": "b1223ed0df5e5ad09417c5de6e4541230a1bf89e6f79a3f64ca20c89bd821737"
         },
         "32bit": {
-            "url": "https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.5/sonobuoy_0.57.5_windows_386.tar.gz",
-            "hash": "5da31db5ea05279377ab00ef26d9534aeeae671f920a65d80aff9acdd2705b40"
+            "url": "https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_windows_386.tar.gz",
+            "hash": "5261894b43c14df4f99d7357c9c111108c4dd04650fa7a570e6f47d0f53a65bd"
         }
     },
     "bin": "sonobuoy.exe",
