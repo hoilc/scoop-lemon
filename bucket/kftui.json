@@ -1,20 +1,20 @@
 {
-    "version": "0.36.0",
+    "version": "0.37.0",
     "description": "A TUI application that manages and synchronizes kubectl port-forward configurations with ease.",
     "homepage": "https://kftray.app/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hcavarsan/kftray/releases/download/v0.36.0/kftui_windows_x86_64.exe#/kftui.exe",
-            "hash": "3402eb437f2fe6b5073483856a14058319b570faa742b863db27ca4a2eb1e1dc"
+            "url": "https://github.com/hcavarsan/kftray/releases/download/v0.37.0/kftui_windows_x86_64.exe#/kftui.exe",
+            "hash": "cf1932b1fe10c33ab5b052939d73965d05637f60dd72eb060a8b31d17af448b3"
         },
         "32bit": {
-            "url": "https://github.com/hcavarsan/kftray/releases/download/v0.36.0/kftui_windows_x86.exe#/kftui.exe",
-            "hash": "315421a3ba910b3c3ed67f2720db6c8005fdc666746019226d7a570214f8f26e"
+            "url": "https://github.com/hcavarsan/kftray/releases/download/v0.37.0/kftui_windows_x86.exe#/kftui.exe",
+            "hash": "174b785e9b458d6ab5f823ab2c7d6e7d38fb1a69c5ef97b424561a26a845be23"
         },
         "arm64": {
-            "url": "https://github.com/hcavarsan/kftray/releases/download/v0.36.0/kftui_windows_arm64.exe#/kftui.exe",
-            "hash": "1f73c50681ba05f0f71d163a79bfadce69d0e37a3798b12ddd00c5b6045a5a15"
+            "url": "https://github.com/hcavarsan/kftray/releases/download/v0.37.0/kftui_windows_arm64.exe#/kftui.exe",
+            "hash": "70c5023a387245c9aedbc8c85520d5f643e5b698510535edcd43c5447a00fcad"
         }
     },
     "bin": "kftui.exe",
