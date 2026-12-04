@@ -1,16 +1,16 @@
 {
-    "version": "0.14.1",
+    "version": "0.15.0",
     "description": "A portable, Rust-based WinGet-compatible package manager CLI.",
     "homepage": "https://github.com/Devolutions/pinget",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Devolutions/pinget/releases/download/v0.14.1/pinget-windows-x64.zip",
-            "hash": "81f0780cd64a42d0f03369169941ebc70d61c4abedd7a3fe95f2d42894311bab"
+            "url": "https://github.com/Devolutions/pinget/releases/download/v0.15.0/pinget-windows-x64.zip",
+            "hash": "da186b642024a1213dd83fc749a90cb8f0e195919f728c919d28f99c1c1f278f"
         },
         "arm64": {
-            "url": "https://github.com/Devolutions/pinget/releases/download/v0.14.1/pinget-windows-arm64.zip",
-            "hash": "a22e09ab3d55cd3ba2288c376a2aa3d4616bf664b177f42fdc199f7e4545b38c"
+            "url": "https://github.com/Devolutions/pinget/releases/download/v0.15.0/pinget-windows-arm64.zip",
+            "hash": "bfed7e104547b6c5909e6a07ee48b9afcd99c151e02fcb4b6d8d00f8812bfa68"
         }
     },
     "bin": "pinget.exe",
