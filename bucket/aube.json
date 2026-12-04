@@ -1,16 +1,16 @@
 {
-    "version": "2.11.2",
+    "version": "2.11.3",
     "description": "A fast Node.js package manager.",
     "homepage": "https://aube.jdx.dev/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jdx/aube/releases/download/v2.11.2/aube-v2.11.2-x86_64-pc-windows-msvc.zip",
-            "hash": "562d10e3977a914731add532db128663fd6485efd9d4bb4a4ed4158fe83662bc"
+            "url": "https://github.com/jdx/aube/releases/download/v2.11.3/aube-v2.11.3-x86_64-pc-windows-msvc.zip",
+            "hash": "f909ddf22c0a182122b8c12a85d85cede9afebb45b47e1763db26f68e42fdf59"
         },
         "arm64": {
-            "url": "https://github.com/jdx/aube/releases/download/v2.11.2/aube-v2.11.2-aarch64-pc-windows-msvc.zip",
-            "hash": "46af7365a517a08aa0741642bfe8069dfdb5ee3870da53d7eb190331d0fa7507"
+            "url": "https://github.com/jdx/aube/releases/download/v2.11.3/aube-v2.11.3-aarch64-pc-windows-msvc.zip",
+            "hash": "0dc28803b5f51d61a61f4fca8973c1d2150226b1092964302e54711a3a4cdd79"
         }
     },
     "bin": [
