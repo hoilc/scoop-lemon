@@ -1,5 +1,5 @@
 {
-    "version": "1.52.0",
+    "version": "1.53.0",
     "description": "The command Line client for Scalingo, a PaaS cloud hosting for developers.",
     "homepage": "https://doc.scalingo.com/platform/cli/start",
     "license": {
@@ -8,19 +8,19 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://cli-dl.scalingo.com/release/scalingo_1.52.0_windows_amd64.zip",
-            "extract_dir": "scalingo_1.52.0_windows_amd64",
-            "hash": "949e0143841a90aa13bb89a90416f7ba7decf6faf879c14b2ba0ae4cc8a760a0"
+            "url": "https://cli-dl.scalingo.com/release/scalingo_1.53.0_windows_amd64.zip",
+            "extract_dir": "scalingo_1.53.0_windows_amd64",
+            "hash": "73fcdab32c360b79db525aa1fe57db54a41df6fc9b70badce191c43d8bb7f3ad"
         },
         "32bit": {
-            "url": "https://cli-dl.scalingo.com/release/scalingo_1.52.0_windows_386.zip",
-            "extract_dir": "scalingo_1.52.0_windows_386",
-            "hash": "9a000bbb15dfdae323d40902da3475373928c99f477d4e686ea4c16ad4358a7a"
+            "url": "https://cli-dl.scalingo.com/release/scalingo_1.53.0_windows_386.zip",
+            "extract_dir": "scalingo_1.53.0_windows_386",
+            "hash": "a30d0318d4347ae05046492feec4ccea102c5306db49fed810ee04f748e91993"
         },
         "arm64": {
-            "url": "https://cli-dl.scalingo.com/release/scalingo_1.52.0_windows_arm64.zip",
-            "extract_dir": "scalingo_1.52.0_windows_arm64",
-            "hash": "243a09a1792857c16bed77e9f6025a11a18e55fd201df19d8a13e86b0b816766"
+            "url": "https://cli-dl.scalingo.com/release/scalingo_1.53.0_windows_arm64.zip",
+            "extract_dir": "scalingo_1.53.0_windows_arm64",
+            "hash": "f585a3b423b4face6a7b0471c1ae5b1266dac19c1f24cf71ff91d4355e6356fe"
         }
     },
     "bin": "scalingo.exe",
