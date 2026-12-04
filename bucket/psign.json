@@ -1,16 +1,16 @@
 {
-    "version": "0.9.0",
+    "version": "0.10.0",
     "description": "A Rust port of the Windows SDK signtool.exe behavior.",
     "homepage": "https://github.com/Devolutions/psign",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Devolutions/psign/releases/download/v0.9.0/psign-tool-windows-x64.zip",
-            "hash": "2e0a99b1bad2ca7c1e9748554221d97bedb3a330380e035073131eb9290b75f1"
+            "url": "https://github.com/Devolutions/psign/releases/download/v0.10.0/psign-tool-windows-x64.zip",
+            "hash": "d55489944774cef978e25ba6e2057d8737e1dc0d9005b365bde4448b155f886c"
         },
         "arm64": {
-            "url": "https://github.com/Devolutions/psign/releases/download/v0.9.0/psign-tool-windows-arm64.zip",
-            "hash": "9008334b33763112ad3cde585a7ba8c84e4c4bcf5d5996720f7571138798ccb2"
+            "url": "https://github.com/Devolutions/psign/releases/download/v0.10.0/psign-tool-windows-arm64.zip",
+            "hash": "389a21c5940bba822e37e842a968803bbadbf037ba76e6839ba81c5948f68f02"
         }
     },
     "bin": "psign-tool.exe",
