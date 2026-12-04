@@ -1,16 +1,16 @@
 {
-    "version": "1.27.1",
+    "version": "1.27.2",
     "description": "A fast PDF inspection, classification, and text extraction tool.",
     "homepage": "https://firecrawl.github.io/pdf-inspector/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/pdf-inspector-1.27.1/pdf-inspector-1.27.1-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "74bb8235b738f03f7a1d0898ff51f825839d457262f12b2bd873aee539e32679"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/pdf-inspector-1.27.2/pdf-inspector-1.27.2-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "c77fe9ebc45ce91bd58074ec75dea2303b432d4cc58aaa4f7f693da5c0458d31"
         },
         "arm64": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/pdf-inspector-1.27.1/pdf-inspector-1.27.1-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "d62b94be36130a33ad53f879c433e36b4bc8c9569c6ceed8accc5bd16ea4cfab"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/pdf-inspector-1.27.2/pdf-inspector-1.27.2-aarch64-pc-windows-msvc.tar.gz",
+            "hash": "725167b2519da0b2c54fbf1882cb29e832f4ab1a5f660bfb20c244f6526b9e8c"
         }
     },
     "bin": [
