@@ -1,12 +1,12 @@
 {
-    "version": "2.0.0-rc.0",
+    "version": "2.0.0-rc.1",
     "description": "A tool to determine the content type of a file with deep learning.",
     "homepage": "https://github.com/google/magika",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/google/magika/releases/download/cli%2Fv2.0.0-rc.0/magika-cli-x86_64-pc-windows-msvc.zip",
-            "hash": "15721bcebdaeadd4f7856f1a9bcb54698944f21fee61b6cbd316c017bc0dc343"
+            "url": "https://github.com/google/magika/releases/download/cli%2Fv2.0.0-rc.1/magika-cli-x86_64-pc-windows-msvc.zip",
+            "hash": "1296f37ed46ad94b92032adade8f6b7fd5899ea56071f29c0dc41502c0f08c5f"
         }
     },
     "bin": "magika.exe",
