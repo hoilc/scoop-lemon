@@ -1,10 +1,10 @@
 {
-    "version": "2.0.4",
+    "version": "2.0.5",
     "description": "Easily organize autorun programs.",
     "homepage": "https://v2.kilho.net/en/startcleaner",
     "license": "Freeware",
-    "url": "https://down.kilho.net/StartCleaner-2.0.4.zip",
-    "hash": "ff3e6b1bcba0db0407144a6186715941b6edd64bbcf38470ec0773c97f805045",
+    "url": "https://down.kilho.net/StartCleaner-2.0.5.zip",
+    "hash": "ad64299fa9a25dec8ebeba18f7e7d6a4ad5a92214c75c81123a5fd8e07ac700b",
     "shortcuts": [
         [
             "StartCleaner.exe",
