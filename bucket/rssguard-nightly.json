@@ -1,12 +1,12 @@
 {
-    "version": "dev-20261204-f4aa2be78",
+    "version": "dev-20261204-458fbceda",
     "description": "(Development Builds) A simple, light and easy-to-use RSS/ATOM feed aggregator developed using Qt framework which supports online feed synchronization.",
     "homepage": "https://github.com/martinrotter/rssguard/releases/tag/devbuild5",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/martinrotter/rssguard/releases/download/devbuild5/rssguard-dev-f4aa2be78-web-qt6-win10.7z",
-            "hash": "30e0fb898f6d0bcad0a950b6973d33b294b0eb7844ac974be4a716d7b0789be1"
+            "url": "https://github.com/martinrotter/rssguard/releases/download/devbuild5/rssguard-dev-458fbceda-web-qt6-win10.7z",
+            "hash": "86121e1481c31739a68896abac0579ae50701c9edb51035976d1990e2b63f108"
         }
     },
     "persist": "data5",
