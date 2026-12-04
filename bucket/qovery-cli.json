@@ -1,16 +1,16 @@
 {
-    "version": "1.189.1",
+    "version": "1.189.2",
     "description": "The CLI for Qovery, a DevOps Automation Platform.",
     "homepage": "https://www.qovery.com/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Qovery/qovery-cli/releases/download/v1.189.1/qovery-cli_1.189.1_windows_amd64.zip",
-            "hash": "5ec8f2758db9f2898f134909fb945c36bf3ed8295265b5a6ba9a8a07967e469d"
+            "url": "https://github.com/Qovery/qovery-cli/releases/download/v1.189.2/qovery-cli_1.189.2_windows_amd64.zip",
+            "hash": "e211451dae82d781f69945d196c031de8ca860bd1be2da0a18b0fc4df0a708e3"
         },
         "arm64": {
-            "url": "https://github.com/Qovery/qovery-cli/releases/download/v1.189.1/qovery-cli_1.189.1_windows_arm64.zip",
-            "hash": "a5da7555cbf7aaba34adfe6cefbd78a84495c35576fa2dc20828e998a0c92384"
+            "url": "https://github.com/Qovery/qovery-cli/releases/download/v1.189.2/qovery-cli_1.189.2_windows_arm64.zip",
+            "hash": "4623b883fcee4666b9f8d54235846dc734b78c05158919f8c062f2d0788bfb25"
         }
     },
     "bin": "qovery.exe",
