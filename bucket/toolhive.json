@@ -1,16 +1,16 @@
 {
-    "version": "0.75.0",
+    "version": "0.76.0",
     "description": "ToolHive simplifies the deployment and management of Model Context Protocol (MCP) servers.",
     "homepage": "https://github.com/stacklok/toolhive",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/stacklok/toolhive/releases/download/v0.75.0/toolhive_0.75.0_windows_amd64.zip",
-            "hash": "ca5fdf63e6b447b8da656c625629c8cf8c82b28b47b0a1ab0c694265f9ecb739"
+            "url": "https://github.com/stacklok/toolhive/releases/download/v0.76.0/toolhive_0.76.0_windows_amd64.zip",
+            "hash": "2906b3757db7e3422184eff054bf8476a015e3a74cea649e6338499160a48e8b"
         },
         "arm64": {
-            "url": "https://github.com/stacklok/toolhive/releases/download/v0.75.0/toolhive_0.75.0_windows_arm64.zip",
-            "hash": "21f7d345bf58a37d02830fbd620cd0b9232ff29198794ef4381a4b10a121e65f"
+            "url": "https://github.com/stacklok/toolhive/releases/download/v0.76.0/toolhive_0.76.0_windows_arm64.zip",
+            "hash": "5cd07de3bb1cd335422c600b4a350871756fb4b69c4e1c87b02903c8f0be9a6a"
         }
     },
     "bin": "thv.exe",
