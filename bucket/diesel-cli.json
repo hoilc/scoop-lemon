@@ -1,12 +1,12 @@
 {
-    "version": "2.4.0",
+    "version": "2.4.1",
     "description": "A safe, extensible ORM and Query Builder for Rust.",
     "homepage": "https://diesel.rs/",
     "license": "Apache-2.0|MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/diesel-rs/diesel/releases/download/v2.4.0/diesel_cli-x86_64-pc-windows-msvc.zip",
-            "hash": "308dae118f771deca2f44d37827a420af698e80afdcb6bbf70fa9bb84627034b"
+            "url": "https://github.com/diesel-rs/diesel/releases/download/v2.4.1/diesel_cli-x86_64-pc-windows-msvc.zip",
+            "hash": "7e5bd9a5e01cefcdc79e6689594b403bae4fde3da68d775bf6cf729dab267779"
         }
     },
     "bin": "diesel.exe",
