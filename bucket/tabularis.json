@@ -1,12 +1,12 @@
 {
-    "version": "0.34.0",
+    "version": "0.35.0",
     "description": "A desktop SQL workspace for PostgreSQL, MySQL, SQLite, and more.",
     "homepage": "https://tabularis.dev",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/TabularisDB/tabularis/releases/download/v0.34.0/tabularis_0.34.0_x64-portable.zip",
-            "hash": "a5dd14899e7235cabdaa5091b934b7e88158db8e122cba3dfaa2bc5d9777febf"
+            "url": "https://github.com/TabularisDB/tabularis/releases/download/v0.35.0/tabularis_0.35.0_x64-portable.zip",
+            "hash": "f66a9ee8f2f49446a1fb509f29ad7c2a29df56fe567cfdab5522d7e724e6f767"
         }
     },
     "shortcuts": [
