@@ -1,5 +1,5 @@
 {
-    "version": "4.120.0",
+    "version": "4.121.0",
     "description": "Redpanda Connect (Originally Benthos) is a high performance and resilient stream processor, able to connect various sources and sinks",
     "homepage": "https://docs.redpanda.com/redpanda-connect/about/",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/redpanda-data/connect/releases/download/v4.120.0/redpanda-connect_4.120.0_windows_amd64.tar.gz",
-            "hash": "f3e16be2ec8ae5fc697f8fe6040ec4a09631ccd2cef8b197362d9b3e32f04556"
+            "url": "https://github.com/redpanda-data/connect/releases/download/v4.121.0/redpanda-connect_4.121.0_windows_amd64.tar.gz",
+            "hash": "bb0428e18d9272d7283176434480ee80761f96d79308b34cd010721c7caef146"
         },
         "arm64": {
-            "url": "https://github.com/redpanda-data/connect/releases/download/v4.120.0/redpanda-connect_4.120.0_windows_arm64.tar.gz",
-            "hash": "0e83e805268c311f813d68ef30e92315c7dd3e7f935e3df7c0e2753c283412b8"
+            "url": "https://github.com/redpanda-data/connect/releases/download/v4.121.0/redpanda-connect_4.121.0_windows_arm64.tar.gz",
+            "hash": "4616e9175ebcb7523a2ca95a8a5794e805507fb93957b9b78d4cd92ab5cca6fb"
         }
     },
     "bin": [
