@@ -1,5 +1,5 @@
 {
-    "version": "1.2.0",
+    "version": "1.2.1",
     "description": "Flash ZSA keyboards from your terminal.",
     "homepage": "https://github.com/zsa/zapp",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zsa/zapp/releases/download/v1.2.0/zapp-windows-x86_64.zip",
-            "hash": "1255470920235349cb668182405639fb6a099e20b3cbb2b7787a90f0ee29cf6b"
+            "url": "https://github.com/zsa/zapp/releases/download/v1.2.1/zapp-windows-x86_64.zip",
+            "hash": "6960a3ec0b5ff33e8a600f5ea4ff816520099d58540b26525eab3b5c899a7882"
         },
         "arm64": {
-            "url": "https://github.com/zsa/zapp/releases/download/v1.2.0/zapp-windows-aarch64.zip",
-            "hash": "5267b5e5847f52a905bf316e23c4bceda8bf03bcc6d386e7de0bd7a965fe9f21"
+            "url": "https://github.com/zsa/zapp/releases/download/v1.2.1/zapp-windows-aarch64.zip",
+            "hash": "667a19233782fd978c93cdab5ac4e75fb7a1a1fb84576113018823ddf2e583b4"
         }
     },
     "bin": "zapp.exe",
