@@ -1,12 +1,12 @@
 {
-    "version": "3.0.0",
+    "version": "3.1.0",
     "description": "A cross-platform media ripping and browsing GUI.",
     "homepage": "https://mediaharbor.org",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MediaHarbor/mediaharbor/releases/download/v3.0.0/MediaHarbor_3.0.0_x64_en-US.msi",
-            "hash": "37cd81a6dc97e469e8c818a0bdae30b6424d865454babe5d8f80f5cb09f68a49"
+            "url": "https://github.com/MediaHarbor/mediaharbor/releases/download/v3.1.0/MediaHarbor_3.1.0_x64_en-US.msi",
+            "hash": "d8b93faf49f2c2cdf89c238b74404026f49be85fd80c7f4efa9fb4fe32c867d2"
         }
     },
     "extract_dir": "PFiles\\MediaHarbor",
