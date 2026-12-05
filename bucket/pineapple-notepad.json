@@ -1,12 +1,12 @@
 {
-    "version": "2.0.0",
+    "version": "2.1.0",
     "description": "A Qt 6, KDE framework and scintilla-based cross-platform Notepad++ alternative.",
     "homepage": "https://github.com/BLumia/pineapple-notepad",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/BLumia/pineapple-notepad/releases/download/2.0.0/pineapple-notepad-windows-amd64-2.0.0.zip",
-            "hash": "cc607984b41761d807f1badde23bafcb744c5ba5e4bb47f3c1e9d064461a1c47"
+            "url": "https://github.com/BLumia/pineapple-notepad/releases/download/2.1.0/pineapple-notepad-windows-amd64-2.1.0.zip",
+            "hash": "d99f43ac22124e8cffb21a88038c76779719f7df91d19bb927e8e32872c4d452"
         }
     },
     "bin": "pnotepad.exe",
