@@ -4,7 +4,7 @@
     "homepage": "https://www.rj-texted.se/",
     "license": "Freeware",
     "url": "https://www.rj-texted.se/downloads/rj-portable.exe",
-    "hash": "ba48b8f8074ad7e8b5ff4cbfc20e0705501fa7a5006538476323f69510943b01",
+    "hash": "5409cc3fdc74fcbb81c6ae60b633c14415a7d397c9b13871fe7c2efe9923627c",
     "innosetup": true,
     "architecture": {
         "64bit": {
