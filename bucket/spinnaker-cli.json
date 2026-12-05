@@ -1,12 +1,12 @@
 {
-    "version": "main-35",
+    "version": "main-36",
     "description": "Spinnaker CLI for editing pipelines, applications, and configs.",
     "homepage": "https://spinnaker.io/docs/guides/spin/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://storage.googleapis.com/spinnaker-artifacts/spin/main-35/windows/amd64/spin.exe",
-            "hash": "08be54933c8cd246ce32e9e16397c9a01d5dedfc84150d56a9bab7886c7920cf"
+            "url": "https://storage.googleapis.com/spinnaker-artifacts/spin/main-36/windows/amd64/spin.exe",
+            "hash": "b711835abd8e4cda12777ccbf872c4920f63a314a12a77e370e0c2450e5ecef8"
         }
     },
     "bin": "spin.exe",
