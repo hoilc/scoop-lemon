@@ -1,10 +1,10 @@
 {
-    "version": "2.1.0",
+    "version": "2.1.1",
     "description": "Task Explorer is an advanced Task Manager tool with emphasis on, not just monitoring what applications are running, but on finding out what applications are doing.",
     "homepage": "https://github.com/DavidXanatos/TaskExplorer",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/DavidXanatos/TaskExplorer/releases/download/v2.1.0/TaskExplorer-v2.1.0.exe",
-    "hash": "da9f5ff2b2df616942399b27f5534754e976441bde616ac3cad2701a0130e5b6",
+    "url": "https://github.com/DavidXanatos/TaskExplorer/releases/download/v2.1.1/TaskExplorer-v2.1.1.exe",
+    "hash": "01c5fafaa6cbc677bf31090fdfc19aa6ed0720c8c4748098f34fd49315847b9c",
     "innosetup": true,
     "shortcuts": [
         [
