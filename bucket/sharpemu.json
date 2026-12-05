@@ -1,12 +1,12 @@
 {
-    "version": "0.0.8-release.2",
+    "version": "0.0.9-violet",
     "description": "An experimental PlayStation 5 emulator.",
     "homepage": "https://sharpemu.app",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sharpemu/sharpemu/releases/download/v0.0.8-release.2/sharpemu-0.0.8-release.2-win-x64.zip",
-            "hash": "0c8bbd079e9bc98b8862c25d7ed0688dbb1a9f1a9d365dad56445ee3b51de490"
+            "url": "https://github.com/sharpemu/sharpemu/releases/download/v0.0.9-violet/sharpemu-0.0.9-violet-win-x64.zip",
+            "hash": "cf60349df6df11497f533ed53fdc40580af93a8b4ff6ffa073f6940797e02923"
         }
     },
     "bin": "SharpEmu.exe",
