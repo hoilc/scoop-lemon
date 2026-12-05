@@ -1,16 +1,16 @@
 {
-    "version": "0.13.1",
+    "version": "0.13.2",
     "description": "A little language inspired by Rust that compiles to Go.",
     "homepage": "https://lisette.run/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ivov/lisette/releases/download/lisette-v0.13.1/lisette-x86_64-pc-windows-msvc.zip",
-            "hash": "c21d7b65e8c8fc027f838f3170ebcc48aaf1c38b49d15bd43e3ede4da3ebba5c"
+            "url": "https://github.com/ivov/lisette/releases/download/lisette-v0.13.2/lisette-x86_64-pc-windows-msvc.zip",
+            "hash": "14610431c0b01b3a93e7213e57ddf4f360b39a24c91e5f0dc31259919221bc9f"
         },
         "arm64": {
-            "url": "https://github.com/ivov/lisette/releases/download/lisette-v0.13.1/lisette-aarch64-pc-windows-msvc.zip",
-            "hash": "32abcb95a37df246c40e36fe66dce2b8010fa9c1c2ea59a72db852df595e491c"
+            "url": "https://github.com/ivov/lisette/releases/download/lisette-v0.13.2/lisette-aarch64-pc-windows-msvc.zip",
+            "hash": "862d779b539f344abe58d8ac18b5ab19b9e7c21196c9612240e553b671ec2de8"
         }
     },
     "bin": "lis.exe",
