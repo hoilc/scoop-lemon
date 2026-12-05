@@ -1,13 +1,13 @@
 {
-    "version": "0.6.0",
+    "version": "0.6.1",
     "description": "League of Legends pings and emotes for your whole desktop. | 把英雄联盟的信号和表情搬到整个桌面",
     "homepage": "https://github.com/darrenprx/lolPing",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/darrenprx/lolPing/releases/download/v0.6.0/lolPing-Setup-0.6.0.exe#/dl.7z",
+            "url": "https://github.com/darrenprx/lolPing/releases/download/v0.6.1/lolPing-Setup-0.6.1.exe#/dl.7z",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
-            "hash": "371f2c0544ab7160c8f531438c13e388d431b2cec2deedd3857d2c1b65e47b81"
+            "hash": "6e771640d64d77ea17bc36e226e8b536dc4a2b305dbbc3def220f254344dddbb"
         }
     },
     "shortcuts": [
