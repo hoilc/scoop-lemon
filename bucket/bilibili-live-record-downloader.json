@@ -1,16 +1,16 @@
 {
-    "version": "5.0.0",
+    "version": "5.0.1",
     "description": "Bilibili live recording and replay downloading software",
     "homepage": "https://github.com/HMBSbige/BilibiliLiveRecordDownLoader",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/HMBSbige/BilibiliLiveRecordDownLoader/releases/download/5.0.0/BilibiliLiveRecordDownLoader-5.0.0-win-x64.7z",
-            "hash": "75fb792a3020ffb340be981f1aae8e5a1a9af9944a3d3168ef4a8dcf8db794b5"
+            "url": "https://github.com/HMBSbige/BilibiliLiveRecordDownLoader/releases/download/5.0.1/BilibiliLiveRecordDownLoader-5.0.1-win-x64.7z",
+            "hash": "8f030a1e0690fcf8f577ef6d297a05b1c19242c9874f2e254965ce4a64ca1de5"
         },
         "arm64": {
-            "url": "https://github.com/HMBSbige/BilibiliLiveRecordDownLoader/releases/download/5.0.0/BilibiliLiveRecordDownLoader-5.0.0-win-arm64.7z",
-            "hash": "4754099eee9107afa40cd5dd6bebdc26d2ab20268c8e08596195bb4c64d4c941"
+            "url": "https://github.com/HMBSbige/BilibiliLiveRecordDownLoader/releases/download/5.0.1/BilibiliLiveRecordDownLoader-5.0.1-win-arm64.7z",
+            "hash": "23843799635d71b444f5d068d309d00fb4fcf19a566f69ed20e67f266126d467"
         }
     },
     "shortcuts": [
