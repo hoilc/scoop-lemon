@@ -1,16 +1,16 @@
 {
-    "version": "1.20.28",
+    "version": "1.20.29",
     "description": "Portable file server with accelerated resumable uploads, dedup, WebDAV, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file, no deps.",
     "homepage": "https://github.com/9001/copyparty",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty.exe",
-            "hash": "e75799c29d51eb1872a0e9e05f5616cfc26a9f686ba4f649eabca799f4836932"
+            "url": "https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty.exe",
+            "hash": "8f8b1d1b5a7a85d7b0621749e0acd9bce1578ae92c6e595bf8d17f95ae522d8b"
         },
         "32bit": {
-            "url": "https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty32.exe#/copyparty.exe",
-            "hash": "5544c3bd714c47ef4fcd70eb1cca4a9ffd5495f971caedbac376fd4b01e23c3b"
+            "url": "https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty32.exe#/copyparty.exe",
+            "hash": "f70da845be1f412bf79580c3b4278968191f1433a8b6e26e87dce5dd39290ec1"
         }
     },
     "bin": "copyparty.exe",
