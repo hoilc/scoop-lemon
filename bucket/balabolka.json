@@ -1,10 +1,10 @@
 {
-    "version": "2.15.0.924",
+    "version": "2.15.0.925",
     "description": "A Text-To-Speech (TTS) program uses various versions of Microsoft Speech API (SAPI).",
     "homepage": "https://www.cross-plus-a.com/bportable.htm",
     "license": "Freeware",
     "url": "https://www.cross-plus-a.com/balabolka_portable.zip",
-    "hash": "dcbf31a2c4201789aa0ff090afa29efa791fb007207f3353087c22ccaba507bb",
+    "hash": "f5ef3637e5d76f53513385ad1861e3865f6035e36d806700459967e7ca0b0fae",
     "extract_dir": "Balabolka",
     "pre_install": "if(Test-Path \"$persist_dir\\balabolka.pcfg\") { Copy-Item \"$persist_dir\\balabolka.pcfg\" \"$dir\\balabolka.pcfg\" | Out-Null }",
     "uninstaller": {
