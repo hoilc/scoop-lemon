@@ -1,10 +1,10 @@
 {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "description": "Microsoft eXecution Container (MXC) is a sandboxed code execution system for running untrusted code (model output, plugins, tools) on Windows, Linux, and macOS.",
     "homepage": "https://github.com/microsoft/mxc",
     "license": "MIT",
-    "url": "https://github.com/microsoft/mxc/releases/download/v1.1.0/mxc-release-binaries.zip",
-    "hash": "31a44963e288e3af23bc2e7e350608ed28f7c76b922ee7a7f1758a486dda37b3",
+    "url": "https://github.com/microsoft/mxc/releases/download/v1.2.0/mxc-release-binaries.zip",
+    "hash": "0b90248f8bcf84e955ca411dd63b23892a114d5b8819d8c1506caebafa78c79f",
     "architecture": {
         "64bit": {
             "extract_dir": "x64"
