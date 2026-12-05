@@ -1,5 +1,5 @@
 {
-    "version": "2026-11-29-cbc3299",
+    "version": "2026-12-05-22f52ae",
     "description": "An all-purpose AV1 video encoder designed for visually-optimal SDR and HDR image and video encoding.",
     "homepage": "https://github.com/juliobbv-p/svt-av1-hdr",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/juliobbv-p/svt-av1-hdr/releases/download/pgo-build-2026-11-29-cbc3299/Windows_x86-64_x86-64-v3+znver2.tar.xz",
-            "hash": "51e8def9738ddbb859d89757a5c6dba51b2f1d133e45a45476d43336c2ccb672"
+            "url": "https://github.com/juliobbv-p/svt-av1-hdr/releases/download/pgo-build-2026-12-05-22f52ae/Windows_x86-64_x86-64-v3+znver2.tar.xz",
+            "hash": "55cc8bad1c5d55dfe2a8f13392083301a9eff8a80c0cfaa1cf7438c374e8e6f9"
         },
         "arm64": {
-            "url": "https://github.com/juliobbv-p/svt-av1-hdr/releases/download/pgo-build-2026-11-29-cbc3299/Windows_arm64_armv8.7-a+crypto+sm4+sha3+fp16+sve+sve2+oryon-1.tar.xz",
-            "hash": "56a50abd5dcd17ddbfe6aeea211c7f68bef42c6cea435bedba492087863bca2b"
+            "url": "https://github.com/juliobbv-p/svt-av1-hdr/releases/download/pgo-build-2026-12-05-22f52ae/Windows_arm64_armv8.7-a+crypto+sm4+sha3+fp16+sve+sve2+oryon-1.tar.xz",
+            "hash": "4a84391efe94305c374e8201354c076b24147f201e27a0adf1ace68b90a12dec"
         }
     },
     "bin": "SvtAv1EncApp.exe",
