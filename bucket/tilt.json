@@ -1,12 +1,12 @@
 {
-    "version": "0.37.9",
+    "version": "0.38.0",
     "description": "Define your dev environment as code. For microservice apps on Kubernetes.",
     "homepage": "https://tilt.dev/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.windows.x86_64.zip",
-            "hash": "ca0f6531ad5930da8a12214de22b83e1757d412ed78c86950c0e8ee9d946cca9"
+            "url": "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.windows.x86_64.zip",
+            "hash": "b69ff608818510f3a337a91ce96d0d111173e2257d954ca3b66e7ceea4a1e5da"
         }
     },
     "bin": "tilt.exe",
