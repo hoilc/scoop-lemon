@@ -1,12 +1,12 @@
 {
-    "version": "1.19.1",
+    "version": "1.22.3",
     "description": "好用的截图录屏软件，支持区域截图、屏幕录制、视频剪辑、OCR 文字识别、AI 图片翻译、表格提取、智能解读等功能",
     "homepage": "https://pixwit.cn/",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://gitee.com/bjs1999/PixWit/releases/download/v1.19.1/PixWit-1.19.1-Windows-x64-Portable.7z",
-            "hash": "f2584bf429c4f13435bee01b13656753dccc97cd14fa2b83df71a3856c1a6623"
+            "url": "https://gitee.com/bjs1999/PixWit/releases/download/v1.22.3/PixWit-1.22.3-Windows-x64-Portable.7z",
+            "hash": "e8acd1a011a539fadde555b33dcbe83ba754ab7bbb00d7a60b6c197c3b60fe56"
         }
     },
     "extract_dir": "PixWit",
