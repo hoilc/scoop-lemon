@@ -1,0 +1,35 @@
+{
+    "version": "1.0.12",
+    "description": "抖音开放平台的命令行客户端，支持扫码授权、作品列表与文本查询、收藏作品查询",
+    "homepage": "https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md",
+    "license": "Proprietary",
+    "architecture": {
+        "64bit": {
+            "url": "https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-1.0.12-windows-amd64.zip",
+            "hash": "4b591df97558135e681aa449396fe9a629fae6fb9c3b1d02972c873ac85ce77b"
+        },
+        "arm64": {
+            "url": "https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-1.0.12-windows-arm64.zip",
+            "hash": "6fe392cb02bf2249c0b803df9fff40362c45b9cdfc01788a1ad624b8c88c9643"
+        }
+    },
+    "bin": "douyin-open-cli.exe",
+    "notes": "The bundled agent skill is available at '$dir\\skills\\douyin-open-cli'.",
+    "checkver": {
+        "url": "https://open.douyin.com/api/douyin/v1/cli/version/",
+        "jsonpath": "$.data.latest_version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-$version-windows-amd64.zip"
+            },
+            "arm64": {
+                "url": "https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-$version-windows-arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS-$version"
+        }
+    }
+}
