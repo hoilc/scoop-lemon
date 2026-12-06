@@ -1,5 +1,5 @@
 {
-    "version": "7.11.0.0",
+    "version": "7.12.0.0",
     "description": "Biniware Run is a portable Windows productivity tool which provides you fast access to your favorite website addresses, files and folders from one single place.",
     "homepage": "https://biniware.com/brun",
     "license": {
@@ -7,7 +7,7 @@
         "url": "https://biniware.com/donate"
     },
     "url": "https://biniware.com/download/brun/v4/brun.exe",
-    "hash": "1cd51ff8f495fc12df0e00cda16a3e505e0ea96fad6431cd5f5772a87f52a8b5",
+    "hash": "e34bd098b19c6d5854accd98ce59327548adc70563f7d438c7b869d7c2318167",
     "bin": "brun.exe",
     "shortcuts": [
         [
