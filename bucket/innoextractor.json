@@ -1,0 +1,22 @@
+{
+    "version": "12.2.0.187",
+    "description": "A powerful unpacker and forensic app for Inno Setup-based installers.",
+    "homepage": "https://www.havysoft.cl/innoextractor.html",
+    "license": "Liteware",
+    "url": "https://www.havysoft.cl/download/IE_Install.zip",
+    "hash": "5f908999c0236ce60b110be885441731e3f42072c5c7ed84de0dac212ffccf2c",
+    "pre_install": "Expand-InnoArchive -Path \"$dir\\IE-Install.exe\" -DestinationPath \"$dir\" -Removal",
+    "shortcuts": [
+        [
+            "InnoExtractor.exe",
+            "InnoExtractor"
+        ]
+    ],
+    "checkver": {
+        "url": "http://mtupdates.altervista.org/download/IE.currver",
+        "regex": "AppCurrentVersionText=([\\d.]+)"
+    },
+    "autoupdate": {
+        "url": "https://www.havysoft.cl/download/IE_Install.zip"
+    }
+}
