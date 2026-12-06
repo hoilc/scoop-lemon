@@ -1,16 +1,16 @@
 {
-    "version": "0.2.3",
+    "version": "0.2.5",
     "description": "A fast, configurable and intuitive fuzzy searcher.",
     "homepage": "https://github.com/Squirreljetpack/matchmaker",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Squirreljetpack/matchmaker/releases/download/v0.2.3/matchmaker-cli-x86_64-pc-windows-msvc.zip",
-            "hash": "1585fefed34cf91823b6ca17aaba53b27a3e5daa1c9cfca83b9c73b3f2f8c68f"
+            "url": "https://github.com/Squirreljetpack/matchmaker/releases/download/v0.2.5/matchmaker-cli-x86_64-pc-windows-msvc.zip",
+            "hash": "89fed05bc01af11ab75053a3458a36ca8b2e6ca9999e9f43d0cc90392e762446"
         },
         "arm64": {
-            "url": "https://github.com/Squirreljetpack/matchmaker/releases/download/v0.2.3/matchmaker-cli-aarch64-pc-windows-msvc.zip",
-            "hash": "44c25990fda0054057840e85c2a99fe911efb21d3b05a6ec0db0ce026bf2dbb0"
+            "url": "https://github.com/Squirreljetpack/matchmaker/releases/download/v0.2.5/matchmaker-cli-aarch64-pc-windows-msvc.zip",
+            "hash": "94e418b297fd0ae66634e73835fd6c4cf23e68f32d151e71aabcd33c4141df87"
         }
     },
     "bin": "mm.exe",
