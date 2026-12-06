@@ -1,12 +1,12 @@
 {
-    "version": "1.1.1",
+    "version": "1.1.2",
     "description": "A lightweight Windows screenshot and annotation tool. | 小巧的 Windows 截图标注工具",
     "homepage": "https://airsnip.bddxg.top",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bd-dxg/airsnip/releases/download/v1.1.1/airsnip-v1.1.1-win-x64.zip",
-            "hash": "b1d081e8104e2cc49c3147bfce146f01df60b28b56f6263c595d1bfb718875a5"
+            "url": "https://github.com/bd-dxg/airsnip/releases/download/v1.1.2/airsnip-v1.1.2-win-x64.zip",
+            "hash": "83b66aa8e79236f71522660a896add953d948d1ccb27c190d7bc040c85e78272"
         }
     },
     "shortcuts": [
