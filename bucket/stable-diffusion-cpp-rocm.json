@@ -1,12 +1,12 @@
 {
-    "version": "b1199-6f3aac6",
+    "version": "b1202-825c96f",
     "description": "(AMD ROCm/HIP Backend) stable-diffusion.cpp enables inference of Stable Diffusion and Flux in pure C/C++.",
     "homepage": "https://github.com/leejet/stable-diffusion.cpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1199-6f3aac6/sd-master-6f3aac6-bin-win-rocm-10.1.0-x64.zip",
-            "hash": "d7255dfdc718e43cd59f5435d417d67620fa3324586f91227f9c53b41ab6e557"
+            "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1202-825c96f/sd-master-825c96f-bin-win-rocm-10.1.0-x64.zip",
+            "hash": "393d168ff6ca32a124627dd09bd00ebf8c63391e28af848839a4d8c3d71e7572"
         }
     },
     "bin": [
