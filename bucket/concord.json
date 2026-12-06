@@ -1,12 +1,12 @@
 {
-    "version": "2.7.3",
+    "version": "2.7.4",
     "description": "A feature-rich TUI client for Discord.",
     "homepage": "https://github.com/chojs23/concord",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chojs23/concord/releases/download/v2.7.3/concord-x86_64-pc-windows-msvc.zip",
-            "hash": "77a079ab0de260d93d8d7f043ecbb6d952b6b72a74c071523c6205c9851a53ae"
+            "url": "https://github.com/chojs23/concord/releases/download/v2.7.4/concord-x86_64-pc-windows-msvc.zip",
+            "hash": "a67a0f711161afb46c8051bd443a9761846af216fe2a3052a16bab9f84c0fc9d"
         }
     },
     "bin": "concord.exe",
