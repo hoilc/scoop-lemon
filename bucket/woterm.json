@@ -1,13 +1,13 @@
 {
-    "version": "10.9.0",
+    "version": "10.9.1",
     "description": "A cross platform remote access management tool, out of the box, no configuration, safe and stable.",
     "homepage": "https://www.woterm.com/",
     "license": "Liteware",
     "architecture": {
         "64bit": {
-            "url": "https://down.woterm.com/window/woterm-windows-portable-v10.9.0-202612051448.zip",
-            "extract_dir": "woterm-windows-v10.9.0-202612051448",
-            "hash": "ea0dbacf1b42ef84de6d9a44dd0afff4eaf0d1f7fa547acced209c2b01111998"
+            "url": "https://down.woterm.com/window/woterm-windows-portable-v10.9.1-202612060830.zip",
+            "extract_dir": "woterm-windows-v10.9.1-202612060830",
+            "hash": "ce7f2886b600a7c65fe4c690369aa8988827b1ba5b973780d9b3aa9f58cbd744"
         }
     },
     "bin": "bin\\woterm.exe",
