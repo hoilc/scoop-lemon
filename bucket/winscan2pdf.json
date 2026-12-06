@@ -1,10 +1,10 @@
 {
-    "version": "9.82",
+    "version": "9.83",
     "description": "A small program for scanning documents and saving them on your computer as a PDF by using any installed scanner.",
     "homepage": "https://softwareok.com/?seite=Microsoft/WinScan2PDF",
     "license": "Freeware",
     "url": "https://softwareok.com/Download/WinScan2PDF_Portable.zip",
-    "hash": "2f7019d05d06176e10397d869d44ca29d2cde6e26bb4350def59514ad57833df",
+    "hash": "575b056f94b9a8e1c9f5e9fad9558a277813276f40e7c69290c5cea379711aed",
     "shortcuts": [
         [
             "WinScan2PDF.exe",
