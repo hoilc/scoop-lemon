@@ -1,16 +1,16 @@
 {
-    "version": "7.8.43",
+    "version": "7.8.44",
     "description": "Kilo Code is an AI coding agent built for the terminal.",
     "homepage": "https://kilo.ai/cli",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Kilo-Org/kilocode/releases/download/v7.8.43/kilo-windows-x64.zip",
-            "hash": "671af55571ae5febce45640ea96c0fdc7d541a03187405b4409851b760feea46"
+            "url": "https://github.com/Kilo-Org/kilocode/releases/download/v7.8.44/kilo-windows-x64.zip",
+            "hash": "9478461efdf28e09fc83001d92d8c6bda1c60b427fc23b87c6796372278bc4f4"
         },
         "arm64": {
-            "url": "https://github.com/Kilo-Org/kilocode/releases/download/v7.8.43/kilo-windows-arm64.zip",
-            "hash": "6abbaf9aac71265ec7e19cfba5c668323b4d065c08ab6c6db81dd6ae43cfb31e"
+            "url": "https://github.com/Kilo-Org/kilocode/releases/download/v7.8.44/kilo-windows-arm64.zip",
+            "hash": "c9153f025875c91ff1f55ea679747d992f4b8b38487691f8d4e816b3425289ba"
         }
     },
     "bin": "kilo.exe",
