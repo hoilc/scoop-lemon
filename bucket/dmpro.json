@@ -1,10 +1,10 @@
 {
-    "version": "6.26.11.18",
+    "version": "6.26.12.6",
     "description": "A fully-featured and reliable e-mail client.",
     "homepage": "https://cy-email.com/",
     "license": "Shareware",
-    "url": "https://download.cy-email.cn/dmpro_setup6.26.11.18.exe",
-    "hash": "c5450d486ec1dd8ec4873903072df1e4afc00328f315320821e11c6b372a5b5e",
+    "url": "https://download.cy-email.cn/dmpro_setup6.26.12.6.exe",
+    "hash": "b35c2fe7b65ba6c639ebd4565febc3393460f0d114be3d554fee239bbb4bf295",
     "innosetup": true,
     "persist": "User",
     "shortcuts": [
