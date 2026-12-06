@@ -1,12 +1,12 @@
 {
-    "version": "1.0.3",
+    "version": "1.0.4",
     "description": "A multi-platform GUI application to effortlessly visualize MIDI activity.",
     "homepage": "https://github.com/gbevin/ShowMIDI",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gbevin/ShowMIDI/releases/download/1.0.3/ShowMIDI-Windows-1.0.3.exe",
-            "hash": "18ec47f7156909084a167338c404a7b07c8516eba17ce640a4f126081b847532"
+            "url": "https://github.com/gbevin/ShowMIDI/releases/download/1.0.4/ShowMIDI-Windows-1.0.4.exe",
+            "hash": "818a31e2d3b3b0d6f8bc504b246639e559ac6ec4b4250d490214e381c39c483b"
         }
     },
     "innosetup": true,
