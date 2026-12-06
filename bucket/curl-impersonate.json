@@ -1,20 +1,20 @@
 {
-    "version": "2.3.3",
+    "version": "2.4.0",
     "description": "An active fork of curl-impersonate with more versions and build targets. A series of patches that make curl requests look like Chrome, Firefox and Safari.",
     "homepage": "https://github.com/lexiforest/curl-impersonate",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lexiforest/curl-impersonate/releases/download/v2.3.3/libcurl-impersonate-v2.3.3.x86_64-win32.tar.gz",
-            "hash": "cdb265dc6d491aa82944c26870f0a964baa09f012f74479db2e7ff33efb0be70"
+            "url": "https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.0/libcurl-impersonate-v2.4.0.x86_64-win32.tar.gz",
+            "hash": "47168bf5c51aa6e60131a28e01f997790f49434f07bdc64d4c53f5a78b1fa871"
         },
         "32bit": {
-            "url": "https://github.com/lexiforest/curl-impersonate/releases/download/v2.3.3/libcurl-impersonate-v2.3.3.i686-win32.tar.gz",
-            "hash": "b818bb5d5325b4ce5d305ee6e55baa21067369e3b2e65b68e2376ee4c386f661"
+            "url": "https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.0/libcurl-impersonate-v2.4.0.i686-win32.tar.gz",
+            "hash": "ebce50cc403183d773a698f4be8f1d2d64baf4406a15826998fd68e69979e2a0"
         },
         "arm64": {
-            "url": "https://github.com/lexiforest/curl-impersonate/releases/download/v2.3.3/libcurl-impersonate-v2.3.3.arm64-win32.tar.gz",
-            "hash": "90d8404143353ac50db8575e6227ff956561c0f5acf4f1cf91622de836a4aa45"
+            "url": "https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.0/libcurl-impersonate-v2.4.0.arm64-win32.tar.gz",
+            "hash": "36b4fef616bff792e92d4ebe7fea788382a03b381d1e401e224574440dec3cd6"
         }
     },
     "env_add_path": "bin",
