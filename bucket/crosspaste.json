@@ -1,12 +1,12 @@
 {
-    "version": "2.3.1.2781",
+    "version": "2.3.2.2845",
     "description": "A universal pasteboard across devices.",
     "homepage": "https://crosspaste.com/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/2.3.1.2781/crosspaste-2.3.1-2781-windows-amd64.zip",
-            "hash": "9f80e956560c541d525d3faad94979db5fd1a993832fd3e081583055da87aced"
+            "url": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/2.3.2.2845/crosspaste-2.3.2-2845-windows-amd64.zip",
+            "hash": "f0984e353af0ae535d56c6d9b4c7b4b4b42f6e249866b5629d941a9a8b4a4a22"
         }
     },
     "shortcuts": [
