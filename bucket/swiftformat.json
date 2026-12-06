@@ -1,13 +1,13 @@
 {
-    "version": "0.64.7",
+    "version": "0.64.8",
     "description": "A command-line tool for formatting Swift code.",
     "homepage": "https://github.com/nicklockwood/SwiftFormat",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nicklockwood/SwiftFormat/releases/download/0.64.7/SwiftFormat.amd64.msi",
+            "url": "https://github.com/nicklockwood/SwiftFormat/releases/download/0.64.8/SwiftFormat.amd64.msi",
             "extract_dir": "PFiles64\\nicklockwood\\SwiftFormat",
-            "hash": "a859329185305fcf1e087a98a8d81e7eb0a293a8e2b9d2d66988a3c52f93b116"
+            "hash": "4f868064207dcabe966d864a6152dfa8feb7cba4a031b3659fdd335abcdcb075"
         }
     },
     "bin": "swiftformat.exe",
