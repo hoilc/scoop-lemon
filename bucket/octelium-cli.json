@@ -1,31 +1,31 @@
 {
-    "version": "0.53.0",
+    "version": "0.54.0",
     "description": "CLI for Octelium, a free and open source, self-hosted, unified zero trust secure access platform",
     "homepage": "https://octelium.com/docs/octelium/latest/overview/cli",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/octelium/octelium/releases/download/v0.53.0/octelium-windows-amd64.zip",
-                "https://github.com/octelium/octelium/releases/download/v0.53.0/octeliumctl-windows-amd64.zip",
-                "https://github.com/octelium/octelium/releases/download/v0.53.0/octops-windows-amd64.zip"
+                "https://github.com/octelium/octelium/releases/download/v0.54.0/octelium-windows-amd64.zip",
+                "https://github.com/octelium/octelium/releases/download/v0.54.0/octeliumctl-windows-amd64.zip",
+                "https://github.com/octelium/octelium/releases/download/v0.54.0/octops-windows-amd64.zip"
             ],
             "hash": [
-                "8908d221c3770714e630315196706e9ca8360e0fea36914a29d96f12edd02c49",
-                "78fbc4e65a3a62e169d675d7e2c0ab7e00546ca9b505c97d058df7bd8ea328e3",
-                "7985ec2b2291c4e8982eb552c953c3b8db26335389fc3ebe74977aeb370d8bcf"
+                "a93fb338a5050113bc0ddf826157e3fd29dbb7f36b19e91cc3a17b8ddfdb6217",
+                "4e18056171af50f3eae9873ab0ab8868272e9e14a495e93f7c73b5dddc0ee69d",
+                "a79c5a5acb43c9cbbf4fb57752ecfc858e24855a76c8e245c0062d3e8a13c529"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/octelium/octelium/releases/download/v0.53.0/octelium-windows-arm64.zip",
-                "https://github.com/octelium/octelium/releases/download/v0.53.0/octeliumctl-windows-arm64.zip",
-                "https://github.com/octelium/octelium/releases/download/v0.53.0/octops-windows-arm64.zip"
+                "https://github.com/octelium/octelium/releases/download/v0.54.0/octelium-windows-arm64.zip",
+                "https://github.com/octelium/octelium/releases/download/v0.54.0/octeliumctl-windows-arm64.zip",
+                "https://github.com/octelium/octelium/releases/download/v0.54.0/octops-windows-arm64.zip"
             ],
             "hash": [
-                "4b53e92af83f64a8e535b4cfd3767abde01ecb52c5de8dbb88c2d21047c2c023",
-                "936eeb9aee38996ab7ea0beaea58dfb9c7f6829fa51414116f5cdb62fb128ebd",
-                "465f0dd27480f0b19279c5f6a10b45711c4eab93ac912baea55a8685bfa55108"
+                "1ef6cea72cb6508b2764126ce3bd2122230cadf90e2472a1ee1db97d76e24283",
+                "8f42510acfbdb66b8f2fc824e893bc4749dd686c74d9dddab99b77a01bde0e7e",
+                "fb00b3b46864e61a854d0210fbd3a7651edacef4255e496064f0bb9bac3ffd49"
             ]
         }
     },
