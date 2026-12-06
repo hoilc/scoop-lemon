@@ -1,13 +1,13 @@
 {
-    "version": "1.0.47",
+    "version": "1.0.48",
     "description": "An image and texture viewer for tga, png, apng, exr, dds, pvr, ktx, ktx2, astc, pkm, qoi, gif, hdr, jpg, tiff, ico, webp, and bmp files.",
     "homepage": "https://bluescan.github.io/tacentview/",
     "license": "ISC",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bluescan/tacentview/releases/download/v1.0.47/tacentview_1.0.47.zip",
-            "extract_dir": "tacentview_1.0.47",
-            "hash": "4e85a5170f102aa161c6099ee6d71fac73f267103fccdfa5b155312b7c0353be"
+            "url": "https://github.com/bluescan/tacentview/releases/download/v1.0.48/tacentview_1.0.48.zip",
+            "extract_dir": "tacentview_1.0.48",
+            "hash": "f4fb72ffff491d3983b799b023430322ada2641dfc01c8e3b0a70e84f32d5aba"
         }
     },
     "bin": "tacentview.exe",
