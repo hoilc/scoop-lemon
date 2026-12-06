@@ -1,16 +1,16 @@
 {
-    "version": "0.9.1",
+    "version": "0.9.2",
     "description": "A fast terminal workspace for staying on top of GitHub.",
     "homepage": "https://github.com/chenyukang/ghr",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chenyukang/ghr/releases/download/v0.9.1/ghr-v0.9.1-x86_64-pc-windows-msvc.zip",
-            "hash": "4ac52d0cfbb0e97aa44d3a576c902470634c67d5ad6d99b008aa4e0511f14b5d"
+            "url": "https://github.com/chenyukang/ghr/releases/download/v0.9.2/ghr-v0.9.2-x86_64-pc-windows-msvc.zip",
+            "hash": "d6e923be8d17ed4ef600e331008d70862fdbacb18205fe22fa9065e2c42d0b1e"
         },
         "arm64": {
-            "url": "https://github.com/chenyukang/ghr/releases/download/v0.9.1/ghr-v0.9.1-aarch64-pc-windows-msvc.zip",
-            "hash": "1c43be29aeb790a8c30082171c252dcba00634924731a232a330a94cdb294a26"
+            "url": "https://github.com/chenyukang/ghr/releases/download/v0.9.2/ghr-v0.9.2-aarch64-pc-windows-msvc.zip",
+            "hash": "a26a8c311443205fbb433cf738e630a9c546935caa8e7156b05a62f9d9b4b945"
         }
     },
     "bin": "ghr.exe",
