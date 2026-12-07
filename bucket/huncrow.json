@@ -13,12 +13,7 @@
             "hash": "c7a8f34b8f56acd11ab2235d0b4cd154bd54b9fa1f2d2fa97fe488d8ee1e282f"
         }
     },
-    "bin": [
-        [
-            "Huncrow.exe",
-            "huncrow"
-        ]
-    ],
+    "bin": "Huncrow.exe",
     "shortcuts": [
         [
             "Huncrow.exe",
