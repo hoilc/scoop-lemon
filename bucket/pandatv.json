@@ -1,0 +1,34 @@
+{
+    "version": "1.2.6",
+    "description": "面向 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad 的免费看剧开源影视客户端，支持全端多彩实时弹幕与电视自定义 TVBox 路线",
+    "homepage": "https://github.com/7788dev/PandaTv",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.6/Panda-1.2.6-Setup.exe#/dl.7z",
+            "hash": "00a009bad90e43f627e5b4d7c16aa1d3c2d5f7ccf65d74eb6b669030eafbe31a",
+            "pre_install": "Expand-7zipArchive -Path \"$dir\\`$PLUGINSDIR\\app-64.7z\" -DestinationPath \"$dir\" -Removal"
+        }
+    },
+    "post_install": [
+        "Remove-Item \"$dir\\`$*\", \"$dir\\resources\\app-update.yml\" -Force -Recurse",
+        "if (Test-Path \"$dir\\User Data\\updates\" -PathType Container) { Rename-Item \"$dir\\User Data\\updates\" \"updates.$([guid]::NewGuid().ToString('N')).bak\" }",
+        "New-Item \"$dir\\User Data\\updates\" -ItemType File -Force | Out-Null"
+    ],
+    "shortcuts": [
+        [
+            "Panda.exe",
+            "Panda",
+            "--user-data-dir=\"User Data\""
+        ]
+    ],
+    "persist": "User Data",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/7788dev/PandaTv/releases/download/v$version/Panda-$version-Setup.exe#/dl.7z"
+            }
+        }
+    }
+}
