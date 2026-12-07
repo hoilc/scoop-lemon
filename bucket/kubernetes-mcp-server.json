@@ -1,16 +1,16 @@
 {
-    "version": "0.1.3",
+    "version": "0.2.0",
     "description": "A powerful and flexible Kubernetes Model Context Protocol (MCP) server implementation with support for Kubernetes and OpenShift.",
     "homepage": "https://github.com/containers/kubernetes-mcp-server",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/containers/kubernetes-mcp-server/releases/download/v0.1.3/kubernetes-mcp-server-windows-amd64.exe#/kubernetes-mcp-server.exe",
-            "hash": "037f0d2dacfaabe8712aec445dc09a0a48cf98c1fb584fd5ea33f5f469e5d773"
+            "url": "https://github.com/containers/kubernetes-mcp-server/releases/download/v0.2.0/kubernetes-mcp-server-windows-amd64.exe#/kubernetes-mcp-server.exe",
+            "hash": "c4b1666e472652314683a96a2683d63463c98c1acbdaf564a9b6874bf9794f89"
         },
         "arm64": {
-            "url": "https://github.com/containers/kubernetes-mcp-server/releases/download/v0.1.3/kubernetes-mcp-server-windows-arm64.exe#/kubernetes-mcp-server.exe",
-            "hash": "5a3c824108a4a91d22c16a008d539f00a7d044f9915399329c6f8d0762c0dd21"
+            "url": "https://github.com/containers/kubernetes-mcp-server/releases/download/v0.2.0/kubernetes-mcp-server-windows-arm64.exe#/kubernetes-mcp-server.exe",
+            "hash": "6e3efc4902526886960584fbeabf279e58300600d85bdb50ebadd41d5528ea1c"
         }
     },
     "bin": "kubernetes-mcp-server.exe",
