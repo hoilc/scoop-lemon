@@ -1,12 +1,12 @@
 {
-    "version": "3.12.3+google-play",
+    "version": "4.0.0",
     "description": "A simple tool for building stories.",
     "homepage": "https://hammer.ink/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Darkrock-Studios/hammer-editor/releases/download/v3.12.3+google-play/hammer.exe#/dl.exe",
-            "hash": "fc6f42194fe00a506273b253d7a53a042abdea3dd7f6436801341b697d688c93"
+            "url": "https://github.com/Darkrock-Studios/hammer-editor/releases/download/v4.0.0/hammer.exe#/dl.exe",
+            "hash": "b9072a94afac95bed3d453be962990448a49def13807cdc57682399e2f5e307f"
         }
     },
     "installer": {
