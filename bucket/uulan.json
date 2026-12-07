@@ -1,0 +1,38 @@
+{
+    "version": "0.4.0",
+    "description": "A low-latency LAN remote desktop for Windows and macOS. | 支持 Windows 和 macOS 互控的低延迟局域网远程桌面",
+    "homepage": "https://github.com/jizizr/uulan",
+    "license": "MIT",
+    "suggest": {
+        "vcredist": "extras/vcredist2022"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/jizizr/uulan/releases/download/v0.4.0/uulan-windows-x64.exe#/uulan.exe",
+            "hash": "afeafbc3691e27db224a2b079dda013db211e2c6a5a478a782f577337e56ef51"
+        }
+    },
+    "bin": "uulan.exe",
+    "shortcuts": [
+        [
+            "uulan.exe",
+            "uulan"
+        ]
+    ],
+    "notes": [
+        "uulan is NOT portable.",
+        "Use only on trusted LANs: connections and saved passwords are not encrypted.",
+        "The optional Windows service is managed separately and is not installed or updated by Scoop."
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/jizizr/uulan/releases/download/v$version/uulan-windows-x64.exe#/uulan.exe"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
+        }
+    }
+}
