@@ -1,12 +1,12 @@
 {
-    "version": "0.4.0",
+    "version": "0.5.0",
     "description": "A GUI IDE for Woxi, the Wolfram Language reimplementation in Rust.",
     "homepage": "https://github.com/ad-si/Woxi",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ad-si/Woxi/releases/download/v0.4.0/woxi-studio-v0.4.0-x86_64-pc-windows-msvc.zip",
-            "hash": "472d004380ad044544062fbcb32e93817388c4bc307f4fffab1ad872c1a36811"
+            "url": "https://github.com/ad-si/Woxi/releases/download/v0.5.0/woxi-studio-v0.5.0-x86_64-pc-windows-msvc.zip",
+            "hash": "861049ad6a8d3c894d3f4ab5b9cf5f366373b72b1ce1394eca4971ee05d4a95b"
         }
     },
     "shortcuts": [
