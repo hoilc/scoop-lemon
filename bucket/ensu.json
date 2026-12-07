@@ -1,12 +1,12 @@
 {
-    "version": "0.1.22",
+    "version": "0.1.23",
     "description": "A private, personal LLM app that runs on your device and grows with you over time.",
     "homepage": "https://ente.com/ensu/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ente-io/ente/releases/download/ensu-v0.1.22/Ensu_0.1.22_x64-setup.exe#/dl.7z",
-            "hash": "6bd67ca86339cc725f88fad32c2f65020872a624faa4a58daddfd77b868bb9cb"
+            "url": "https://github.com/ente-io/ente/releases/download/ensu-v0.1.23/Ensu_0.1.23_x64-setup.exe#/dl.7z",
+            "hash": "ab5558d967ff9b84a3062a350374f3d1f51884db1b189c0d36cfbf1c54207217"
         }
     },
     "shortcuts": [
