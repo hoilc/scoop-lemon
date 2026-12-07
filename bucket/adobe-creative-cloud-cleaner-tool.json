@@ -4,7 +4,7 @@
     "homepage": "https://helpx.adobe.com/creative-cloud/kb/cc-cleaner-tool-installation-problems.html",
     "license": "Unknown",
     "url": "https://swupmf.adobe.com/webfeed/CleanerTool/win/AdobeCreativeCloudCleanerTool.exe#/dl.7z",
-    "hash": "f49dd9f62c5254f4818b730c8d2281c6f200960ce74f59dc4d38e68c21652b03",
+    "hash": "0df6c19bc5dd4b0b8b4658ff37cae0d9da12852495b5bac3bffd04a599a78f27",
     "pre_install": "Rename-Item -Path \"$dir\\ACToolMain.exe\" -NewName 'AdobeCreativeCloudCleanerTool.exe'",
     "bin": "AdobeCreativeCloudCleanerTool.exe",
     "checkver": {
