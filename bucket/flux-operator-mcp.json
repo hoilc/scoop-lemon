@@ -1,16 +1,16 @@
 {
-    "version": "0.64.0",
+    "version": "0.64.1",
     "description": "Flux MCP Server connects AI assistants directly to your Kubernetes clusters running Flux Operator, enabling seamless interaction through natural language.",
     "homepage": "https://fluxcd.control-plane.io/mcp/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.64.0/flux-operator-mcp_0.64.0_windows_amd64.zip",
-            "hash": "02d2c957da74a4844d772f3f2c8738565b3023199a219f416979410bd23a9d7b"
+            "url": "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.64.1/flux-operator-mcp_0.64.1_windows_amd64.zip",
+            "hash": "dc46efd16362f8347226364c58cdf624983b39a529333eb6ca9d7ee92439ea64"
         },
         "arm64": {
-            "url": "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.64.0/flux-operator-mcp_0.64.0_windows_arm64.zip",
-            "hash": "9408a87d8436f60d570e8cca00d91c6dcccbbd84d1eeabc450a1e764fa1750cd"
+            "url": "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.64.1/flux-operator-mcp_0.64.1_windows_arm64.zip",
+            "hash": "de1d8e94d61b7f39b29db5e02af4ae7225e35d633f99b85d2fa838f61c8d7d81"
         }
     },
     "bin": "flux-operator-mcp.exe",
