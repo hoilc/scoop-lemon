@@ -1,10 +1,10 @@
 {
-    "version": "beta-1052",
+    "version": "beta-1053",
     "description": "A modern BASIC compiler that aims to be fully compatible with all existing VB6 and VBA code.",
     "homepage": "https://twinbasic.com/",
     "license": "Proprietary",
-    "url": "https://github.com/twinbasic/twinbasic/releases/download/beta-x-1052/twinBASIC_IDE_BETA_1052.zip",
-    "hash": "52918cc0c039ca46f80578ac42e9ca88991b1eb113880141bb04cbc26362ec2e",
+    "url": "https://github.com/twinbasic/twinbasic/releases/download/beta-x-1053/twinBASIC_IDE_BETA_1053.zip",
+    "hash": "d1ca3dfa86600c0efba6b30bd6659c859720a3be9e7e6bd88a19e6aa54739d7c",
     "shortcuts": [
         [
             "twinBASIC.exe",
