@@ -1,20 +1,20 @@
 {
-    "version": "2.0.4",
+    "version": "2.0.5",
     "description": "通过命令行调用火山引擎云服务的OpenAPI，便于自动、高效管理云上资源",
     "homepage": "https://www.volcengine.com/docs/83927/1176799",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/volcengine/volcengine-cli/releases/download/v2.0.4/volcengine-cli_2.0.4_windows_amd64.zip",
-            "hash": "6109dee7cf4e25b58389db01d94388cae770933588eee62691ebcb39e0c1a926"
+            "url": "https://github.com/volcengine/volcengine-cli/releases/download/v2.0.5/volcengine-cli_2.0.5_windows_amd64.zip",
+            "hash": "347fbf4a1484e6194d7a27f371b6b2e60a5674d63fb1d143926a0bff01b7695b"
         },
         "32bit": {
-            "url": "https://github.com/volcengine/volcengine-cli/releases/download/v2.0.4/volcengine-cli_2.0.4_windows_386.zip",
-            "hash": "4ca5846c630d886a278af49260d17627cd4a08bdf5e38ff3780d6edb526ca3bc"
+            "url": "https://github.com/volcengine/volcengine-cli/releases/download/v2.0.5/volcengine-cli_2.0.5_windows_386.zip",
+            "hash": "9926e56c8124081cc05329cf2925eb874ab45f5308099d3dc9e0cb2041ba8651"
         },
         "arm64": {
-            "url": "https://github.com/volcengine/volcengine-cli/releases/download/v2.0.4/volcengine-cli_2.0.4_windows_arm64.zip",
-            "hash": "3600c7497753949bdc3aa51cc6c2377df7b1cb43beb56d450fda96d8f2da06a6"
+            "url": "https://github.com/volcengine/volcengine-cli/releases/download/v2.0.5/volcengine-cli_2.0.5_windows_arm64.zip",
+            "hash": "df2a0c56fd0e33c01e090f1523a473e1384274a0dbbdec4b4aee8c5f2252abfc"
         }
     },
     "bin": "ve.exe",
