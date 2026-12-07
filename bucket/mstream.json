@@ -1,13 +1,13 @@
 {
-    "version": "6.35.0",
+    "version": "6.35.1",
     "description": "A personal music streaming server.",
     "homepage": "http://mstream.io/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/IrosTheBeggar/mStream/releases/download/v6.35.0/mStream-6.35.0-win-x64.zip",
-            "hash": "cb494000f286ce2fc29394ef83ba59412254345c301f259c96b61662d660e18d",
-            "extract_dir": "mStream-6.35.0-win-x64"
+            "url": "https://github.com/IrosTheBeggar/mStream/releases/download/v6.35.1/mStream-6.35.1-win-x64.zip",
+            "hash": "f09872944879c06abe8252ca38915194eb3bfeff4e16cb8cc61f585a05ec97d6",
+            "extract_dir": "mStream-6.35.1-win-x64"
         }
     },
     "shortcuts": [
