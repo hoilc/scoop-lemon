@@ -1,12 +1,12 @@
 {
-    "version": "0.16.1",
+    "version": "0.16.2",
     "description": "A tool that detects Go structs that would use less memory if their fields were reordered, and optionally rewrites them.",
     "homepage": "https://github.com/dkorunic/betteralign",
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dkorunic/betteralign/releases/download/v0.16.1/betteralign_Windows_x86_64.zip",
-            "hash": "f9ff3edea7206df4e29b8c67814b62bfb936b3ecfe399affeacb4942f5239043"
+            "url": "https://github.com/dkorunic/betteralign/releases/download/v0.16.2/betteralign_Windows_x86_64.zip",
+            "hash": "6598b6d8d5f58b76b1d8cdfedb4437c38b50aabd948983f4037871e82b744f4a"
         }
     },
     "bin": "betteralign.exe",
