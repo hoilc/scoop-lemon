@@ -1,16 +1,16 @@
 {
-    "version": "2.5.0",
+    "version": "2.5.1",
     "description": "Zero-copy, content-addressed build cache for Rust and C/C++ object compiles.",
     "homepage": "https://github.com/kunobi-ninja/kache",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.5.0/kache-x86_64-pc-windows-msvc.zip",
-            "hash": "d34a084f1e34172a41477bdab6ae444986a8008cd1114dd864a33564631ed04c"
+            "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.5.1/kache-x86_64-pc-windows-msvc.zip",
+            "hash": "ed24031add8d4205daf173126b6fcf51102285e25a52aa9d6ecc1226f2e84e32"
         },
         "arm64": {
-            "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.5.0/kache-aarch64-pc-windows-msvc.zip",
-            "hash": "c49eed9e8506e754b42da4d3862f3289e250a2a3b8ef26ddb0d8e90fcb884b6c"
+            "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.5.1/kache-aarch64-pc-windows-msvc.zip",
+            "hash": "9b2bd7c2931b9c61a6fe24a56aed335ed682454a7bd806664a0ffa24031ffccb"
         }
     },
     "bin": "kache.exe",
