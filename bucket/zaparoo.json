@@ -1,20 +1,20 @@
 {
-    "version": "2.24.0",
+    "version": "2.25.0",
     "description": "An open source universal loading system that lets you launch games and media instantly using physical objects.",
     "homepage": "https://zaparoo.org/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ZaparooProject/zaparoo-core/releases/download/v2.24.0/zaparoo-windows_amd64-2.24.0.zip",
-            "hash": "874da31311d7e88617e32d59445c171896532cd8b2d6f3898155faaaff8c9d4a"
+            "url": "https://github.com/ZaparooProject/zaparoo-core/releases/download/v2.25.0/zaparoo-windows_amd64-2.25.0.zip",
+            "hash": "c05a63b0c9f810cbb2820f2455a626de7a6ad13613f74743f198762c9220258d"
         },
         "32bit": {
-            "url": "https://github.com/ZaparooProject/zaparoo-core/releases/download/v2.24.0/zaparoo-windows_386-2.24.0.zip",
-            "hash": "eba097daae0ed2d22c5bf61d769839b6a97cd9ca1497639a2d7237507169cacf"
+            "url": "https://github.com/ZaparooProject/zaparoo-core/releases/download/v2.25.0/zaparoo-windows_386-2.25.0.zip",
+            "hash": "492c785994be5071cb859d41b259ab173c3b579f4e10f3fc67ffc547604427a5"
         },
         "arm64": {
-            "url": "https://github.com/ZaparooProject/zaparoo-core/releases/download/v2.24.0/zaparoo-windows_arm64-2.24.0.zip",
-            "hash": "3fdc48e034ad00a6e0b1f1f687d51948139d0fa1f1d7efaf45dccd7648336de7"
+            "url": "https://github.com/ZaparooProject/zaparoo-core/releases/download/v2.25.0/zaparoo-windows_arm64-2.25.0.zip",
+            "hash": "6193a1ef6e3c294ed8805738c5d1326b2acf1c29aa97c89fd3e07fc0881db0be"
         }
     },
     "shortcuts": [
