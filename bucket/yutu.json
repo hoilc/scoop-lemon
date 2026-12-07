@@ -1,16 +1,16 @@
 {
-    "version": "0.11.1",
+    "version": "0.11.2",
     "description": "A fully functional MCP server and CLI for YouTube.",
     "homepage": "https://github.com/eat-pray-ai/yutu",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/eat-pray-ai/yutu/releases/download/v0.11.1/yutu-windows-amd64.exe#/yutu.exe",
-            "hash": "ded898f192cfbdea8a9e8c61be63824e05572162bf4f2825588599310d6580c8"
+            "url": "https://github.com/eat-pray-ai/yutu/releases/download/v0.11.2/yutu-windows-amd64.exe#/yutu.exe",
+            "hash": "deec70d90b2d9fb7c68d6669fd8a97bf99b343fa0d3288395b84c2d5763b2b58"
         },
         "arm64": {
-            "url": "https://github.com/eat-pray-ai/yutu/releases/download/v0.11.1/yutu-windows-arm64.exe#/yutu.exe",
-            "hash": "84898f46c605e2a5374eb3e034ba6282c0248a0435987d52c474a964c447e2bb"
+            "url": "https://github.com/eat-pray-ai/yutu/releases/download/v0.11.2/yutu-windows-arm64.exe#/yutu.exe",
+            "hash": "c37a8ec2849c24367d2fe4e062c5199cd5c3dd42587d2642618cf1529e74ed9e"
         }
     },
     "bin": "yutu.exe",
