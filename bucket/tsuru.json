@@ -1,12 +1,12 @@
 {
-    "version": "1.38.1",
+    "version": "1.39.0",
     "description": "tsuru-client is a tsuru command line tool for application developers.",
     "homepage": "https://tsuru.io",
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tsuru/tsuru-client/releases/download/v1.38.1/tsuru_1.38.1_windows_amd64.zip",
-            "hash": "8ecf694090c7304df5bf5b38baf43f18438a523858a9eb9fdd44de5d63e9b38c"
+            "url": "https://github.com/tsuru/tsuru-client/releases/download/v1.39.0/tsuru_1.39.0_windows_amd64.zip",
+            "hash": "0282955d10a73be00515ef55b5be98d6339835a792b2b986f320f2672aebc9ef"
         }
     },
     "bin": "tsuru.exe",
