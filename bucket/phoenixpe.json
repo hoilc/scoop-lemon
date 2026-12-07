@@ -1,0 +1,33 @@
+{
+    "version": "2026.10.25",
+    "description": "A customizable WinPE rescue and recovery environment based on Win10/Win11.",
+    "homepage": "https://github.com/PhoenixPE/PhoenixPE",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/PhoenixPE/PhoenixPE/releases/download/2026.10.25/PhoenixPE-2026.10.25-x64.7z",
+            "hash": "80586a7f345914ce259aa730cd6d143cca24d7ae5c5703ea29ba79613a4d30ce"
+        }
+    },
+    "shortcuts": [
+        [
+            "PEBakeryLauncher.exe",
+            "PhoenixPE"
+        ]
+    ],
+    "persist": [
+        "Database",
+        "Output",
+        "Projects\\MyApps",
+        "Workbench",
+        "PEBakery.ini"
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/PhoenixPE/PhoenixPE/releases/download/$version/PhoenixPE-$version-x64.7z"
+            }
+        }
+    }
+}
