@@ -1,12 +1,12 @@
 {
-    "version": "1.0.1",
+    "version": "1.1.0",
     "description": "A git powered terminal-based todo and note manager.",
     "homepage": "https://github.com/naggie/dstask",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/naggie/dstask/releases/download/v1.0.1/dstask-windows-amd64.exe#/dstask.exe",
-            "hash": "74ec4b7adfcd6931fc3c9559cd9181cf36f901cc9cc702b32e112d4dfafffd84"
+            "url": "https://github.com/naggie/dstask/releases/download/v1.1.0/dstask-windows-amd64.exe#/dstask.exe",
+            "hash": "bcadc890553a489c9ca27c589944e006e3736fccedfae8ae74d28ca82b041c73"
         }
     },
     "bin": "dstask.exe",
