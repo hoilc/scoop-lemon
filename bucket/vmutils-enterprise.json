@@ -1,12 +1,12 @@
 {
-    "version": "1.157.0",
+    "version": "1.158.0",
     "description": "Utils for Victoria Metrics Enterprise",
     "homepage": "https://docs.victoriametrics.com/vmctl.html",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.157.0/vmutils-windows-amd64-v1.157.0-enterprise.zip",
-            "hash": "30a880b753dee6c75f1bbeabc7cb8c9785ade7383e181fe75abd87c3210d11fa"
+            "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.158.0/vmutils-windows-amd64-v1.158.0-enterprise.zip",
+            "hash": "cd0368c7c68d8d802fae3a92f7adeaeab1fd316e99dffbdeb2073ee7df2fd49d"
         }
     },
     "bin": [
