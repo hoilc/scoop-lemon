@@ -1,16 +1,16 @@
 {
-    "version": "1.20.4",
+    "version": "1.20.5",
     "description": "A fully distributed networking and security observability platform for cloud native workloads.",
     "homepage": "https://github.com/cilium/hubble",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cilium/hubble/releases/download/v1.20.4/hubble-windows-amd64.tar.gz",
-            "hash": "edf1dd07944b472c83a428439c018901485d2f27c59587bda13da803dc4fa2af"
+            "url": "https://github.com/cilium/hubble/releases/download/v1.20.5/hubble-windows-amd64.tar.gz",
+            "hash": "335e4b5897a9e07becbb1940d465fe4b8ce7a077fb87cd27fcbc3d9784f12507"
         },
         "arm64": {
-            "url": "https://github.com/cilium/hubble/releases/download/v1.20.4/hubble-windows-arm64.tar.gz",
-            "hash": "14d64aded38e6ac1cb77580bb921cb5dd11a606bcaeb2d864a33e1a10cc29673"
+            "url": "https://github.com/cilium/hubble/releases/download/v1.20.5/hubble-windows-arm64.tar.gz",
+            "hash": "c08aa16e11af9bc3c8d6d09a8b12f85ba5f3808595e793bb24641a37a2857f92"
         }
     },
     "bin": "hubble.exe",
