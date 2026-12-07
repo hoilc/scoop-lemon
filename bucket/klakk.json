@@ -1,0 +1,57 @@
+{
+    "version": "1.4.4",
+    "description": "Keyboard sound playback while typing in other Windows apps.",
+    "homepage": "https://tryklakk.com/en/windows/",
+    "license": {
+        "identifier": "Shareware",
+        "url": "https://tryklakk.com/en/terms/"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/levindong2026/klakk-downloads/releases/download/v1.4.4/Klakk-1.4.4-Windows-Setup.exe",
+            "hash": "65413b1048ff189186cfc683ed00feb6bc7e39f711930bb24e5a0a1eff54e406",
+            "pre_install": [
+                "Get-ChildItem \"$dir\" '*,2.*' -Recurse | ForEach-Object { Rename-Item -LiteralPath $_.FullName ($_.Name -Replace ',2') }",
+                "Get-ChildItem \"$dir\" '*,1.*' -Recurse | ForEach-Object { Remove-Item -LiteralPath $_.FullName }"
+            ]
+        },
+        "arm64": {
+            "url": "https://github.com/levindong2026/klakk-downloads/releases/download/v1.4.4/Klakk-1.4.4-Windows-Setup.exe",
+            "hash": "65413b1048ff189186cfc683ed00feb6bc7e39f711930bb24e5a0a1eff54e406",
+            "pre_install": [
+                "Get-ChildItem \"$dir\" '*,1.*' -Recurse | ForEach-Object { Rename-Item -LiteralPath $_.FullName ($_.Name -Replace ',1') }",
+                "Get-ChildItem \"$dir\" '*,2.*' -Recurse | ForEach-Object { Remove-Item -LiteralPath $_.FullName }"
+            ]
+        }
+    },
+    "innosetup": true,
+    "shortcuts": [
+        [
+            "Klakk.Windows.exe",
+            "Klakk"
+        ]
+    ],
+    "post_uninstall": [
+        "if ($cmd -eq 'uninstall') {",
+        "    Remove-ItemProperty -Path 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run' -Name 'Klakk' -ErrorAction SilentlyContinue",
+        "    Remove-Item -Path 'HKCU:\\Software\\Classes\\klakk-windows' -Recurse -Force -ErrorAction SilentlyContinue",
+        "}"
+    ],
+    "notes": "The trial starts at first launch and lasts three days.",
+    "checkver": {
+        "github": "https://github.com/levindong2026/klakk-downloads"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/levindong2026/klakk-downloads/releases/download/v$version/Klakk-$version-Windows-Setup.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/levindong2026/klakk-downloads/releases/download/v$version/Klakk-$version-Windows-Setup.exe"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
