@@ -1,5 +1,5 @@
 {
-    "version": "1.13.1.18209",
+    "version": "1.14.0.18819",
     "description": "A CLI for SonarQube with AI agent integration for code quality and security scanning.",
     "homepage": "https://cli.sonarqube.com/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://binaries.sonarsource.com/Distribution/sonarqube-cli/1.13.1.18209/windows/sonarqube-cli-1.13.1.18209-windows-x86-64.exe#/sonar.exe",
-            "hash": "16504e7552fe15e1e064829fe5545f4c53673d189694be7453fc539ec15b29e2"
+            "url": "https://binaries.sonarsource.com/Distribution/sonarqube-cli/1.14.0.18819/windows/sonarqube-cli-1.14.0.18819-windows-x86-64.exe#/sonar.exe",
+            "hash": "10726fde5d65c375c1840cb75b8ae4ae40193b2e9513c592366e7875b575a6e6"
         }
     },
     "bin": "sonar.exe",
