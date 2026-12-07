@@ -1,5 +1,5 @@
 {
-    "version": "28.50.0600",
+    "version": "28.50.0700",
     "description": "A fast, powerful, pretty, and easy-to-use file manager for Windows",
     "homepage": "https://www.xyplorer.com/",
     "license": {
@@ -9,7 +9,7 @@
     "architecture": {
         "64bit": {
             "url": "https://www.xyplorer.com/download/xyplorer64_full_noinstall.zip",
-            "hash": "aeb7f5627915c07a767092a649bfd6807320fc3b5722305be3565221a846f6c7"
+            "hash": "1e75b89f55d8de01e805a28deefae8f89f8a487feb36fa61f0d26640801eb530"
         },
         "32bit": {
             "url": "https://www.xyplorer.com/download/xyplorer_full_noinstall.zip",
