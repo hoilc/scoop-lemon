@@ -1,16 +1,16 @@
 {
-    "version": "0.0.70",
+    "version": "0.0.71",
     "description": "Open Interpreter is a coding agent optimized for low-cost models.",
     "homepage": "http://openinterpreter.com/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/open-interpreter-package-x86_64-pc-windows-msvc.tar.zst",
-            "hash": "125a640fbc80767b929833a4a1ba87f32539911d001aaf8f77419e8917c3c7c9"
+            "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.71/open-interpreter-package-x86_64-pc-windows-msvc.tar.zst",
+            "hash": "05450255efac5ae1e6bbe20f7a3ffc22d006292dfbfe37d5197f322a3b90cde5"
         },
         "arm64": {
-            "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/open-interpreter-package-aarch64-pc-windows-msvc.tar.zst",
-            "hash": "d8af7f0fb67b9140696378d4773adc74baad1500067892d5d416af8791d3dc83"
+            "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.71/open-interpreter-package-aarch64-pc-windows-msvc.tar.zst",
+            "hash": "16cabd996b0d0e36f4c3cc57e3566d045aa2acc1d27e71dc008eca30f9e15ba3"
         }
     },
     "bin": [
