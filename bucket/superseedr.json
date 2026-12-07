@@ -1,12 +1,12 @@
 {
-    "version": "1.0.17",
+    "version": "1.0.18",
     "description": "A BitTorrent Client in your Terminal.",
     "homepage": "https://github.com/Jagalite/superseedr",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Jagalite/superseedr/releases/download/v1.0.17/superseedr_v1.0.17_x64_en-US.msi",
-            "hash": "9720d6fce43b4e3d70e99248e5a82faa50e386d4ec9bc922e83865412ad18923"
+            "url": "https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr_v1.0.18_x64_en-US.msi",
+            "hash": "f3ff5240d2aad199797ed3e3482dd55435fd2f640cd1d84d3bf9ab8822d1ed6c"
         }
     },
     "extract_dir": "PFiles\\superseedr\\bin",
