@@ -1,13 +1,13 @@
 {
-    "version": "3.3.1",
+    "version": "3.7.3",
     "description": "An independent, enhanced reimplementation of PowerToys Crop And Lock.",
     "homepage": "https://github.com/melody0709/zencrop",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/melody0709/zencrop/releases/download/v3.3.1/ZenCrop-v3.3.1-win-x64-portable-unsigned.7z",
-            "hash": "285539e2dfab9aac367736b259087e8c5da99e49fc13b6ef2d776504e2208a85",
-            "extract_dir": "ZenCrop-v3.3.1-win-x64-portable-unsigned"
+            "url": "https://github.com/melody0709/zencrop/releases/download/v3.7.3/ZenCrop-v3.7.3-win-x64-portable-unsigned.7z",
+            "hash": "b4e28099a181cb97f8752943ebfa024f219ad06490817153393bc29431d2adbf",
+            "extract_dir": "ZenCrop-v3.7.3-win-x64-portable-unsigned"
         }
     },
     "shortcuts": [
