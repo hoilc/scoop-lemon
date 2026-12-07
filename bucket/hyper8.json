@@ -1,12 +1,12 @@
 {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "description": "A static site generator for video publishing.",
     "homepage": "https://hyper8.org/",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://hyper8.org/packages/hyper8-1.1.0-windows-x64.exe#/dl.7z",
-            "hash": "7e49f5e8ee4c22203dea320300d8d104ff4060e0af2031a5ed26420cba3a0dff"
+            "url": "https://hyper8.org/packages/hyper8-1.2.0-windows-x64.exe#/dl.7z",
+            "hash": "fdfb4e12decfa44a6b0c07d1c43e42b147c64e118853cac9d9c2ef338a923fd6"
         }
     },
     "shortcuts": [
