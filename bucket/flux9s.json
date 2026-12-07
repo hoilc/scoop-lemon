@@ -1,12 +1,12 @@
 {
-    "version": "1.5.5",
+    "version": "1.5.6",
     "description": "A K9s-inspired terminal UI for monitoring Flux resources in real-time.",
     "homepage": "https://flux9s.ca",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dgunzy/flux9s/releases/download/v1.5.5/flux9s-windows-x86_64.zip",
-            "hash": "09a87d50a58287de28c8028b9ecd8b0927c41484b090f46e2aa68ac85f8b79ea"
+            "url": "https://github.com/dgunzy/flux9s/releases/download/v1.5.6/flux9s-windows-x86_64.zip",
+            "hash": "c2102646467d1d3c1967b0cee2d85c98d5ac628162698ea69d6ca46b0bcbc67b"
         }
     },
     "bin": "flux9s.exe",
