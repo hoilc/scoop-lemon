@@ -1,18 +1,18 @@
 {
-    "version": "0.15.1",
+    "version": "0.16.0",
     "description": "A customisable music player.",
     "homepage": "https://fooyin.org/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/fooyin/fooyin/releases/download/v0.15.1/fooyin-0.15.1-windows-x64-portable.zip",
-            "extract_dir": "fooyin-0.15.1-windows-x64-portable",
-            "hash": "b22e8de056a06bd1fa3cedc4809da45b20e0cb4146d96169bc556c0f3dbc53f6"
+            "url": "https://github.com/fooyin/fooyin/releases/download/v0.16.0/fooyin-0.16.0-windows-x64-portable.zip",
+            "extract_dir": "fooyin-0.16.0-windows-x64-portable",
+            "hash": "8f170eb0955586d9e14fafc2bc543101d382f1300fc31f1ede9bb2c4624217ca"
         },
         "arm64": {
-            "url": "https://github.com/fooyin/fooyin/releases/download/v0.15.1/fooyin-0.15.1-windows-arm64-portable.zip",
-            "extract_dir": "fooyin-0.15.1-windows-arm64-portable",
-            "hash": "12d1991d67b24f41eb804edb85050c74a2fd5be6bfeae591d19b847222fdacfe"
+            "url": "https://github.com/fooyin/fooyin/releases/download/v0.16.0/fooyin-0.16.0-windows-arm64-portable.zip",
+            "extract_dir": "fooyin-0.16.0-windows-arm64-portable",
+            "hash": "e024551ad07bd11ac78e98ff6764af5c02858bba4847f150116551349cc915b4"
         }
     },
     "shortcuts": [
