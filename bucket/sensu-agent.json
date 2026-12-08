@@ -1,16 +1,16 @@
 {
-    "version": "6.15.0",
+    "version": "6.16.0",
     "description": "A lightweight observability agent for Sensu, a complete solution for monitoring and observability at scale.",
     "homepage": "https://docs.sensu.io/sensu-go/latest/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://s3-us-west-2.amazonaws.com/sensu.io/sensu-go/6.15.0/sensu-go_6.15.0_windows_amd64.zip",
-            "hash": "e4b872a840ab2f6454a520930a192f1ccae8395ddbf82ce600f1d03ab3d36d46"
+            "url": "https://s3-us-west-2.amazonaws.com/sensu.io/sensu-go/6.16.0/sensu-go_6.16.0_windows_amd64.zip",
+            "hash": "bab1388613154a1da795df77e45a52f7bc5c6b1a9b79c589966918b152fcfa0e"
         },
         "32bit": {
-            "url": "https://s3-us-west-2.amazonaws.com/sensu.io/sensu-go/6.15.0/sensu-go_6.15.0_windows_386.zip",
-            "hash": "7b94332668dca76ababda799f6da4a8c4811534a94efc9c8b3cb55622d96ab2e"
+            "url": "https://s3-us-west-2.amazonaws.com/sensu.io/sensu-go/6.16.0/sensu-go_6.16.0_windows_386.zip",
+            "hash": "12fc84cb92977e71e3f03a4e57208e5beeef93079a89f8f4f7f6f5e30b55cc63"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'sensuctl.exe' | Remove-Item",
