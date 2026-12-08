@@ -19,19 +19,22 @@
             "ZeroLaunch"
         ]
     ],
-    "pre_install": [
-        "Get-ChildItem \"$dir\" 'zerolaunch-rs?*.exe' | Select-Object -First 1 | Rename-Item -NewName 'zerolaunch-rs.exe'",
-        "if (!(Test-Path \"$persist_dir\\ZeroLaunch_local_config.json\")) { Set-Content -Encoding ASCII -Path \"$dir\\ZeroLaunch_local_config.json\" -Value '{}' }",
-        "if (!(Test-Path \"$persist_dir\\ZeroLaunch_remote_config.json\")) { Set-Content -Encoding ASCII -Path \"$dir\\ZeroLaunch_remote_config.json\" -Value '{}' }",
-        "if (!(Test-Path \"$persist_dir\\background.png\")) { Set-Content -Encoding ASCII -Path \"$dir\\background.png\" -Value $null }"
+    "pre_install": "Get-ChildItem \"$dir\" 'zerolaunch-rs?*.exe' | Select-Object -First 1 | Rename-Item -NewName 'zerolaunch-rs.exe'",
+    "post_uninstall": [
+        "if ($cmd -eq 'uninstall') {",
+        "    Get-ScheduledTask -TaskPath '\\ZeroLaunch-rs\\' -ErrorAction SilentlyContinue | Unregister-ScheduledTask -Confirm:$false -ErrorAction SilentlyContinue",
+        "    Remove-ItemProperty -Path 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run' -Name 'ZeroLaunch-rs*' -ErrorAction SilentlyContinue",
+        "}"
     ],
     "persist": [
+        "config",
         "logs",
         "icons",
         "models",
-        "ZeroLaunch_local_config.json",
-        "ZeroLaunch_remote_config.json",
-        "background.png"
+        "plugins",
+        "plugin-data",
+        "plugin-logs",
+        "plugin-cache"
     ],
     "checkver": "github",
     "autoupdate": {
