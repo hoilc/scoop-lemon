@@ -1,10 +1,10 @@
 {
-    "version": "0.65.8",
+    "version": "0.65.9",
     "description": "Metabase is the easy, open source way for everyone in your company to ask questions and learn from data.",
     "homepage": "https://github.com/metabase/metabase",
     "license": "AGPL-3.0-only",
-    "url": "https://downloads.metabase.com/v0.65.8/metabase.jar",
-    "hash": "75221c2af38f9e2076f21e79adf2fdb435dc6f984e7d9603ba96d7c644038a5d",
+    "url": "https://downloads.metabase.com/v0.65.9/metabase.jar",
+    "hash": "fbe79879c90b54deda24ba653d2481bbc7397f2a20e5f75eb812dd5b520e991c",
     "pre_install": "@($manifest.bin) | ForEach-Object { $n = [IO.Path]::GetFileNameWithoutExtension($_); Set-Content -Encoding ASCII -Path \"$dir\\$n.bat\" -Value \"@java -jar `\"%~dp0$n.jar`\" %*\" }",
     "bin": "metabase.bat",
     "suggest": {
