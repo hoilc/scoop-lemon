@@ -1,17 +1,17 @@
 {
-    "version": "2.1.2",
+    "version": "3.0.0",
     "description": "A safety-first disk cleaner and disk space analyzer.",
     "homepage": "https://mangodisk.app/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/harry0703/MangoDisk/releases/download/v2.1.2/MangoDisk-2.1.2-windows.exe#/dl.7z",
-                "https://github.com/harry0703/MangoDisk/releases/download/v2.1.2/MangoDisk-2.1.2-windows-cli.exe#/mangodisk-cli.exe"
+                "https://github.com/harry0703/MangoDisk/releases/download/v3.0.0/MangoDisk-3.0.0-windows.exe#/dl.7z",
+                "https://github.com/harry0703/MangoDisk/releases/download/v3.0.0/MangoDisk-3.0.0-windows-cli.exe#/mangodisk-cli.exe"
             ],
             "hash": [
-                "c92245618d9c2caf95ec16119a09f875e5ab7984b244ce2762b38b89f76b08ff",
-                "3adcfae53dbbb7a3f2c4531cdc68e66b23326ae958b5333a0af9931683c93fa5"
+                "eee113ac508bd3d05c23f9cdde623e0158c56037afb3a2e113633b5477096978",
+                "b42ed622e5627270c3728028a8aab4338a8aa1775b9b73f0c4c30dfd92bd0a81"
             ]
         }
     },
