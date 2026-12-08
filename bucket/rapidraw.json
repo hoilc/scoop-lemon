@@ -1,12 +1,12 @@
 {
-    "version": "1.7.2",
+    "version": "1.7.3",
     "description": "A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind.",
     "homepage": "https://github.com/CyberTimon/RapidRAW",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.2/01_RapidRAW_v1.7.2_windows_x64.exe#/dl.7z",
-            "hash": "6c1b0fd46ab6e079a70427fe87ec63a57b508bc0280623311683a3ebc338fb78"
+            "url": "https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.3/01_RapidRAW_v1.7.3_windows_x64.exe#/dl.7z",
+            "hash": "567eb7b713a0a9aa304ece25af7b47ba380e9caff7329e90c3a2bb66e17f3c36"
         }
     },
     "shortcuts": [
