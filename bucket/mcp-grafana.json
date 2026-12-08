@@ -1,20 +1,20 @@
 {
-    "version": "2.5.0",
+    "version": "2.6.0",
     "description": "A Model Context Protocol (MCP) server for Grafana.",
     "homepage": "https://github.com/grafana/mcp-grafana",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/grafana/mcp-grafana/releases/download/v2.5.0/mcp-grafana_Windows_x86_64.zip",
-            "hash": "d1cf0141fe11c28b89d1c208f41a4e60476d77d09357d8a26d4c5972fc649102"
+            "url": "https://github.com/grafana/mcp-grafana/releases/download/v2.6.0/mcp-grafana_Windows_x86_64.zip",
+            "hash": "0c7b2a21126d49d496d44914694453efdd3fb0f47fbc201806a5ed241a4fec36"
         },
         "32bit": {
-            "url": "https://github.com/grafana/mcp-grafana/releases/download/v2.5.0/mcp-grafana_Windows_i386.zip",
-            "hash": "f5fce99f2075676972d546f4b62ada4f31fe79a08fa2d55b6ea488ed0eae0380"
+            "url": "https://github.com/grafana/mcp-grafana/releases/download/v2.6.0/mcp-grafana_Windows_i386.zip",
+            "hash": "4e85cf8aeb7300d9fca9b1516cd26e9f20c2f2ffb99b44021973c6ad37e8b7ed"
         },
         "arm64": {
-            "url": "https://github.com/grafana/mcp-grafana/releases/download/v2.5.0/mcp-grafana_Windows_arm64.zip",
-            "hash": "e2d437bf3bbcde6a21605fa1d60d27ad68081f197264a12d8c7db18dfef4ef82"
+            "url": "https://github.com/grafana/mcp-grafana/releases/download/v2.6.0/mcp-grafana_Windows_arm64.zip",
+            "hash": "0f4330c9315128c6b6a78b47191499788e65d535c69e812ed376dd3aecd3cb36"
         }
     },
     "bin": "mcp-grafana.exe",
