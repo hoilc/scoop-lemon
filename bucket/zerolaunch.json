@@ -20,6 +20,7 @@
         ]
     ],
     "pre_install": [
+        "Get-ChildItem \"$dir\" 'zerolaunch-rs?*.exe' | Select-Object -First 1 | Rename-Item -NewName 'zerolaunch-rs.exe'",
         "if (!(Test-Path \"$persist_dir\\ZeroLaunch_local_config.json\")) { Set-Content -Encoding ASCII -Path \"$dir\\ZeroLaunch_local_config.json\" -Value '{}' }",
         "if (!(Test-Path \"$persist_dir\\ZeroLaunch_remote_config.json\")) { Set-Content -Encoding ASCII -Path \"$dir\\ZeroLaunch_remote_config.json\" -Value '{}' }",
         "if (!(Test-Path \"$persist_dir\\background.png\")) { Set-Content -Encoding ASCII -Path \"$dir\\background.png\" -Value $null }"
