@@ -1,10 +1,10 @@
 {
-    "version": "5.1.4",
+    "version": "5.1.5",
     "description": "A program that allows you to easily capture a screen without installing it.",
     "homepage": "https://v2.kilho.net/en/kalmuri",
     "license": "Freeware",
-    "url": "https://down.kilho.net/Kalmuri-5.1.4.zip",
-    "hash": "00e2a97b56357f3af147130c8a9cac1578548db2357a1552377c19616db8312c",
+    "url": "https://down.kilho.net/Kalmuri-5.1.5.zip",
+    "hash": "88faf91ac9b1914fa4e06173bb5a0a9efab420c1b5bb3ead258040590e62cbf0",
     "shortcuts": [
         [
             "Kalmuri.exe",
