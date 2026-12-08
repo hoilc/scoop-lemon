@@ -1,13 +1,13 @@
 {
-    "version": "0.9.1",
+    "version": "0.9.2",
     "description": "Quick file copy using QUIC.",
     "homepage": "https://github.com/crazyscot/qcp",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/crazyscot/qcp/releases/download/v0.9.1/qcp-windows-x86_64-mingw.zip",
+            "url": "https://github.com/crazyscot/qcp/releases/download/v0.9.2/qcp-windows-x86_64-mingw.zip",
             "extract_dir": "qcp-windows-x86_64-mingw",
-            "hash": "22083e79e9aa8ed8897ce07a5395900fc8dfd3504a7d896237528282d2c2957c"
+            "hash": "a28f2c60c2755e8dc0b9d4e428ed2f420bc6e47d7f4b3731e4d60efb05111f61"
         }
     },
     "bin": "qcp.exe",
