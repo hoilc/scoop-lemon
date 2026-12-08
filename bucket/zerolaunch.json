@@ -6,19 +6,25 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/ghost-him/ZeroLaunch-rs/releases/download/v1.5.11/ZeroLaunch-portable-1.5.11-x64.zip",
-            "hash": "1ffd2dc7c7fac1dcf1ec5bb11cb7cf6eeb4d57b596b486a569df142b25dae9f1"
+            "hash": "1ffd2dc7c7fac1dcf1ec5bb11cb7cf6eeb4d57b596b486a569df142b25dae9f1",
+            "shortcuts": [
+                [
+                    "zerolaunch-rs_x64.exe",
+                    "ZeroLaunch"
+                ]
+            ]
         },
         "arm64": {
             "url": "https://github.com/ghost-him/ZeroLaunch-rs/releases/download/v1.5.11/ZeroLaunch-portable-1.5.11-arm64.zip",
-            "hash": "60fd0ad57242229ab65ba942f9a4379d436ca5581764b9a04451de39f7d3968b"
+            "hash": "60fd0ad57242229ab65ba942f9a4379d436ca5581764b9a04451de39f7d3968b",
+            "shortcuts": [
+                [
+                    "zerolaunch-rs_arm64.exe",
+                    "ZeroLaunch"
+                ]
+            ]
         }
     },
-    "shortcuts": [
-        [
-            "zerolaunch-rs.exe",
-            "ZeroLaunch"
-        ]
-    ],
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\ZeroLaunch_local_config.json\")) { Set-Content -Encoding ASCII -Path \"$dir\\ZeroLaunch_local_config.json\" -Value '{}' }",
         "if (!(Test-Path \"$persist_dir\\ZeroLaunch_remote_config.json\")) { Set-Content -Encoding ASCII -Path \"$dir\\ZeroLaunch_remote_config.json\" -Value '{}' }",
