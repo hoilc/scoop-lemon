@@ -1,12 +1,12 @@
 {
-    "version": "b13077",
+    "version": "b13082",
     "description": "(OpenVINO Backend) llama.cpp enables LLM inference with minimal setup and state-of-the-art performance on a wide range of hardware.",
     "homepage": "https://github.com/ggml-org/llama.cpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13077/llama-b13077-bin-win-openvino-2026.5-x64.zip",
-            "hash": "f3bb7a7a4a7636f3aa66e7738f1ce26c73cfe225abe2cbe938e217469aa8ca4a"
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13082/llama-b13082-bin-win-openvino-2026.5-x64.zip",
+            "hash": "62b4f12fd1f0e302b3069627e6376757f86a783127c679cc2ef4176949d9d925"
         }
     },
     "bin": [
