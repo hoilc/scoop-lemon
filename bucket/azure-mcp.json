@@ -1,16 +1,16 @@
 {
-    "version": "3.0.1",
+    "version": "3.0.2",
     "description": "The official Azure MCP Server for AI-powered access to Azure services and resources.",
     "homepage": "https://github.com/microsoft/mcp/blob/main/servers/Azure.Mcp.Server/README.md",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/microsoft/mcp/releases/download/Azure.Mcp.Server-3.0.1/Azure.Mcp.Server-win-x64.zip",
-            "hash": "96ed3cc144b3d895e7d07a759e408c75650dcf25514bc915a0b62d23b823120e"
+            "url": "https://github.com/microsoft/mcp/releases/download/Azure.Mcp.Server-3.0.2/Azure.Mcp.Server-win-x64.zip",
+            "hash": "b7e06d6eeafa341596b3c595292a8e796a4de384cf8bc20c9fb7786144fb60a1"
         },
         "arm64": {
-            "url": "https://github.com/microsoft/mcp/releases/download/Azure.Mcp.Server-3.0.1/Azure.Mcp.Server-win-arm64.zip",
-            "hash": "8790611f6f5a806c086b4504ba126dda10b47905d1e6e7bf0d1a999380bd7afb"
+            "url": "https://github.com/microsoft/mcp/releases/download/Azure.Mcp.Server-3.0.2/Azure.Mcp.Server-win-arm64.zip",
+            "hash": "d6486ee2ec9e706f8f986f009123cc22268e2a7fe7202d9c8fb1d2943831b8e3"
         }
     },
     "bin": "azmcp.exe",
