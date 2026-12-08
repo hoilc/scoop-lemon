@@ -1,12 +1,12 @@
 {
-    "version": "34",
+    "version": "35",
     "description": "A fast, simple and tiny DAW written in Zig — no runtime required.",
     "homepage": "https://github.com/NeonMedusa/Sawdust",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/NeonMedusa/Sawdust/releases/download/v34/Sawdust.exe",
-            "hash": "7aaae6ff878d77777c188cffacfadfe1068fc94d6e0725d9e9da60a91e444235"
+            "url": "https://github.com/NeonMedusa/Sawdust/releases/download/v35/Sawdust.exe",
+            "hash": "77862fbf808e5e84d4989ecde3abd9b9f7329a9b8b07ac379ffa57e858935d2d"
         }
     },
     "shortcuts": [
