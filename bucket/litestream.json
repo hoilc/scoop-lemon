@@ -1,16 +1,16 @@
 {
-    "version": "0.5.19",
+    "version": "0.5.20",
     "description": "Streaming replication for SQLite.",
     "homepage": "https://litestream.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.19/litestream-0.5.19-windows-x86_64.zip",
-            "hash": "e5d9d6694d41e8d89b93481417fdec4425eea70074108a1f35d755c2530e7507"
+            "url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-windows-x86_64.zip",
+            "hash": "c35e8d67d93fa8498939ee403197fdcff1f2fb39f7144f43108f69b16bacc541"
         },
         "arm64": {
-            "url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.19/litestream-0.5.19-windows-arm64.zip",
-            "hash": "7e13bc474f9600e56aaac1c5e65bd6f84f548c4b637d9fd2a26fb90ccb5a689b"
+            "url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-windows-arm64.zip",
+            "hash": "2548320b6ac0ae62fe323fbac4860cca0ce130a2185071cd89b3c093bf7e1144"
         }
     },
     "bin": "litestream.exe",
