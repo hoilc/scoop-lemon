@@ -1,16 +1,16 @@
 {
-    "version": "2.9.3",
+    "version": "2.9.4",
     "description": "Coherent PDF Command Line Tools.",
     "homepage": "https://www.coherentpdf.com/",
     "license": "AGPL-3.0-only|Non-commercial",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/coherentgraphics/cpdf-binaries/raw/refs/tags/v2.9.3/Windows-64bit/cpdf.exe",
-            "hash": "baeaca37cee2fea95c39283fc84f92187031824a884d5ae223a49adfea84ecea"
+            "url": "https://github.com/coherentgraphics/cpdf-binaries/raw/refs/tags/v2.9.4/Windows-64bit/cpdf.exe",
+            "hash": "43fdddebca8f03ca55a4443425340459bab74616fe1a452d8651557b254a6dae"
         },
         "32bit": {
-            "url": "https://github.com/coherentgraphics/cpdf-binaries/raw/refs/tags/v2.9.3/Windows-32bit/cpdf.exe",
-            "hash": "bdfdb261931c17d3224cc914534d45b859ca8221b05d068d82e9fec2ec407359"
+            "url": "https://github.com/coherentgraphics/cpdf-binaries/raw/refs/tags/v2.9.4/Windows-32bit/cpdf.exe",
+            "hash": "2844b4fa264e30c5c01c2929bd0aa7fd75624dce88d2e3dab6a8d9dfc0be0f09"
         }
     },
     "bin": "cpdf.exe",
