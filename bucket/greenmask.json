@@ -1,16 +1,16 @@
 {
-    "version": "0.3.0",
+    "version": "0.3.1",
     "description": "PostgreSQL database anonymization and synthetic data generation tool.",
     "homepage": "https://greenmask.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/GreenmaskIO/greenmask/releases/download/v0.3.0/greenmask-windows-amd64.zip",
-            "hash": "7dbcda3c2313abc382cae6d3e36e386ac073392eaabd5212e21c26b162567c69"
+            "url": "https://github.com/GreenmaskIO/greenmask/releases/download/v0.3.1/greenmask-windows-amd64.zip",
+            "hash": "e1e1064c58a0ed5e86130920fcf4053ea23db3d435aede4471ba6367698aed82"
         },
         "arm64": {
-            "url": "https://github.com/GreenmaskIO/greenmask/releases/download/v0.3.0/greenmask-windows-arm64.zip",
-            "hash": "a91edc09da0da86d2870768e292b59ff2d32be70266cf8aee1af873591bebb34"
+            "url": "https://github.com/GreenmaskIO/greenmask/releases/download/v0.3.1/greenmask-windows-arm64.zip",
+            "hash": "cfc8251c1b3a56014d7804ffdfe1af704587e1bd5c90dfb9f69c86f02343148f"
         }
     },
     "bin": "greenmask.exe",
