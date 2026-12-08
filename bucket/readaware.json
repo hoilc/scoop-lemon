@@ -1,12 +1,12 @@
 {
-    "version": "0.6.12",
+    "version": "0.7.0",
     "description": "An agent-first reader with a plugin system at its core.",
     "homepage": "https://github.com/ahpxex/read-aware",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ahpxex/read-aware/releases/download/v0.6.12/ReadAware-windows-x64-portable.zip",
-            "hash": "57e2bf459044c2c101a5c4534d90221df5cf8e882b7b373c734ad0b50c8c34fd"
+            "url": "https://github.com/ahpxex/read-aware/releases/download/v0.7.0/ReadAware-windows-x64-portable.zip",
+            "hash": "ccbf605da8f1cc1966d17c58945a64cc383cb74c8133d6afcbdf740f69f8bc73"
         }
     },
     "shortcuts": [
