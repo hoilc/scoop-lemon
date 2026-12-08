@@ -1,12 +1,12 @@
 {
-    "version": "1.21.0",
+    "version": "1.22.0",
     "description": "A fully user space WireGuard tunnel client for Pangolin.",
     "homepage": "https://github.com/fosrl/newt",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/fosrl/newt/releases/download/1.21.0/newt_windows_amd64.exe#/newt.exe",
-            "hash": "b5263123e389ffe51a6f401f35a36b30666e28857e73cf210d557ecbd0ff9d97"
+            "url": "https://github.com/fosrl/newt/releases/download/1.22.0/newt_windows_amd64.exe#/newt.exe",
+            "hash": "8be09258077c5b25659b9e1443ab9815f1cc8246404c4b65e1fad63acbc05177"
         }
     },
     "bin": "newt.exe",
