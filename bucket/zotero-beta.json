@@ -1,16 +1,16 @@
 {
-    "version": "11.0-beta.8",
+    "version": "11.0-beta.9",
     "description": "Open-source reference management software to manage bibliographic data and related research materials.",
     "homepage": "https://www.zotero.org/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://download.zotero.org/client/beta/11.0-beta.8%2Bf6494c668/Zotero-11.0-beta.8%2Bf6494c668_x64_setup.exe#/dl.7z",
-            "hash": "2774b76feab522310500b07c6f11e8c534ea6e6f9b791c2918849840f13594a1"
+            "url": "https://download.zotero.org/client/beta/11.0-beta.9%2Bc4077a9e3/Zotero-11.0-beta.9%2Bc4077a9e3_x64_setup.exe#/dl.7z",
+            "hash": "21d4c3d099f75bf04c7ad2c7a64bdecb34c7c234247e4c4d16741193d9ae2843"
         },
         "32bit": {
-            "url": "https://download.zotero.org/client/beta/11.0-beta.8%2Bf6494c668/Zotero-11.0-beta.8%2Bf6494c668_win32_setup.exe#/dl.7z",
-            "hash": "d16c30b6ebfda444192ce13a437bcb6a2aff7e37ba79cd9596eb8ea4ac200244"
+            "url": "https://download.zotero.org/client/beta/11.0-beta.9%2Bc4077a9e3/Zotero-11.0-beta.9%2Bc4077a9e3_win32_setup.exe#/dl.7z",
+            "hash": "b767c6220091129943b3d929418d60a76dafa57ed9458bcc7833266136702c2b"
         }
     },
     "extract_dir": "core",
