@@ -1,12 +1,12 @@
 {
-    "version": "1.85.2",
+    "version": "1.86.0",
     "description": "A next-generation smart contract platform with high throughput, low latency, and an asset-oriented programming model powered by the Move programming language.",
     "homepage": "https://sui.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MystenLabs/sui/releases/download/testnet-v1.85.2/sui-testnet-v1.85.2-windows-x86_64.tgz",
-            "hash": "2834c1eecb320a3a40fb0e60da359b838c270a48e53378bcfdf5a912b7925391"
+            "url": "https://github.com/MystenLabs/sui/releases/download/testnet-v1.86.0/sui-testnet-v1.86.0-windows-x86_64.tgz",
+            "hash": "b5182fd23db779289e70a8dbd131d6a20341f8486e42a9e20476637aea225af3"
         }
     },
     "bin": "sui.exe",
