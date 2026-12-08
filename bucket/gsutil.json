@@ -1,10 +1,10 @@
 {
-    "version": "5.38",
+    "version": "5.39",
     "description": "A command line tool for interacting with cloud storage services.",
     "homepage": "https://cloud.google.com/storage/docs/gsutil",
     "license": "Apache-2.0",
-    "url": "https://storage.googleapis.com/pub/gsutil_5.38.zip",
-    "hash": "6e5a8a1c26de806b45ab57bf8322b70cb36421fc17f09d9f55bb2135fba9fc67",
+    "url": "https://storage.googleapis.com/pub/gsutil_5.39.zip",
+    "hash": "f188fc8e1ba365f5c52117353d4d750bbbecc0a25608c61483e862bf5b3b7e5a",
     "extract_dir": "gsutil",
     "bin": "gsutil.py",
     "suggest": {
