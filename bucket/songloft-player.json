@@ -1,12 +1,12 @@
 {
-    "version": "2.13.14",
+    "version": "2.13.15",
     "description": "Songloft 跨平台音乐播放器，连接面向个人用户的自托管音乐服务器",
     "homepage": "https://songloft.hanxi.cc/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/songloft-org/songloft-player/releases/download/v2.13.14/songloft-windows-x64.zip",
-            "hash": "77d18c642786b16238ba9739442d544fd35c215e65a20573adf3c9c065398bbc"
+            "url": "https://github.com/songloft-org/songloft-player/releases/download/v2.13.15/songloft-windows-x64.zip",
+            "hash": "bc32ccd398848744dbbaca0ef65285b51a779288afe469d0979efd5dc65b910d"
         }
     },
     "shortcuts": [
