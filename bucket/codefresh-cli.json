@@ -1,12 +1,12 @@
 {
-    "version": "2.0.0",
+    "version": "2.1.0",
     "description": "A full and flexible interface to interact with Codefresh.",
     "homepage": "https://codefresh-io.github.io/cli/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/codefresh-io/cli/releases/download/v2.0.0/codefresh-v2.0.0-win-x64.zip",
-            "hash": "e1c61c6ea16a53ee6800978bdfb71ebc3f319c13a1a3b5bd17dc00b0d0e7eb2b"
+            "url": "https://github.com/codefresh-io/cli/releases/download/v2.1.0/codefresh-v2.1.0-win-x64.zip",
+            "hash": "db228540801a74cb5615b376bed928ae575967c91b05a800fb5b9cd6ed1a4d29"
         }
     },
     "bin": "codefresh.exe",
