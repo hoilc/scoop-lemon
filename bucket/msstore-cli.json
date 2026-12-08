@@ -1,16 +1,16 @@
 {
-    "version": "0.4.4",
+    "version": "0.4.5",
     "description": "A CLI that helps developers access the Microsoft Store APIs, for both managed (MSIX), as well as unmanaged (MSI/EXE) applications.",
     "homepage": "https://github.com/microsoft/msstore-cli",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/microsoft/msstore-cli/releases/download/v0.4.4/MSStoreCLI-win-x64.zip",
-            "hash": "d288a324541dc68244a683eb5b6445e9239bb47d1e6acf5cca4d1476017f1447"
+            "url": "https://github.com/microsoft/msstore-cli/releases/download/v0.4.5/MSStoreCLI-win-x64.zip",
+            "hash": "a47aac4fc8e48ea7a46d9ac6e99988a881000eb9750ecdc9632b90cd05389060"
         },
         "arm64": {
-            "url": "https://github.com/microsoft/msstore-cli/releases/download/v0.4.4/MSStoreCLI-win-arm64.zip",
-            "hash": "2da27fb09ba68bda4f07c72cd5c6f60b2e0a1923e669977039c4c8ae1e5f6e26"
+            "url": "https://github.com/microsoft/msstore-cli/releases/download/v0.4.5/MSStoreCLI-win-arm64.zip",
+            "hash": "e43e4a065870d63916dc643afb23410fcf1c1d79393c0fea0d471a81a601c963"
         }
     },
     "bin": "msstore.exe",
