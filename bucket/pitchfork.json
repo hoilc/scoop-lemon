@@ -1,16 +1,16 @@
 {
-    "version": "2.37.0",
+    "version": "2.38.0",
     "description": "A devilishly good process manager for developers.",
     "homepage": "https://pitchfork.jdx.dev/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jdx/pitchfork/releases/download/v2.37.0/pitchfork-x86_64-pc-windows-msvc.zip",
-            "hash": "f5c4dc322593d8b345023a0c2605eb38ecfbacbd1eac4b7caff82def882065e0"
+            "url": "https://github.com/jdx/pitchfork/releases/download/v2.38.0/pitchfork-x86_64-pc-windows-msvc.zip",
+            "hash": "8e147fcac7a3f1fe069f0587fb05a1bf528d18b6af63d6462f5caf95c4c85a2a"
         },
         "arm64": {
-            "url": "https://github.com/jdx/pitchfork/releases/download/v2.37.0/pitchfork-aarch64-pc-windows-msvc.zip",
-            "hash": "e214691248bb74e1e0fd6c65df0c60ae454e92d43f55960ad650f81f9df7f2e8"
+            "url": "https://github.com/jdx/pitchfork/releases/download/v2.38.0/pitchfork-aarch64-pc-windows-msvc.zip",
+            "hash": "ec1a0be51862b28bf6add8644f2e94ca11d6b365a355d3a89629e072404ab7be"
         }
     },
     "bin": "pitchfork.exe",
