@@ -1,16 +1,16 @@
 {
-    "version": "1.27.2",
+    "version": "1.28.0",
     "description": "FRP Manager is a multi-node, graphical reverse proxy tool designed for FRP on Windows.",
     "homepage": "https://github.com/koho/frpmgr",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/koho/frpmgr/releases/download/v1.27.2/frpmgr-1.27.2-x64.zip",
-            "hash": "a95a8637ae25398d90e5b993058d046164ba40a547bb5aafc088ea6c081632df"
+            "url": "https://github.com/koho/frpmgr/releases/download/v1.28.0/frpmgr-1.28.0-x64.zip",
+            "hash": "765113c16bc2c694fa5313a409c7c8db5934ef5f328e4acc603245d3a1732aa0"
         },
         "32bit": {
-            "url": "https://github.com/koho/frpmgr/releases/download/v1.27.2/frpmgr-1.27.2-x86.zip",
-            "hash": "cfb1c26fe6b2cd034c75b5d270c52fe82f512589a8c8be28fd78b339b2e6cd68"
+            "url": "https://github.com/koho/frpmgr/releases/download/v1.28.0/frpmgr-1.28.0-x86.zip",
+            "hash": "00c1d268a98479fbe14ec86be2ef5fe37fc2e897de92b69e5c03b340df8a653f"
         }
     },
     "shortcuts": [
