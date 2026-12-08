@@ -1,16 +1,16 @@
 {
-    "version": "4.5.0",
+    "version": "4.5.1",
     "description": "A fast SIMD-first image comparison tool.",
     "homepage": "https://github.com/dmtrKovalenko/odiff",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dmtrKovalenko/odiff/releases/download/v4.5.0/odiff-windows-x64.exe#/odiff.exe",
-            "hash": "d2d38dfbdeff70c6d6a2f48ea41c9fe702f866c1f836c6896a677bf97652e4f1"
+            "url": "https://github.com/dmtrKovalenko/odiff/releases/download/v4.5.1/odiff-windows-x64.exe#/odiff.exe",
+            "hash": "f7ed9936ebe23f7b5571f927065f4e98d12bd8a1dfa7d12d6ca36f391d3b2aef"
         },
         "arm64": {
-            "url": "https://github.com/dmtrKovalenko/odiff/releases/download/v4.5.0/odiff-windows-arm64.exe#/odiff.exe",
-            "hash": "8fbc0d41d92ddee7790691a61e175845878824cc3851e9c69fe5d630223897d7"
+            "url": "https://github.com/dmtrKovalenko/odiff/releases/download/v4.5.1/odiff-windows-arm64.exe#/odiff.exe",
+            "hash": "ad0d93df62482bf7237b7c32948a22071a76ba57c9cb02b7067aa60eafbc1901"
         }
     },
     "bin": "odiff.exe",
