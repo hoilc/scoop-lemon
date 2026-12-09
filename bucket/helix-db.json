@@ -1,12 +1,12 @@
 {
-    "version": "3.9.0",
+    "version": "3.10.0",
     "description": "HelixDB is an open-source graph-vector database built from scratch in Rust.",
     "homepage": "https://helix-db.com/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/HelixDB/helix-db/releases/download/v3.9.0/helix-x86_64-pc-windows-msvc.exe#/helix.exe",
-            "hash": "540a63d924bcadec34a850cf9f73adf22bde89fe2b8d207c7205201b9bf9e207"
+            "url": "https://github.com/HelixDB/helix-db/releases/download/v3.10.0/helix-x86_64-pc-windows-msvc.exe#/helix.exe",
+            "hash": "ff75e34d4bf53beea90c526e0128eb78da480da9c9da30cccab8f7483373c7e7"
         }
     },
     "bin": "helix.exe",
