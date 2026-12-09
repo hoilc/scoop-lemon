@@ -1,16 +1,16 @@
 {
-    "version": "0.360.0",
+    "version": "0.361.0",
     "description": "The CLI for PlanetScale Database.",
     "homepage": "https://github.com/planetscale/cli",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/planetscale/cli/releases/download/v0.360.0/pscale_0.360.0_windows_amd64.zip",
-            "hash": "0a55f2c589dedd68f76ad074e54a2e4fde9e5bc4a7ea938468515f9c09e5ec39"
+            "url": "https://github.com/planetscale/cli/releases/download/v0.361.0/pscale_0.361.0_windows_amd64.zip",
+            "hash": "33c900d467ffe156c74f272f6086afbf9a33038466bda3ee1e6f8d9fb785837e"
         },
         "32bit": {
-            "url": "https://github.com/planetscale/cli/releases/download/v0.360.0/pscale_0.360.0_windows_386.zip",
-            "hash": "04771154acdb191ec69e335866d7d8f622c70b5690a1352251461903ad2c695f"
+            "url": "https://github.com/planetscale/cli/releases/download/v0.361.0/pscale_0.361.0_windows_386.zip",
+            "hash": "adabc68bdabeb9e3e67fdccaf0391d89227639972abf64023db88ad5dcbc2620"
         }
     },
     "bin": "pscale.exe",
