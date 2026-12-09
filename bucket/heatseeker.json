@@ -1,12 +1,12 @@
 {
-    "version": "1.10.1",
+    "version": "1.11.0",
     "description": "A high-performance Selecta clone, written in Rust.",
     "homepage": "https://github.com/rschmitt/heatseeker",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rschmitt/heatseeker/releases/download/v1.10.1/heatseeker-v1.10.1-x86_64-pc-windows-msvc.zip",
-            "hash": "c9753a6c410327d64fae67461cc69f78f17c95b62ffae13dd2db6038b6537da6"
+            "url": "https://github.com/rschmitt/heatseeker/releases/download/v1.11.0/heatseeker-v1.11.0-x86_64-pc-windows-msvc.zip",
+            "hash": "24548207c190b22282e9883fb4112c75a3927d36d07b8dd82fbded4cb8a918ac"
         }
     },
     "bin": "hs.exe",
