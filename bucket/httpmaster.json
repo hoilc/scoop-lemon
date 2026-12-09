@@ -1,5 +1,5 @@
 {
-    "version": "7.1.2",
+    "version": "7.1.3",
     "description": "A professional test tool for HTTP applications, with special focus on RESTful web services and web API applications.",
     "homepage": "https://www.httpmaster.net",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://www.httpmaster.net/downloads/httpmaster_x64_7.1.2.zip",
-            "hash": "f241ca83098aea706f936c4994ea0875222469e0968f19d67c0681c0d057fa86"
+            "url": "https://www.httpmaster.net/downloads/httpmaster_x64_7.1.3.zip",
+            "hash": "54aa73303ea129a15524ec5190fc7f044eb77513f2af4ce4e8984b323bd34570"
         },
         "arm64": {
-            "url": "https://www.httpmaster.net/downloads/httpmaster_arm64_7.1.2.zip",
-            "hash": "7513480ed5d4e681faaee5bb63521c4c96ed4ddc4a5614224b0dab175c5f0190"
+            "url": "https://www.httpmaster.net/downloads/httpmaster_arm64_7.1.3.zip",
+            "hash": "8d50e22a745ad7b2c6ee854aca9e4bd889f0ba10ae16405a68fae0317496cedb"
         }
     },
     "bin": "HttpMaster.Command.exe",
