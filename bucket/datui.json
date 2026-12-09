@@ -1,12 +1,12 @@
 {
-    "version": "0.4.15",
+    "version": "0.5.0",
     "description": "A high-performance terminal UI for exploring and analyzing tabular datasets.",
     "homepage": "https://github.com/derekwisong/datui",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/derekwisong/datui/releases/download/v0.4.15/datui-v0.4.15-x86_64-pc-windows-msvc.zip",
-            "hash": "aff79c06955a4988ca7cdaf592740f102e43055fbd9836f36fd362122d826a2e"
+            "url": "https://github.com/derekwisong/datui/releases/download/v0.5.0/datui-v0.5.0-x86_64-pc-windows-msvc.zip",
+            "hash": "e06f8a07de30831162ba3ec077f29a5a587fba05678e285ad467ebcc93987c11"
         }
     },
     "bin": "datui.exe",
