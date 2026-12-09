@@ -1,16 +1,16 @@
 {
-    "version": "0.7.0",
+    "version": "0.8.0",
     "description": "Agentic-friendly CLI generator for APIs: turn Swagger, OpenAPI, and google.api.http protos into single-binary CLIs with catalogs and generated Skills.",
     "homepage": "https://github.com/lathe-cli/lathe",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lathe-cli/lathe/releases/download/v0.7.0/lathe_0.7.0_windows_amd64.zip",
-            "hash": "b2774b0d2e0b519be37188d76ec0d20951f0ad0710ad01a804e664de1567d663"
+            "url": "https://github.com/lathe-cli/lathe/releases/download/v0.8.0/lathe_0.8.0_windows_amd64.zip",
+            "hash": "5f6062906c7e11e1efdf332d050d5b9e1e379deba34e71f608d9230c5f0d2eb9"
         },
         "arm64": {
-            "url": "https://github.com/lathe-cli/lathe/releases/download/v0.7.0/lathe_0.7.0_windows_arm64.zip",
-            "hash": "d24a58d04ccb102bbb52d9232cfdfd2a1e0e09ed6f5969007735a1cdedf26199"
+            "url": "https://github.com/lathe-cli/lathe/releases/download/v0.8.0/lathe_0.8.0_windows_arm64.zip",
+            "hash": "a9ba760d6158ccda04d11be48397d7bb5ba5c03ecaf71950ee13e373511d4651"
         }
     },
     "bin": "lathe.exe",
