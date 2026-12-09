@@ -1,5 +1,5 @@
 {
-    "version": "2026-12-08-d82b08f",
+    "version": "2026-12-08-0c1d21f",
     "description": "(Nightly Build) An efficient open-source automatic theorem prover for Satisfiability Modulo Theories (SMT) problems.",
     "homepage": "https://cvc5.github.io/",
     "license": {
@@ -8,9 +8,9 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cvc5/cvc5/releases/download/latest/cvc5-Win64-x86_64-static-2026-12-08-d82b08f.zip",
+            "url": "https://github.com/cvc5/cvc5/releases/download/latest/cvc5-Win64-x86_64-static-2026-12-08-0c1d21f.zip",
             "extract_dir": "cvc5-Win64-x86_64-static",
-            "hash": "6cc078de5e97b61973845c69e85ad2936561371d7958affbe044fd56a609e8e8"
+            "hash": "fe74119f429e7e421179b72ae15e39535cef8ed08919ef0df190bb1d727165f2"
         }
     },
     "bin": "bin\\cvc5.exe",
