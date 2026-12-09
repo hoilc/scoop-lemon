@@ -1,12 +1,12 @@
 {
-    "version": "1.7.0",
+    "version": "2.0.0",
     "description": "An open-source clipboard manager with searchable history for text, images, links, colors, and files.",
     "homepage": "https://vpaste.app",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Loxonl/vPaste-desktop/releases/download/v1.7.0/vPaste_1.7.0_windows_x64_portable.zip",
-            "hash": "9d00e0a47320e579a604e8b83b37374e77de563c67c96d03aea7d9906b697b15"
+            "url": "https://github.com/Loxonl/vPaste-desktop/releases/download/v2.0.0/vPaste_2.0.0_windows_x64_portable.zip",
+            "hash": "c7a3e8ebe751b8d92f46887a9c3810274ae05bbba751fa138442550e29b30ea7"
         }
     },
     "shortcuts": [
