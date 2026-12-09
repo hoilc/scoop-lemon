@@ -1,12 +1,12 @@
 {
-    "version": "4.0.2+ms-store+mac-app-store+ios-app-store",
+    "version": "4.0.3",
     "description": "A simple tool for building stories.",
     "homepage": "https://hammer.ink/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Darkrock-Studios/hammer-editor/releases/download/v4.0.2+ms-store+mac-app-store+ios-app-store/hammer.exe#/dl.exe",
-            "hash": "1024c3b964604906ffba050f833393d8c1ffe1054cb3d69f629b154554c70f87"
+            "url": "https://github.com/Darkrock-Studios/hammer-editor/releases/download/v4.0.3/hammer.exe#/dl.exe",
+            "hash": "7667e935c0918a14d5155aa748d6337e9a83dac3bd0c36ca37222097bbaa35e4"
         }
     },
     "installer": {
