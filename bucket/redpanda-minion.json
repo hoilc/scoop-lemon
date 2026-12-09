@@ -1,16 +1,16 @@
 {
-    "version": "2.6.1",
+    "version": "2.6.3",
     "description": "Redpanda Minion (KMinion) is a feature-rich and flexible Prometheus Exporter to monitor your Redpanda or Kafka cluster.",
     "homepage": "https://github.com/redpanda-data/kminion",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/redpanda-data/kminion/releases/download/v2.6.1/kminion_2.6.1_windows_amd64.tar.gz",
-            "hash": "61b0e2863b6c38657226ca8188c2e348593bd574280e3f6465260924fee87526"
+            "url": "https://github.com/redpanda-data/kminion/releases/download/v2.6.3/kminion_2.6.3_windows_amd64.tar.gz",
+            "hash": "e8299080c1c145d922bf2fe0f01353b58cc09024a100619b000a9e06e4417fc2"
         },
         "arm64": {
-            "url": "https://github.com/redpanda-data/kminion/releases/download/v2.6.1/kminion_2.6.1_windows_arm64.tar.gz",
-            "hash": "27869fbf024607bc7d0c4bba21beeeab61f00440123a0eef4b0a0b2531654aa9"
+            "url": "https://github.com/redpanda-data/kminion/releases/download/v2.6.3/kminion_2.6.3_windows_arm64.tar.gz",
+            "hash": "9300089d114352f8d2ad5ce0c6a590dcb0d8e22c3ae39d506c82800bda841cfb"
         }
     },
     "bin": "kminion.exe",
