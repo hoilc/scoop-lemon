@@ -1,16 +1,16 @@
 {
-    "version": "1.7.11",
+    "version": "1.7.12",
     "description": "(Active Fork) A command-line downloader for Bilibili.",
     "homepage": "https://github.com/AliverAnme/BBDown",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AliverAnme/BBDown/releases/download/v1.7.11/BBDown_v1.7.11_win-x64.zip",
-            "hash": "57feba5b2f7c83c943ee80e12505a468a3b7ea3b2228c5d83e0bff82af012fac"
+            "url": "https://github.com/AliverAnme/BBDown/releases/download/v1.7.12/BBDown_v1.7.12_win-x64.zip",
+            "hash": "e9abddcd2d1e7afe8488835c9f50b76d16aca99d3f90201772147f5502974710"
         },
         "arm64": {
-            "url": "https://github.com/AliverAnme/BBDown/releases/download/v1.7.11/BBDown_v1.7.11_win-arm64.zip",
-            "hash": "5b3636ae2659e7a232815c0d77f2c6068a7b4b6499fc51d7dbae3150a7299efe"
+            "url": "https://github.com/AliverAnme/BBDown/releases/download/v1.7.12/BBDown_v1.7.12_win-arm64.zip",
+            "hash": "d5ecb2b246ffbc9d2ba7f1f61cba2b79c9538be1206bfefed39960d6d704631b"
         }
     },
     "bin": "BBDown.exe",
