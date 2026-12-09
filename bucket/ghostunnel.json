@@ -1,12 +1,12 @@
 {
-    "version": "1.11.5",
+    "version": "1.12.0",
     "description": "A simple SSL/TLS proxy with mutual authentication for securing non-TLS services.",
     "homepage": "https://github.com/ghostunnel/ghostunnel",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ghostunnel/ghostunnel/releases/download/v1.11.5/ghostunnel-windows-amd64.exe#/ghostunnel.exe",
-            "hash": "5808832384238b78a138673b90da8fd7c71d0c1323e565de9df2f6933944451d"
+            "url": "https://github.com/ghostunnel/ghostunnel/releases/download/v1.12.0/ghostunnel-windows-amd64.exe#/ghostunnel.exe",
+            "hash": "f071a65b8a1f60b3563325d4537c0aa599728a9921caa7c21c32780e58c1d3a3"
         }
     },
     "bin": "ghostunnel.exe",
