@@ -1,18 +1,18 @@
 {
-    "version": "0.5.25",
+    "version": "0.5.26",
     "description": "One-stop telemetry collector for nightingale / prometheus / m3db / victoriametrics / thanos / influxdb / tdengine.",
     "homepage": "https://github.com/flashcatcloud/categraf",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/flashcatcloud/categraf/releases/download/v0.5.25/categraf-v0.5.25-windows-amd64.zip",
-            "extract_dir": "categraf-v0.5.25-windows-amd64",
-            "hash": "3a2a99babb9cfe17ff2b8d726faf518c08ba96f1bb55666e4651c383c6ecf7dc"
+            "url": "https://github.com/flashcatcloud/categraf/releases/download/v0.5.26/categraf-v0.5.26-windows-amd64.zip",
+            "extract_dir": "categraf-v0.5.26-windows-amd64",
+            "hash": "3c6d07a39f9b049392d8cbd612c490b639eb3a3de3a8eea3ae327d4170acd536"
         },
         "arm64": {
-            "url": "https://github.com/flashcatcloud/categraf/releases/download/v0.5.25/categraf-v0.5.25-windows-arm64.zip",
-            "extract_dir": "categraf-v0.5.25-windows-arm64",
-            "hash": "916b998c7650e8c4032f067508bf97a8efeaef70434e88fa0d73f50b23515494"
+            "url": "https://github.com/flashcatcloud/categraf/releases/download/v0.5.26/categraf-v0.5.26-windows-arm64.zip",
+            "extract_dir": "categraf-v0.5.26-windows-arm64",
+            "hash": "5c939e2392801c003b1b0555271ccf71fbe6f7f3c74219ae376cd90f590fdaab"
         }
     },
     "bin": "categraf.exe",
