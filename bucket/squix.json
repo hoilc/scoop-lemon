@@ -1,12 +1,12 @@
 {
-    "version": "0.5.4-beta",
+    "version": "0.6.0-beta",
     "description": "A CLI tool for managing and executing SQL queries across multiple databases.",
     "homepage": "https://github.com/eduardofuncao/squix",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/eduardofuncao/squix/releases/download/v0.5.4-beta/squix-windows-amd64.exe#/squix.exe",
-            "hash": "d1a03315c7d534eb179ec2e67021ef668f80df73d7f544118b946d405b1f788b"
+            "url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-windows-amd64.exe#/squix.exe",
+            "hash": "c1022b25b99b228e9caae8added4107512c271e29ed67c81dc8693900f627820"
         }
     },
     "bin": "squix.exe",
