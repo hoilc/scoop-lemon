@@ -1,16 +1,16 @@
 {
-    "version": "4.0.0",
+    "version": "4.1.0",
     "description": "Simulate API failures, throttling, and chaos from your command line.",
     "homepage": "https://aka.ms/devproxy",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dotnet/dev-proxy/releases/download/v4.0.0/dev-proxy-win-x64-v4.0.0.zip",
-            "hash": "b9759d68bd8c149df483384f7853f46759eadd8e99522498591b11e8978e343f"
+            "url": "https://github.com/dotnet/dev-proxy/releases/download/v4.1.0/dev-proxy-win-x64-v4.1.0.zip",
+            "hash": "34edee58ba2532d52225b2b37193ef10b77dadfa1f53c75a87fd601fd2d5b483"
         },
         "32bit": {
-            "url": "https://github.com/dotnet/dev-proxy/releases/download/v4.0.0/dev-proxy-win-x86-v4.0.0.zip",
-            "hash": "fe291d260687252ee2ea8869724d23f812adecf92ae7e0054806d03962cd0c99"
+            "url": "https://github.com/dotnet/dev-proxy/releases/download/v4.1.0/dev-proxy-win-x86-v4.1.0.zip",
+            "hash": "491171e2b271c166ea7dd1fa275ab901894db136f9fb91add066d56b47c24f02"
         }
     },
     "bin": "devproxy.exe",
