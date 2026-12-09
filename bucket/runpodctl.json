@@ -1,16 +1,16 @@
 {
-    "version": "3.1.3",
+    "version": "3.2.0",
     "description": "The CLI tool to automate / manage GPU pods for runpod.io.",
     "homepage": "https://www.runpod.io/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/runpod/runpodctl/releases/download/v3.1.3/runpodctl-windows-amd64.zip",
-            "hash": "aebe55984184d8669eb8222a7bdb837ff0e870a5e5cbf2460a70e6b1e5ea7d92"
+            "url": "https://github.com/runpod/runpodctl/releases/download/v3.2.0/runpodctl-windows-amd64.zip",
+            "hash": "73774c8149e371d9707830ce308af262f7247c82e825ae041b89c7e183e3bd0b"
         },
         "arm64": {
-            "url": "https://github.com/runpod/runpodctl/releases/download/v3.1.3/runpodctl-windows-arm64.zip",
-            "hash": "039949ff34a182d6378bef68f9454a3d36600b6c39d4ea49e3f20193feafc264"
+            "url": "https://github.com/runpod/runpodctl/releases/download/v3.2.0/runpodctl-windows-arm64.zip",
+            "hash": "a884e012940dad2e7a0961e6709aae7137219f531a098efe09e863b8ee086990"
         }
     },
     "bin": "runpodctl.exe",
