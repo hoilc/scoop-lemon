@@ -1,12 +1,12 @@
 {
-    "version": "0.3.4",
+    "version": "0.3.5",
     "description": "A modern, async SSH terminal client.",
     "homepage": "https://github.com/caelansar/termirs",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/caelansar/termirs/releases/download/v0.3.4/termirs-v0.3.4-x86_64-pc-windows-msvc.zip",
-            "hash": "f785ce4a3f3bbf93947dce920dcc9dd55f980c7984f65df08de98ec28237ff99"
+            "url": "https://github.com/caelansar/termirs/releases/download/v0.3.5/termirs-v0.3.5-x86_64-pc-windows-msvc.zip",
+            "hash": "af107d26a8b490dd31abef82c071e65c3e37ccbde08e4e0bcfeeccf1f3d5e84c"
         }
     },
     "bin": "termirs.exe",
