@@ -1,10 +1,10 @@
 {
-    "version": "5.30",
+    "version": "5.31",
     "description": "A Minecraft mapping tool that creates 3D models of your Minecraft worlds and displays them in a web viewer.",
     "homepage": "https://bluemap.bluecolored.de/",
     "license": "MIT",
-    "url": "https://github.com/BlueMap-Minecraft/BlueMap/releases/download/v5.30/bluemap-5.30-cli.jar#/bluemap-cli.jar",
-    "hash": "62d1ae6940995355b4fe85444806861f7905194bfe03d3fe947488c7634d241c",
+    "url": "https://github.com/BlueMap-Minecraft/BlueMap/releases/download/v5.31/bluemap-5.31-cli.jar#/bluemap-cli.jar",
+    "hash": "e9aae0fbd58ab739e1e4e1f3f80fd26034d49ea5e807eddf5626cbe14651fa67",
     "pre_install": "@($manifest.bin) | ForEach-Object { $n = [IO.Path]::GetFileNameWithoutExtension($_); Set-Content -Encoding ASCII -Path \"$dir\\$n.bat\" -Value \"@java -jar `\"%~dp0$n.jar`\" %*\" }",
     "bin": "bluemap-cli.bat",
     "suggest": {
