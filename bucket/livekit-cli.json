@@ -1,16 +1,16 @@
 {
-    "version": "2.20.2",
+    "version": "3.0.0",
     "description": "The command line interface to LiveKit, an open source platform for developers building realtime media applications.",
     "homepage": "https://github.com/livekit/livekit-cli",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/livekit/livekit-cli/releases/download/v2.20.2/lk_2.20.2_windows_amd64.zip",
-            "hash": "1339b99077c565f2d713caac3342956bca94357ab8d56ab2c6196a6c60cdcb9a"
+            "url": "https://github.com/livekit/livekit-cli/releases/download/v3.0.0/lk_3.0.0_windows_amd64.zip",
+            "hash": "927bf7068e1eb2493870753e1db9b918fb0c2820c4d289df6b636ac9763fc1b4"
         },
         "arm64": {
-            "url": "https://github.com/livekit/livekit-cli/releases/download/v2.20.2/lk_2.20.2_windows_arm64.zip",
-            "hash": "bd40aae1786e2130a78ea9f8404c5dfd2cfe8e53827e6c08b717960bc70a8a24"
+            "url": "https://github.com/livekit/livekit-cli/releases/download/v3.0.0/lk_3.0.0_windows_arm64.zip",
+            "hash": "9a40ca08112d8cb757546ac1010fb01b5dd79ac79f36c90b4355d8db844a8e68"
         }
     },
     "bin": "lk.exe",
