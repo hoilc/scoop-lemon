@@ -1,12 +1,12 @@
 {
-    "version": "0.3.23",
+    "version": "0.3.25",
     "description": "A local-first open-source multi-profile fingerprint browser. | 基于定制 Chromium 的本地指纹浏览器环境管理器",
     "homepage": "https://github.com/DFarm6/Prism-Browser-Community",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DFarm6/Prism-Browser-Community/releases/download/v0.3.23/Prism-Browser-0.3.23-windows-x64-portable.zip",
-            "hash": "692a92ddfa8e2b14793ce47fd04acf900e95a2d641f7717044c0b7905b60b3ce"
+            "url": "https://github.com/DFarm6/Prism-Browser-Community/releases/download/v0.3.25/Prism-Browser-0.3.25-windows-x64-portable.zip",
+            "hash": "52eafb43d0d78ec41e6875ecfdee350eee8f756a147d2e228568e86ba1601916"
         }
     },
     "shortcuts": [
