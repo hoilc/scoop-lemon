@@ -1,12 +1,12 @@
 {
-    "version": "3.0.0.2023",
+    "version": "3.0.0.2025",
     "description": "全新设计的电子书阅读学习笔记软件，以不同的思维方式重塑我们的学习过程",
     "homepage": "http://www.bookxnote.com/",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "http://www.bookxnote.com/setup/bookxnotepro-windows-x64-3.0.0.2023-20251124.zip",
-            "hash": "894af376f698048f559b96d6a082cde830a580c5ffa95588c4ecf0da16cfce5a"
+            "url": "http://www.bookxnote.com/setup/bookxnotepro-windows-x64-3.0.0.2025-20261209.zip",
+            "hash": "5ed84fcfc5c153ed7da0a5ae545e2f307af5e8e8908caa2b7eec4b2dca11f3b3"
         }
     },
     "pre_install": [
