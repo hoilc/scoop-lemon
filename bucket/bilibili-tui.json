@@ -1,12 +1,12 @@
 {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "description": "A TUI client for Bilibili. | 一个基于终端用户界面（TUI）的 Bilibili 客户端",
     "homepage": "https://github.com/MareDevi/bilibili-tui",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MareDevi/bilibili-tui/releases/download/v1.1.0/bilibili-tui-x86_64-pc-windows-msvc.zip",
-            "hash": "163329e3baff09b3198728fc7fcd08a936ca96f1ce1d5f3b5804ce3ad4ea31a9"
+            "url": "https://github.com/MareDevi/bilibili-tui/releases/download/v1.1.1/bilibili-tui-x86_64-pc-windows-msvc.zip",
+            "hash": "cdb2ceb5ba68bc2bf92b7a310eb279c32f5cf631a67fa18499cb39e6ac9a5b72"
         }
     },
     "bin": "bilibili-tui.exe",
