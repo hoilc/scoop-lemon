@@ -1,20 +1,20 @@
 {
-    "version": "0.37.4",
+    "version": "0.37.5",
     "description": "An immutable, decentralized, statically built P2P VPN without any central server and automatic discovery.",
     "homepage": "https://mudler.github.io/edgevpn",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mudler/edgevpn/releases/download/v0.37.4/edgevpn-v0.37.4-Windows-x86_64.tar.gz",
-            "hash": "90d189e5f9e4d9c290382cde4f7f062ef746167eae12974d2d54eedce1cdd8e1"
+            "url": "https://github.com/mudler/edgevpn/releases/download/v0.37.5/edgevpn-v0.37.5-Windows-x86_64.tar.gz",
+            "hash": "67561c86adb3b39e8bb9498a521729191ead546ad22821262164447222284edf"
         },
         "32bit": {
-            "url": "https://github.com/mudler/edgevpn/releases/download/v0.37.4/edgevpn-v0.37.4-Windows-i386.tar.gz",
-            "hash": "69db0deea4c51e2419d6c6df76dc09f3b5a866d602e6e7224098ccdd9514bf1b"
+            "url": "https://github.com/mudler/edgevpn/releases/download/v0.37.5/edgevpn-v0.37.5-Windows-i386.tar.gz",
+            "hash": "5e5a989eb4bd49e28a9defc6c1f6e8618ce1d563a312aa5066afc69fd0f6aba5"
         },
         "arm64": {
-            "url": "https://github.com/mudler/edgevpn/releases/download/v0.37.4/edgevpn-v0.37.4-Windows-arm64.tar.gz",
-            "hash": "1ec16ced6496e0aec5be527e3c64e737f9908cdcf82eaa0a0c0c1df3267e9d68"
+            "url": "https://github.com/mudler/edgevpn/releases/download/v0.37.5/edgevpn-v0.37.5-Windows-arm64.tar.gz",
+            "hash": "22740ccd2b3a6092122045aaafc775d458467cb100317f423db9354e7c1fad40"
         }
     },
     "bin": "edgevpn.exe",
