@@ -1,31 +1,31 @@
 {
-    "version": "0.34.0",
+    "version": "0.34.1",
     "description": "The kubectl plugins that simplify the operations with KCP server, a Kubernetes-like control plane.",
     "homepage": "https://kcp.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/kcp-dev/kcp/releases/download/v0.34.0/kubectl-kcp-plugin_0.34.0_windows_amd64.tar.gz",
-                "https://github.com/kcp-dev/kcp/releases/download/v0.34.0/kubectl-ws-plugin_0.34.0_windows_amd64.tar.gz",
-                "https://github.com/kcp-dev/kcp/releases/download/v0.34.0/kubectl-create-workspace-plugin_0.34.0_windows_amd64.tar.gz"
+                "https://github.com/kcp-dev/kcp/releases/download/v0.34.1/kubectl-kcp-plugin_0.34.1_windows_amd64.tar.gz",
+                "https://github.com/kcp-dev/kcp/releases/download/v0.34.1/kubectl-ws-plugin_0.34.1_windows_amd64.tar.gz",
+                "https://github.com/kcp-dev/kcp/releases/download/v0.34.1/kubectl-create-workspace-plugin_0.34.1_windows_amd64.tar.gz"
             ],
             "hash": [
-                "b7330362138ae9f8a1fad35c3990a3167148e61ccbd1ec6005b7579b82ec682f",
-                "4aa208ced72af6c0141edadaad7ea6c53b844339ae94c61f6b02a3fac4839e4f",
-                "846b2b2451c462c0cbd7fe324a6fb7ba89ae37ade8a38a3b0746447fc866f80a"
+                "d8a2e29c01842a083a6f2217a088363b76b1cac96983f382b4815d558eea1635",
+                "03bcf77a216f99a8a1ef2611d752133f966ffe5c3235bb104ad91a5b728b359d",
+                "c236359e1c39c3709f216b0663606040c40ba80815351913f98d9c179beeacce"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/kcp-dev/kcp/releases/download/v0.34.0/kubectl-kcp-plugin_0.34.0_windows_arm64.tar.gz",
-                "https://github.com/kcp-dev/kcp/releases/download/v0.34.0/kubectl-ws-plugin_0.34.0_windows_arm64.tar.gz",
-                "https://github.com/kcp-dev/kcp/releases/download/v0.34.0/kubectl-create-workspace-plugin_0.34.0_windows_arm64.tar.gz"
+                "https://github.com/kcp-dev/kcp/releases/download/v0.34.1/kubectl-kcp-plugin_0.34.1_windows_arm64.tar.gz",
+                "https://github.com/kcp-dev/kcp/releases/download/v0.34.1/kubectl-ws-plugin_0.34.1_windows_arm64.tar.gz",
+                "https://github.com/kcp-dev/kcp/releases/download/v0.34.1/kubectl-create-workspace-plugin_0.34.1_windows_arm64.tar.gz"
             ],
             "hash": [
-                "7ac35305381052289756f37f3a64487af4240bc797fe35366546fbf2b0416df2",
-                "f8e6324a48075a871224145046cffa3a0e4d0a41e3ec82114d497ac30a5c2422",
-                "53c8cc17c26ac795557f27431f88e05fc389aa0188bb438bd3a974a26fef3b6b"
+                "dfd833cae28403b7d9aa8e8056e9d2561a85d6bbf01b81415b245fb18bec6f7c",
+                "b546db88a7b4bebf85da8e0db87c38e06af62b74c9abc3a216e9e98bd7eee0dc",
+                "6747973278dc91a88d399a2f567b4a6182da807505f07cd4e8d1b5af950064b0"
             ]
         }
     },
