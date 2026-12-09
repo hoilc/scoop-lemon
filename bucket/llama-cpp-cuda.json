@@ -1,16 +1,16 @@
 {
-    "version": "b13082",
+    "version": "b13083",
     "description": "(CUDA 12 Backend) llama.cpp enables LLM inference with minimal setup and state-of-the-art performance on a wide range of hardware.",
     "homepage": "https://github.com/ggml-org/llama.cpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/ggml-org/llama.cpp/releases/download/b13082/llama-b13082-bin-win-cuda-12.4-x64.zip",
-                "https://github.com/ggml-org/llama.cpp/releases/download/b13082/cudart-llama-bin-win-cuda-12.4-x64.zip"
+                "https://github.com/ggml-org/llama.cpp/releases/download/b13083/llama-b13083-bin-win-cuda-12.4-x64.zip",
+                "https://github.com/ggml-org/llama.cpp/releases/download/b13083/cudart-llama-bin-win-cuda-12.4-x64.zip"
             ],
             "hash": [
-                "f4d53e7232198de43fa61a63d118eae1c816eb16486d34c817eb34d4109f9828",
+                "ff1ba7047d7f8ddb5202994015cbc740a64d1b2d17bca96d945b732a0020f4ab",
                 "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6"
             ]
         }
