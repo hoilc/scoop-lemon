@@ -1,12 +1,12 @@
 {
-    "version": "7532",
+    "version": "7567",
     "description": "(Nightly Build) A user-friendly and modern chat app developed by KDE.",
     "homepage": "https://kaidan.im/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/network/kaidan/master/windows/kaidan-master-7532-windows-cl-msvc2022-x86_64.7z",
-            "hash": "145efc3bc94833ca34058c5b2f874e9db35a324a96e1f553da558d2883134134"
+            "url": "https://cdn.kde.org/ci-builds/network/kaidan/master/windows/kaidan-master-7567-windows-cl-msvc2022-x86_64.7z",
+            "hash": "b395292386f5c0016bf5c3c01e8632a3a5286560852df21a9f04b2becc6eae2d"
         }
     },
     "shortcuts": [
