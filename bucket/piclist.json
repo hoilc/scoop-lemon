@@ -1,18 +1,18 @@
 {
-    "version": "3.6.1",
+    "version": "3.7.0",
     "description": "An image upload and manage tool, base on PicGo.",
     "homepage": "https://piclist.cn/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://release.piclist.cn/latest/PicList-Setup-3.6.1-x64.exe#/dl.7z",
+            "url": "https://release.piclist.cn/latest/PicList-Setup-3.7.0-x64.exe#/dl.7z",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
-            "hash": "f3857d97b87230e8c232d483417dfd3cb0940e72e073dfe8d00914fa630f1701"
+            "hash": "f15d3450fd450fd1f505d01554a56781d5c06b331a7648129a38fc169130a73a"
         },
         "arm64": {
-            "url": "https://release.piclist.cn/latest/PicList-Setup-3.6.1-arm64.exe#/dl.7z",
+            "url": "https://release.piclist.cn/latest/PicList-Setup-3.7.0-arm64.exe#/dl.7z",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\"",
-            "hash": "ce985c7d49be55d58d2d1f38bb8dda4254a59ed5ee9827f50807ef4d2e6715d9"
+            "hash": "2595db839248cfa37db98988cfd93b7c23efd7f4efa9b8bd80d73cec52b14f8a"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$*\", \"$dir\\resources\\app-update.yml\" -Force -Recurse -ErrorAction SilentlyContinue",
