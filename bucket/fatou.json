@@ -1,16 +1,16 @@
 {
-    "version": "0.28.0",
+    "version": "1.0.0",
     "description": "A language server, formatter, and linter for Julia that never has to run Julia itself.",
     "homepage": "https://fatou.dev",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jolars/fatou/releases/download/v0.28.0/fatou-x86_64-pc-windows-msvc.zip",
-            "hash": "12b7316a015bdedff3e849fb99622ef89405becce4e340d3c9317883f39c605d"
+            "url": "https://github.com/jolars/fatou/releases/download/v1.0.0/fatou-x86_64-pc-windows-msvc.zip",
+            "hash": "6a7f2d79716c7b37925167c1133a8eb3c28ad15426901d31b7baaa54c0f70d9d"
         },
         "arm64": {
-            "url": "https://github.com/jolars/fatou/releases/download/v0.28.0/fatou-aarch64-pc-windows-msvc.zip",
-            "hash": "ff104e3abd6e2a91687d031a9fd5bc90d6b0ae73dff0ec67d48842b233a544a4"
+            "url": "https://github.com/jolars/fatou/releases/download/v1.0.0/fatou-aarch64-pc-windows-msvc.zip",
+            "hash": "d52a9c85f98298fc87674a2f8437dd8d2dfe626e47479013c2a966512cf9614d"
         }
     },
     "bin": "fatou.exe",
