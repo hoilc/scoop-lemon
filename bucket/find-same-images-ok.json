@@ -1,16 +1,16 @@
 {
-    "version": "6.16",
+    "version": "6.26",
     "description": "Find.Same.Images.OK is a software to find the same or similar images and to search for rotated (mirrored) or negative images.",
     "homepage": "https://www.softwareok.eu/?seite=Freeware/Find.Same.Images.OK",
     "license": "Freeware",
     "architecture": {
         "64bit": {
             "url": "https://www.softwareok.eu/Download/Find.Same.Images.OK_Portable_x64.zip",
-            "hash": "7778b94c0306e1ab74134e57480ae9cd6de45a63dbe9111f25d162ac828fa74a"
+            "hash": "873a864f41d9aab41eeb4e65ae6317915df1d8a01bddfbaa14caf6c78e9887b5"
         },
         "32bit": {
             "url": "https://www.softwareok.eu/Download/Find.Same.Images.OK_Portable.zip",
-            "hash": "3cccd7544ac08c6d9caa92c0130a4f1086d7aed2dfd397f384042ae93d72ac7a"
+            "hash": "b42e2b81e2dce8964d664dd93de7a8c8864d501ce344955f3d326a447c7b81fc"
         }
     },
     "extract_dir": "Find.Same.Images.OK",
