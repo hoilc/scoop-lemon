@@ -1,12 +1,12 @@
 {
-    "version": "2.0.0",
+    "version": "2.0.1",
     "description": "轻量高效的剪贴板增强工具，自动保存你复制过的文本、图片、文件、链接和代码",
     "homepage": "https://gitee.com/aiexporter/paster",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://gitee.com/aiexporter/paster/releases/download/v2.0.0/PasterInstallerV2.0.0.exe",
-            "hash": "2539f4093e009d1034c2c2474fc0e8473d57e9037cc58088c7f1aa9059207831"
+            "url": "https://gitee.com/aiexporter/paster/releases/download/v2.0.1/PasterInstallerV2.0.1.exe",
+            "hash": "6f404aa8efecfd94ae7408a87d2907de06e510ffc374cfee725e7ff3c039e301"
         }
     },
     "innosetup": true,
