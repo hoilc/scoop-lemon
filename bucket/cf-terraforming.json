@@ -1,20 +1,20 @@
 {
-    "version": "0.31.0",
+    "version": "0.32.0",
     "description": "A command line utility to facilitate terraforming your existing Cloudflare resources.",
     "homepage": "https://github.com/cloudflare/cf-terraforming",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cloudflare/cf-terraforming/releases/download/v0.31.0/cf-terraforming_0.31.0_windows_amd64.tar.gz",
-            "hash": "a344a8d335f720eaa616ba542bd16bc482bd64f01ff8060c0c3e679687ea8005"
+            "url": "https://github.com/cloudflare/cf-terraforming/releases/download/v0.32.0/cf-terraforming_0.32.0_windows_amd64.tar.gz",
+            "hash": "bd2f2659f6cab468b8310297745113f40dfbeb64cbaa6a74c0de20d753517bbc"
         },
         "32bit": {
-            "url": "https://github.com/cloudflare/cf-terraforming/releases/download/v0.31.0/cf-terraforming_0.31.0_windows_386.tar.gz",
-            "hash": "f5db488d21bd9dc89217ed64f12c478f59256a0bbcfd9447e208c0deba9cab45"
+            "url": "https://github.com/cloudflare/cf-terraforming/releases/download/v0.32.0/cf-terraforming_0.32.0_windows_386.tar.gz",
+            "hash": "1beb0cf80f93bbebbbf64d739f91e73816a10ada627483532874a9228f1e1ad4"
         },
         "arm64": {
-            "url": "https://github.com/cloudflare/cf-terraforming/releases/download/v0.31.0/cf-terraforming_0.31.0_windows_arm64.tar.gz",
-            "hash": "1a864d433288f8fa683ea53c0ab274d955814257060b8ca6f131c576f2298dd8"
+            "url": "https://github.com/cloudflare/cf-terraforming/releases/download/v0.32.0/cf-terraforming_0.32.0_windows_arm64.tar.gz",
+            "hash": "57241d4035e33c4527817481b8cab877390faa7967873086f6ed745b3ed2c421"
         }
     },
     "bin": "cf-terraforming.exe",
