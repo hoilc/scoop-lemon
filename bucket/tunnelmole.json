@@ -1,12 +1,12 @@
 {
-    "version": "2.4.3",
+    "version": "2.4.4",
     "description": "A simple tool to give your locally running HTTP(s) servers a public URL.",
     "homepage": "https://tunnelmole.com",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": "https://tunnelmole.com/downloads/tmole.exe",
-            "hash": "fa4f0c2f4ce44d67d2244a18cf1bb38c0b2243ecd71a7a540e2f66fcebafb838"
+            "hash": "f9215c75c66c5ee3f00821cbd1f07b7b5c3f98abc50ea97453221e2ad268bc06"
         }
     },
     "bin": "tmole.exe",
