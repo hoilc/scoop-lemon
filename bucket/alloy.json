@@ -1,12 +1,12 @@
 {
-    "version": "1.22.0",
+    "version": "1.22.1",
     "description": "Grafana Alloy is an open source OpenTelemetry Collector distribution with built-in Prometheus pipelines and support for metrics, logs, traces, and profiles.",
     "homepage": "https://github.com/grafana/alloy",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/grafana/alloy/releases/download/v1.22.0/alloy-windows-amd64.exe.zip",
-            "hash": "ba0303f8aaa8f7b457015e1454aff509a18358ebe0b583b3b276c5652ca679a7"
+            "url": "https://github.com/grafana/alloy/releases/download/v1.22.1/alloy-windows-amd64.exe.zip",
+            "hash": "999ac275e2fb5c7681aa85bf6057ef4cb85f43eddeeda6f251775741b1451322"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'alloy-*.exe' | Select-Object -First 1 | Rename-Item -NewName 'alloy.exe'",
