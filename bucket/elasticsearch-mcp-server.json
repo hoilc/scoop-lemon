@@ -1,16 +1,16 @@
 {
-    "version": "0.4.6",
+    "version": "0.4.7",
     "description": "Connect to your Elasticsearch data directly from any MCP Client using the Model Context Protocol (MCP).",
     "homepage": "https://github.com/elastic/mcp-server-elasticsearch",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/elastic/mcp-server-elasticsearch/releases/download/v0.4.6/elasticsearch-core-mcp-server-v0.4.6-windows-x86_64.exe#/elasticsearch-mcp-server.exe",
-            "hash": "2e41c466dacba409b98e55ae54a81ff2d050b6fbce08a45e981e76733b63c5d7"
+            "url": "https://github.com/elastic/mcp-server-elasticsearch/releases/download/v0.4.7/elasticsearch-core-mcp-server-v0.4.7-windows-x86_64.exe#/elasticsearch-mcp-server.exe",
+            "hash": "5dbe067c1c05adceb617d7fefdb5d1905e582104f82f24a35fd191ccf5e7383a"
         },
         "arm64": {
-            "url": "https://github.com/elastic/mcp-server-elasticsearch/releases/download/v0.4.6/elasticsearch-core-mcp-server-v0.4.6-windows-arm64.exe#/elasticsearch-mcp-server.exe",
-            "hash": "90d838ffd9b4de74b7eb0d370378033d48f010be3c4154bb277d7fdfdcd440b1"
+            "url": "https://github.com/elastic/mcp-server-elasticsearch/releases/download/v0.4.7/elasticsearch-core-mcp-server-v0.4.7-windows-arm64.exe#/elasticsearch-mcp-server.exe",
+            "hash": "19e175bbf9fd558ccc696fb7fc2c1b695fabdec03c70e140bf4c4b2ca5836174"
         }
     },
     "bin": "elasticsearch-mcp-server.exe",
