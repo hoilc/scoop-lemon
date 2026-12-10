@@ -1,16 +1,16 @@
 {
-    "version": "4.24.0",
+    "version": "4.25.0",
     "description": "Track token usage across AI coding agents from your terminal.",
     "homepage": "https://github.com/junhoyeo/tokscale",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://registry.npmmirror.com/@tokscale/cli-win32-x64-msvc/-/cli-win32-x64-msvc-4.24.0.tgz",
-            "hash": "e56773eb0aa9c6a2ffa1e247f0c034b0d5794f792955aa04c92fb03ff95fbf9d"
+            "url": "https://registry.npmmirror.com/@tokscale/cli-win32-x64-msvc/-/cli-win32-x64-msvc-4.25.0.tgz",
+            "hash": "e21d005ef34932ce1f6b5ad889ee30e008b8fa9f46da0e3ce858348c37c33ace"
         },
         "arm64": {
-            "url": "https://registry.npmmirror.com/@tokscale/cli-win32-arm64-msvc/-/cli-win32-arm64-msvc-4.24.0.tgz",
-            "hash": "cb43059a7b339e51c6880daaebb699bbcbba9399c6e43a556443869ddb0901b4"
+            "url": "https://registry.npmmirror.com/@tokscale/cli-win32-arm64-msvc/-/cli-win32-arm64-msvc-4.25.0.tgz",
+            "hash": "d0d70d27530d70e620f397fe2557cc1cde422eda70e2815ce2be9f3dc71fd9b0"
         }
     },
     "extract_dir": "package\\bin",
