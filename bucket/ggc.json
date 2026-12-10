@@ -1,16 +1,16 @@
 {
-    "version": "8.7.7",
+    "version": "8.7.8",
     "description": "A modern Git CLI tool with both traditional command-line and interactive incremental-search UI.",
     "homepage": "https://github.com/bmf-san/ggc",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bmf-san/ggc/releases/download/v8.7.7/ggc_8.7.7_windows_amd64.zip",
-            "hash": "c7d34c55b1a4ba71843b0a866aec69c48aac28b20862e188d81e27404d61814e"
+            "url": "https://github.com/bmf-san/ggc/releases/download/v8.7.8/ggc_8.7.8_windows_amd64.zip",
+            "hash": "2b1f9098f069887c347b32423e5b445b5d33849030fe2f299a60dc2ad436e597"
         },
         "arm64": {
-            "url": "https://github.com/bmf-san/ggc/releases/download/v8.7.7/ggc_8.7.7_windows_arm64.zip",
-            "hash": "7c88128f2c00cfc3d4adfc311cf27ea0ecc1761453eb4e937674c63c8e83c830"
+            "url": "https://github.com/bmf-san/ggc/releases/download/v8.7.8/ggc_8.7.8_windows_arm64.zip",
+            "hash": "dfb1fc732becd5a9ea1a726de2fd252e5986574b17a0ea49b3e3e164a9a1de93"
         }
     },
     "bin": "ggc.exe",
