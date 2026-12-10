@@ -1,12 +1,12 @@
 {
-    "version": "4.6.10",
+    "version": "4.6.11",
     "description": "Serial to network interface, allows TCP/UDP to serial port connections.",
     "homepage": "https://github.com/cminyard/ser2net",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cminyard/ser2net/releases/download/v4.6.10/Ser2Net-4.6.10-windows.exe",
-            "hash": "27cb33b56201a24650d4af93e3a26a48ff1aedefa0932ce8b946fee3f7e864d5"
+            "url": "https://github.com/cminyard/ser2net/releases/download/v4.6.11/Ser2Net-4.6.11-windows.exe",
+            "hash": "efac7a19de24adf99fc3174d6b4fc6d1fb891bd4c1ad0a53373380020a1d0afc"
         }
     },
     "innosetup": true,
