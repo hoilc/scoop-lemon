@@ -1,16 +1,16 @@
 {
-    "version": "0.13.6",
+    "version": "0.13.7",
     "description": "A CLI that hooks into your Git workflow to capture and index AI agent sessions alongside commits.",
     "homepage": "https://entire.io",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/entireio/cli/releases/download/v0.13.6/entire_windows_amd64.zip",
-            "hash": "1c2802613e38aee3afbc5ee4cd847fb800214d91dcd69c850133ef69a736a257"
+            "url": "https://github.com/entireio/cli/releases/download/v0.13.7/entire_windows_amd64.zip",
+            "hash": "ae3f3cae4c09273656ac2c24db074bba9dce3a899a04abc84208a81fdeb02043"
         },
         "arm64": {
-            "url": "https://github.com/entireio/cli/releases/download/v0.13.6/entire_windows_arm64.zip",
-            "hash": "ad0b0eb2e1d7cb73f382790302de858654c12531143d38e0df0000f01b7ec8ae"
+            "url": "https://github.com/entireio/cli/releases/download/v0.13.7/entire_windows_arm64.zip",
+            "hash": "02071e82869367ce367c6693c5dd9d4b30d6ca733ea4714c33035eb87176e004"
         }
     },
     "bin": [
