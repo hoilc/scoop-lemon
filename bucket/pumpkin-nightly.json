@@ -1,16 +1,16 @@
 {
-    "version": "20261207-3a28fa8",
+    "version": "20261210-5a392a8",
     "description": "(Nightly Build) A Minecraft server built entirely in Rust, offering a fast, efficient, and customizable experience.",
     "homepage": "https://pumpkinmc.org/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
             "url": "https://github.com/Pumpkin-MC/Pumpkin/releases/download/nightly/pumpkin-X64-Windows.exe#/pumpkin.exe",
-            "hash": "69d3429e94886fec47679468b539849e0a536fde1e3f19d6f26ab012ef1a4169"
+            "hash": "2288cdd3b3724dc39d6492cf958339533d2c6162252a441cc0d1c0bc710e63e5"
         },
         "arm64": {
             "url": "https://github.com/Pumpkin-MC/Pumpkin/releases/download/nightly/pumpkin-ARM64-Windows.exe#/pumpkin.exe",
-            "hash": "731527883d0720c121a7e688e305ab697f0cc9420b2f13149a00ad38e59c114d"
+            "hash": "db9eeaed2b3f35602e94921647c3f5b57e6fa4b53b3052f4bddc5bb2210dd55f"
         }
     },
     "pre_install": [
