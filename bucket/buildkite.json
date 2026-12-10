@@ -1,16 +1,16 @@
 {
-    "version": "3.73.0",
+    "version": "3.74.0",
     "description": "The command line interface for Buildkite, a scale-out delivery platform.",
     "homepage": "https://github.com/barnybug/cli53",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/buildkite/cli/releases/download/v3.73.0/bk_3.73.0_windows_amd64.zip",
-            "hash": "ea14230dd3d366e1cd72fe2b102c73d39ade5433df94179eccbe8852e0cb9efa"
+            "url": "https://github.com/buildkite/cli/releases/download/v3.74.0/bk_3.74.0_windows_amd64.zip",
+            "hash": "7d68887c788460f92037b55416e8b6d97ab556113030b5f94619dc40f6440638"
         },
         "arm64": {
-            "url": "https://github.com/buildkite/cli/releases/download/v3.73.0/bk_3.73.0_windows_arm64.zip",
-            "hash": "f7ec436f41f9b8dc6e4168a1e0e96c8d85c7709a8c96e79148f2c2ca40fcde9a"
+            "url": "https://github.com/buildkite/cli/releases/download/v3.74.0/bk_3.74.0_windows_arm64.zip",
+            "hash": "29a144735562a4e13f48bebde709e4a5f208f0f9f8593f08b320ce6e07cef47a"
         }
     },
     "bin": "bk.exe",
