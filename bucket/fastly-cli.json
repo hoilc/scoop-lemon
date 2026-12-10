@@ -1,16 +1,16 @@
 {
-    "version": "17.3.0",
+    "version": "18.0.0",
     "description": "A CLI for interacting with the Fastly platform.",
     "homepage": "https://fastly.dev/reference/cli/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/fastly/cli/releases/download/v17.3.0/fastly_v17.3.0_windows-amd64.zip",
-            "hash": "e78c709a83fa0f5778bbd539e7059517015cf7f740968375c1a3dde1353d3e4c"
+            "url": "https://github.com/fastly/cli/releases/download/v18.0.0/fastly_v18.0.0_windows-amd64.zip",
+            "hash": "b8eb9571f6c9fe7cad873465ed179a37e4c70e24580561220e31f37c73b2c32c"
         },
         "32bit": {
-            "url": "https://github.com/fastly/cli/releases/download/v17.3.0/fastly_v17.3.0_windows-386.zip",
-            "hash": "c9b60a07f8cbe14ea704b0bbd54775f1188393e5ebb75e9049955905b3a49c08"
+            "url": "https://github.com/fastly/cli/releases/download/v18.0.0/fastly_v18.0.0_windows-386.zip",
+            "hash": "bd8594fef0a644e95c94325a183b4be661183c6b74288f1e7ab399985a97b8e7"
         }
     },
     "bin": "fastly.exe",
