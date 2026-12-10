@@ -1,5 +1,5 @@
 {
-    "version": "1.48.0",
+    "version": "1.48.1",
     "description": "Astro CLI makes it easy to create, test and deploy Airflow DAGs to Astronomer.",
     "homepage": "https://github.com/astronomer/astro-cli",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/astronomer/astro-cli/releases/download/v1.48.0/astro_1.48.0_windows_amd64.zip",
-            "hash": "a8f9210d7381bdbb7dac21f80f4a099a48b4b5e0ba2a279fe1beb3bfb4cab151"
+            "url": "https://github.com/astronomer/astro-cli/releases/download/v1.48.1/astro_1.48.1_windows_amd64.zip",
+            "hash": "94fbc816e17c97c08ead875828c1d719f8e9c10c1c62ced6e60e1fa18dffa611"
         },
         "arm64": {
-            "url": "https://github.com/astronomer/astro-cli/releases/download/v1.48.0/astro_1.48.0_windows_arm64.zip",
-            "hash": "5767b4faa398b50c388f0ee07265e836df7826b9d11a55c064654e03ce8cd826"
+            "url": "https://github.com/astronomer/astro-cli/releases/download/v1.48.1/astro_1.48.1_windows_arm64.zip",
+            "hash": "fc7de06859a354a31fa04b6b2edd1aacfe7a02e312fb80adb7ad18e6b1592f40"
         }
     },
     "bin": "astro.exe",
