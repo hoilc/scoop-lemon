@@ -1,16 +1,16 @@
 {
-    "version": "1.30.2",
+    "version": "1.31.0",
     "description": "A plugin for kubectl to manage CloudNativePG cluster in Kubernetes.",
     "homepage": "https://cloudnative-pg.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cloudnative-pg/cloudnative-pg/releases/download/v1.30.2/kubectl-cnpg_1.30.2_windows_x86_64.tar.gz",
-            "hash": "3cd6dae07bc9176a1808b86e8e7f06df438d030c4288fc85e352fc67c355612e"
+            "url": "https://github.com/cloudnative-pg/cloudnative-pg/releases/download/v1.31.0/kubectl-cnpg_1.31.0_windows_x86_64.tar.gz",
+            "hash": "fa21ce5f85957e51626bd98ef4be26e2e01175a3c48f6ffc5111e5ec4de15872"
         },
         "arm64": {
-            "url": "https://github.com/cloudnative-pg/cloudnative-pg/releases/download/v1.30.2/kubectl-cnpg_1.30.2_windows_arm64.tar.gz",
-            "hash": "2b6d289299ad5e3490174e2ba2ade531d9d3c8c8b9e289587e447466b986061a"
+            "url": "https://github.com/cloudnative-pg/cloudnative-pg/releases/download/v1.31.0/kubectl-cnpg_1.31.0_windows_arm64.tar.gz",
+            "hash": "8f0e4faa056baff870274ad1d0a2afb464ec332d5adb485bdbe9fb529a77af71"
         }
     },
     "bin": "kubectl-cnpg.exe",
