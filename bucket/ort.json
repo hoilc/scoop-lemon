@@ -1,11 +1,11 @@
 {
-    "version": "100.0.0",
+    "version": "101.0.0",
     "description": "OSS Review Toolkit (ORT) is a suite of tools to automate software compliance checks.",
     "homepage": "https://oss-review-toolkit.org/",
     "license": "Apache-2.0",
-    "url": "https://github.com/oss-review-toolkit/ort/releases/download/100.0.0/ort-100.0.0.zip",
-    "hash": "f167e087b22df046d4569f86ce3d1a2b186d8a981e30bbd14cf2435845e18129",
-    "extract_dir": "ort-100.0.0",
+    "url": "https://github.com/oss-review-toolkit/ort/releases/download/101.0.0/ort-101.0.0.zip",
+    "hash": "84b71e76b3b0f2005be207b8c76b709f327d194d8b37707fd785c33b89d7b373",
+    "extract_dir": "ort-101.0.0",
     "bin": "bin\\ort.bat",
     "suggest": {
         "JDK 21+": [
