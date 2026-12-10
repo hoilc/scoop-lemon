@@ -1,10 +1,10 @@
 {
-    "version": "20261114-10906ab",
+    "version": "20261210-ba746c3",
     "description": "A compact, single-file Python agent for command-line work.",
     "homepage": "https://github.com/usepr/eva",
     "license": "MIT",
-    "url": "https://raw.githubusercontent.com/usepr/eva/10906abb089236c284c0f1442fefab913f970d47/eva.py",
-    "hash": "f87f64e5dbc3289fc1fd0c11ad810fa802dbe32b5a4c5326abc000431f3696fa",
+    "url": "https://raw.githubusercontent.com/usepr/eva/ba746c3275c7638009db1c9662d5a5d524e1e496/eva.py",
+    "hash": "13e947629307cc63708d14855cfb745761cb73b5c7f24f366ead1d3eab48de71",
     "bin": "eva.py",
     "suggest": {
         "python3": "python"
