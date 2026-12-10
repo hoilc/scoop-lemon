@@ -1,13 +1,13 @@
 {
-    "version": "1.10.0",
+    "version": "1.10.1",
     "description": "A command-line tool for operating Envoy Gateway.",
     "homepage": "https://gateway.envoyproxy.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/envoyproxy/gateway/releases/download/v1.10.0/egctl_v1.10.0_windows_amd64.zip",
+            "url": "https://github.com/envoyproxy/gateway/releases/download/v1.10.1/egctl_v1.10.1_windows_amd64.zip",
             "extract_dir": "bin\\windows\\amd64",
-            "hash": "465b28008618216266fc0de8f56d944a0b7222809942437f8f94d9535510c712"
+            "hash": "19f3c858ce82518616def6d8f25bf8d856eca5381a24a345c025d4a11b28706d"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'egctl' | Select-Object -First 1 | Rename-Item -NewName 'egctl.exe'",
