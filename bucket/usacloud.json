@@ -1,20 +1,20 @@
 {
-    "version": "1.22.12",
+    "version": "1.22.13",
     "description": "A CLI client for the Sakura Cloud.",
     "homepage": "https://github.com/sacloud/usacloud",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sacloud/usacloud/releases/download/v1.22.12/usacloud_windows-amd64.zip",
-            "hash": "663126681b8d1a95705a30df750b75b9765d8cf4c183f11c6286b2cb3f7226f1"
+            "url": "https://github.com/sacloud/usacloud/releases/download/v1.22.13/usacloud_windows-amd64.zip",
+            "hash": "cd30fb680c0451ba12766095aaabe0bdaa0dac25a6f7a928e1ddf1dc762dd9ae"
         },
         "32bit": {
-            "url": "https://github.com/sacloud/usacloud/releases/download/v1.22.12/usacloud_windows-386.zip",
-            "hash": "9c187b0becafa1fd788205bb4dc28c4edccdddea14ece96e2907f12bc045e9cd"
+            "url": "https://github.com/sacloud/usacloud/releases/download/v1.22.13/usacloud_windows-386.zip",
+            "hash": "ef3ba7b1055c8d2f295c56cd1b7a4066d7e87764252c60478201ae1fdaf02945"
         },
         "arm64": {
-            "url": "https://github.com/sacloud/usacloud/releases/download/v1.22.12/usacloud_windows-arm64.zip",
-            "hash": "b348b35d110a82b582c3d10c4584c88f2f2febbb0928158b75f0084c3a3d804c"
+            "url": "https://github.com/sacloud/usacloud/releases/download/v1.22.13/usacloud_windows-arm64.zip",
+            "hash": "4dd25fc0545ad54d473d902cafe00ae09f9d4f4dac5cc6965492992ce4f31c06"
         }
     },
     "bin": "usacloud.exe",
