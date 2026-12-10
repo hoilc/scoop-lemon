@@ -1,16 +1,16 @@
 {
-    "version": "0.8.4",
+    "version": "0.8.5",
     "description": "A modern scalable NoSQL database with BlueQL, designed for performance, scalability and flexibility. Skytable gives you spaces, models, data types, complex collections and more to build powerful experiences.",
     "homepage": "https://skytable.io/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/skytable/skytable/releases/download/v0.8.4/sky-bundle-v0.8.4-x86_64-windows.zip",
-            "hash": "d579869f7b56453a6a353dc9d693be262412b48c0db11de345e5a7b380ed8a79"
+            "url": "https://github.com/skytable/skytable/releases/download/v0.8.5/sky-bundle-v0.8.5-x86_64-windows.zip",
+            "hash": "17a21f752e77dd1897d904ad62bc058839cbcee774a6586429e5b7d6eff002d8"
         },
         "32bit": {
-            "url": "https://github.com/skytable/skytable/releases/download/v0.8.4/sky-bundle-v0.8.4-i686-windows.zip",
-            "hash": "fb2914399ff229e5d91312872c49e18eeffe9cf59e27ef33d5af5505663f43e1"
+            "url": "https://github.com/skytable/skytable/releases/download/v0.8.5/sky-bundle-v0.8.5-i686-windows.zip",
+            "hash": "a210678f6021e13f2666843475b331e47aeff5e4dc0a6c830bef44a34062188c"
         }
     },
     "bin": [
