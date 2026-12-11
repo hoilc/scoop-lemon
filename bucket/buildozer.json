@@ -1,12 +1,12 @@
 {
-    "version": "10.2.0",
+    "version": "10.3.0",
     "description": "Rewrite bazel BUILD files using standard commands.",
     "homepage": "https://github.com/bazelbuild/buildtools",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bazelbuild/buildtools/releases/download/v10.2.0/buildozer-windows-amd64.exe#/buildozer.exe",
-            "hash": "0166ba26a86b4576ac38325b8237a436c16ca0b956694bc933237593993caa17"
+            "url": "https://github.com/bazelbuild/buildtools/releases/download/v10.3.0/buildozer-windows-amd64.exe#/buildozer.exe",
+            "hash": "cd3c8dbf3f9cec1ad8fd8883044a32641e9f5827982937b0b6a109fdae9ddada"
         }
     },
     "bin": "buildozer.exe",
