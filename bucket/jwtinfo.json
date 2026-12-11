@@ -1,16 +1,16 @@
 {
-    "version": "0.8.0",
+    "version": "0.9.0",
     "description": "A command-line tool to get information about JWTs.",
     "homepage": "https://github.com/lmammino/jwtinfo",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lmammino/jwtinfo/releases/download/v0.8.0/jwtinfo-x86_64-pc-windows-msvc.zip",
-            "hash": "c7beec450cfa7514dac07c52725e2bede7411df3d472003b8ca2086588b9fd47"
+            "url": "https://github.com/lmammino/jwtinfo/releases/download/v0.9.0/jwtinfo-x86_64-pc-windows-msvc.zip",
+            "hash": "74392d1a9643604b09abdf7dac0b2d5069a608555c91a4642fa9656e2fe06268"
         },
         "arm64": {
-            "url": "https://github.com/lmammino/jwtinfo/releases/download/v0.8.0/jwtinfo-aarch64-pc-windows-msvc.zip",
-            "hash": "e2d2ea893dec618f7b5a97619e88d93d8dc7b341200ab3095203fd113c5da892"
+            "url": "https://github.com/lmammino/jwtinfo/releases/download/v0.9.0/jwtinfo-aarch64-pc-windows-msvc.zip",
+            "hash": "3c4afe2c7bd6aafad312dd9229aa5412c9e3afb80359196c58ef81492a2a6e2b"
         }
     },
     "bin": "jwtinfo.exe",
