@@ -1,20 +1,20 @@
 {
-    "version": "0.31.0",
+    "version": "0.32.1",
     "description": "A highly configurable CLI tool for writing conventional commits.",
     "homepage": "https://github.com/stefanlogue/meteor",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/stefanlogue/meteor/releases/download/v0.31.0/meteor-windows-amd64.zip",
-            "hash": "688a1e39da57377ddddc005d5c1fa6d8b712467ccba73aa2df09757147bd246b"
+            "url": "https://github.com/stefanlogue/meteor/releases/download/v0.32.1/meteor-windows-amd64.zip",
+            "hash": "16f97649e5e05e2bd1db56fd1df7feb4c8812133915a822e20cac6f18aff20fc"
         },
         "32bit": {
-            "url": "https://github.com/stefanlogue/meteor/releases/download/v0.31.0/meteor-windows-386.zip",
-            "hash": "7dd1b75d8fab88d8c8f4f9412743f3edfa009d9deb952ed49684402512955a1d"
+            "url": "https://github.com/stefanlogue/meteor/releases/download/v0.32.1/meteor-windows-386.zip",
+            "hash": "46d92776de31432646b3063f8e588fc0263edbe1859a8546721976c18b9073e9"
         },
         "arm64": {
-            "url": "https://github.com/stefanlogue/meteor/releases/download/v0.31.0/meteor-windows-arm64.zip",
-            "hash": "7c7d92e626498e403e39fc9797524589f289fb3e9bf80508ba8f0c504435ca60"
+            "url": "https://github.com/stefanlogue/meteor/releases/download/v0.32.1/meteor-windows-arm64.zip",
+            "hash": "87077700772e516a21a35d0b72db7730d7bad97a902e24f2a63b93295b81e5e9"
         }
     },
     "bin": "meteor.exe",
