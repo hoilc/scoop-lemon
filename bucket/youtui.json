@@ -1,16 +1,16 @@
 {
-    "version": "0.0.40",
+    "version": "0.0.41",
     "description": "A simple TUI for YouTube Music.",
     "homepage": "https://github.com/nick42d/youtui",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/youtui-0.0.40/youtui-0.0.40-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "3c8b6423813531a6fa99e27c0d411d62825401acced0a6a24e0bf04af0cdc420"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/youtui-0.0.41/youtui-0.0.41-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "086c21dd06bfc484b41333cd91cbb0bb02ea9810e5e7ae8377718f135e054d6f"
         },
         "arm64": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/youtui-0.0.40/youtui-0.0.40-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "8cd43fd4d63476df17b4bc8d38fcbcc3a8b74fc53c8f93166bc5c8d5c78e1d06"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/youtui-0.0.41/youtui-0.0.41-aarch64-pc-windows-msvc.tar.gz",
+            "hash": "e78673420b33c7b802ef061b15c72097f795d31d25a00b19bccd56dfa0be7e00"
         }
     },
     "bin": "youtui.exe",
