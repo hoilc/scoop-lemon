@@ -1,12 +1,12 @@
 {
-    "version": "2026.12.10",
+    "version": "2026.12.11",
     "description": "A command-line compression benchmark supporting over 100 codecs.",
     "homepage": "https://github.com/powturbo/TurboBench",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/powturbo/TurboBench/releases/download/v2026.12.10/turbobench-windows-x86_64.zip",
-            "hash": "25a6f0d4f4e76d150aaaf3ae265e1cb1f8fd442a73750512e0a990f1e8a188cd",
+            "url": "https://github.com/powturbo/TurboBench/releases/download/v2026.12.11/turbobench-windows-x86_64.zip",
+            "hash": "e6762312a23482398c16c93ba6bfbc97e47f6268547545ae4eebfb99b079b79c",
             "extract_dir": "turbobench-windows-x86_64"
         }
     },
