@@ -1,12 +1,12 @@
 {
-    "version": "0.59.0",
+    "version": "0.59.1",
     "description": "Collection of gadgets for troubleshooting Kubernetes applications using eBPF.",
     "homepage": "https://inspektor-gadget.io",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/inspektor-gadget/inspektor-gadget/releases/download/v0.59.0/kubectl-gadget-windows-amd64-v0.59.0.tar.gz",
-            "hash": "bfeb08ee13e36b2408d3cd544a09f6445dc5f7a571a7a4b99bc6b3a331b21cd9"
+            "url": "https://github.com/inspektor-gadget/inspektor-gadget/releases/download/v0.59.1/kubectl-gadget-windows-amd64-v0.59.1.tar.gz",
+            "hash": "5019c491882bdcdee8e12bb00f5ab0e8868e30c05a6f43abddc6f6b99f8636e1"
         }
     },
     "bin": "kubectl-gadget.exe",
