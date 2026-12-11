@@ -1,12 +1,12 @@
 {
-    "version": "10.2.0",
+    "version": "10.3.0",
     "description": "Format bazel BUILD files with a standard convention.",
     "homepage": "https://github.com/bazelbuild/buildtools",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bazelbuild/buildtools/releases/download/v10.2.0/buildifier-windows-amd64.exe#/buildifier.exe",
-            "hash": "ae9b0632ff4bc56607b9c8512716b7fd63371387136005d25e94ec668f89361d"
+            "url": "https://github.com/bazelbuild/buildtools/releases/download/v10.3.0/buildifier-windows-amd64.exe#/buildifier.exe",
+            "hash": "65e88c94e1c332d7db7853f8c6e017af70970d732eaa0df5062af4e2992fbab3"
         }
     },
     "bin": "buildifier.exe",
