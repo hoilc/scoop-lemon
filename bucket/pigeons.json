@@ -1,12 +1,12 @@
 {
-    "version": "0.2.4",
+    "version": "0.2.6",
     "description": "SSH to any machine without an IP address, behind a NAT or firewall, with no port forwarding and no VPN setup.",
     "homepage": "https://pigeons.computer",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/n0-computer/pigeons/releases/download/v0.2.4/pigeons-v0.2.4-windows-x86_64.zip",
-            "hash": "7ded7b7362e74d3c327596e9f8ad145d94bebfa9592fd0ce4de15014852e6b8b"
+            "url": "https://github.com/n0-computer/pigeons/releases/download/v0.2.6/pigeons-v0.2.6-windows-x86_64.zip",
+            "hash": "5c887d0aa8a24aa75221333db8642e9c8a2208fe4274c7df309e39bdaa59f7be"
         }
     },
     "bin": "pigeons.exe",
