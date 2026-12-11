@@ -1,12 +1,12 @@
 {
-    "version": "1.2.0",
+    "version": "1.2.1",
     "description": "A quick launcher in autohotkey.",
     "homepage": "https://github.com/Nigh/ahko",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Nigh/ahko/releases/download/v1.2.0/ahko.zip",
-            "hash": "11c805aef1404dd4ca957f986718920b70b4656884420a71def87ff0b9a91815"
+            "url": "https://github.com/Nigh/ahko/releases/download/v1.2.1/ahko.zip",
+            "hash": "c51766e158b62a628a6284ed428939e4ba2f951817969d245b7fcb7b7d62c068"
         }
     },
     "pre_install": "if (!(Test-Path \"$persist_dir\\setting.ini\")) { Set-Content -Encoding ASCII -Path \"$dir\\setting.ini\" -Value '[update]','autoupdate=0' }",
