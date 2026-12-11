@@ -1,13 +1,13 @@
 {
-    "version": "0.64.0",
+    "version": "0.64.1",
     "description": "A language binding generator for WebAssembly interface types.",
     "homepage": "https://github.com/bytecodealliance/wit-bindgen",
     "license": "Apache-2.0|MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bytecodealliance/wit-bindgen/releases/download/v0.64.0/wit-bindgen-0.64.0-x86_64-windows.zip",
-            "extract_dir": "wit-bindgen-0.64.0-x86_64-windows",
-            "hash": "baf6d7e74f28530801a742c0f09f024c4e36b578847ce430dc3637afc2def34c"
+            "url": "https://github.com/bytecodealliance/wit-bindgen/releases/download/v0.64.1/wit-bindgen-0.64.1-x86_64-windows.zip",
+            "extract_dir": "wit-bindgen-0.64.1-x86_64-windows",
+            "hash": "faa2ea46b28c6b29dc4e26c399932791394fa22407e89bec553a581124292c90"
         }
     },
     "bin": "wit-bindgen.exe",
