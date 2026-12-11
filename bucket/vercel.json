@@ -1,12 +1,12 @@
 {
-    "version": "68.10.0",
+    "version": "69.0.0",
     "description": "Native CLI for Vercel, a unified platform for building modern applications.",
     "homepage": "https://vercel.com/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://registry.npmmirror.com/@vercel/vc-native-win32-x64/-/vc-native-win32-x64-68.10.0.tgz",
-            "hash": "17cf1f39210106aaddfd2853c47d3307b3311626c29fff3efb45f91f5eb02bb9"
+            "url": "https://registry.npmmirror.com/@vercel/vc-native-win32-x64/-/vc-native-win32-x64-69.0.0.tgz",
+            "hash": "b8834701955476b9222e554be2a0c73dd499925909f20752f75b2a24d2a2dab5"
         }
     },
     "extract_dir": "package\\bin",
