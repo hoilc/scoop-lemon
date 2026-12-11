@@ -1,16 +1,16 @@
 {
-    "version": "0.7.0",
+    "version": "0.8.0",
     "description": "Command line client for the deploybase static site hosting service.",
     "homepage": "https://deploybase.eu",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://dl.deploybase.eu/cli/v0.7.0/deploybase_0.7.0_windows_amd64.zip",
-            "hash": "78a0e8d6d1ca722de5187197f052a0e87d9a06c66291a993faef09f22c20215e"
+            "url": "https://dl.deploybase.eu/cli/v0.8.0/deploybase_0.8.0_windows_amd64.zip",
+            "hash": "5c48b70597bf23a4b747bb45eaff0b4f561fb4ca3c79b04b28775e145999305e"
         },
         "arm64": {
-            "url": "https://dl.deploybase.eu/cli/v0.7.0/deploybase_0.7.0_windows_arm64.zip",
-            "hash": "c08e61f174315153d383f1fbf885cca6a94f0d424bdf6048fb1364380e98e983"
+            "url": "https://dl.deploybase.eu/cli/v0.8.0/deploybase_0.8.0_windows_arm64.zip",
+            "hash": "41d09615ef5a91ce4c7e3c49639d15c4d9f46e2ec416395456d6dc04ab0f86bd"
         }
     },
     "bin": "deploybase.exe",
