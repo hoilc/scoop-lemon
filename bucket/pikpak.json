@@ -7,7 +7,7 @@
         "64bit": {
             "url": "https://download.mypikpak.net/desktop/official_PikPak.exe#/dl.7z",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
-            "hash": "e4b93aeb1a02470a5820aa222737a5ae9bb6d9dabbe9eacc5c3619d25cbc8150"
+            "hash": "6ae31f15da2b8e3d65d3e8d96a3c2f939f25f6a92fd714d0ce444f0e536a3b7c"
         }
     },
     "shortcuts": [
