@@ -1,12 +1,12 @@
 {
-    "version": "3.9.9",
+    "version": "3.9.10",
     "description": "A cross-platform proxy client built on Xray-core.",
     "homepage": "https://incy.cc/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/INCY-DEV/incy-platforms/releases/download/desktop-v3.9.9/incy-windows-portable.zip",
-            "hash": "96d0012794f438685b0d53243fa0ce2d3af5524a49e3ff7d295471eb3b12c00d"
+            "url": "https://github.com/INCY-DEV/incy-platforms/releases/download/desktop-v3.9.10/incy-windows-portable.zip",
+            "hash": "2532e73d7739fddaec57df4b54c8956a514df173d61d8e19e5a2a0ac8db426a1"
         }
     },
     "extract_dir": "incy",
