@@ -1,12 +1,12 @@
 {
-    "version": "1.1.110",
+    "version": "1.1.111",
     "description": "(国内版) Qoder CLI AI 编程助手，将强大的 AI 编程能力直接带入你的终端",
     "homepage": "https://qoder.com.cn/cli",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://static.qoder.com.cn/qoder-cli-cn/releases/1.1.110/qoderclicn-windows-x64.zip",
-            "hash": "f21505833651b499975b65f9a1db575714cf3046e663bed139cc3e530f6306f6"
+            "url": "https://static.qoder.com.cn/qoder-cli-cn/releases/1.1.111/qoderclicn-windows-x64.zip",
+            "hash": "826e1bc2511c9cb8910bde59d02abca8647bb3ab40f4f9b33894ce5529e1de82"
         }
     },
     "bin": "qoderclicn.exe",
