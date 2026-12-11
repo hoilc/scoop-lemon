@@ -1,13 +1,13 @@
 {
-    "version": "3.0.0.4",
+    "version": "3.0.0.6",
     "description": "Extend the function of ASF (ArchiSteamFarm), add several practical commands",
     "homepage": "https://github.com/chr233/ASFEnhance",
     "license": "AGPL-3.0-only",
     "depends": "lemon/archisteamfarm",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chr233/ASFEnhance/releases/download/3.0.0.4/ASFEnhance.zip",
-            "hash": "8c128f84088cf053be744b5964fa749082eb0c25f7e69d566ae38015b209a37b"
+            "url": "https://github.com/chr233/ASFEnhance/releases/download/3.0.0.6/ASFEnhance.zip",
+            "hash": "60b211bf9e4690fa1be3b8559c64adfd6c5c16627c672d27093e8e028b866943"
         }
     },
     "installer": {
