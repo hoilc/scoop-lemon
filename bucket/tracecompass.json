@@ -1,12 +1,12 @@
 {
-    "version": "12.1.0-20260909-1515",
+    "version": "12.2.0-20261210-1719",
     "description": "Eclipse Trace Compass is an open source application to solve performance and reliability issues by reading and analyzing traces and logs of a system.",
     "homepage": "https://eclipse.dev/tracecompass/",
     "license": "EPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://download.eclipse.org/tracecompass/releases/12.1.0/rcp/trace-compass-12.1.0-20260909-1515-win32.win32.x86_64.zip",
-            "hash": "902788819b5cb30998174968099bd17ce1195c850533e06bcda4c0f1fd1dc2fe"
+            "url": "https://download.eclipse.org/tracecompass/releases/12.2.0/rcp/trace-compass-12.2.0-20261210-1719-win32.win32.x86_64.zip",
+            "hash": "443dfd156935f8a8ffdc504180fe410869260a4a2d728637bb01ff082b97fd83"
         }
     },
     "extract_dir": "trace-compass",
