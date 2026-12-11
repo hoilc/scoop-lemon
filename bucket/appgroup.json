@@ -1,12 +1,12 @@
 {
-    "version": "1.6.0",
+    "version": "2.0.0",
     "description": "App Group lets you organize, customize, and launch your apps from the Windows taskbar.",
     "homepage": "https://github.com/iandiv/AppGroup",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/iandiv/AppGroup/releases/download/v1.6.0/AppGroup_v1.6.0.win-x64-Bundled.zip",
-            "hash": "9a98a8c7101eff049f177e75ff7459421fd7b8458fab5ea4524441c53e0e8685"
+            "url": "https://github.com/iandiv/AppGroup/releases/download/v2.0.0/AppGroup_v2.0.0.win-x64-Bundled.zip",
+            "hash": "ef5045625f33b3e76f100f99f4994f59f595b6d6d209872194b0a2061dc6546e"
         }
     },
     "shortcuts": [
