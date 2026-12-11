@@ -1,10 +1,10 @@
 {
-    "version": "0.1.0.0",
+    "version": "0.1.0.1",
     "description": "Packer, compressor detector / unpack info / internal exe tools.",
     "homepage": "http://www.exeinfo.xn.pl/",
     "license": "Freeware",
     "url": "https://github.com/ExeinfoASL/ASL/raw/master/exeinfope.zip",
-    "hash": "26cbdf8ff9e172018668c71c6884294a1a9619c48a64148b11db385779b13194",
+    "hash": "62a2b836766e9b77e26fb079b1ed827bf241790bc8f41b1d81265b306ebb855b",
     "extract_dir": "ExeinfoPe",
     "shortcuts": [
         [
