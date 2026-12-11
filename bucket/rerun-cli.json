@@ -1,12 +1,12 @@
 {
-    "version": "0.46.0",
+    "version": "0.46.1",
     "description": "CLI for Rerun, the time-aware multimodal data stack and visualizations.",
     "homepage": "https://rerun.io/",
     "license": "Apache-2.0|MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rerun-io/rerun/releases/download/0.46.0/rerun-cli-0.46.0-x86_64-pc-windows-msvc.exe#/rerun.exe",
-            "hash": "75371934d6c9ae01d15d908b499ad6f17a3d13b5d785d1baf7b508ddbc42dc3b"
+            "url": "https://github.com/rerun-io/rerun/releases/download/0.46.1/rerun-cli-0.46.1-x86_64-pc-windows-msvc.exe#/rerun.exe",
+            "hash": "ac107539e33116bedc96cbc26adf9e1901a3e1be4324f3679540298be397969b"
         }
     },
     "bin": "rerun.exe",
