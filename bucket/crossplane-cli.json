@@ -1,12 +1,12 @@
 {
-    "version": "2.5.0",
+    "version": "2.5.1",
     "description": "A command-line tool for working with Crossplane, the cloud-native framework for platform engineering.",
     "homepage": "https://docs.crossplane.io/latest/cli/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://cli.crossplane.io/stable/v2.5.0/bin/windows_amd64/crossplane.exe",
-            "hash": "a1de20a2a3375ded8aef59af573d4ed44aa68661a21100b64fe3ec59147299db"
+            "url": "https://cli.crossplane.io/stable/v2.5.1/bin/windows_amd64/crossplane.exe",
+            "hash": "5f51cc7feec2da08ec1754ae3cb8ade6106701877f2c0ac940406f6fa8c2108d"
         }
     },
     "bin": "crossplane.exe",
