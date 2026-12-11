@@ -1,12 +1,12 @@
 {
-    "version": "0.1.22",
+    "version": "0.1.23",
     "description": "A source dependency management tool for Protobuf modules.",
     "homepage": "https://github.com/coralogix/protofetch",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/coralogix/protofetch/releases/download/v0.1.22/protofetch_x86_64-pc-windows-msvc.tar.gz",
-            "hash": "3cc4bdc5fb89a68832ceda1c61e139775b6f6ff7753e11821ae33b44e5da6abc"
+            "url": "https://github.com/coralogix/protofetch/releases/download/v0.1.23/protofetch_x86_64-pc-windows-msvc.tar.gz",
+            "hash": "2c8221a796717e2c3eae887ea4caacbe69ccb4bb62aa09ddf0d728785cc31bb9"
         }
     },
     "extract_dir": "bin",
