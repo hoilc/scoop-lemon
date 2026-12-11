@@ -1,12 +1,12 @@
 {
-    "version": "0.22.0",
+    "version": "0.22.1",
     "description": "A stem extraction studio for musicians and producers that splits songs into vocals, drums, bass, guitar, piano and other parts for practice, transcription and remixing.",
     "homepage": "https://stemdeck.app/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.0/StemDeck-Windows-x64.zip",
-            "hash": "bfdef38e6c105ad42b29fc10bc023d129fd040fab3231635f87dd987aadce5bf"
+            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.1/StemDeck-Windows-x64.zip",
+            "hash": "326f1c99686b87c70f4b724ff27b7c39095ec1a0495832044627dbfb3747be68"
         }
     },
     "shortcuts": [
