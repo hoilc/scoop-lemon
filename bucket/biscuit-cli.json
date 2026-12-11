@@ -1,13 +1,13 @@
 {
-    "version": "0.6.0",
+    "version": "0.7.0",
     "description": "A CLI to generate and inspect biscuit tokens.",
     "homepage": "https://www.biscuitsec.org/",
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/eclipse-biscuit/biscuit-cli/releases/download/0.6.0/biscuit-0.6.0-x86_64-pc-windows-msvc.tar.gz",
-            "extract_dir": "biscuit-0.6.0-x86_64-pc-windows-msvc",
-            "hash": "a5516d14e637b02d4e718c3f2ed492994d318e291ead0926f2ab29b9ca8dbfe4"
+            "url": "https://github.com/eclipse-biscuit/biscuit-cli/releases/download/0.7.0/biscuit-0.7.0-x86_64-pc-windows-msvc.tar.gz",
+            "extract_dir": "biscuit-0.7.0-x86_64-pc-windows-msvc",
+            "hash": "09a331683e877da4a4cb45d13d378a282c172049445e09a67755308c27ab49e7"
         }
     },
     "bin": "biscuit.exe",
