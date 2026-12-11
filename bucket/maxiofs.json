@@ -1,12 +1,12 @@
 {
-    "version": "1.11.0",
+    "version": "1.12.0",
     "description": "A high-performance S3-compatible object storage system built in Go with an embedded web interface.",
     "homepage": "https://maxiofs.com",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MaxIOFS/MaxIOFS/releases/download/v1.11.0/maxiofs-windows-amd64-v1.11.0.exe#/maxiofs.exe",
-            "hash": "3f3b02d3c7490cea33fb97436a3b10f80417afa1a60a1cb9ddb6528528de7eda"
+            "url": "https://github.com/MaxIOFS/MaxIOFS/releases/download/v1.12.0/maxiofs-windows-amd64-v1.12.0.exe#/maxiofs.exe",
+            "hash": "205ed70e3995ae66e848c9b833d0e413cfd033094c21273366b4f77e4008c6dc"
         }
     },
     "bin": "maxiofs.exe",
