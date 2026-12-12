@@ -1,12 +1,12 @@
 {
-    "version": "6314",
+    "version": "6323",
     "description": "(Nightly Build) A personal finance manager developed by KDE.",
     "homepage": "https://kmymoney.org/",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/office/kmymoney/master/windows/kmymoney-master-6314-windows-cl-msvc2022-x86_64.7z",
-            "hash": "0501ef0107a880adc71c01b0878a51937481d158fcf660f3cf719d6ff06b0228"
+            "url": "https://cdn.kde.org/ci-builds/office/kmymoney/master/windows/kmymoney-master-6323-windows-cl-msvc2026-x86_64.7z",
+            "hash": "e2d36bb1bb148d00157b58b9dace5b0248cb240f8e2cdd44f555d98cbf90579d"
         }
     },
     "shortcuts": [
@@ -18,12 +18,12 @@
     "notes": "KMyMoney is NOT portable.",
     "checkver": {
         "url": "https://cdn.kde.org/ci-builds/office/kmymoney/master/windows/",
-        "regex": "kmymoney-master-(\\d+)-windows"
+        "regex": "kmymoney-master-(\\d+)-windows-cl-(?<lib>\\w+)-x86_64\\.7z"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://cdn.kde.org/ci-builds/office/kmymoney/master/windows/kmymoney-master-$version-windows-cl-msvc2022-x86_64.7z"
+                "url": "https://cdn.kde.org/ci-builds/office/kmymoney/master/windows/kmymoney-master-$version-windows-cl-$matchLib-x86_64.7z"
             }
         },
         "hash": {
