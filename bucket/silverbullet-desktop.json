@@ -1,5 +1,5 @@
 {
-    "version": "3.0.1",
+    "version": "3.0.2",
     "description": "SilverBullet+ is a personal knowledge database built on markdown files.",
     "homepage": "https://silverbullet.md/desktop",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://release.silverbullet.md/electron/artifacts/3.0.1/win/x64/SilverBullet-3.0.1-x64-Setup.exe#/dl.7z",
-            "hash": "a13aed7e614f6e0a55d59f992c4debc708a7d54cae9eac10da58b1efe169cea9",
+            "url": "https://release.silverbullet.md/electron/artifacts/3.0.2/win/x64/SilverBullet-3.0.2-x64-Setup.exe#/dl.7z",
+            "hash": "80f5b7ea28cc8e4e513af47777be86c0886f1b1e8cf4dab4a2a6b2b6a8fdf2a8",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\" -Removal"
         }
     },
