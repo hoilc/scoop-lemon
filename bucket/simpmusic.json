@@ -1,12 +1,12 @@
 {
-    "version": "2.7.0",
+    "version": "2.8.0",
     "description": "A cross-platform music app using YouTube Music for backend.",
     "homepage": "https://github.com/maxrave-dev/SimpMusic",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.7.0/SimpMusic-Windows-installer.zip",
-            "hash": "be31b18c65398a86f8f8eb9b73a078e2f3fb6c43a89d9b45fd2793362a0d51ed"
+            "url": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.8.0/SimpMusic-Windows-installer.zip",
+            "hash": "c1771ff3644a95530d14ee23ac9316e9f94fbd8b931c21ae1c414b9b72f2c8c8"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" '*.msix' | Select-Object -First 1 -ExpandProperty FullName | Expand-7zipArchive -Destination \"$dir\" -Removal",
