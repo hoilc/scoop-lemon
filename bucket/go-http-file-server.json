@@ -1,16 +1,16 @@
 {
-    "version": "1.23.1",
+    "version": "1.23.2",
     "description": "A simple command line based HTTP file server to share local file system.",
     "homepage": "https://github.com/mjpclab/go-http-file-server",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mjpclab/go-http-file-server/releases/download/v1.23.1/ghfs-1.23.1-windows-amd64v2.zip",
-            "hash": "d12f9096a17890a4a1495993bc4db39f8b874f6ad47855ead7458845972d5ff2"
+            "url": "https://github.com/mjpclab/go-http-file-server/releases/download/v1.23.2/ghfs-1.23.2-windows-amd64v2.zip",
+            "hash": "3f7d22f4b97f89f145338a515c4a831eb25631040b96d6bbdb0951c527889095"
         },
         "arm64": {
-            "url": "https://github.com/mjpclab/go-http-file-server/releases/download/v1.23.1/ghfs-1.23.1-windows-arm64.zip",
-            "hash": "dd61750a888355d911e47de2eea222ad1007d9c0e47b384dd2cde254f7b564b2"
+            "url": "https://github.com/mjpclab/go-http-file-server/releases/download/v1.23.2/ghfs-1.23.2-windows-arm64.zip",
+            "hash": "2d9b2a7823e4a51353dc098a683bbb2a2138572dd7d29c1c8c225a2351a2a322"
         }
     },
     "bin": "ghfs.exe",
