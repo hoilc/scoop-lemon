@@ -1,17 +1,17 @@
 {
-    "version": "5.5.0",
+    "version": "5.6.0",
     "description": "A tool for converting dictionary files aka glossaries.",
     "homepage": "https://github.com/ilius/pyglossary",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ilius/pyglossary/releases/download/5.5.0/PyGlossary-5.5.0-Windows-X64-dist.zip",
-            "hash": "082c3fbe91c73a4fa67412611936cbe850c3c43364b18eaecae1b46bdedda5f2"
+            "url": "https://github.com/ilius/pyglossary/releases/download/5.6.0/PyGlossaryTk-5.6.0-Windows-X64-dist.zip",
+            "hash": "ee228774708f590fa97bacc08e078ce2eafa791445c61b3edf0811fb1ce4ba84"
         }
     },
     "shortcuts": [
         [
-            "PyGlossary.exe",
+            "PyGlossaryTk.exe",
             "PyGlossary"
         ]
     ],
@@ -24,7 +24,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/ilius/pyglossary/releases/download/$version/PyGlossary-$version-Windows-X64-dist.zip"
+                "url": "https://github.com/ilius/pyglossary/releases/download/$version/PyGlossaryTk-$version-Windows-X64-dist.zip"
             }
         }
     }
