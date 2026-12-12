@@ -1,16 +1,16 @@
 {
-    "version": "2.15.675",
+    "version": "2.15.676",
     "description": "The commandline app for Files.com.",
     "homepage": "https://developers.files.com/cli/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Files-com/files-cli/releases/download/v2.15.675/files-cli_windows_64bit.zip",
-            "hash": "4c63128c569d86991fa1da145a3d638b423164af9759ab1e611555b950cfdb7d"
+            "url": "https://github.com/Files-com/files-cli/releases/download/v2.15.676/files-cli_windows_64bit.zip",
+            "hash": "5c9dc3dbf7e8c28e430755043badc6bad48e7b11a826b357fc49190089cdb8c0"
         },
         "arm64": {
-            "url": "https://github.com/Files-com/files-cli/releases/download/v2.15.675/files-cli_windows_arm64.zip",
-            "hash": "3233b949a75061007ae3b94905c4077d196501a39bb9292330742e6214a9d3dd"
+            "url": "https://github.com/Files-com/files-cli/releases/download/v2.15.676/files-cli_windows_arm64.zip",
+            "hash": "d8ca351693850cc36825f45ccbdc6f8a31cd6c66d884d7c4c66f39031caee63c"
         }
     },
     "bin": "files-cli.exe",
