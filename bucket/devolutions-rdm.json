@@ -1,16 +1,16 @@
 {
-    "version": "2027.1.5.0",
+    "version": "2027.1.6.0",
     "description": "Devolutions Remote Desktop Manager is a remote connection management software for individual, MSPs, and IT professionals.",
     "homepage": "https://devolutions.net/remote-desktop-manager/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.devolutions.net/download/Devolutions.RemoteDesktopManager.win-x64.2027.1.5.0.7z",
-            "hash": "ff40952483f63e6e51f4c91aa78bbb869e5609fba5e9a1382b280ba48d1b75f9"
+            "url": "https://cdn.devolutions.net/download/Devolutions.RemoteDesktopManager.win-x64.2027.1.6.0.7z",
+            "hash": "1ab46b3c891d339710289d737337ec3e069b456d4b449514c07e0907d4548cac"
         },
         "arm64": {
-            "url": "https://cdn.devolutions.net/download/Devolutions.RemoteDesktopManager.win-arm64.2027.1.5.0.7z",
-            "hash": "223e59d42a264062c020d194a633ed883fc5924753b3dd56fd2c8ed9967f7447"
+            "url": "https://cdn.devolutions.net/download/Devolutions.RemoteDesktopManager.win-arm64.2027.1.6.0.7z",
+            "hash": "6c571dc1f23a5e488ea7c1ea19b04d818172179192b98eee2efd28f5fe2e65a5"
         }
     },
     "shortcuts": [
