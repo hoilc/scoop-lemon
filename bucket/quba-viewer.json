@@ -1,12 +1,12 @@
 {
-    "version": "2.0.0",
+    "version": "2.1.0",
     "description": "An open-source application to display structured (i.e., XML) and hybrid (Factur-X/ZUGFeRD PDF) electronic invoices.",
     "homepage": "https://github.com/ZUGFeRD/quba-viewer",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ZUGFeRD/quba-viewer/releases/download/2.0.0/Quba-2.0.0-windows-x64.zip",
-            "hash": "3419d029df7cda6711b736c9e100be91ff252ff552a87aba092ceaa8dbfc1fd5"
+            "url": "https://github.com/ZUGFeRD/quba-viewer/releases/download/v2.1.0/Quba-2.1.0-windows-x64.zip",
+            "hash": "7a6485621ec8c6c8bb5d4b4946cc2d6066711287b3652ee5b5eadafc20a1f7a7"
         }
     },
     "extract_dir": "Quba",
@@ -21,7 +21,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/ZUGFeRD/quba-viewer/releases/download/$version/Quba-$version-windows-x64.zip"
+                "url": "https://github.com/ZUGFeRD/quba-viewer/releases/download/v$version/Quba-$version-windows-x64.zip"
             }
         }
     }
