@@ -1,12 +1,12 @@
 {
-    "version": "2.9.0",
+    "version": "3.0.0",
     "description": "A free, open-source screen sharing tool for private live streams with friends. | 免费开源的私密屏幕共享，支持游戏直播、一起看电影与自部署",
     "homepage": "https://github.com/TNTcraftHIM/Piik",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/TNTcraftHIM/Piik/releases/download/v2.9.0/piik-app-windows-amd64.zip",
-            "hash": "d07c3e71c5175b4e9d205ab6f9fbdd82cfc1bb094e71eeeea4d5dd42648d0152"
+            "url": "https://github.com/TNTcraftHIM/Piik/releases/download/v3.0.0/piik-app-windows-amd64.zip",
+            "hash": "3f627aed18c350d855976897215a53bcc71b9ecae55b8104e2537bb6e87a69df"
         }
     },
     "bin": "piik-app.exe",
