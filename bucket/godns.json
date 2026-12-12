@@ -1,20 +1,20 @@
 {
-    "version": "3.4.7",
+    "version": "3.4.8",
     "description": "A dynamic DNS client tool that supports AliDNS, Cloudflare, Google Domains, DNSPod, HE.net & DuckDNS & DreamHost, etc.",
     "homepage": "https://github.com/TimothyYe/godns",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/TimothyYe/godns/releases/download/v3.4.7/godns_3.4.7_windows_amd64.tar.gz",
-            "hash": "7f31586865ef4041f79602c1b565a32f930115f1c07cd7fef5fd5a93153eb848"
+            "url": "https://github.com/TimothyYe/godns/releases/download/v3.4.8/godns_3.4.8_windows_amd64.tar.gz",
+            "hash": "bc61f1d6ac59b5b8bc2643b79e30805a880afffe9aa22b751787e5abbf5ac3de"
         },
         "32bit": {
-            "url": "https://github.com/TimothyYe/godns/releases/download/v3.4.7/godns_3.4.7_windows_386.tar.gz",
-            "hash": "21b0e64bc0929759869c06c4be7d27dae7c95250348d43d98fe9dabb5fe91e69"
+            "url": "https://github.com/TimothyYe/godns/releases/download/v3.4.8/godns_3.4.8_windows_386.tar.gz",
+            "hash": "6b1deaef844e7001809ac3ce1d2373c9450403c2a7ffc89da3e5d0560844b547"
         },
         "arm64": {
-            "url": "https://github.com/TimothyYe/godns/releases/download/v3.4.7/godns_3.4.7_windows_arm64.tar.gz",
-            "hash": "d69c094305582f339e67ca3d9f6b0f319b2cce2950990520947e69659aae0565"
+            "url": "https://github.com/TimothyYe/godns/releases/download/v3.4.8/godns_3.4.8_windows_arm64.tar.gz",
+            "hash": "a0060d23aa2bc528c408cd3d61495ee76551c0bda469d50ed070f13683b3c20d"
         }
     },
     "bin": "godns.exe",
