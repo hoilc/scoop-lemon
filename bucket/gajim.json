@@ -1,12 +1,12 @@
 {
-    "version": "2.7.0",
+    "version": "2.8.0",
     "description": "A free and fully featured chat app for XMPP.",
     "homepage": "https://gajim.org/",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gajim.org/downloads/2.7/Gajim-Portable-2.7.0-64bit.exe#/dl.7z",
-            "hash": "e79833517ba5f02f2d9cc23a4e9e5e149aaec322fa1af5f4e88535f7df1ee86e"
+            "url": "https://gajim.org/downloads/2.8/Gajim-2.8.0-Portable.exe#/dl.7z",
+            "hash": "bc092c7a8b915a472998f9afe8ea3558a4d9a55fce41f870b4717a4eea33b10a"
         }
     },
     "shortcuts": [
@@ -23,7 +23,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gajim.org/downloads/$majorVersion.$minorVersion/Gajim-Portable-$version-64bit.exe#/dl.7z"
+                "url": "https://gajim.org/downloads/$majorVersion.$minorVersion/Gajim-$version-Portable.exe#/dl.7z"
             }
         }
     }
