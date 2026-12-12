@@ -1,10 +1,10 @@
 {
-    "version": "2027.1.5.0",
+    "version": "2027.1.6.0",
     "description": "The remote connection launching tool for Devolutions Server & Devolutions Hub Business.",
     "homepage": "https://devolutions.net/launcher/",
     "license": "Proprietary",
-    "url": "https://cdn.devolutions.net/download/Setup.Devolutions.Launcher.2027.1.5.0.msi",
-    "hash": "d05b3d7214ac698e7ecc49b2f19016835c043d6a626142ef481ce3f5773b298e",
+    "url": "https://cdn.devolutions.net/download/Setup.Devolutions.Launcher.2027.1.6.0.msi",
+    "hash": "1d73093c9374616ed7e683c99e5c997c8d8423016caa16eb64117cbbc4bae8b3",
     "architecture": {
         "64bit": {
             "shortcuts": [
