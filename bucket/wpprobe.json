@@ -1,20 +1,20 @@
 {
-    "version": "0.12.13",
+    "version": "0.13.0",
     "description": "A fast WordPress plugin enumeration tool.",
     "homepage": "https://github.com/Chocapikk/wpprobe",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Chocapikk/wpprobe/releases/download/v0.12.13/wpprobe_v0.12.13_windows_amd64.exe#/wpprobe.exe",
-            "hash": "538e8ca9ce767ec93decfa867e35293018da42bae4c40b622e47947c0bb8e581"
+            "url": "https://github.com/Chocapikk/wpprobe/releases/download/v0.13.0/wpprobe_v0.13.0_windows_amd64.exe#/wpprobe.exe",
+            "hash": "96497a538519e5f354c469a44db912b10284a0ea89345de5822bb8bdf98ce496"
         },
         "32bit": {
-            "url": "https://github.com/Chocapikk/wpprobe/releases/download/v0.12.13/wpprobe_v0.12.13_windows_386.exe#/wpprobe.exe",
-            "hash": "abb74a3d5fb19b724bb77cdf29b2fd10ec42c83d3f5cfa830be9b88b2aca1f4f"
+            "url": "https://github.com/Chocapikk/wpprobe/releases/download/v0.13.0/wpprobe_v0.13.0_windows_386.exe#/wpprobe.exe",
+            "hash": "1b53c0776e1403309c51a7b06352727de6076f4d5f0e80def9aaddd726770ef7"
         },
         "arm64": {
-            "url": "https://github.com/Chocapikk/wpprobe/releases/download/v0.12.13/wpprobe_v0.12.13_windows_arm64.exe#/wpprobe.exe",
-            "hash": "c482044f300c61afbf2ce42eb66ca802f557100a2604b031e71b258be668b72a"
+            "url": "https://github.com/Chocapikk/wpprobe/releases/download/v0.13.0/wpprobe_v0.13.0_windows_arm64.exe#/wpprobe.exe",
+            "hash": "546b9aa2a3ba6b6b36ab75c3c7f987f9bec16aa2667557e5e8a3d1e674f2fa8c"
         }
     },
     "bin": "wpprobe.exe",
