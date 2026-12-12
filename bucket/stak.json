@@ -12,8 +12,8 @@
     "bin": [
         "stak.exe",
         "stak-compile.exe",
-        "stak-interpret.exe",
-        "stak-repl.exe"
+        "stak-repl.exe",
+        "stak-vm.exe"
     ],
     "checkver": "github",
     "autoupdate": {
