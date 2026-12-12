@@ -1,12 +1,12 @@
 {
-    "version": "1.4.1",
+    "version": "1.4.2",
     "description": "A free and open-source packet capture tool. | 开源免费的抓包软件",
     "homepage": "https://github.com/wanghongenpin/proxypin",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/wanghongenpin/proxypin/releases/download/v1.4.1/proxypin-windows-1.4.1.zip",
-            "hash": "9f16e457c319e94e54f54aad4487e23c3226129b2402c716671583ec7d7fcf64"
+            "url": "https://github.com/wanghongenpin/proxypin/releases/download/v1.4.2/proxypin-windows-1.4.2.zip",
+            "hash": "df420caeb8567620ac3b39c26c0191fd98a2215830ece9330b420bf44cba91dd"
         }
     },
     "extract_dir": "ProxyPin",
