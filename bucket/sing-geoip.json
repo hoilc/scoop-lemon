@@ -1,15 +1,15 @@
 {
-    "version": "20261112",
+    "version": "20261212",
     "description": "GeoIP database for sing-box.",
     "homepage": "https://sing-box.sagernet.org/configuration/route/geoip/",
     "license": "GPL-3.0-or-later",
     "url": [
-        "https://github.com/SagerNet/sing-geoip/releases/download/20261112/geoip.db",
-        "https://github.com/SagerNet/sing-geoip/releases/download/20261112/geoip-cn.db"
+        "https://github.com/SagerNet/sing-geoip/releases/download/20261212/geoip.db",
+        "https://github.com/SagerNet/sing-geoip/releases/download/20261212/geoip-cn.db"
     ],
     "hash": [
-        "0da32148f688ba65c0c6b2e2e0b1e6261802534819545d6fd2e3c8e71322825e",
-        "b521624fd22ce8dd8d1df31abe1f6ab88639d595728a3fed85d38db5eadbef8c"
+        "093703c41bc539eefa0d6f70c20219166739608001716cc3ce746396e2ac63ed",
+        "e2a2c32858d71a28cbc76f5064d91dac23eeb38545c86f48520ccd52c487286a"
     ],
     "notes": "GeoIP is deprecated in sing-box 1.8.0 and removed in sing-box 1.12.0",
     "suggest": {
