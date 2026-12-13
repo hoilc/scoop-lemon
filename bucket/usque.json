@@ -1,16 +1,16 @@
 {
-    "version": "4.2.1",
+    "version": "4.3.0",
     "description": "An open-source reimplementation of the Cloudflare WARP client's MASQUE mode.",
     "homepage": "https://github.com/Diniboy1123/usque",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Diniboy1123/usque/releases/download/v4.2.1/usque_4.2.1_windows_amd64.zip",
-            "hash": "f6f7f0a1a2bc9bcc15cf563ec1f892d00690a92c086b23ed3211b802209099e7"
+            "url": "https://github.com/Diniboy1123/usque/releases/download/v4.3.0/usque_4.3.0_windows_amd64.zip",
+            "hash": "d480f249080c048183c8a111e4df5934bed6c90b973117b79bf0c0119d655cb1"
         },
         "arm64": {
-            "url": "https://github.com/Diniboy1123/usque/releases/download/v4.2.1/usque_4.2.1_windows_arm64.zip",
-            "hash": "52f62bc45dc7b0a1910c92f76286d1970b8ca76a4aee1aa62de22140f02af131"
+            "url": "https://github.com/Diniboy1123/usque/releases/download/v4.3.0/usque_4.3.0_windows_arm64.zip",
+            "hash": "3ab8e8569c832585864a566aadd628f8ff2e854f5300c20f7f4bd651675ce4fb"
         }
     },
     "bin": "usque.exe",
