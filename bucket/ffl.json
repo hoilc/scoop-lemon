@@ -1,10 +1,10 @@
 {
-    "version": "4.2.5",
+    "version": "4.3.0",
     "description": "A command-line tool that turns any file or folder into a secure HTTPS link, allowing two computers to simply and securely transfer files using real peer-to-peer (WebRTC) connections.",
     "homepage": "https://github.com/nuwainfo/ffl",
     "license": "Apache-2.0",
-    "url": "https://github.com/nuwainfo/ffl/releases/download/v4.2.5/ffl.com",
-    "hash": "6baa7f04b1ff75ae77e2a82fb127595e6db2ab0c1caaa7427e56fcbb926ab9d1",
+    "url": "https://github.com/nuwainfo/ffl/releases/download/v4.3.0/ffl.com",
+    "hash": "b6245fd828399a5b36d0b7cd34d594a860b2cc1407756263bf2305e0a368f72e",
     "bin": "ffl.com",
     "checkver": "github",
     "autoupdate": {
