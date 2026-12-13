@@ -1,12 +1,12 @@
 {
-    "version": "2669",
+    "version": "2671",
     "description": "(Nightly Build) A lightweight infinite whiteboard built for simplicity and high performance.",
     "homepage": "https://apps.kde.org/drawy/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/graphics/drawy/master/windows/drawy-master-2669-windows-cl-msvc2026-x86_64.7z",
-            "hash": "5de98f2c4f0942925fe15a8e667c5fc7f584ef50631f915c75815c8737c3bb17"
+            "url": "https://cdn.kde.org/ci-builds/graphics/drawy/master/windows/drawy-master-2671-windows-cl-msvc2026-x86_64.7z",
+            "hash": "2f089a15df6dd157734a4654b8736d64339633569bb5c18f86b9084f73bffa1f"
         }
     },
     "shortcuts": [
