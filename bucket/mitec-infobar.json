@@ -1,13 +1,13 @@
 {
     "version": "4.6.2",
     "description": "A versatile tool not only for programmers but also for ordinary geeks.",
-    "homepage": "https://www.mitec.cz/wp/mib/",
+    "homepage": "https://www.mitec.cz/mib.html",
     "license": {
         "identifier": "Proprietary",
-        "url": "https://www.mitec.cz/wp/support/"
+        "url": "https://www.mitec.cz/support.html#eula"
     },
-    "url": "https://www.mitec.cz/wp/files/InfoBar_Setup.exe",
-    "hash": "45e3f6524fcaa74e92458b9e9271aaab0bfd6c7aea005f950585975a07060fa7",
+    "url": "https://www.mitec.cz/files/InfoBar_Setup.exe",
+    "hash": "6808673eb693870150e06b650e27b89785c8a21a01b2b067891685563e549a3a",
     "innosetup": true,
     "architecture": {
         "64bit": {
@@ -28,10 +28,10 @@
         }
     },
     "checkver": {
-        "url": "https://www.mitec.cz/webupdate.html",
-        "regex": "<META NAME=\"INFOBARVersion\" CONTENT=\"([\\d.]+)\\.0\">"
+        "url": "https://www.mitec.cz/xml/vh_infobar.xml",
+        "regex": "<VERSION>([\\d.]+)</VERSION>\\s*<DATE>\\d{1,2}\\.\\d{1,2}\\.\\d{4}</DATE>"
     },
     "autoupdate": {
-        "url": "https://www.mitec.cz/wp/files/InfoBar_Setup.exe"
+        "url": "https://www.mitec.cz/files/InfoBar_Setup.exe"
     }
 }

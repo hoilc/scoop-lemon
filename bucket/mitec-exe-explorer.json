@@ -1,13 +1,13 @@
 {
     "version": "4.0.0",
     "description": "An executable file explorer for OS/2, NE, PE32, PE32+ and VxD file types.",
-    "homepage": "https://www.mitec.cz/wp/mee/",
+    "homepage": "https://www.mitec.cz/mee.html",
     "license": {
         "identifier": "Proprietary",
-        "url": "https://www.mitec.cz/wp/support/"
+        "url": "https://www.mitec.cz/support.html#eula"
     },
-    "url": "https://www.mitec.cz/wp/files/EXE.zip",
-    "hash": "45e3f6524fcaa74e92458b9e9271aaab0bfd6c7aea005f950585975a07060fa7",
+    "url": "https://www.mitec.cz/files/EXE.zip",
+    "hash": "4372083346a17b750c982fdcfa74a15c076c50678f71fb41d918ec4e11a0bfca",
     "architecture": {
         "64bit": {
             "shortcuts": [
@@ -27,10 +27,10 @@
         }
     },
     "checkver": {
-        "url": "https://www.mitec.cz/webupdate.html",
-        "regex": "<META NAME=\"EXEVersion\" CONTENT=\"([\\d.]+)\\.0\">"
+        "url": "https://www.mitec.cz/xml/vh_exe.xml",
+        "regex": "<VERSION>([\\d.]+)</VERSION>\\s*<DATE>\\d{1,2}\\.\\d{1,2}\\.\\d{4}</DATE>"
     },
     "autoupdate": {
-        "url": "https://www.mitec.cz/wp/files/EXE.zip"
+        "url": "https://www.mitec.cz/files/EXE.zip"
     }
 }

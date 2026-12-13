@@ -1,13 +1,13 @@
 {
     "version": "7.1.0",
     "description": "A powerful hexadecimal editor with many features.",
-    "homepage": "https://www.mitec.cz/wp/mhex/",
+    "homepage": "https://www.mitec.cz/mhex.html",
     "license": {
         "identifier": "Proprietary",
-        "url": "https://www.mitec.cz/wp/support/"
+        "url": "https://www.mitec.cz/support.html#eula"
     },
-    "url": "https://www.mitec.cz/wp/files/HEXEdit.zip",
-    "hash": "45e3f6524fcaa74e92458b9e9271aaab0bfd6c7aea005f950585975a07060fa7",
+    "url": "https://www.mitec.cz/files/HEXEdit.zip",
+    "hash": "cfe264a121c560d69e2bb95512be407f374164f2f79d0ddc4ceb7a8d0a09c788",
     "shortcuts": [
         [
             "HEXEdit.exe",
@@ -15,10 +15,10 @@
         ]
     ],
     "checkver": {
-        "url": "https://www.mitec.cz/webupdate.html",
-        "regex": "<META NAME=\"HEXVersion\" CONTENT=\"([\\d.]+)\\.0\">"
+        "url": "https://www.mitec.cz/xml/vh_hex.xml",
+        "regex": "<VERSION>([\\d.]+)</VERSION>\\s*<DATE>\\d{1,2}\\.\\d{1,2}\\.\\d{4}</DATE>"
     },
     "autoupdate": {
-        "url": "https://www.mitec.cz/wp/files/HEXEdit.zip"
+        "url": "https://www.mitec.cz/files/HEXEdit.zip"
     }
 }

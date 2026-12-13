@@ -1,13 +1,13 @@
 {
     "version": "5.3.0",
     "description": "MiTeC Task Manager DeLuxe (TMX) is a full-featured task manager replacement that offers powerful features with many more enhancements.",
-    "homepage": "https://www.mitec.cz/wp/tmx/",
+    "homepage": "https://www.mitec.cz/tmx.html",
     "license": {
         "identifier": "Proprietary",
-        "url": "https://www.mitec.cz/wp/support/"
+        "url": "https://www.mitec.cz/support.html#eula"
     },
-    "url": "https://www.mitec.cz/wp/files/TMX.zip",
-    "hash": "45e3f6524fcaa74e92458b9e9271aaab0bfd6c7aea005f950585975a07060fa7",
+    "url": "https://www.mitec.cz/files/TMX.zip",
+    "hash": "b417589c11103c0dcdef9f38a9f7142dc760ca084714eead23b951422663f767",
     "architecture": {
         "64bit": {
             "bin": [
@@ -34,10 +34,10 @@
         }
     },
     "checkver": {
-        "url": "https://www.mitec.cz/webupdate.html",
-        "regex": "<META NAME=\"TMXVersion\" CONTENT=\"([\\d.]+)\\.0\">"
+        "url": "https://www.mitec.cz/xml/vh_tmx.xml",
+        "regex": "<VERSION>([\\d.]+)</VERSION>\\s*<DATE>\\d{1,2}\\.\\d{1,2}\\.\\d{4}</DATE>"
     },
     "autoupdate": {
-        "url": "https://www.mitec.cz/wp/files/TMX.zip"
+        "url": "https://www.mitec.cz/files/TMX.zip"
     }
 }

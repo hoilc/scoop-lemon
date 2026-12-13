@@ -1,12 +1,12 @@
 {
     "version": "16.0.0",
     "description": "A tool that provides complex system information about your computer software and hardware environment.",
-    "homepage": "https://www.mitec.cz/wp/msix/",
+    "homepage": "https://www.mitec.cz/msix.html",
     "license": {
         "identifier": "Proprietary",
-        "url": "https://www.mitec.cz/wp/support/"
+        "url": "https://www.mitec.cz/support.html#eula"
     },
-    "url": "https://www.mitec.cz/wp/files/MSIX.zip",
+    "url": "https://www.mitec.cz/files/MSIX.zip",
     "hash": "a7ae03e7172afa128565b2f8e148869678b3e543c65ba16f219ff87139986976",
     "architecture": {
         "64bit": {
@@ -27,9 +27,10 @@
         }
     },
     "checkver": {
-        "regex": "changelog-scroll-wrapper.*?<b>([\\d.]+)</b>.+?<b>\\d{1,2}\\.\\d{1,2}\\.\\d{4}</b>"
+        "url": "https://www.mitec.cz/xml/vh_msics.xml",
+        "regex": "<VERSION>([\\d.]+)</VERSION>\\s*<DATE>\\d{1,2}\\.\\d{1,2}\\.\\d{4}</DATE>"
     },
     "autoupdate": {
-        "url": "https://www.mitec.cz/wp/files/MSIX.zip"
+        "url": "https://www.mitec.cz/files/MSIX.zip"
     }
 }

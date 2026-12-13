@@ -1,18 +1,18 @@
 {
     "version": "7.0.0",
     "description": "A multi-threaded ICMP, Port, IP, NetBIOS/NetBT, ActiveDirectory and SNMP scanner with many advanced features.",
-    "homepage": "https://www.mitec.cz/wp/mns/",
+    "homepage": "https://www.mitec.cz/mns.html",
     "license": {
         "identifier": "Proprietary",
-        "url": "https://www.mitec.cz/wp/support/"
+        "url": "https://www.mitec.cz/support.html#eula"
     },
-    "url": "https://www.mitec.cz/wp/files/NetScanner.zip",
-    "hash": "45e3f6524fcaa74e92458b9e9271aaab0bfd6c7aea005f950585975a07060fa7",
+    "url": "https://www.mitec.cz/files/NetScan.zip",
+    "hash": "55094a30fbeb32a182dab145fa7043f2dd28e27a180ffb3fa339523b38fd52bb",
     "architecture": {
         "64bit": {
             "shortcuts": [
                 [
-                    "NetScanner64.exe",
+                    "NetScan64.exe",
                     "MiTeC Network Scanner"
                 ]
             ]
@@ -20,17 +20,17 @@
         "32bit": {
             "shortcuts": [
                 [
-                    "NetScanner.exe",
+                    "NetScan.exe",
                     "MiTeC Network Scanner"
                 ]
             ]
         }
     },
     "checkver": {
-        "url": "https://www.mitec.cz/webupdate.html",
-        "regex": "<META NAME=\"NETSCANVersion\" CONTENT=\"([\\d.]+)\\.0\">"
+        "url": "https://www.mitec.cz/xml/vh_ns.xml",
+        "regex": "<VERSION>([\\d.]+)</VERSION>\\s*<DATE>\\d{1,2}\\.\\d{1,2}\\.\\d{4}</DATE>"
     },
     "autoupdate": {
-        "url": "https://www.mitec.cz/wp/files/NetScanner.zip"
+        "url": "https://www.mitec.cz/files/NetScan.zip"
     }
 }
