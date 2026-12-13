@@ -1,18 +1,18 @@
 {
-    "version": "1.99.0",
+    "version": "1.100.0",
     "description": "A Prometheus exporter for Redis metrics.",
     "homepage": "https://github.com/oliver006/redis_exporter",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/oliver006/redis_exporter/releases/download/v1.99.0/redis_exporter-v1.99.0.windows-amd64.zip",
-            "hash": "3bb7cb858edf121f87e17c675b3842e551f5237e39e09ebe2bb1655d99e410d1",
-            "extract_dir": "redis_exporter-v1.99.0.windows-amd64"
+            "url": "https://github.com/oliver006/redis_exporter/releases/download/v1.100.0/redis_exporter-v1.100.0.windows-amd64.zip",
+            "hash": "f436cf79cf0089f37559ab12f6b090ffe69be54f467e569e7972639c6afe5d0e",
+            "extract_dir": "redis_exporter-v1.100.0.windows-amd64"
         },
         "32bit": {
-            "url": "https://github.com/oliver006/redis_exporter/releases/download/v1.99.0/redis_exporter-v1.99.0.windows-386.zip",
-            "hash": "5f5e9893032c2117b95ecf8421651e0aaa602c4350cecc2da71ec6a570d98b9f",
-            "extract_dir": "redis_exporter-v1.99.0.windows-386"
+            "url": "https://github.com/oliver006/redis_exporter/releases/download/v1.100.0/redis_exporter-v1.100.0.windows-386.zip",
+            "hash": "aa51db29f5bc76ddb2c3c4b6348e4ae08c002181919554cc2ea6edd6e326705d",
+            "extract_dir": "redis_exporter-v1.100.0.windows-386"
         }
     },
     "bin": "redis_exporter.exe",
