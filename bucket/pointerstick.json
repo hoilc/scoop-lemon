@@ -1,16 +1,16 @@
 {
-    "version": "7.22",
+    "version": "7.27",
     "description": "PointerStick is a portable tool that presents on the Windows Desktop a virtual pointer stick, for example for Presentations.",
     "homepage": "https://www.softwareok.eu/?seite=Freeware/PointerStick",
     "license": "Freeware",
     "architecture": {
         "64bit": {
             "url": "https://www.softwareok.eu/Download/PointerStick_x64.zip",
-            "hash": "0c508b373da2b55193a7125240869e292826b6cc4782f415fe910fba56993ccb"
+            "hash": "e1d52c632a6da30ebe52a24eb5383f615df4af7ee9230e44169c45af076d76f8"
         },
         "32bit": {
             "url": "https://www.softwareok.eu/Download/PointerStick.zip",
-            "hash": "b53803a1cdecc0478cb462e3394a75fe8e09c1d5470e253c9e3e2ffc778b1b17"
+            "hash": "eadaf86b4ddeef538a4f2a05f1d0eae9c2b18465dfec74cf92df94208a5bb040"
         }
     },
     "shortcuts": [
