@@ -1,13 +1,13 @@
 {
-    "version": "1.66.0",
+    "version": "1.66.1",
     "description": "An extremely fast PHP linter, formatter, and static analyzer, written in Rust.",
     "homepage": "https://mago.carthage.software/",
     "license": "Apache-2.0|MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/carthage-software/mago/releases/download/1.66.0/mago-1.66.0-x86_64-pc-windows-gnu.tar.gz",
-            "extract_dir": "mago-1.66.0-x86_64-pc-windows-gnu",
-            "hash": "a1ddaf43cde6854c43b1d6d7a1820a138be5812b85daad73fa44bf2f306b1a4b"
+            "url": "https://github.com/carthage-software/mago/releases/download/1.66.1/mago-1.66.1-x86_64-pc-windows-gnu.tar.gz",
+            "extract_dir": "mago-1.66.1-x86_64-pc-windows-gnu",
+            "hash": "ed81b2df9b941707e9ddcdf573cff38ba1757ad0d14a98794046b1be33313131"
         }
     },
     "bin": "mago.exe",
