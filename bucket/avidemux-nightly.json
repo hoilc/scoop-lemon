@@ -1,12 +1,12 @@
 {
-    "version": "20261206",
+    "version": "20261213",
     "description": "A video editor designed for simple cutting, filtering and encoding tasks.",
     "homepage": "http://avidemux.sourceforge.net/",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "http://www.avidemux.org/nightly/win64/avidemux_mingw64_20261206.zip",
-            "hash": "52c9f3aa41850f63046cbd813f1d53da593854eac6b9f5d60fd92b4f6b3a9650",
+            "url": "http://www.avidemux.org/nightly/win64/avidemux_mingw64_20261213.zip",
+            "hash": "b4a836230a97fac5e7913a786cd26d2192eb601184998f13d0541b790972d61c",
             "extract_dir": "avidemux64"
         }
     },
