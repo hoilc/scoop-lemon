@@ -1,13 +1,13 @@
 {
-    "version": "3.7.3",
+    "version": "3.7.4",
     "description": "A X.509 certificate linter that checks for consistency with standards (e.g. RFC 5280) and other relevant PKI requirements.",
     "homepage": "https://github.com/zmap/zlint",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zmap/zlint/releases/download/v3.7.3/zlint_3.7.3_Windows_x86_64.tar.gz",
-            "extract_dir": "zlint_3.7.3_Windows_x86_64",
-            "hash": "df7bb5960751d0e79368644a3b39feebfbee7f9e859913f3713ded69397a3486"
+            "url": "https://github.com/zmap/zlint/releases/download/v3.7.4/zlint_3.7.4_Windows_x86_64.tar.gz",
+            "extract_dir": "zlint_3.7.4_Windows_x86_64",
+            "hash": "2752ce70aa9428b1384ed0c8004308064022b4713bc6c7eee441d8335cc2616b"
         }
     },
     "bin": "zlint.exe",
