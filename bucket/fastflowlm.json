@@ -1,12 +1,12 @@
 {
-    "version": "1.0.15",
+    "version": "1.0.16",
     "description": "Run LLMs on AMD Ryzen™ AI NPUs in minutes.",
     "homepage": "https://fastflowlm.com/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/FastFlowLM/FastFlowLM/releases/download/v1.0.15/fastflowlm_1.0.15_windows_amd64.zip",
-            "hash": "1fc900702332c9570e3f7aa443d4397a850474f3c70ae963e532a68b2fc42760"
+            "url": "https://github.com/FastFlowLM/FastFlowLM/releases/download/v1.0.16/fastflowlm_1.0.16_windows_amd64.zip",
+            "hash": "a0cdc96e75818cf73d3f38cf05133b949d37ddf665cd5a0378b2ae51872a6338"
         }
     },
     "bin": "flm.exe",
