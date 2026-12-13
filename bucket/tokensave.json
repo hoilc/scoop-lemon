@@ -1,16 +1,16 @@
 {
-    "version": "7.17.3",
+    "version": "7.19.1",
     "description": "A comprehensive code intelligence MCP server for AI coding agents.",
     "homepage": "https://github.com/aovestdipaperino/tokensave",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aovestdipaperino/tokensave/releases/download/v7.17.3/tokensave-v7.17.3-x86_64-windows.zip",
-            "hash": "302bbcf4e8edda204737e2b0e04b6bcabd60a92bdc155bcc9b22b8d79566ecf1"
+            "url": "https://github.com/aovestdipaperino/tokensave/releases/download/v7.19.1/tokensave-v7.19.1-x86_64-windows.zip",
+            "hash": "12dba64abd87ba4cdf991c69a2f7100593b6ccd209ebac4f8dbd390a7a354582"
         },
         "arm64": {
-            "url": "https://github.com/aovestdipaperino/tokensave/releases/download/v7.17.3/tokensave-v7.17.3-aarch64-windows.zip",
-            "hash": "337783d8e63fbd58ea5ba802d433e5ab203e8521e05603284a58a706b5fb2ee4"
+            "url": "https://github.com/aovestdipaperino/tokensave/releases/download/v7.19.1/tokensave-v7.19.1-aarch64-windows.zip",
+            "hash": "304b887283a53d7000919f4e9a76efae29c33d514a65436567c06c3bbdf5c980"
         }
     },
     "bin": "tokensave.exe",
