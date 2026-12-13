@@ -1,16 +1,16 @@
 {
-    "version": "0.54.1",
+    "version": "0.55.0",
     "description": "A command line interface for interacting with Pipelines-as-Code for Tekton.",
     "homepage": "https://pipelinesascode.com/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/openshift-pipelines/pipelines-as-code/releases/download/v0.54.1/tkn-pac_0.54.1_windows_x86_64.zip",
-            "hash": "28373a66b22ebf1d5e53042edefcafce8e889ff6613d5f58f7fc9917cda42a66"
+            "url": "https://github.com/openshift-pipelines/pipelines-as-code/releases/download/v0.55.0/tkn-pac_0.55.0_windows_x86_64.zip",
+            "hash": "48df1d2f1f77f0147a5eaed79c3e4fb6282566c5bcc3ddde84295ec2a69a3e4c"
         },
         "arm64": {
-            "url": "https://github.com/openshift-pipelines/pipelines-as-code/releases/download/v0.54.1/tkn-pac_0.54.1_windows_arm64.zip",
-            "hash": "c4dea73beb446d7165444b087a7dab5e62261e42ce65245e8bf45750342e6411"
+            "url": "https://github.com/openshift-pipelines/pipelines-as-code/releases/download/v0.55.0/tkn-pac_0.55.0_windows_arm64.zip",
+            "hash": "1bcb8dd03ca44d1a705ef283735a8cc14b5c11405f4f160bde1098010dbe2868"
         }
     },
     "bin": "tkn-pac.exe",
