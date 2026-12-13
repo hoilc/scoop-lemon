@@ -1,16 +1,16 @@
 {
-    "version": "1.22.0",
+    "version": "1.23.0",
     "description": "A push notification server written in Go.",
     "homepage": "https://github.com/appleboy/gorush",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/appleboy/gorush/releases/download/v1.22.0/gorush-1.22.0-windows-amd64.exe#/gorush.exe",
-            "hash": "bfd8d0060bc005461728521b7fcbfb767d7c6461ebb8efd2370b26212e355367"
+            "url": "https://github.com/appleboy/gorush/releases/download/v1.23.0/gorush-1.23.0-windows-amd64.exe#/gorush.exe",
+            "hash": "94cf535fda310ef24005cd98aeca84b35e068c68a6018064855856898f5764cf"
         },
         "32bit": {
-            "url": "https://github.com/appleboy/gorush/releases/download/v1.22.0/gorush-1.22.0-windows-386.exe#/gorush.exe",
-            "hash": "74def81905a471f44868336b0531afbab59272a54e571b365cf3be86f61c3f14"
+            "url": "https://github.com/appleboy/gorush/releases/download/v1.23.0/gorush-1.23.0-windows-386.exe#/gorush.exe",
+            "hash": "a69031c3854c4dc5957c954d4d9ae67d10560d681d3cb490269941bc58a70c62"
         }
     },
     "bin": "gorush.exe",
