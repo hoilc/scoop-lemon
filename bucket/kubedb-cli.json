@@ -1,5 +1,5 @@
 {
-    "version": "0.69.0",
+    "version": "0.70.0",
     "description": "The kubectl plugin for KubeDB by AppsCode.",
     "homepage": "https://kubedb.com/docs/latest/setup/install/kubectl_plugin/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kubedb/cli/releases/download/v0.69.0/kubectl-dba-windows-amd64.zip",
-            "hash": "3db486dd9d9a37c3381c70040040fb511abdeafece8a71ae5c65f47a2c5e1d60"
+            "url": "https://github.com/kubedb/cli/releases/download/v0.70.0/kubectl-dba-windows-amd64.zip",
+            "hash": "3ef1108c69c853deceb8ca31fac237f41932bd06711e8bd728fabd9fe4e3848c"
         }
     },
     "bin": "kubectl-dba.exe",
