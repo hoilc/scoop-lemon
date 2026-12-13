@@ -1,12 +1,12 @@
 {
-    "version": "b575-20261209-7f0571a",
+    "version": "b579-20261212-d18ee0b",
     "description": "（开发版）一个支持免代理直连及查看动图的第三方Pixiv flutter客户端",
     "homepage": "https://github.com/Notsfsssf/pixez-flutter",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/Notsfsssf/pixez-flutter/actions/runs/48200193819/windows-x86_64-release.zip",
-            "hash": "fe51eecc4b037e3825b3e0dc608a37190f5c1e6894ea9f6425e21ce08977cf6d"
+            "url": "https://nightly.link/Notsfsssf/pixez-flutter/actions/runs/48996252886/windows-x86_64-release.zip",
+            "hash": "cc65b9d5b3c90c9a4277a0f5243763e855098a13393dc0f3cbecd38b37226097"
         }
     },
     "shortcuts": [
