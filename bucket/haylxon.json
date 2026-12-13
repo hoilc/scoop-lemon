@@ -1,19 +1,19 @@
 {
-    "version": "1.2.1",
+    "version": "1.3.0",
     "description": "Blazing-fast tool to grab screenshots of webpages/URLs right from terminal.",
     "homepage": "https://github.com/pwnwriter/haylxon",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pwnwriter/haylxon/releases/download/v1.2.1/haylxon-1.2.1-x86_64-pc-windows-msvc.zip",
-            "hash": "07e34e7b95537ff381a30f5e3fa9411277d29ba18cb13853a69bd330d7f09ab2"
+            "url": "https://github.com/pwnwriter/haylxon/releases/download/v1.3.0/haylxon-1.3.0-x86_64-pc-windows-msvc.zip",
+            "hash": "341b968d9c0055f6dd2684dfcef6ca236903a5eeeef575a159f4b3c061c0ae27"
         },
         "32bit": {
-            "url": "https://github.com/pwnwriter/haylxon/releases/download/v1.2.1/haylxon-1.2.1-i686-pc-windows-msvc.zip",
-            "hash": "0b7bd263906ef72ba1247385cc409f15cbf5bc21943bfcd8118e563fe1794a8c"
+            "url": "https://github.com/pwnwriter/haylxon/releases/download/v1.3.0/haylxon-1.3.0-i686-pc-windows-msvc.zip",
+            "hash": "1f1b1a3c9859d5ec5b36d08666bdb6e244137c1ab92f8d1f14191248cc4fc558"
         }
     },
-    "extract_dir": "haylxon-1.2.1",
+    "extract_dir": "haylxon-1.3.0",
     "bin": "hxn.exe",
     "checkver": {
         "url": "https://github.com/pwnwriter/haylxon/releases/latest",
