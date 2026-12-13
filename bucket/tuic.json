@@ -1,17 +1,17 @@
 {
-    "version": "2.2.0",
+    "version": "2.3.0",
     "description": "(Extended Life Version) A delicately-TUICed high-performance proxy built on top of the QUIC protocol.",
     "homepage": "https://github.com/Itsusinn/tuic",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/Itsusinn/tuic/releases/download/v2.2.0/tuic-server-x86_64-windows.exe#/tuic-server.exe",
-                "https://github.com/Itsusinn/tuic/releases/download/v2.2.0/tuic-client-x86_64-windows.exe#/tuic-client.exe"
+                "https://github.com/Itsusinn/tuic/releases/download/v2.3.0/tuic-server-x86_64-windows.exe#/tuic-server.exe",
+                "https://github.com/Itsusinn/tuic/releases/download/v2.3.0/tuic-client-x86_64-windows.exe#/tuic-client.exe"
             ],
             "hash": [
-                "a07e46843ec06b58a4498041bdb6274bda0727c01c39dc0ff1665886b5a27a84",
-                "a354a705f85fe1178802fed0a48db21c594e9167d2c8d174bdf7f4741283cb21"
+                "8778e3bfc3d282cd63f65276ba1dcefe5d50fab87d92268af9dec1c83da22642",
+                "14fe172f352d55af07f3cecdf625b409a5bbd0deff492a9941c2a294b9721c97"
             ]
         }
     },
