@@ -1,5 +1,5 @@
 {
-    "version": "8.39",
+    "version": "8.40",
     "description": "Investigate performance and image quality of HW encoder (QSV) of Intel.",
     "homepage": "https://github.com/rigaya/QSVEnc",
     "license": {
@@ -9,12 +9,12 @@
     "architecture": {
         "64bit": {
             "pre_install": "Get-ChildItem \"$dir\" 'QSVEncC64.exe' | Select-Object -First 1 | Rename-Item -NewName 'QSVEncC.exe'",
-            "url": "https://github.com/rigaya/QSVEnc/releases/download/8.39/QSVEncC_8.39_x64.7z",
-            "hash": "471801b3bc5e1a80a6c7edcf109e9aba5dee3abf33a8a462058adc3990686adf"
+            "url": "https://github.com/rigaya/QSVEnc/releases/download/8.40/QSVEncC_8.40_x64.7z",
+            "hash": "4208557a8ca871fb62a80b8c0a837e492dcc9100ae506ceac948a796106470bd"
         },
         "32bit": {
-            "url": "https://github.com/rigaya/QSVEnc/releases/download/8.39/QSVEncC_8.39_Win32.7z",
-            "hash": "45cfefe97d996e2337de238d01a50565a6e1a636e1fe333c6dbc7327fb969d74"
+            "url": "https://github.com/rigaya/QSVEnc/releases/download/8.40/QSVEncC_8.40_Win32.7z",
+            "hash": "a1c6913f6d2af5429bb7c0e631f61a6707d38763edcbc2256ab1cd8338b91f64"
         }
     },
     "bin": "QSVEncC.exe",
