@@ -1,12 +1,12 @@
 {
-    "version": "2026.1213.1",
+    "version": "2026.1213.4",
     "description": "A desktop app that lets AI agents use your phone, with you in the loop.",
     "homepage": "https://github.com/DIYgod/pinky",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DIYgod/pinky/releases/download/v2026.1213.1/pinky-2026.1213.1-windows-amd64.zip",
-            "hash": "65d82651ace86c3fe028c4524b788564592b7ef9398ec7a7651cbc3741e30100"
+            "url": "https://github.com/DIYgod/pinky/releases/download/v2026.1213.4/pinky-2026.1213.4-windows-amd64.zip",
+            "hash": "603e9fa44e497f5b30bef63fd9d963880f10586a66f3a3d5b83aaf87621e46ea"
         }
     },
     "shortcuts": [
