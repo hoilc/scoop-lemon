@@ -1,12 +1,12 @@
 {
-    "version": "4.0.2",
+    "version": "5.1.0",
     "description": "(Cosmopolitan Executable) A single-file distributable web server.",
     "homepage": "https://redbean.dev/",
     "license": "ISC",
     "architecture": {
         "64bit": {
-            "url": "https://cosmo.zip/pub/cosmos/v/4.0.2/bin/redbean#/redbean.exe",
-            "hash": "489c5de2c418f30bb525befb840f2a93e9ce7a1f58825aa4393c907b32c4e012"
+            "url": "https://cosmo.zip/pub/cosmos/v/5.1.0/bin/redbean#/redbean.exe",
+            "hash": "482c8bc1b3b11918da1658e055d90b260bc29c5622ec387ee540c524d3e4b6de"
         }
     },
     "bin": "redbean.exe",
