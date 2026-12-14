@@ -1,12 +1,12 @@
 {
-    "version": "4.0.2",
+    "version": "5.1.0",
     "description": "Prebuilt Actually Portable Executables for popular open source projects.",
     "homepage": "https://cosmo.zip/",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://cosmo.zip/pub/cosmos/zip/cosmos-4.0.2.zip",
-            "hash": "494ecbd87c2f2f622f91066d4fe5d9ffc1aaaa13de02db1714dd84d014ed398f"
+            "url": "https://cosmo.zip/pub/cosmos/zip/cosmos-5.1.0.zip",
+            "hash": "320dce19d6815d6ee90bf18263bf18dfb711754659b846f68486a89c34421854"
         }
     },
     "extract_dir": "bin",
