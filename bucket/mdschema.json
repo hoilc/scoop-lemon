@@ -1,16 +1,16 @@
 {
-    "version": "0.17.0",
+    "version": "0.17.1",
     "description": "A declarative schema-based Markdown validator that helps maintain consistent documentation structure across projects.",
     "homepage": "https://github.com/jackchuka/mdschema",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jackchuka/mdschema/releases/download/v0.17.0/mdschema_0.17.0_windows_amd64.zip",
-            "hash": "209003b6cf1807f4e29a46fda58d4edc2515b7ec5c3fb3ff7a7e1f66dd3385c4"
+            "url": "https://github.com/jackchuka/mdschema/releases/download/v0.17.1/mdschema_0.17.1_windows_amd64.zip",
+            "hash": "ffd56ec2cd16f2ada7f5ea93631da0be766388cb8606a5206d1ff34bdfdf136e"
         },
         "arm64": {
-            "url": "https://github.com/jackchuka/mdschema/releases/download/v0.17.0/mdschema_0.17.0_windows_arm64.zip",
-            "hash": "5894e4a10f9083c7c1c4c8b0cd55340a81d65a66bdc6ff409eaf2520c8b065c4"
+            "url": "https://github.com/jackchuka/mdschema/releases/download/v0.17.1/mdschema_0.17.1_windows_arm64.zip",
+            "hash": "83607931fbf7d0f73d7c2a058c2165736444be7ffe02a77c538f3394d547f254"
         }
     },
     "bin": "mdschema.exe",
