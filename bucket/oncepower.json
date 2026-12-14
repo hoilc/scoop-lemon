@@ -1,12 +1,12 @@
 {
-    "version": "3.2.5",
+    "version": "4.0.0",
     "description": "Once Power is a tool developed based on Flutter for batch renaming files and batch moving and deleting files",
     "homepage": "https://github.com/ilgnefz/once_power",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ilgnefz/once_power/releases/download/v3.2.5/OncePower-v3.2.5-Windows-x64-Portable.zip",
-            "hash": "0db341a0c7668fda428270a34d437aea971bb20214b4c5ba4ef632bab9019fce"
+            "url": "https://github.com/ilgnefz/once_power/releases/download/v4.0.0/OncePower-v4.0.0-Windows-x64-Portable.zip",
+            "hash": "e05816df6081019f7b4c6909ed19abfa3cdd60a1b9d0ae24cde364b170988932"
         }
     },
     "shortcuts": [
