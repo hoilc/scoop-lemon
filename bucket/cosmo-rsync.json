@@ -1,12 +1,12 @@
 {
-    "version": "4.0.2",
+    "version": "5.1.0",
     "description": "(Cosmopolitan Executable) An open source utility that provides fast incremental file transfer.",
     "homepage": "https://rsync.samba.org/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://cosmo.zip/pub/cosmos/v/4.0.2/bin/rsync#/rsync.exe",
-            "hash": "655445c3be5cc8dd8d79dfedbdeb04d488e80a7d67530ff21e7cf0d0fab7c6b8"
+            "url": "https://cosmo.zip/pub/cosmos/v/5.1.0/bin/rsync#/rsync.exe",
+            "hash": "822d23c10277d0b7b006b60ee528d4f4c39d9fb9a6cc640142cd12e0559b928c"
         }
     },
     "bin": "rsync.exe",
