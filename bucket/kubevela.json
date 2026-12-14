@@ -1,18 +1,18 @@
 {
-    "version": "1.11.2",
+    "version": "1.12.0",
     "description": "An application delivery platform to deploy and operate applications in hybrid, multi-cloud environments.",
     "homepage": "https://kubevela.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela-v1.11.2-windows-amd64.zip",
+            "url": "https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-v1.12.0-windows-amd64.zip",
             "extract_dir": "windows-amd64",
-            "hash": "ee08fdb23df1da68bf663e65ed264e6a722aa3f1512b0803c0b4e2e28ee19274"
+            "hash": "419e946e8686687f223ec70df5fb42ba2e0fa079711b347907b6d796840592db"
         },
         "arm64": {
-            "url": "https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela-v1.11.2-windows-arm64.zip",
+            "url": "https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-v1.12.0-windows-arm64.zip",
             "extract_dir": "windows-arm64",
-            "hash": "b440cfb03e4cb693e3e5c5131347f513e0b3379a9cae0d56d4c3a4dd4ec22f73"
+            "hash": "5d9bce9d12cfe51bf9f977d33f644d7879aff134766e431c86b2273834e84dc2"
         }
     },
     "bin": [
