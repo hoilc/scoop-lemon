@@ -1,16 +1,16 @@
 {
-    "version": "0.19.24",
+    "version": "0.19.25",
     "description": "A lightning-fast, keyboard-focused TUI for navigating and managing Kubernetes clusters with a three-column Miller columns layout.",
     "homepage": "https://github.com/janosmiko/lfk",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_windows_amd64.zip",
-            "hash": "5b318aa6c82e2a2e2de73dd78a36df6e4b1e5fc1ac9bca3a2bdd9ff93b66b206"
+            "url": "https://github.com/janosmiko/lfk/releases/download/v0.19.25/lfk_0.19.25_windows_amd64.zip",
+            "hash": "72c0647099b3f50def2ac0c136ae8c0f4fe62f1b6e6282998d684abec03ae71b"
         },
         "arm64": {
-            "url": "https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_windows_arm64.zip",
-            "hash": "c0eaf91ac433d3638fa43481dda31d4caeb8aa0586bd27df50e809c525e5d760"
+            "url": "https://github.com/janosmiko/lfk/releases/download/v0.19.25/lfk_0.19.25_windows_arm64.zip",
+            "hash": "1dc9c04fc1be6f9ee36832d1fcdc1c10aaaff029db59109fa52b9d3db1c62fbd"
         }
     },
     "bin": "lfk.exe",
