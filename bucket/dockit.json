@@ -1,12 +1,12 @@
 {
-    "version": "2.0.5",
+    "version": "2.1.0",
     "description": "A modern GUI clients for Elasticsearch, OpenSearch and etc.",
     "homepage": "https://dockit.geekfun.club/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/geek-fun/dockit/releases/download/v2.0.5/DocKit_2.0.5_x64-setup.exe#/dl.7z",
-            "hash": "64af2c0096d2f0d4a387aa9fd2d190ba9233436b1dbe0f66842bbec7ce935837"
+            "url": "https://github.com/geek-fun/dockit/releases/download/v2.1.0/DocKit_2.1.0_x64-setup.exe#/dl.7z",
+            "hash": "159a816077c7660e16af625332747b1e91695462ca68cf05bdb7445fa9713edf"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall*\" -Force -Recurse",
