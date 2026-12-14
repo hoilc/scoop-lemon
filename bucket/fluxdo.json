@@ -1,12 +1,12 @@
 {
-    "version": "0.2.32",
+    "version": "0.2.33",
     "description": "一个 Linux.do 第三方客户端",
     "homepage": "https://github.com/Lingyan000/fluxdo",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.32/fluxdo-windows-x86_64.zip",
-            "hash": "30112865aaf95ac62e49d40741dd07719b3880b1d64c175a397c6563c667572b"
+            "url": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.33/fluxdo-windows-x86_64.zip",
+            "hash": "785a95cd8b073c9d54d054d7fa64007b7ff64c564194604ac758e81b03bebf35"
         }
     },
     "shortcuts": [
