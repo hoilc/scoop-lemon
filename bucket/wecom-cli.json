@@ -1,12 +1,12 @@
 {
-    "version": "1.3.5",
+    "version": "1.3.6",
     "description": "企业微信命令行工具 — 让人类和 AI Agent 都能在终端中操作企业微信",
     "homepage": "https://github.com/WecomTeam/wecom-cli",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://registry.npmmirror.com/@wecom/cli-win32-x64/-/cli-win32-x64-1.3.5.tgz",
-            "hash": "c6a067c932b547e77d3f770fa3ac28e66f428ed920aa609a3e5111a930bc8519"
+            "url": "https://registry.npmmirror.com/@wecom/cli-win32-x64/-/cli-win32-x64-1.3.6.tgz",
+            "hash": "39df6bd2f3dc19764d58f28fa6b3419988a5027afd546c420e3b86994888fa67"
         }
     },
     "extract_dir": "package\\bin",
