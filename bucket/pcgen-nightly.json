@@ -1,12 +1,12 @@
 {
-    "version": "6.09.08.RC1-NIGHTLY.20261209",
+    "version": "6.09.08.RC1-NIGHTLY.20261214",
     "description": "A program that help you build characters for role-playing games like Pathfinder and D&D.",
     "homepage": "https://github.com/PCGen/pcgen",
     "license": "LGPL-2.1-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/PCGen/pcgen/releases/download/v6.09.08.RC1-NIGHTLY.20261209/pcgen-6.09.08.RC1-NIGHTLY.20261209-windows-x64-portable.zip",
-            "hash": "f9c43cba37c97a4fadc331e4fa80061da484b4b6d3c574e88aeace755ad99149"
+            "url": "https://github.com/PCGen/pcgen/releases/download/v6.09.08.RC1-NIGHTLY.20261214/pcgen-6.09.08.RC1-NIGHTLY.20261214-windows-x64-portable.zip",
+            "hash": "b86cf8f9d933ca675eea6f77649816e65a29bfa4ccf971a8d6a149490fd69c07"
         }
     },
     "extract_dir": "PcGen",
