@@ -1,16 +1,16 @@
 {
-    "version": "1.18.0",
+    "version": "1.19.0",
     "description": "A utility for connecting securely to your AlloyDB instances.",
     "homepage": "https://github.com/GoogleCloudPlatform/alloydb-auth-proxy",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://storage.googleapis.com/alloydb-auth-proxy/v1.18.0/alloydb-auth-proxy-x64.exe#/alloydb-auth-proxy.exe",
-            "hash": "40e355c0233b05cf24af4658235e2d0342f4bb354e38a27147832f399bd6c5cd"
+            "url": "https://storage.googleapis.com/alloydb-auth-proxy/v1.19.0/alloydb-auth-proxy-x64.exe#/alloydb-auth-proxy.exe",
+            "hash": "2cb32764fc2496d34b391bdeaa41ae9d3fac08b1f1d3cbb2a65f1c1d23089221"
         },
         "32bit": {
-            "url": "https://storage.googleapis.com/alloydb-auth-proxy/v1.18.0/alloydb-auth-proxy-x86.exe#/alloydb-auth-proxy.exe",
-            "hash": "f14640a5bf78c96841db7aa9e674307ed8c52bd9c9669c0c898a439e366ce77b"
+            "url": "https://storage.googleapis.com/alloydb-auth-proxy/v1.19.0/alloydb-auth-proxy-x86.exe#/alloydb-auth-proxy.exe",
+            "hash": "a07b3b88cd25bb793ed5c1442eb063a1052640909d45da9b813f1e2a9b7479f1"
         }
     },
     "bin": "alloydb-auth-proxy.exe",
