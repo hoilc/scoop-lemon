@@ -1,5 +1,5 @@
 {
-    "version": "1.20.5",
+    "version": "1.21.0",
     "description": "The commandline tool for S2, an extension of Snappy.",
     "homepage": "https://github.com/klauspost/compress/tree/master/s2#s2-compression",
     "license": {
@@ -8,16 +8,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/klauspost/compress/releases/download/v1.20.5/s2-windows_amd64.zip",
-            "hash": "d6a13a54700426a552573572d58b6f365b3a1ad2f3cace996aabafb528ff5a8a"
+            "url": "https://github.com/klauspost/compress/releases/download/v1.21.0/s2-windows_amd64.zip",
+            "hash": "4276af2759705a3c3126be1fae59f1a9075e66746c0cb253f6fd645e5b923bd5"
         },
         "32bit": {
-            "url": "https://github.com/klauspost/compress/releases/download/v1.20.5/s2-windows_386.zip",
-            "hash": "2a03649de77d6c5dc55f228d3ace39c906dab8134b9d94aca1bd22477400ff3c"
+            "url": "https://github.com/klauspost/compress/releases/download/v1.21.0/s2-windows_386.zip",
+            "hash": "ebcecf499744e058141092f129e78fe2fe7d264fe924d90369386774e5d5a9f2"
         },
         "arm64": {
-            "url": "https://github.com/klauspost/compress/releases/download/v1.20.5/s2-windows_arm64.zip",
-            "hash": "bf42e8d04baa60d4207a1f858796ed78d4b146f24be0db8060bb437fdc4b816f"
+            "url": "https://github.com/klauspost/compress/releases/download/v1.21.0/s2-windows_arm64.zip",
+            "hash": "85dc6c2c55303b74037e0c827f5b05958be088e3b5e520aa96c973ae44fcfef9"
         }
     },
     "bin": [
