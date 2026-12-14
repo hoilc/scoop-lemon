@@ -1,12 +1,12 @@
 {
-    "version": "2026-12-13",
+    "version": "2026-12-14",
     "description": "(Nightly Build) A free and fully featured chat app for XMPP.",
     "homepage": "https://gajim.org/",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gajim.org/downloads/snap/win/Gajim-2026-12-13-Portable.exe#/dl.7z",
-            "hash": "11d9efa498092789b075ada69a57be53c8e12b7a91b3a04c7f4104686a658677"
+            "url": "https://gajim.org/downloads/snap/win/Gajim-2026-12-14-Portable.exe#/dl.7z",
+            "hash": "05afa81f92c4a35428c1593836cf6e39a2bb013026848c1335061c9dc4e6bf4e"
         }
     },
     "shortcuts": [
