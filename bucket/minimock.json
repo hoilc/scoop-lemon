@@ -1,20 +1,20 @@
 {
-    "version": "3.4.7",
+    "version": "3.5.0",
     "description": "A powerful mock generation tool for Go programming language.",
     "homepage": "https://github.com/gojuno/minimock",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gojuno/minimock/releases/download/v3.4.7/minimock_3.4.7_windows_amd64.tar.gz",
-            "hash": "354ea6a5652bf618c19e546fdf187ef9fe541d57abffd4f936d1c328c273ff9f"
+            "url": "https://github.com/gojuno/minimock/releases/download/v3.5.0/minimock_3.5.0_windows_amd64.tar.gz",
+            "hash": "335d9f96ffc8efdeca6455ec46d24875a6f7794e4e7c851761391aee1526a848"
         },
         "32bit": {
-            "url": "https://github.com/gojuno/minimock/releases/download/v3.4.7/minimock_3.4.7_windows_386.tar.gz",
-            "hash": "57c6c2af180cd8ab01d9e1de853ecaa56fd64ed00febbf9782b2d48145f5e437"
+            "url": "https://github.com/gojuno/minimock/releases/download/v3.5.0/minimock_3.5.0_windows_386.tar.gz",
+            "hash": "ca81d52c60c95c6b0c51710986f7cd071a72cb02abed416c19a5e73b80662612"
         },
         "arm64": {
-            "url": "https://github.com/gojuno/minimock/releases/download/v3.4.7/minimock_3.4.7_windows_arm64.tar.gz",
-            "hash": "6ba99286b32dfcaf7aa340dc8c6d1c2ab763fe3ab03e0efdc04bfd20953ebed5"
+            "url": "https://github.com/gojuno/minimock/releases/download/v3.5.0/minimock_3.5.0_windows_arm64.tar.gz",
+            "hash": "49097bdc47edc84870fc5b15b30906f1bd3e5ecde5361aa2d00eed376682441b"
         }
     },
     "bin": "minimock.exe",
