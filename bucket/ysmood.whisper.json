@@ -1,20 +1,20 @@
 {
-    "version": "0.13.1",
+    "version": "0.13.2",
     "description": "A simple tool to encrypt, decrypt data with Public-key cryptography.",
     "homepage": "https://github.com/ysmood/whisper",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ysmood/whisper/releases/download/v0.13.1/whisper_0.13.1_windows_amd64.tar.gz",
-            "hash": "524b7d94f414c899871db13711d97133c994ed58a9b0dd149a1c5501141ab832"
+            "url": "https://github.com/ysmood/whisper/releases/download/v0.13.2/whisper_0.13.2_windows_amd64.tar.gz",
+            "hash": "bc5abdc3c370cc5cdb12be594fc47f82ee038da551e8c52e6d60be8024d74580"
         },
         "32bit": {
-            "url": "https://github.com/ysmood/whisper/releases/download/v0.13.1/whisper_0.13.1_windows_386.tar.gz",
-            "hash": "761dfaa067f9cfd12629c9912cdb47b46629512dac641ef03841b5ff7a362571"
+            "url": "https://github.com/ysmood/whisper/releases/download/v0.13.2/whisper_0.13.2_windows_386.tar.gz",
+            "hash": "8c4868a6432b6db44ac95921acfe2f3e5e5493970db62c85e8b66a9bc40a016b"
         },
         "arm64": {
-            "url": "https://github.com/ysmood/whisper/releases/download/v0.13.1/whisper_0.13.1_windows_arm64.tar.gz",
-            "hash": "efb90cc09920a667e741cf91063cced2561fec2a01fd135d3d3d802dc212b200"
+            "url": "https://github.com/ysmood/whisper/releases/download/v0.13.2/whisper_0.13.2_windows_arm64.tar.gz",
+            "hash": "65ab88d190da0049a4c77d4c98f6b26f4399fb850c8fcbb5d54b402eefd32284"
         }
     },
     "bin": "whisper.exe",
