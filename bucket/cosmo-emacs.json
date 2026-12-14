@@ -1,17 +1,17 @@
 {
-    "version": "4.0.2",
+    "version": "5.1.0",
     "description": "(Cosmopolitan Executable) An extensible, customizable, free/libre text editor.",
     "homepage": "https://www.gnu.org/software/emacs/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
             "url": [
-                "https://cosmo.zip/pub/cosmos/v/4.0.2/bin/emacs#/emacs.exe",
-                "https://cosmo.zip/pub/cosmos/v/4.0.2/bin/emacsclient#/emacsclient.exe"
+                "https://cosmo.zip/pub/cosmos/v/5.1.0/bin/emacs#/emacs.exe",
+                "https://cosmo.zip/pub/cosmos/v/5.1.0/bin/emacsclient#/emacsclient.exe"
             ],
             "hash": [
-                "bdf5a54969551fbd54938c29fcb847efc0ff525fa1965056b17c00123dbb2567",
-                "13cb61282a6393183d2b1089bbb661b51aef6c8ec155e182a54841cc4e7ecebc"
+                "5515d3f85e6ccfee029b6c93d7fb134ddcab71b8e4eaa06f2b4a580cc9727712",
+                "a1e2b85bacf03d127c0de3604e35da347adab74c01c8bde513a402d79b4e4591"
             ]
         }
     },
