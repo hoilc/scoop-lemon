@@ -1,16 +1,16 @@
 {
-    "version": "5.14.4",
+    "version": "5.14.6",
     "description": "A modern, high-performance local file search and productivity launcher for Windows. | 超轻量、极速、高度可扩展的 Windows 全局搜索与效率启动工具",
     "homepage": "https://lertaro.github.io",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Lertaro/Lertaro/releases/download/v5.14.4/Lertaro-Portable.zip",
-            "hash": "bfc07828883d0cbb1188f2e9dcab3b086239cd0566151c8e39e7239149153ae0"
+            "url": "https://github.com/Lertaro/Lertaro/releases/download/v5.14.6/Lertaro-Portable.zip",
+            "hash": "88313abcdbbacc29ce03f62647261255e00ec75997a9378ca7352f1e6df30bda"
         },
         "arm64": {
-            "url": "https://github.com/Lertaro/Lertaro/releases/download/v5.14.4/Lertaro-Portable-arm64.zip",
-            "hash": "d97ff78e22175b0c6a960c9aa01c9a9e280f34f084d8349b4767e16e45f961bf"
+            "url": "https://github.com/Lertaro/Lertaro/releases/download/v5.14.6/Lertaro-Portable-arm64.zip",
+            "hash": "9f242eb5da9e87f8e93c2c3ae47e1bfbd2289076a6dc098d9895ce808cf3561c"
         }
     },
     "extract_dir": "Lertaro",
