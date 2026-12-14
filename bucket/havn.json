@@ -1,12 +1,12 @@
 {
-    "version": "0.3.11",
+    "version": "0.3.12",
     "description": "A fast configurable port scanner with reasonable defaults.",
     "homepage": "https://github.com/mrjackwills/havn",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mrjackwills/havn/releases/download/v0.3.11/havn_windows_x86_64.zip",
-            "hash": "6f6d2a4f95d8fde233c7345edd884365d5e0da6760ced1d1e6535d54df7ec7cd"
+            "url": "https://github.com/mrjackwills/havn/releases/download/v0.3.12/havn_windows_x86_64.zip",
+            "hash": "684925dae914ff0e24c1510aa89d161c85cfe25a0416f9d1c50db1c0f20ab85e"
         }
     },
     "bin": "havn.exe",
