@@ -1,18 +1,18 @@
 {
-    "version": "2.6.1.dev90+gc8ef996de",
+    "version": "2.6.1.dev93+gc76f4baba",
     "description": "(Pre-release Version) Reverse differential backup tool, over a network or locally.",
     "homepage": "https://github.com/rdiff-backup/rdiff-backup",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rdiff-backup/rdiff-backup/releases/download/weekly/rdiff-backup-2.6.1.dev90+unreleased.gc8ef996de.win64exe.zip",
-            "extract_dir": "rdiff-backup-2.6.1.dev90+unreleased.gc8ef996de-64",
-            "hash": "ee96338014a070796f92a6c7acff56819f7565c89743ad0bd012deb31b874f02"
+            "url": "https://github.com/rdiff-backup/rdiff-backup/releases/download/weekly/rdiff-backup-2.6.1.dev93+unreleased.gc76f4baba.win64exe.zip",
+            "extract_dir": "rdiff-backup-2.6.1.dev93+unreleased.gc76f4baba-64",
+            "hash": "702811ea4017ee3137e37dad56c15a5ff1591823d23613d3e5dfe9d1eb25e8e8"
         },
         "32bit": {
-            "url": "https://github.com/rdiff-backup/rdiff-backup/releases/download/weekly/rdiff-backup-2.6.1.dev90+unreleased.gc8ef996de.win32exe.zip",
-            "extract_dir": "rdiff-backup-2.6.1.dev90+unreleased.gc8ef996de-32",
-            "hash": "a8072f34ddef9bee929d23a26696fd3b98b5e2d29a357a6c59d97ccd2ecf1b10"
+            "url": "https://github.com/rdiff-backup/rdiff-backup/releases/download/weekly/rdiff-backup-2.6.1.dev93+unreleased.gc76f4baba.win32exe.zip",
+            "extract_dir": "rdiff-backup-2.6.1.dev93+unreleased.gc76f4baba-32",
+            "hash": "34430afa0e1742baf55b84a56afa0f518fe3e4741b5bff0351fe370e9c66d78b"
         }
     },
     "bin": "rdiff-backup.exe",
