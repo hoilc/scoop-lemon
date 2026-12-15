@@ -1,5 +1,5 @@
 {
-    "version": "2.16.0",
+    "version": "2.17.0",
     "description": "Kubernetes-native testing framework for test execution and orchestration.",
     "homepage": "https://testkube.io/",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kubeshop/testkube/releases/download/2.16.0/testkube_2.16.0_Windows_x86_64.tar.gz",
-            "hash": "76a5651034236531fee52cec2e30b50b250015b74e2794a207849b5465a1d7c3"
+            "url": "https://github.com/kubeshop/testkube/releases/download/2.17.0/testkube_2.17.0_Windows_x86_64.tar.gz",
+            "hash": "69061cbd748c59c347828dc43b1f876ac7b343a643e17507687205f036212464"
         },
         "arm64": {
-            "url": "https://github.com/kubeshop/testkube/releases/download/2.16.0/testkube_2.16.0_Windows_arm64.tar.gz",
-            "hash": "ad1713ad1fbcb1c11ed2e0e7d6dee9ec943ff0f9b107cf5751d22ce3d39b296c"
+            "url": "https://github.com/kubeshop/testkube/releases/download/2.17.0/testkube_2.17.0_Windows_arm64.tar.gz",
+            "hash": "46dafbf8eae9b9f7e78119e6db6061f45da2e1ea92446734f81a518add264ae1"
         }
     },
     "bin": [
