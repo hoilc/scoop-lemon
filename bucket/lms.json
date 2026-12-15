@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/lms-0.4.0/lms-0.4.0-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "0f986bfb38a557d45170bc70f5eace4b8b836d715ed26891bdd343786a3c38f9"
+            "hash": "8e50c20e944d35773416f50d262168b8a8404904ee1210e0e365b766be9f35bc"
         },
         "arm64": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/lms-0.4.0/lms-0.4.0-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "77b1e1b2e76ba043f18966e61326f217553f7e02237edec675ad50d020d84085"
+            "hash": "bec398e13e272a88d2a38af8f930ccddde80a01b8c442d3ab6c81a8b49410d1b"
         }
     },
     "bin": "lms.exe",
