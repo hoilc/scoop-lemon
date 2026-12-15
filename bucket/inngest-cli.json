@@ -1,16 +1,16 @@
 {
-    "version": "1.56.0",
+    "version": "1.57.0",
     "description": "The CLI for Inngest, the durable execution and workflow orchestration platform for serverless step functions and AI workflows.",
     "homepage": "https://github.com/inngest/inngest",
     "license": "SSPL-1.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/inngest/inngest/releases/download/v1.56.0/inngest_1.56.0_windows_amd64.zip",
-            "hash": "f56d8d7eb4a486b9454d106a843924db8ba9a3c0af719530526e76b5661eac8b"
+            "url": "https://github.com/inngest/inngest/releases/download/v1.57.0/inngest_1.57.0_windows_amd64.zip",
+            "hash": "09701c053da9b67133d797168f92e6b0c53d07a7564a991295716155e871c219"
         },
         "arm64": {
-            "url": "https://github.com/inngest/inngest/releases/download/v1.56.0/inngest_1.56.0_windows_arm64.zip",
-            "hash": "6d0e3ee09d053c2a4e6f76976d61bc699a68a69288b7068de727a3d4fb850fff"
+            "url": "https://github.com/inngest/inngest/releases/download/v1.57.0/inngest_1.57.0_windows_arm64.zip",
+            "hash": "ab14799489b837131f5ac99bb2855d6cd9fa04fc016bade586758383caf7ccd9"
         }
     },
     "bin": "inngest.exe",
