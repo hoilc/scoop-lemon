@@ -1,12 +1,12 @@
 {
-    "version": "0.1.51",
+    "version": "0.1.52",
     "description": "A terminal music player with Soulseek integration, MusicBrainz tagging, Last.fm scrobbling, and radio mode.",
     "homepage": "https://github.com/llehouerou/waves",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/llehouerou/waves/releases/download/v0.1.51/waves_0.1.51_windows_amd64.zip",
-            "hash": "6bf1499d05118a831b293e12e54089113057c5061e6f306c5ce8eb8aacba05b1"
+            "url": "https://github.com/llehouerou/waves/releases/download/v0.1.52/waves_0.1.52_windows_amd64.zip",
+            "hash": "82fae89342d0e26027e34a96f4fe8b021a00da4719709832198b529cf9af4c2a"
         }
     },
     "bin": "waves.exe",
