@@ -1,12 +1,12 @@
 {
-    "version": "1.167.1",
+    "version": "1.168.0",
     "description": "A command-line application that supports interacting with the Storj DCS network.",
     "homepage": "https://docs.storj.io/api-reference/uplink-cli",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/storj/storj/releases/download/v1.167.1/uplink_windows_amd64.zip",
-            "hash": "b3fb4a216a029c53f3c66d2f7e96732e46223aa1d5034584fe8ecf08efdb3785"
+            "url": "https://github.com/storj/storj/releases/download/v1.168.0/uplink_windows_amd64.zip",
+            "hash": "c329c6bb8c493c7f73adc31b165bb838fd91d341b3f1c8414e1507364a57abd2"
         }
     },
     "bin": "uplink.exe",
