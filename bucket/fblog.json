@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/fblog-4.17.0/fblog-4.17.0-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "3edc5ae3ced66f1a6e65c19f1c03febff28ba0b3b0d5fee69e18102e4b5d552e"
+            "hash": "f81eb4f0fe522e8f86e0f437209c1eaf0163e72a3f9005d6ccbef238039e6769"
         },
         "arm64": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/fblog-4.17.0/fblog-4.17.0-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "b95f423e71bf87eedf2086f153f25af785122814a24c6c35928393fcf5eb7b6e"
+            "hash": "1aca7b2c19ef38fbbfb14f6f38217968db1cd7cdd9ead7368f1700de0dd7b67c"
         }
     },
     "bin": "fblog.exe",
