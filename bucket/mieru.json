@@ -1,12 +1,12 @@
 {
-    "version": "3.40.0",
+    "version": "3.41.0",
     "description": "A socks5 / HTTP / HTTPS proxy.",
     "homepage": "https://github.com/enfein/mieru",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/enfein/mieru/releases/download/v3.40.0/mieru_3.40.0_windows_amd64.zip",
-            "hash": "c0dfebc250678257a61dc371e9bae9be6789ec455d4e78cacbdb3450a32cce38"
+            "url": "https://github.com/enfein/mieru/releases/download/v3.41.0/mieru_3.41.0_windows_amd64.zip",
+            "hash": "58a0274896bae9878b96a7c5065e38653e7afe7c4824643e2bf597b1f4392a42"
         }
     },
     "bin": "mieru.exe",
