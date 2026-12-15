@@ -1,20 +1,20 @@
 {
-    "version": "1.1.1",
+    "version": "1.1.2",
     "description": "Spooky View is a Windows application to make any window transparent.",
     "homepage": "https://github.com/littletijn/spooky-view/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/littletijn/spooky-view/releases/download/v1.1.1/SpookyView_1.1.1_x64_Portable.exe#/SpookyView.exe",
-            "hash": "c4ca0266c42af62ceecc9a7c84dbe9f0fb26af3ab71eb04ba8a70fc9d2070b8f"
+            "url": "https://github.com/littletijn/spooky-view/releases/download/v1.1.2/SpookyView_1.1.2_x64_Portable.exe#/SpookyView.exe",
+            "hash": "98586d514d68fe9c4ed19a04da667f7fb4983aa1f9ea9cb97495f7444f197ed3"
         },
         "32bit": {
-            "url": "https://github.com/littletijn/spooky-view/releases/download/v1.1.1/SpookyView_1.1.1_x86_Portable.exe#/SpookyView.exe",
-            "hash": "885ec9b187daaf887e43abc64e497a598639208fbf6e24315de29118160ec355"
+            "url": "https://github.com/littletijn/spooky-view/releases/download/v1.1.2/SpookyView_1.1.2_x86_Portable.exe#/SpookyView.exe",
+            "hash": "1c0f2958f261349a1d128ee1d4645792a57a51fd7a6a6aafcf0411a606c368d9"
         },
         "arm64": {
-            "url": "https://github.com/littletijn/spooky-view/releases/download/v1.1.1/SpookyView_1.1.1_ARM64_Portable.exe#/SpookyView.exe",
-            "hash": "21be5bb8ed3a16f3bd08171f62a75a20ab49391143142fcb05fe9314ac20f193"
+            "url": "https://github.com/littletijn/spooky-view/releases/download/v1.1.2/SpookyView_1.1.2_ARM64_Portable.exe#/SpookyView.exe",
+            "hash": "80a2535df743af969ee71abae4703fbc82bc9446dc8b1fd6c46c7ff935d98315"
         }
     },
     "shortcuts": [
