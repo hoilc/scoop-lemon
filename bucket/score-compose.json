@@ -1,12 +1,12 @@
 {
-    "version": "0.50.0",
+    "version": "0.51.0",
     "description": "A reference implementation of the Score specification for Docker compose, primarily used for local development.",
     "homepage": "https://github.com/score-spec/score-compose",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/score-spec/score-compose/releases/download/0.50.0/score-compose_0.50.0_windows_amd64.zip",
-            "hash": "14c24c9b26d9ff3464d736d628f6de3b945f4a5ead858b53bdd5073a9a519e60"
+            "url": "https://github.com/score-spec/score-compose/releases/download/0.51.0/score-compose_0.51.0_windows_amd64.zip",
+            "hash": "6e36cc6a37a585ee0c7a2fb19b709459e533b347f2c21aded6078216757f52e6"
         }
     },
     "bin": "score-compose.exe",
