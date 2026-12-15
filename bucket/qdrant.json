@@ -1,12 +1,12 @@
 {
-    "version": "1.20.3",
+    "version": "1.20.4",
     "description": "A vector similarity search engine and vector database.",
     "homepage": "https://qdrant.tech/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-x86_64-pc-windows-msvc.zip",
-            "hash": "209ccb4f18e78d3b04f8b180658a6b9977261f4745a0f2bafc1425fe400c99b5"
+            "url": "https://github.com/qdrant/qdrant/releases/download/v1.20.4/qdrant-x86_64-pc-windows-msvc.zip",
+            "hash": "ed34c8209086a91829e1315bb8771611ada1ea6ac92d5a3d81630dad3e33d0a0"
         }
     },
     "bin": "qdrant.exe",
