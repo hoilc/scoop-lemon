@@ -1,12 +1,12 @@
 {
-    "version": "5.2-6334",
+    "version": "5.2-6341",
     "description": "A personal finance manager developed by KDE.",
     "homepage": "https://kmymoney.org/",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/office/kmymoney/5.2/windows/kmymoney-5.2-6334-windows-cl-msvc2026-x86_64.7z",
-            "hash": "1232230fc76d277fd6d3f2c3f59ee41e30f6631a6386f0f2f49a0af5c24a725f"
+            "url": "https://cdn.kde.org/ci-builds/office/kmymoney/5.2/windows/kmymoney-5.2-6341-windows-cl-msvc2026-x86_64.7z",
+            "hash": "dec8ff21db158bfb015bba3a27f6f2e337083652ddb2cb60e60e79463a9d83de"
         }
     },
     "shortcuts": [
