@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/tantivy-cli-0.24.0/tantivy-cli-0.24.0-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "8dfeea5fb4beb0e23f2515723cc5d8ae011da5a16f24880595328845d48d4a39"
+            "hash": "4b4933e8e0ce785a7d79829e72bb0ec6fc87e3086e802d1cb4a1cda8593f057c"
         },
         "arm64": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/tantivy-cli-0.24.0/tantivy-cli-0.24.0-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "d10778712f2e08286caa5444e8f9a02cee2590e4996d56597c897108de4677bc"
+            "hash": "7a0e01467cc52190d921369406c19c2681a4aca7739c743acaeaf6f1d48253f6"
         }
     },
     "bin": "tantivy.exe",
