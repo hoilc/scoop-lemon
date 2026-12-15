@@ -1,17 +1,17 @@
 {
-    "version": "0.15.7",
+    "version": "0.15.8",
     "description": "A native keyboard-driven mouse control tool.",
     "homepage": "https://dccif.github.io/KeySteer/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dccif/KeySteer/releases/download/v0.15.7/KeySteer-v0.15.7-x86_64-pc-windows-msvc.zip",
-            "hash": "a242c508d1df6881c2525ac2c419a456e647e54eed95b1683a97d9153591e014",
+            "url": "https://github.com/dccif/KeySteer/releases/download/v0.15.8/KeySteer-v0.15.8-x86_64-pc-windows-msvc.zip",
+            "hash": "88d0a9d7e78f17991032222294bc498d8e6c7568c0457374ac7486df5cd4d620",
             "extract_dir": "KeySteer"
         },
         "arm64": {
-            "url": "https://github.com/dccif/KeySteer/releases/download/v0.15.7/KeySteer-v0.15.7-aarch64-pc-windows-msvc.zip",
-            "hash": "03b6010137c861bb64f197c708e6419493057f2916c66c57ea3019e74ee29d39",
+            "url": "https://github.com/dccif/KeySteer/releases/download/v0.15.8/KeySteer-v0.15.8-aarch64-pc-windows-msvc.zip",
+            "hash": "aac7d02b4b461e1ef57bbb7ff376bfd92d7accba0e000fb881bf9fc5238729fc",
             "extract_dir": "KeySteer"
         }
     },
