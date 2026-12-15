@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/svg-hush-0.9.7/svg-hush-0.9.7-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "170bb20e411e1a3eef828b827a6d35403777b306f19fa6477add6bf37e792a82"
+            "hash": "43d75509e7cbbab6c1ff21c8e040fc73eaaf57498cabc0eb32098b8575c0442c"
         },
         "arm64": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/svg-hush-0.9.7/svg-hush-0.9.7-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "95227bfa5f23ae7de85b32e10937698bd6a27ee48f96e3353c9dd40b138c94d4"
+            "hash": "c91a21e482aed0e8e30fc216e49c271850462b44b0c246630a255acbf2fa180e"
         }
     },
     "bin": "svg-hush.exe",
