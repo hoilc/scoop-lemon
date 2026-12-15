@@ -1,13 +1,13 @@
 {
-    "version": "1.65.9",
+    "version": "1.65.10",
     "description": "Metabase Enterprise Edition is the easy way for everyone in your company to ask questions and learn from data.",
     "homepage": "https://www.metabase.com/enterprise/",
     "license": {
         "identifier": "Metabase Commercial License",
         "url": "https://www.metabase.com/license/commercial/"
     },
-    "url": "https://downloads.metabase.com/enterprise/v1.65.9/metabase.jar",
-    "hash": "c5007e1deb4aff6d7815b30653043d1a0ca2c07f9967b426ecfd3e525233b69e",
+    "url": "https://downloads.metabase.com/enterprise/v1.65.10/metabase.jar",
+    "hash": "208f5f03b91c0b6166cbcaf5996f06dad453089e92784c59c575bdb50affa08e",
     "pre_install": "@($manifest.bin) | ForEach-Object { $n = [IO.Path]::GetFileNameWithoutExtension($_); Set-Content -Encoding ASCII -Path \"$dir\\$n.bat\" -Value \"@java -jar `\"%~dp0$n.jar`\" %*\" }",
     "bin": "metabase.bat",
     "suggest": {
