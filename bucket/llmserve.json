@@ -1,18 +1,18 @@
 {
-    "version": "0.0.10",
+    "version": "0.0.11",
     "description": "A simple TUI for serving local LLM models with pluggable backends.",
     "homepage": "https://github.com/AlexsJones/llmserve",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AlexsJones/llmserve/releases/download/v0.0.10/llmserve-v0.0.10-x86_64-pc-windows-msvc.zip",
-            "hash": "7fa2ba72670df5d30c2fad9061c53ae920f5148f0c27f53f7bcdcbf9e71cc4af",
-            "extract_dir": "llmserve-v0.0.10-x86_64-pc-windows-msvc"
+            "url": "https://github.com/AlexsJones/llmserve/releases/download/v0.0.11/llmserve-v0.0.11-x86_64-pc-windows-msvc.zip",
+            "hash": "d8c0cac60b7bada61b4d9f9d8792272f3b12f17a6da46cf1b994e43f596a80b4",
+            "extract_dir": "llmserve-v0.0.11-x86_64-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://github.com/AlexsJones/llmserve/releases/download/v0.0.10/llmserve-v0.0.10-aarch64-pc-windows-msvc.zip",
-            "hash": "b0963ac9d2ee4149d45f84a59c8a0fb150756f361b85803ddedaa940f6237851",
-            "extract_dir": "llmserve-v0.0.10-aarch64-pc-windows-msvc"
+            "url": "https://github.com/AlexsJones/llmserve/releases/download/v0.0.11/llmserve-v0.0.11-aarch64-pc-windows-msvc.zip",
+            "hash": "cf785d48557ee0b31f228c0c287c483bfd4afb80ea26fd9ab321ad5184508046",
+            "extract_dir": "llmserve-v0.0.11-aarch64-pc-windows-msvc"
         }
     },
     "bin": "llmserve.exe",
