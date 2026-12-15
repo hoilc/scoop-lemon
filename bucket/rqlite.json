@@ -1,12 +1,12 @@
 {
-    "version": "10.10.1",
+    "version": "10.10.2",
     "description": "A lightweight, distributed relational database built on SQLite.",
     "homepage": "https://rqlite.io/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rqlite/rqlite/releases/download/v10.10.1/rqlite-v10.10.1-win64.zip",
-            "hash": "7f5570fa2c04af9b731dbdfaf10697ab38068308152bd042550f40b8c3fd30be"
+            "url": "https://github.com/rqlite/rqlite/releases/download/v10.10.2/rqlite-v10.10.2-win64.zip",
+            "hash": "e6baca0cfe214a9c00d7bb149f7746dc594672eee713137eb1ce3e59d1b72b01"
         }
     },
     "bin": [
