@@ -1,0 +1,29 @@
+{
+    "version": "1.2.5",
+    "description": "A lightweight disk space change comparison tool. | 磁盘空间变化对比轻量工具",
+    "homepage": "https://whoshitsonmyc.com",
+    "license": "GPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Kami958/WhoShitsonMyC/releases/download/v1.2.5/wsmc-v1.2.5.exe#/wsmc.exe",
+            "hash": "8cc575be94cdb54d073222a371e81aed9fecbf6030938ef8eddf58dcd96f2e6f"
+        }
+    },
+    "shortcuts": [
+        [
+            "wsmc.exe",
+            "WhoShitsOnMyC"
+        ]
+    ],
+    "post_uninstall": "if ($cmd -eq 'uninstall') { Get-ScheduledTask -TaskName 'WhoShitsOnMyC_AutoStart' -ErrorAction SilentlyContinue | Unregister-ScheduledTask -Confirm:$false -ErrorAction SilentlyContinue }",
+    "checkver": {
+        "github": "https://github.com/Kami958/WhoShitsonMyC"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Kami958/WhoShitsonMyC/releases/download/v$version/wsmc-v$version.exe#/wsmc.exe"
+            }
+        }
+    }
+}
