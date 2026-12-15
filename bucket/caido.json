@@ -1,13 +1,13 @@
 {
-    "version": "0.60.0",
+    "version": "0.60.1",
     "description": "Caido aims to help security professionals and enthusiasts audit web applications with efficiency and ease.",
     "homepage": "https://www.caido.io/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://caido.download/releases/v0.60.0/caido-desktop-v0.60.0-win-x86_64.exe#/dl.7z",
+            "url": "https://caido.download/releases/v0.60.1/caido-desktop-v0.60.1-win-x86_64.exe#/dl.7z",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
-            "hash": "3041e5c5e6d0d9db61e96e16908c291f734c71da9bf8bfe5147625342bd55cc9"
+            "hash": "7bfb2d4586e53e516ca863e7d4f92a53b5eb4c917f73acfd6273324fe5a23c7a"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$*\", \"$dir\\resources\\app-update.yml\" -Force -Recurse -ErrorAction SilentlyContinue",
