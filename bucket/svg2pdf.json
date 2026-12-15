@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/svg2pdf-cli-0.13.0/svg2pdf-cli-0.13.0-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "63460fd5d312346796768a57ff762b57f47d7c103651fce2e1fa6457b072fe7e"
+            "hash": "65c80fe39e8bca3ce493d475596fc4b6d96821887aae3c6c6d3f0800ed67ae68"
         },
         "arm64": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/svg2pdf-cli-0.13.0/svg2pdf-cli-0.13.0-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "a1ffe1b2daf435e9d73f784a43b95ee284bd7afa53eb1b146dc7fd02b342c794"
+            "hash": "658401fc0837b3b78fcda0e0c04f7ad16449a1d502900e7ee78b9a75f0a56e25"
         }
     },
     "bin": "svg2pdf.exe",
