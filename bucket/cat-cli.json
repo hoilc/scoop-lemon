@@ -1,12 +1,12 @@
 {
-    "version": "3.3.1",
+    "version": "3.3.2",
     "description": "A powerful tool that helps you to test your data.",
     "homepage": "https://justcat.it",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://docs.justcat.it/releases/cat-cli-3.3.1-setup.exe",
-            "hash": "08d6323de98bbc82fe1d5b59cec590f09095444b8ad73809efb98390c60e9ea7"
+            "url": "https://docs.justcat.it/releases/cat-cli-3.3.2-setup.exe",
+            "hash": "8c9977e7325d7554113c03be71cde2300ce43e47eab1216ffed0d2e1d1734fba"
         }
     },
     "innosetup": true,
