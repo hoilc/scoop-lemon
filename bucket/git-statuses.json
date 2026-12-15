@@ -1,12 +1,12 @@
 {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "A command-line tool to display the status of multiple Git repositories in a clear, tabular format.",
     "homepage": "https://github.com/bircni/git-statuses",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bircni/git-statuses/releases/download/1.0.0/git-statuses-1.0.0-x86_64-pc-windows-msvc.zip",
-            "hash": "27370c0b129c17bd243556c2cd7fcdcc29f32feb9e4f06e2c1e2307c09b15e7d"
+            "url": "https://github.com/bircni/git-statuses/releases/download/1.1.0/git-statuses-1.1.0-x86_64-pc-windows-msvc.zip",
+            "hash": "2720ba1300199f5179f15ddc519f4596b7083ea209df302813d9cb704d3e60ac"
         }
     },
     "bin": "git-statuses.exe",
