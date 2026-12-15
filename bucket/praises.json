@@ -1,12 +1,12 @@
 {
-    "version": "0.1.1",
+    "version": "0.2.0",
     "description": "A text-to-speech tool that can help you read text easily.",
     "homepage": "https://github.com/ElmTran/praises",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ElmTran/praises/releases/download/v0.1.1/praises_0.1.1_x64-setup.exe#/dl.7z",
-            "hash": "e107d65f730b361bf64edcb00d7ea1d2828459c5c589eaef0269748f9d2f9879"
+            "url": "https://github.com/ElmTran/praises/releases/download/v0.2.0/praises_0.2.0_x64-setup.exe#/dl.7z",
+            "hash": "85f17c66774d2eb7f67f297382abf9cd8e610348ab9827d2912cb0d7dd7224bc"
         }
     },
     "shortcuts": [
