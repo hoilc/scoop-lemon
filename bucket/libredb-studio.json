@@ -1,12 +1,12 @@
 {
-    "version": "2.1.0",
+    "version": "2.2.0",
     "description": "A web-based SQL IDE for PostgreSQL, MySQL, MongoDB, Redis, SQLite and more, with SSO, audit trail and AI-assisted queries.",
     "homepage": "https://libredb.org",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/libredb/libredb-studio/releases/download/2.1.0/libredb-studio-standalone-2.1.0-win32-x64.zip",
-            "hash": "e0b86b93d8319b901f82af0b96380c39a988d4b56a401edc0ea067d8238e9200"
+            "url": "https://github.com/libredb/libredb-studio/releases/download/2.2.0/libredb-studio-standalone-2.2.0-win32-x64.zip",
+            "hash": "261bc81b30b8105ac1437f29237beb8ea279e16a8951b500f6a1a3746304a4fe"
         }
     },
     "bin": "libredb-studio.exe",
