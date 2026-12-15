@@ -4,7 +4,7 @@
     "homepage": "https://github.com/EricZimmerman/LECmd",
     "license": "MIT",
     "url": "https://download.ericzimmermanstools.com/LECmd.zip",
-    "hash": "7559d029cc0d6d2b706697f239991392a560a35dfbab1023e397691a5bfdfddd",
+    "hash": "f468d3ca40b2cac3e4e1ba86aef95448fc9f277fe428bf56acef566259581b2a",
     "bin": "LECmd.exe",
     "checkver": {
         "url": "https://raw.githubusercontent.com/EricZimmerman/ericzimmerman.github.io/master/docs/index.md",
