@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/blogr-cli-0.5.1/blogr-cli-0.5.1-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "8f3880859c5ea4812626402efb24d961a3743935c7edd92bea09eb96598e5fc8"
+            "hash": "b3c5e0d8e29590ac98ea8dd29cab30d2ff8e72629694dfdf78572474f0972d09"
         },
         "arm64": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/blogr-cli-0.5.1/blogr-cli-0.5.1-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "5f88b4c8c0318f28a68631d63c84ed990c9515fa4830c49f78017a2fd49e2c2f"
+            "hash": "b6289158b0757ade023de34d8d8344b8e426c91edaba9d6edc06de3cdd7f2df6"
         }
     },
     "bin": "blogr.exe",
