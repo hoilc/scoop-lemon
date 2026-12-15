@@ -1,5 +1,5 @@
 {
-    "version": "1.53.4",
+    "version": "1.54.0",
     "description": "The GUI (Isolated Edition) for MongoDB, which allows you to make smarter decisions about document structure, querying, indexing, document validation, and more.",
     "homepage": "https://www.mongodb.com/products/compass",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://downloads.mongodb.com/compass/mongodb-compass-isolated-1.53.4-win32-x64.zip",
-            "hash": "fea610be55c164e66edf82438c4bac84a281e8838c5a41e1403e0adf811a6b6e"
+            "url": "https://downloads.mongodb.com/compass/mongodb-compass-isolated-1.54.0-win32-x64.zip",
+            "hash": "628d21ba812f21b1175a31e4b4ebc201e790f37d15e6a6c85b6d575a8fc95ce9"
         }
     },
     "shortcuts": [
