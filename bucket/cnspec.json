@@ -1,5 +1,5 @@
 {
-    "version": "14.21.0",
+    "version": "14.22.0",
     "description": "An open source, cloud-native security to protect everything from build to runtime",
     "homepage": "https://github.com/mondoohq/cnspec",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mondoohq/cnspec/releases/download/v14.21.0/cnspec_14.21.0_windows_amd64.zip",
-            "hash": "0fba5badc2462297dfe55ad1c7697661b5645766623469461e79272682037743"
+            "url": "https://github.com/mondoohq/cnspec/releases/download/v14.22.0/cnspec_14.22.0_windows_amd64.zip",
+            "hash": "29907ce455af0459e53e57d7248e73c916f54449f4529760dc3260b127eebcaa"
         },
         "arm64": {
-            "url": "https://github.com/mondoohq/cnspec/releases/download/v14.21.0/cnspec_14.21.0_windows_arm64.zip",
-            "hash": "29de4441cc7b1f306124e26c3a9bf9d9e5770536bc7df840fa0cf93da7e846a6"
+            "url": "https://github.com/mondoohq/cnspec/releases/download/v14.22.0/cnspec_14.22.0_windows_arm64.zip",
+            "hash": "1da6e6da97968c29c6ed12b19161fbd56bc9772c62ed977e844dcfbe4babcc74"
         }
     },
     "bin": "cnspec.exe",
