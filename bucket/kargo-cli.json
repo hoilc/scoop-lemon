@@ -1,16 +1,16 @@
 {
-    "version": "1.12.8",
+    "version": "1.12.9",
     "description": "A continuous delivery and application lifecycle orchestration platform for Kubernetes.",
     "homepage": "https://kargo.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/akuity/kargo/releases/download/v1.12.8/kargo-windows-amd64.exe#/kargo.exe",
-            "hash": "e983c7279a0fb9ec68f55c3071e9339997ca888e0bcee0309582b578657faa87"
+            "url": "https://github.com/akuity/kargo/releases/download/v1.12.9/kargo-windows-amd64.exe#/kargo.exe",
+            "hash": "211752fc48675187c4abe303edf56ea68a9d71f58a5846c867b8eda8b22973b1"
         },
         "arm64": {
-            "url": "https://github.com/akuity/kargo/releases/download/v1.12.8/kargo-windows-arm64.exe#/kargo.exe",
-            "hash": "8028b7f32e526185bed0c035b996e333b2e781115625bf6d3c14409e5015afc8"
+            "url": "https://github.com/akuity/kargo/releases/download/v1.12.9/kargo-windows-arm64.exe#/kargo.exe",
+            "hash": "bf9e24d1ed9552482f9815d702bc8109776c877a55381181c65c28bb336d0796"
         }
     },
     "bin": "kargo.exe",
