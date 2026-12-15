@@ -1,12 +1,12 @@
 {
-    "version": "0.43.0",
+    "version": "0.43.1",
     "description": "A CLI that transcribes meetings, calls, and voice memos on-device into markdown you own.",
     "homepage": "https://useminutes.app",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/silverstein/minutes/releases/download/v0.43.0/minutes-windows-x64.zip",
-            "hash": "d040425294ca2088ff1a0374b1bbea650613ede51660c965b807742cbc9386a8"
+            "url": "https://github.com/silverstein/minutes/releases/download/v0.43.1/minutes-windows-x64.zip",
+            "hash": "e687ee5120f74649c6fc6d571372b0c653c28c90aff1f22914807c0a6082020c"
         }
     },
     "bin": "minutes.exe",
