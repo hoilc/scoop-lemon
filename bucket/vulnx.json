@@ -1,16 +1,16 @@
 {
-    "version": "2.1.0",
+    "version": "2.1.2",
     "description": "A modern CLI for exploring vulnerability data with powerful search, filtering, and analysis capabilities.",
     "homepage": "https://github.com/projectdiscovery/vulnx",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/projectdiscovery/vulnx/releases/download/v2.1.0/vulnx_2.1.0_windows_amd64.zip",
-            "hash": "beed70cf047cef357e11adc464395ab2eb55a417a0178f9d77491d661f305835"
+            "url": "https://github.com/projectdiscovery/vulnx/releases/download/v2.1.2/vulnx_2.1.2_windows_amd64.zip",
+            "hash": "a46ff2f286ccc73d98c580c12f975094c60bafdfec504daff4b89e44c1ceed3e"
         },
         "32bit": {
-            "url": "https://github.com/projectdiscovery/vulnx/releases/download/v2.1.0/vulnx_2.1.0_windows_386.zip",
-            "hash": "b9b16d3ad3c73f94a347b397b12aea2bf2771d17ad1608230155c6e59b0b16be"
+            "url": "https://github.com/projectdiscovery/vulnx/releases/download/v2.1.2/vulnx_2.1.2_windows_386.zip",
+            "hash": "3b8dc8630d9913930a02c31aa4ab62853105ae14a1384667c7a186e26bbcfc38"
         }
     },
     "bin": "vulnx.exe",
