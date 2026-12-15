@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/binwalk-3.1.0/binwalk-3.1.0-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "9c7fec252d3dd095ec02f6339c3e698a6c3543822f62e12b6baaa0743da2376f"
+            "hash": "57248cc48633ed3dce2af62274394992a6d07d32b952222f80cb7e950d916c77"
         },
         "arm64": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/binwalk-3.1.0/binwalk-3.1.0-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "4d2a09bbcf8530e28a597e308b1621d0f475b164aaf5c41b4e1adb5a6c92a6b8"
+            "hash": "68d113992c67f1aaa5fa1540594eb3ff4bca8a3cd0ed0e8e097dc4f75c3881ce"
         }
     },
     "bin": "binwalk.exe",
