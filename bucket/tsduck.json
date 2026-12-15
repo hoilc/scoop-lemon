@@ -1,16 +1,16 @@
 {
-    "version": "3.45-4798",
+    "version": "3.46-5001",
     "description": "An extensible toolkit for MPEG transport streams.",
     "homepage": "https://tsduck.io/",
     "license": "BSD-2-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tsduck/tsduck/releases/download/v3.45-4798/TSDuck-Win64-3.45-4798-Portable.zip",
-            "hash": "12976d2d3a55beaade5298399c720be26a85f57dc7d6b5399c5c660c4855afbc"
+            "url": "https://github.com/tsduck/tsduck/releases/download/v3.46-5001/TSDuck-Win64-3.46-5001-Portable.zip",
+            "hash": "c190857a2883bf10c613bc6e4115ca017564ed1d0ef747e5696456e6fc232606"
         },
         "arm64": {
-            "url": "https://github.com/tsduck/tsduck/releases/download/v3.45-4798/TSDuck-Arm64-3.45-4798-Portable.zip",
-            "hash": "fa5662c80a0174c5fd88cfb534d26a9d44427f561bd2d849c5d4c6833329f17f"
+            "url": "https://github.com/tsduck/tsduck/releases/download/v3.46-5001/TSDuck-Arm64-3.46-5001-Portable.zip",
+            "hash": "21e4c95598a06792e972dbd21dc4e1d70287a50146dfd1281d0530aaacb1445d"
         }
     },
     "extract_dir": "TSDuck",
