@@ -1,18 +1,18 @@
 {
-    "version": "1.22.4",
+    "version": "1.22.5",
     "description": "TOS Browser 是火山引擎对象存储 TOS 提供的图形化管理工具",
     "homepage": "https://www.volcengine.com/docs/6349/148776",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://lf3-cdn-tos.bytegoofy.com/obj/tron-demo/7122772962347849988/releases/581191154/1.22.4/win32-x64/TOS_Browser_Public-v1.22.4-win32-x64.exe#/dl.7z",
+            "url": "https://lf3-cdn-tos.bytegoofy.com/obj/tron-demo/7122772962347849988/releases/609024095/1.22.5/win32-x64/TOS_Browser_Public-v1.22.5-win32-x64.exe#/dl.7z",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
-            "hash": "10657d12c9acf98ff6c7b97cea8318dd73e88dfa47f122fa868ec8a241519164"
+            "hash": "f66c2272480e48e43dad449b499d66208449c1fe64340e33a68c73a2af1b85e5"
         },
         "32bit": {
-            "url": "https://lf3-cdn-tos.bytegoofy.com/obj/tron-demo/7122772962347849988/releases/581191154/1.22.4/win32-ia32/TOS_Browser_Public-v1.22.4-win32-ia32.exe#/dl.7z",
+            "url": "https://lf3-cdn-tos.bytegoofy.com/obj/tron-demo/7122772962347849988/releases/609024095/1.22.5/win32-ia32/TOS_Browser_Public-v1.22.5-win32-ia32.exe#/dl.7z",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-32.7z\" \"$dir\"",
-            "hash": "b098ab5135d928c0f6b5febc6c1f8df73ae5e0ae0f01a9f8c69ffaa570623d8f"
+            "hash": "53f76cc8cda660549157d9018def82d34d64dd4c35aa657ecade4b87452a310d"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\`$R0\", \"$dir\\resources\\app-update.yml\" -Force -Recurse",
