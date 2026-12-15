@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/CESNET/GPUJPEG/releases/download/continuous/GPUJPEG-Windows-all.zip",
-            "hash": "6eef4c2ee3bb7ccde974230f0537110898cfa5a78aa2c26222131dd1b02f4acc"
+            "hash": "a9579500329346f8f1b59ea00cabb878dcbbeb5f5c1a5775c7bbf3fc5baabc01"
         }
     },
     "extract_dir": "GPUJPEG",
