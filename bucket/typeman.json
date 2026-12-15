@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/typeman-1.0.1/typeman-1.0.1-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "e99f033910bbbdb35367fa1f0579a8051c0b82cc1792766a0475fc9d6f0d71bc"
+            "hash": "b211cdccc5da23298468a61816d6fddb2a03fa4afd07849d84dc4a4c6d1cdbec"
         },
         "arm64": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/typeman-1.0.1/typeman-1.0.1-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "debf6cf79b233fa9a278f189f39002fb0c64d457251fbe288d62b01ebeb35c4b"
+            "hash": "028a9cd73bfd337ad73745da6954a5aff31feac049324a7e366395d01a4bdbbd"
         }
     },
     "bin": "typeman.exe",
