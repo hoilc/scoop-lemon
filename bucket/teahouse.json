@@ -1,18 +1,18 @@
 {
-    "version": "0.82.2",
+    "version": "0.83.1",
     "description": "Chat and transfer files across a LAN, with no Internet connection or server. | 茶话间是一个纯内网、基于 IP 的局域网即时通讯与文件传输工具",
     "homepage": "https://github.com/skyjt/teahouse",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/skyjt/teahouse/releases/download/v0.82.2/Teahouse-0.82.2-win-x64-setup.exe#/dl.7z",
+            "url": "https://github.com/skyjt/teahouse/releases/download/v0.83.1/Teahouse-0.83.1-win-x64-setup.exe#/dl.7z",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
-            "hash": "37f7c43bb8d8a0328ca8ce5c8e7a4e04f5f010643e23196639fbca7b61df163f"
+            "hash": "af625e88967efa4049310ee7a36f2d483cd69e0695554947296ca3744c097bc1"
         },
         "32bit": {
-            "url": "https://github.com/skyjt/teahouse/releases/download/v0.82.2/Teahouse-0.82.2-win-ia32-setup.exe#/dl.7z",
+            "url": "https://github.com/skyjt/teahouse/releases/download/v0.83.1/Teahouse-0.83.1-win-ia32-setup.exe#/dl.7z",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-32.7z\" \"$dir\"",
-            "hash": "39bd9b954714a0afbc378528f09346f40313acd11be07c2235a3b99c2a843679"
+            "hash": "f46df1b4ada8f141e80a6b9d8daf9b8da82ac8a7f77220081d81de80583883f0"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$*\", \"$dir\\resources\\app-update.yml\" -Force -Recurse -ErrorAction SilentlyContinue",
