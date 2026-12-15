@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/sea-orm-cli-2.0.4/sea-orm-cli-2.0.4-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "d07dcbfa1e34d39b6868743ea3b9869ac1fb03fb9a4774975d65bd8e01b6e7d6"
+            "hash": "56fbe3cd0b44a8535de9f9598fda9505f0c6c2658ad5479f16e9ae307b68ab15"
         },
         "arm64": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/sea-orm-cli-2.0.4/sea-orm-cli-2.0.4-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "6976ef81d1e042f3fd94bec9ebeee7ed5c3ba73fa2c54165988e63cb32883406"
+            "hash": "8f73cb8157f1658d4d8b9f9b76b31a7249871750cca733890f4c8cb95df5c9b1"
         }
     },
     "bin": "sea-orm-cli.exe",
