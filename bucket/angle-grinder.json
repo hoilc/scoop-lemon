@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/ag-0.19.5/ag-0.19.5-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "045abd0a454eb3824b485bdca0f2f21ffa31eab3a1b4cfdacca426eb400d4f2c"
+            "hash": "829ddd40a4af16c9bade99c942c442756889e470b2d7b5df11b46753476b7263"
         },
         "arm64": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/ag-0.19.5/ag-0.19.5-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "f5261e12dc2603fe0da82bb8c7eb5e7ccefa8cb8c745faa4907f164003b3e25b"
+            "hash": "b753d1b18c78c15651ce85e07b7a68cfc078f726e755238376ef099b9b847250"
         }
     },
     "bin": "agrind.exe",
