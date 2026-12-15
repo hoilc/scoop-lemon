@@ -1,13 +1,13 @@
 {
-    "version": "3.7.2",
+    "version": "3.7.3",
     "description": "SteamPrefill automatically fills a Lancache with games from Steam, so that subsequent downloads for the same content will be served from the Lancache.",
     "homepage": "https://github.com/tpill90/steam-lancache-prefill",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tpill90/steam-lancache-prefill/releases/download/v3.7.2/SteamPrefill-3.7.2-win-x64.zip",
-            "extract_dir": "SteamPrefill-3.7.2-win-x64",
-            "hash": "1d67a5d279d3520e03087d4ef3d75e691b4a9f2ba448940d145ea43659dac903"
+            "url": "https://github.com/tpill90/steam-lancache-prefill/releases/download/v3.7.3/SteamPrefill-3.7.3-win-x64.zip",
+            "extract_dir": "SteamPrefill-3.7.3-win-x64",
+            "hash": "a74391916b80ad7436b04acd4fd5ddf7e88af47401cf4b7b40b25b877f2e649e"
         }
     },
     "bin": "SteamPrefill.exe",
