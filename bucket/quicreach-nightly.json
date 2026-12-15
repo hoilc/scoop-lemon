@@ -1,23 +1,23 @@
 {
-    "version": "b1059-20261207-a375aaa",
+    "version": "b1063-20261214-cc40ab8",
     "description": "(Nightly Build) A 'ping' equivalent tool for QUIC.",
     "homepage": "https://github.com/microsoft/quicreach",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/microsoft/quicreach/actions/runs/47867614078/bin-windows-x64-quictls-static.zip",
+            "url": "https://nightly.link/microsoft/quicreach/actions/runs/49339701195/bin-windows-x64-quictls-static.zip",
             "extract_dir": "x64fre",
-            "hash": "7c358f6cf2912f0ffe4e6f73243e185e3b289324f4d7b50a8a4e52407e999a73"
+            "hash": "57b3e3a7632d7f5ba5118f4ae546884ffde5398e26c9224b406e53d010aaf2e2"
         },
         "32bit": {
-            "url": "https://nightly.link/microsoft/quicreach/actions/runs/47867614078/bin-windows-x86-quictls-static.zip",
+            "url": "https://nightly.link/microsoft/quicreach/actions/runs/49339701195/bin-windows-x86-quictls-static.zip",
             "extract_dir": "x86fre",
-            "hash": "4beb37bb780587634ce619f92b6de4eb5e9f5dc8c7d96873e8cedb9c5d6b2a46"
+            "hash": "6629f364491604a2ef118ecfcc79c79093d24729601ddfccd550af4b2bb74e20"
         },
         "arm64": {
-            "url": "https://nightly.link/microsoft/quicreach/actions/runs/47867614078/bin-windows-arm64-quictls-static.zip",
+            "url": "https://nightly.link/microsoft/quicreach/actions/runs/49339701195/bin-windows-arm64-quictls-static.zip",
             "extract_dir": "arm64fre",
-            "hash": "4f5a505d90509b0600d9634353c557ee1bfea926c66dcc19e7d5d7b6fa45fb42"
+            "hash": "fd2a6da472c6e2fa98de838477c25610900876c5f56c89775809bc085325bd51"
         }
     },
     "bin": "quicreach.exe",
