@@ -1,5 +1,5 @@
 {
-    "version": "b252-20261204-74b4cc6",
+    "version": "b253-20261214-1122cad",
     "description": "(Continuous Build) A console application for NVIDIA GPUs for high-performance JPEG image encoding and decoding.",
     "homepage": "https://github.com/CESNET/GPUJPEG",
     "license": "BSD-2-Clause",
