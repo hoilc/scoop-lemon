@@ -1,0 +1,31 @@
+{
+    "version": "8.0.0-beta4",
+    "description": "(BETA Version) CalcpadCE is an open-source engineering worksheet editor with simple syntax and beautifully rendered output in real time.",
+    "homepage": "https://calcpad-ce.org/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/imartincei/CalcpadCE/releases/download/v8.0.0-beta4/CalcpadCE-portable-8.0.0-beta4.zip",
+            "extract_dir": "CalcpadCE-portable-win64",
+            "hash": "b8f60fd6b7566681fbce270119ec8baa06e5b96cca98329ab1f625c8beb501ae"
+        }
+    },
+    "shortcuts": [
+        [
+            "CalcpadCE.exe",
+            "CalcpadCE (Beta)"
+        ]
+    ],
+    "post_uninstall": "if ($purge) { Remove-Item \"$env:LOCALAPPDATA\\org.calcpad-ce.desktop\" -Force -Recurse -ErrorAction SilentlyContinue }",
+    "checkver": {
+        "url": "https://github.com/imartincei/CalcpadCE/releases.atom",
+        "regex": "Repository/\\d+/v(.+?)<"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/imartincei/CalcpadCE/releases/download/v$version/CalcpadCE-portable-$version.zip"
+            }
+        }
+    }
+}
