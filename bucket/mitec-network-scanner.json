@@ -1,5 +1,5 @@
 {
-    "version": "7.0.0",
+    "version": "7.1.0",
     "description": "A multi-threaded ICMP, Port, IP, NetBIOS/NetBT, ActiveDirectory and SNMP scanner with many advanced features.",
     "homepage": "https://www.mitec.cz/mns.html",
     "license": {
@@ -7,7 +7,7 @@
         "url": "https://www.mitec.cz/support.html#eula"
     },
     "url": "https://www.mitec.cz/files/NetScan.zip",
-    "hash": "55094a30fbeb32a182dab145fa7043f2dd28e27a180ffb3fa339523b38fd52bb",
+    "hash": "0321bbecb5fad2e642e4d2505938e79cae85043d8e3967c22154520829c2b3bc",
     "architecture": {
         "64bit": {
             "shortcuts": [
