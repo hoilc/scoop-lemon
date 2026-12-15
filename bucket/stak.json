@@ -1,12 +1,12 @@
 {
-    "version": "0.13.0",
+    "version": "0.13.1",
     "description": "The miniature, embeddable R7RS Scheme implementation in Rust.",
     "homepage": "https://github.com/raviqqe/stak",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/raviqqe/stak/releases/download/v0.13.0/stak_0.13.0_windows_amd64.tar.gz",
-            "hash": "4d7dce87e3b1341c4f449ccac3693c5d71ebfa50d2268dbf57d15cb39737bf85"
+            "url": "https://github.com/raviqqe/stak/releases/download/v0.13.1/stak_0.13.1_windows_amd64.tar.gz",
+            "hash": "4e1d7989d9121714ddffd5603286c7534d22b85c71630de386abd4e4276cd9aa"
         }
     },
     "bin": [
