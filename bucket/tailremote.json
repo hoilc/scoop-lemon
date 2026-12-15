@@ -1,12 +1,12 @@
 {
-    "version": "2.0.0",
+    "version": "2.1.0",
     "description": "A native, ultra-low-latency remote desktop host built on Tailscale.",
     "homepage": "https://tailremote.com",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/LewisOrton/tailremote/releases/download/v2.0.0/TailRemote-2.0.0-windows-x64.zip",
-            "hash": "6ab563c564409ccac4effe293b48ebb3e8191c15a18a0c6e69d0fc9598087f54"
+            "url": "https://github.com/LewisOrton/tailremote/releases/download/v2.1.0/TailRemote-2.1.0-windows-x64.zip",
+            "hash": "67fe36f4b7b845783349549b4cbf426e1db182439bc975a5def16dafd417dab6"
         }
     },
     "extract_dir": "TailRemote",
