@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/heh-0.6.3/heh-0.6.3-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "a2404279c87bd60ee64f802dfd58e465a4e7807bfdc4dcfb9e2486fcd7cdb511"
+            "hash": "a23487dba72630844fd1288894ab2cae84d8018658eff5bdad7a962d6d8cc3a2"
         },
         "arm64": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/heh-0.6.3/heh-0.6.3-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "e1659ba05f64455ceccce6613c1cf55dd0b6f4108587a148b8a8ad1efe5bfa25"
+            "hash": "0ca4ca37b152abb8effe6fd891f86e6678fc9c2ad10b080afd2ecdf0197b94d5"
         }
     },
     "bin": "heh.exe",
