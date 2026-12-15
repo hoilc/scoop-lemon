@@ -1,12 +1,12 @@
 {
-    "version": "0.5.0",
+    "version": "0.5.1",
     "description": "A powerful, real-time log analysis terminal UI inspired by k9s.",
     "homepage": "https://github.com/control-theory/gonzo",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/control-theory/gonzo/releases/download/v0.5.0/gonzo-0.5.0-windows-amd64.zip",
-            "hash": "9098ecf696440fc73b32c95d2ee56e22a69f560e2778938ad946ababe1c60c3d"
+            "url": "https://github.com/control-theory/gonzo/releases/download/v0.5.1/gonzo-0.5.1-windows-amd64.zip",
+            "hash": "1915af0f65f9e56f58a8b1b8ee049d64057ada473ccbdcbe7bf499e1a4404749"
         }
     },
     "bin": "gonzo.exe",
