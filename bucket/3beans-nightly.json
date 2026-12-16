@@ -1,12 +1,12 @@
 {
-    "version": "b282-20261213-0422c73",
+    "version": "b287-20261215-43b92eb",
     "description": "A low-level 3DS emulator.",
     "homepage": "https://github.com/Hydr8gon/3Beans",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/Hydr8gon/3Beans/actions/runs/49176930205/3beans-windows.zip",
-            "hash": "035a201ef187bd3f5a87d20173493fd39544e0f215327981775f69e09b15cb88"
+            "url": "https://nightly.link/Hydr8gon/3Beans/actions/runs/49672505974/3beans-windows.zip",
+            "hash": "b813de3cdd8552b453b0a9569bd70af49acba7556fdcd5a01b6ab6c341dee609"
         }
     },
     "shortcuts": [
