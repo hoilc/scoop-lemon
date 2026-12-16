@@ -1,16 +1,16 @@
 {
-    "version": "4.1.0-20261215",
+    "version": "4.1.0-20261216",
     "description": "(BETA Version) Detect It Easy (DiE) is a powerful tool for file type identification.",
     "homepage": "https://github.com/horsicq/Detect-It-Easy",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_win64_4.1.0.zip",
-            "hash": "cb0abaf32c2b1f0f8f06e0d5c2481e11c669e9891af60f5cdd1bc6e656a338fa"
+            "hash": "4e78ccbe6fe6658c15618e316a2d19f4cdf0cd6aaf4cc324411886bde0b13942"
         },
         "32bit": {
             "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_win32_4.1.0.zip",
-            "hash": "0c68528d346924ae0e689acce174adac6813852f9a1462a471fd14203f72ecc5"
+            "hash": "d94cb34b0a225cb14a9e4e3c591b4001924a589845e1c75ccc09ba3b1e2255d0"
         }
     },
     "bin": "diec.exe",
