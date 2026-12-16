@@ -1,12 +1,12 @@
 {
-    "version": "4.10.90",
+    "version": "4.11.15",
     "description": "An open-source software for mass spectrometry data processing.",
     "homepage": "https://mzio.io/mzmine-news/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mzmine/mzmine/releases/download/v4.10.90/mzmine_Windows_portable-4.10.90.zip",
-            "hash": "6b4a3326240ef6233c9d26b12f58c901eecd4327d5478807bf62f9aea8764d7a"
+            "url": "https://github.com/mzmine/mzmine/releases/download/v4.11.15/mzmine_Windows_portable_4.11.15.zip",
+            "hash": "6c2772f7f151f666373be1ae26c2e8eccf4c10ce43466dbe925d30e5a7accf83"
         }
     },
     "bin": "mzmine_console.exe",
@@ -22,7 +22,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/mzmine/mzmine/releases/download/v$version/mzmine_Windows_portable-$version.zip"
+                "url": "https://github.com/mzmine/mzmine/releases/download/v$version/mzmine_Windows_portable_$version.zip"
             }
         }
     }
