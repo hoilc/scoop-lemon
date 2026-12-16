@@ -1,16 +1,16 @@
 {
-    "version": "0.7.6",
+    "version": "0.7.7",
     "description": "A go-lang supervisor implementation.",
     "homepage": "https://github.com/ochinchina/supervisord",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ochinchina/supervisord/releases/download/v0.7.6/supervisord_windows_amd64.exe#/supervisord.exe",
-            "hash": "75f0e9294f2dbbabadfc3e9becc0096cb9a6d806730737b56a63aebb4ae512b6"
+            "url": "https://github.com/ochinchina/supervisord/releases/download/v0.7.7/supervisord_windows_amd64.exe#/supervisord.exe",
+            "hash": "c7ef288b3a66b1ff1174df164ed6142b338d4c403cfe8650c1fe8d08453fa654"
         },
         "32bit": {
-            "url": "https://github.com/ochinchina/supervisord/releases/download/v0.7.6/supervisord_windows_i386.exe#/supervisord.exe",
-            "hash": "846e6779d59f35903e306b58c9513499913d4f29b2faca483ac4f7df936d9ba0"
+            "url": "https://github.com/ochinchina/supervisord/releases/download/v0.7.7/supervisord_windows_i386.exe#/supervisord.exe",
+            "hash": "c9a27058ecbe61f0057cc489c8d837db805d4926b727037e1aaa62f98abfce0b"
         }
     },
     "bin": "supervisord.exe",
