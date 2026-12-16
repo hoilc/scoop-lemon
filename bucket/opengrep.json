@@ -1,12 +1,12 @@
 {
-    "version": "2.1.0",
+    "version": "2.2.0",
     "description": "A static code analysis engine to find security issues in code.",
     "homepage": "https://github.com/opengrep/opengrep",
     "license": "LGPL-2.1-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/opengrep/opengrep/releases/download/v2.1.0/opengrep_windows_x86.zip",
-            "hash": "de250811f7209619e4fdafff55e5f13cb24a70c9cb0ea86435c2c92393ea04ab"
+            "url": "https://github.com/opengrep/opengrep/releases/download/v2.2.0/opengrep_windows_x86.zip",
+            "hash": "2e48572b683226f2ee4aa76dfc00e58118499e133a595c8bd2dd86c7aeac940c"
         }
     },
     "bin": "opengrep.exe",
