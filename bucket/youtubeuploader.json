@@ -1,12 +1,12 @@
 {
-    "version": "1.25.5",
+    "version": "1.26.0",
     "description": "Scripted uploads to youtube.",
     "homepage": "https://github.com/porjo/youtubeuploader",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/porjo/youtubeuploader/releases/download/v1.25.5/youtubeuploader_1.25.5_Windows_amd64.zip",
-            "hash": "b766758df7c5dd44125ccfe567127080c51e9cce35b5e87252abab6d13c8b932"
+            "url": "https://github.com/porjo/youtubeuploader/releases/download/v1.26.0/youtubeuploader_1.26.0_Windows_amd64.zip",
+            "hash": "ba35f1e8458685823a121d1398dbaf9fcb3ad60dfaebbd4b94e71a878f504956"
         }
     },
     "bin": "youtubeuploader.exe",
