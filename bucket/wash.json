@@ -1,12 +1,12 @@
 {
-    "version": "2.13.1",
+    "version": "2.14.0",
     "description": "Wasm Shell (wash) is the comprehensive command-line tool for developing, building, and managing WebAssembly components.",
     "homepage": "https://wasmcloud.com/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/wasmCloud/wasmCloud/releases/download/v2.13.1/wash-x86_64-pc-windows-msvc#/wash.exe",
-            "hash": "8c82dca83aa0861db9e993b1183366a435ed1f8091defd498d6f94797d1a0efa"
+            "url": "https://github.com/wasmCloud/wasmCloud/releases/download/v2.14.0/wash-x86_64-pc-windows-msvc#/wash.exe",
+            "hash": "52065db9cc138fb1f61425559ed4ecef5abbbb321476418a5ef38efe86a19074"
         }
     },
     "bin": "wash.exe",
