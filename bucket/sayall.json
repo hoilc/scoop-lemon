@@ -1,12 +1,12 @@
 {
-    "version": "1.9.90",
+    "version": "1.9.95",
     "description": "Turn a compatible Bluetooth voice remote into a wireless microphone. | 把兼容的蓝牙语音遥控器变成 Windows 的无线麦克风",
     "homepage": "https://github.com/GetSayAll/remote-mic-app-windows",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/GetSayAll/remote-mic-app-windows/releases/download/v1.9.90/SayAll-Windows-1.9.90-x64-setup.exe#/dl.7z",
-            "hash": "cab9b07d00a01a24ed19b3acf33a955238e2e92bb5217458fb62bcb64cf7427a"
+            "url": "https://github.com/GetSayAll/remote-mic-app-windows/releases/download/v1.9.95/SayAll-Windows-1.9.95-x64-setup.exe#/dl.7z",
+            "hash": "903a6af22f78c28a79efa4655935b479e773cd763bf153a9e939bbe36f07524d"
         }
     },
     "shortcuts": [
