@@ -1,16 +1,16 @@
 {
-    "version": "b1248-c48ce01",
+    "version": "b1254-25168e5",
     "description": "(CUDA 12 Backend) stable-diffusion.cpp enables inference of Stable Diffusion and Flux in pure C/C++.",
     "homepage": "https://github.com/leejet/stable-diffusion.cpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1248-c48ce01/sd-master-c48ce01-bin-win-cuda12-x64.zip",
-                "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1248-c48ce01/cudart-sd-bin-win-cu12-x64.zip"
+                "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1254-25168e5/sd-master-25168e5-bin-win-cuda12-x64.zip",
+                "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1254-25168e5/cudart-sd-bin-win-cu12-x64.zip"
             ],
             "hash": [
-                "67370b8a2b784de229973e43e4409afd08329ad57927781206512078ab3936b4",
+                "2f53ba4f0bcbc34a213120c80aa90c0e494ea999539c88304762860c7dbe4ed3",
                 "fe20366827d357c00797eebb58244dddab7fd9a348d70090c3871004c320f38d"
             ]
         }
