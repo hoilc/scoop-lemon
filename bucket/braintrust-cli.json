@@ -1,16 +1,16 @@
 {
-    "version": "0.36.0",
+    "version": "0.37.0",
     "description": "The command-line interface for Braintrust, an active observability platform for instrumenting, understanding, and improving agents.",
     "homepage": "https://www.braintrust.dev/docs/reference/cli/quickstart",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/braintrustdata/bt/releases/download/v0.36.0/bt-x86_64-pc-windows-msvc.zip",
-            "hash": "e6ea9d6ceb9c90c5580c9e0b8285bee770d538244236c4aedce57e4ab8a7f405"
+            "url": "https://github.com/braintrustdata/bt/releases/download/v0.37.0/bt-x86_64-pc-windows-msvc.zip",
+            "hash": "e7a653238ebea2d7d327f406328a96d312c10abc50869128eaf886375dfb1414"
         },
         "arm64": {
-            "url": "https://github.com/braintrustdata/bt/releases/download/v0.36.0/bt-aarch64-pc-windows-msvc.zip",
-            "hash": "ff7f6b90279755701eae445f2cec9d4ea97b6160b2a49a20f86b9cb28d79b1ad"
+            "url": "https://github.com/braintrustdata/bt/releases/download/v0.37.0/bt-aarch64-pc-windows-msvc.zip",
+            "hash": "ca611e22ee49092b2a9a77231b395f29aa00cf873de408c4afd243ddb84dccdb"
         }
     },
     "bin": "bt.exe",
