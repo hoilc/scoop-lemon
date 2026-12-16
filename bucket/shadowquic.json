@@ -1,20 +1,20 @@
 {
-    "version": "0.4.15",
+    "version": "0.4.16",
     "description": "A 0-RTT QUIC Proxy with SNI camouflage.",
     "homepage": "https://github.com/spongebob888/shadowquic",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/spongebob888/shadowquic/releases/download/v0.4.15/shadowquic-x86_64-windows.exe#/shadowquic.exe",
-            "hash": "e7066210d64efe751a32aea65144ff3d48291404dff61902a5c4bc8dbf22e287"
+            "url": "https://github.com/spongebob888/shadowquic/releases/download/v0.4.16/shadowquic-x86_64-windows.exe#/shadowquic.exe",
+            "hash": "60a3b18ef91b581dc8b6a3695ae2c28f554787c219badfa1f3cc21d6b18f4791"
         },
         "32bit": {
-            "url": "https://github.com/spongebob888/shadowquic/releases/download/v0.4.15/shadowquic-i686-windows.exe#/shadowquic.exe",
-            "hash": "851a1688a22380df244963fbc8ffa00ed6f38ff80564e18e4bc9249c3763e084"
+            "url": "https://github.com/spongebob888/shadowquic/releases/download/v0.4.16/shadowquic-i686-windows.exe#/shadowquic.exe",
+            "hash": "1d3fd1acc4b32e257a74697b444b348fc0a9f41737f6af893ab5eb2568d32bc6"
         },
         "arm64": {
-            "url": "https://github.com/spongebob888/shadowquic/releases/download/v0.4.15/shadowquic-aarch64-windows.exe#/shadowquic.exe",
-            "hash": "a4eb76842745a933de738c8610a9962c38c86d61459f3b04b5d060202acea239"
+            "url": "https://github.com/spongebob888/shadowquic/releases/download/v0.4.16/shadowquic-aarch64-windows.exe#/shadowquic.exe",
+            "hash": "400acf96e9b04125287802242b480894a5e1c3a8c2f3c83979a9ca1702b956c2"
         }
     },
     "bin": "shadowquic.exe",
