@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/toon-format-0.7.0/toon-format-0.7.0-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "8a8534cf228e3f712fbee88e89bcb180e42da9706dc92904dc249d31a1278111"
+            "hash": "d35a41a0c36d3a604b010fc5285f221948c877ea43b2abba59f5414fbf841176"
         },
         "arm64": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/toon-format-0.7.0/toon-format-0.7.0-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "0b80bd17787da6e08bf95092557b8ebefced12a8e704b6943cfa8f23c7470541"
+            "hash": "c88deda567f4f767726ad80e6c56eeaa5f52a5e96f5a499c608f6aab2203de1e"
         }
     },
     "bin": "toon.exe",
