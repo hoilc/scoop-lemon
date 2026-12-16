@@ -1,12 +1,12 @@
 {
-    "version": "1.11.2",
+    "version": "1.12.0",
     "description": "A tool for running operations following a scenario.",
     "homepage": "https://runn.run",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/k1LoW/runn/releases/download/v1.11.2/runn_v1.11.2_windows_amd64.tar.gz",
-            "hash": "301ad773ba2827fee718b3f8985fe850c4f22c4352069b6c9bca6b2fa3fb4276"
+            "url": "https://github.com/k1LoW/runn/releases/download/v1.12.0/runn_v1.12.0_windows_amd64.tar.gz",
+            "hash": "d1ea8bbb83412b38a03990803d6dac92f1ded7eb59bb3561b2e0dcb6964c3955"
         }
     },
     "bin": "runn.exe",
