@@ -8,23 +8,20 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://packages.kurrent.io/public/kurrent-latest/nuget/kurrentdb/26.2.3/kurrentdb.26.2.3.nupkg#/dl.zip",
-            "hash": "409fdf9f4f01fba0b6f165b51f2443450ae6377fbc8b11ee697711445a5c49f9",
-            "pre_install": "Get-ChildItem -Path \"$dir\" | Where-Object { $_.Name -NotLike 'kurrentdb-*.zip' } | Remove-Item -Recurse"
+            "url": "https://github.com/kurrent-io/KurrentDB/releases/download/v26.2.3/kurrentdb-26.2.3-windows-x64.tar.gz",
+            "hash": "52ff9694fe2610c7c5937a81f95f10eeaecd40402bf7f3ca17031c00dc22590f"
         }
-    },
-    "installer": {
-        "script": "Get-ChildItem \"$dir\" 'kurrentdb-*.zip' | Select-Object -First 1 -ExpandProperty FullName | Expand-7zipArchive -DestinationPath \"$dir\" -Removal"
     },
     "bin": "KurrentDB.exe",
     "checkver": {
-        "url": "https://nuget.eventstore.com/kurrent-latest/v3/search/query?q=kurrentdb",
-        "jsonpath": "$.data[0].version"
+        "url": "https://docker.kurrent.io/v2/kurrent-latest/kurrentdb/tags/list",
+        "regex": "(\\d+\\.\\d+\\.\\d+)",
+        "reverse": true
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://packages.kurrent.io/public/kurrent-latest/nuget/kurrentdb/$version/kurrentdb.$version.nupkg#/dl.zip"
+                "url": "https://github.com/kurrent-io/KurrentDB/releases/download/v$version/kurrentdb-$version-windows-x64.tar.gz"
             }
         }
     }
