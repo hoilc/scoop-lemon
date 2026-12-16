@@ -1,12 +1,12 @@
 {
-    "version": "2.5.11",
+    "version": "2.6.0",
     "description": "Blazingly-fast, rock-solid, local application development with Kubernetes.",
     "homepage": "https://gefyra.dev/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gefyrahq/gefyra/releases/download/2.5.11/gefyra-2.5.11-windows-x86_64.zip",
-            "hash": "7262b5340094df0ac629c49e1731eac428db69b83a34ab8e98f5a60d94f823bb"
+            "url": "https://github.com/gefyrahq/gefyra/releases/download/2.6.0/gefyra-2.6.0-windows-x86_64.zip",
+            "hash": "b982ee26161c8763c5f787aa6995e8371c61d36850cb5333df3e1579793e004e"
         }
     },
     "extract_dir": "dist-exe",
