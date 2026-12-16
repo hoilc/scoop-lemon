@@ -1,10 +1,10 @@
 {
-    "version": "2025.06.17",
+    "version": "2026.12.15",
     "description": "(Unofficial Builds by Chocobo1) Command-line tools for creating and playing Ogg Vorbis files.",
     "homepage": "https://gitlab.xiph.org/xiph/vorbis-tools",
     "license": "GPL-2.0-only",
-    "url": "https://github.com/Chocobo1/vorbis-tools_win32-build/releases/download/2025.06.17/vorbis-tools.7z",
-    "hash": "5e8ab826b3b7cbe95d23c8ec1613e4c656e26ea099bf7095d1f7fcdae2b5be5c",
+    "url": "https://github.com/Chocobo1/vorbis-tools_win32-build/releases/download/2026.12.15/vorbis-tools.exe#/vorbis-tools.7z",
+    "hash": "6469088438bf2aa3e16af5b84db0b5f8da25fd0b730a61c1edd5b57adea501ce",
     "architecture": {
         "64bit": {
             "extract_dir": "x64"
@@ -25,6 +25,6 @@
         "regex": "Repository/\\d+/(.+?)<"
     },
     "autoupdate": {
-        "url": "https://github.com/Chocobo1/vorbis-tools_win32-build/releases/download/$version/vorbis-tools.7z"
+        "url": "https://github.com/Chocobo1/vorbis-tools_win32-build/releases/download/$version/vorbis-tools.exe#/vorbis-tools.7z"
     }
 }
