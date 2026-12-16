@@ -1,21 +1,55 @@
 {
-    "version": "1.5.1",
+    "version": "2.0.0",
     "description": "将下载的网易云音乐缓存文件（ncm）转换为 mp3 或 flac 格式",
     "homepage": "https://github.com/taurusxin/ncmdump",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/taurusxin/ncmdump/releases/download/1.5.1/ncmdump-1.5.1-windows-amd64.zip",
-            "hash": "bb849221c06b8fdbff42aefb86baea9c07256568658d80f4be72a39a2a1632dc"
+            "url": [
+                "https://github.com/taurusxin/ncmdump/releases/download/v2.0.0/ncmdump-cli-2.0.0-windows-x64.zip",
+                "https://github.com/taurusxin/ncmdump/releases/download/v2.0.0/ncmdump-gui-2.0.0-windows-x64.zip"
+            ],
+            "hash": [
+                "46070b537a6a159e11af42fa04edd1a325078a353befbe08aee9810003e92752",
+                "487a5abf7ac3b794bcb96648b2696754e7487bcb3b6c24a4103eeddaa5947c41"
+            ]
+        },
+        "arm64": {
+            "url": [
+                "https://github.com/taurusxin/ncmdump/releases/download/v2.0.0/ncmdump-cli-2.0.0-windows-arm64.zip",
+                "https://github.com/taurusxin/ncmdump/releases/download/v2.0.0/ncmdump-gui-2.0.0-windows-arm64.zip"
+            ],
+            "hash": [
+                "01e2c0f33638ef110ae77f1dc5f7b249a00339c86030ed31bc7cdbf6f8fe1229",
+                "ec56a93bda4a850ccb499e4413bc2340b2d2be09756208ce2823afffce295bea"
+            ]
         }
     },
     "bin": "ncmdump.exe",
+    "shortcuts": [
+        [
+            "ncmdump-gui.exe",
+            "ncmdump"
+        ]
+    ],
     "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/taurusxin/ncmdump/releases/download/$version/ncmdump-$version-windows-amd64.zip"
+                "url": [
+                    "https://github.com/taurusxin/ncmdump/releases/download/v$version/ncmdump-cli-$version-windows-x64.zip",
+                    "https://github.com/taurusxin/ncmdump/releases/download/v$version/ncmdump-gui-$version-windows-x64.zip"
+                ]
+            },
+            "arm64": {
+                "url": [
+                    "https://github.com/taurusxin/ncmdump/releases/download/v$version/ncmdump-cli-$version-windows-arm64.zip",
+                    "https://github.com/taurusxin/ncmdump/releases/download/v$version/ncmdump-gui-$version-windows-arm64.zip"
+                ]
             }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
         }
     }
 }
