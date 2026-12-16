@@ -1,12 +1,12 @@
 {
-    "version": "2396",
+    "version": "2413",
     "description": "(Nightly Build) A collection management software developed by KDE.",
     "homepage": "https://tellico-project.org/",
     "license": "GPL-2.0-only|GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/office/tellico/master/windows/tellico-master-2396-windows-cl-msvc2022-x86_64.7z",
-            "hash": "55565c5bd47d8bf01bcb04bbc5f5c1eb2da41bba8e7056d21a4057ec47fc4597"
+            "url": "https://cdn.kde.org/ci-builds/office/tellico/master/windows/tellico-master-2413-windows-cl-msvc2026-x86_64.7z",
+            "hash": "2a4e2143230620b5ea80e1799fa7c61c7826ba8d69c2990262fa22de679f3505"
         }
     },
     "shortcuts": [
@@ -18,12 +18,12 @@
     "notes": "Tellico is NOT portable.",
     "checkver": {
         "url": "https://cdn.kde.org/ci-builds/office/tellico/master/windows/",
-        "regex": "tellico-master-(\\d+)-windows"
+        "regex": "tellico-master-(\\d+)-windows-cl-(?<lib>\\w+)-x86_64\\.7z"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://cdn.kde.org/ci-builds/office/tellico/master/windows/tellico-master-$version-windows-cl-msvc2022-x86_64.7z"
+                "url": "https://cdn.kde.org/ci-builds/office/tellico/master/windows/tellico-master-$version-windows-cl-$matchLib-x86_64.7z"
             }
         },
         "hash": {
