@@ -1,13 +1,17 @@
 {
     "##": "The shortcut will be created when adding the Appx package",
-    "version": "2.1.38.6029",
+    "version": "2.1.39.36",
     "description": "基于UWP的第三方网易云音乐播放器",
     "homepage": "https://github.com/HyPlayer/HyPlayer",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/HyPlayer/HyPlayer/releases/download/2.1.38.6029/HyPlayer_2.1.38.6029_x64_ARM64.msixbundle#/HyPlayer.msixbundle",
-            "hash": "c9d84227b78ee26867fd4b314453ad314ab5e22b7ed3b57c84831aa1f840ec6e"
+            "url": "https://github.com/HyPlayer/HyPlayer/releases/download/actions-build-signed/HyPlayer.Package_2.1.39.36_x64.msix#/HyPlayer.msix",
+            "hash": "6b9b7793fb1b4c2a81f0297696310e2b5693b6651f16e2548dc048d1fac564f5"
+        },
+        "arm64": {
+            "url": "https://github.com/HyPlayer/HyPlayer/releases/download/actions-build-signed/HyPlayer.Package_2.1.39.36_arm64.msix#/HyPlayer.msix",
+            "hash": "84097b902c6dd52572fd53887a59aaf35e252a265b09f7af30d29c00bb27b845"
         }
     },
     "installer": {
@@ -74,11 +78,17 @@
         ]
     },
     "notes": "本软件内置了以Toast通知形式实现的桌面歌词，如果有拖动桌面歌词/控制歌曲的需要我们建议下载【热词】 https://www.microsoft.com/store/productId/9MXFFHVQVBV9",
-    "checkver": "github",
+    "checkver": {
+        "url": "https://github.com/HyPlayer/HyPlayer/releases/expanded_assets/actions-build-signed",
+        "regex": "HyPlayer\\.Package_([\\d.]+)_x64\\.msix"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/HyPlayer/HyPlayer/releases/download/$version/HyPlayer_$version_x64_ARM64.msixbundle#/HyPlayer.msixbundle"
+                "url": "https://github.com/HyPlayer/HyPlayer/releases/download/actions-build-signed/HyPlayer.Package_$version_x64.msix#/HyPlayer.msix"
+            },
+            "arm64": {
+                "url": "https://github.com/HyPlayer/HyPlayer/releases/download/actions-build-signed/HyPlayer.Package_$version_arm64.msix#/HyPlayer.msix"
             }
         }
     }
