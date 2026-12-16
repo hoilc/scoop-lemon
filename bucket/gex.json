@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/gex-0.6.8/gex-0.6.8-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "7b1d2aafc13dc0cdfc48c6c92d19c688f4ee29d82be11f81fca68ab24132508e"
+            "hash": "bf546d4c762d012ee5007ab25f58c2567990ad0b3f523b9522051b17814ea248"
         },
         "arm64": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/gex-0.6.8/gex-0.6.8-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "12134bb1573225fcfe7004abde22712a1796fc00644fecb5487c9d7bb7f66393"
+            "hash": "68ebb954c8c47fc8f8afaccc1ec2102a38cd124ee21ac5d4522412de4079c892"
         }
     },
     "bin": "gex.exe",
