@@ -1,41 +1,34 @@
 {
-    "version": "0.3.0",
+    "version": "0.4.9",
     "description": "A Command Line Utility for exporting data from Ente, an alternative to Apple and Google Photos.",
-    "homepage": "https://github.com/ente-io/ente/tree/main/cli",
+    "homepage": "https://github.com/ente/ente/tree/main/cli",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ente-io/ente/releases/download/cli-v0.3.0/ente-cli-v0.3.0-windows-amd64.zip",
-            "hash": "164749883dfc2176943c3eff11eb8a210d4b00ffc0f5fd116aec6bf713655157"
-        },
-        "32bit": {
-            "url": "https://github.com/ente-io/ente/releases/download/cli-v0.3.0/ente-cli-v0.3.0-windows-386.zip",
-            "hash": "2f105fd4429105d9f92031c12238fbf114b3ae4a8e337ada76de9b347fb5e807"
+            "url": "https://github.com/ente/ente/releases/download/ente-cli-v0.4.9/ente-cli-v0.4.9-windows-amd64.zip",
+            "hash": "93c629dbdc3b644b0a87c7b286841affd2fcc1893869f4dd52a2225ddb725a90"
         },
         "arm64": {
-            "url": "https://github.com/ente-io/ente/releases/download/cli-v0.3.0/ente-cli-v0.3.0-windows-arm64.zip",
-            "hash": "ac5f310356531ffb6761ff9548f2a45d8a38a9fb2c86032f0c912caaee72d586"
+            "url": "https://github.com/ente/ente/releases/download/ente-cli-v0.4.9/ente-cli-v0.4.9-windows-arm64.zip",
+            "hash": "060c94961a821aded5b1a3a4684ce9517f836af5a85b0b0ba8c27043fb94e60f"
         }
     },
     "bin": "ente.exe",
     "checkver": {
-        "url": "https://github.com/ente-io/ente/releases?q=cli",
-        "regex": "/ente/tree/cli-v([^/]+?)\""
+        "url": "https://github.com/ente/ente/releases.atom",
+        "regex": "<title>ente-cli-v([\\d.]+)</title>"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/ente-io/ente/releases/download/cli-v$version/ente-cli-v$version-windows-amd64.zip"
-            },
-            "32bit": {
-                "url": "https://github.com/ente-io/ente/releases/download/cli-v$version/ente-cli-v$version-windows-386.zip"
+                "url": "https://github.com/ente/ente/releases/download/ente-cli-v$version/ente-cli-v$version-windows-amd64.zip"
             },
             "arm64": {
-                "url": "https://github.com/ente-io/ente/releases/download/cli-v$version/ente-cli-v$version-windows-arm64.zip"
+                "url": "https://github.com/ente/ente/releases/download/ente-cli-v$version/ente-cli-v$version-windows-arm64.zip"
             }
         },
         "hash": {
-            "url": "$url.sha256"
+            "url": "$baseurl/SHA256SUMS"
         }
     }
 }
