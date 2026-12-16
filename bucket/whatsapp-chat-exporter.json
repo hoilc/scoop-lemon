@@ -1,16 +1,16 @@
 {
-    "version": "0.13.1",
+    "version": "0.14.0",
     "description": "A customizable Android and iPhone Whatsapp database parser that will give you the history of your Whatsapp conversations in HTML and JSON.",
     "homepage": "https://github.com/KnugiHK/WhatsApp-Chat-Exporter",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/KnugiHK/WhatsApp-Chat-Exporter/releases/download/0.13.1/wtsexporter_win_arm64.exe#/wtsexporter.exe",
-            "hash": "28ba05a5f7f2cf9d24a9eddafe50d79e2222df5703926dbaf3488b2f0d06e4c3"
+            "url": "https://github.com/KnugiHK/WhatsApp-Chat-Exporter/releases/download/0.14.0/wtsexporter_win_arm64.exe#/wtsexporter.exe",
+            "hash": "83ca53ed5ff0571556e9752103a52dd56f41f65bef5eb6dc8a428043f8844525"
         },
         "arm64": {
-            "url": "https://github.com/KnugiHK/WhatsApp-Chat-Exporter/releases/download/0.13.1/wtsexporter_win_arm64.exe#/wtsexporter.exe",
-            "hash": "28ba05a5f7f2cf9d24a9eddafe50d79e2222df5703926dbaf3488b2f0d06e4c3"
+            "url": "https://github.com/KnugiHK/WhatsApp-Chat-Exporter/releases/download/0.14.0/wtsexporter_win_arm64.exe#/wtsexporter.exe",
+            "hash": "83ca53ed5ff0571556e9752103a52dd56f41f65bef5eb6dc8a428043f8844525"
         }
     },
     "bin": "wtsexporter.exe",
