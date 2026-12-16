@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/ocrs-cli-0.14.0/ocrs-cli-0.14.0-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "dc35c1da2677fccec30b4a1baf13a6471b56f9750e115b288e843497ee2fe6cf"
+            "hash": "c1ed35a8aefaaa4aaddb3ad2635b16f4d3179c18e05b33c6e444e8d00d75f884"
         },
         "arm64": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/ocrs-cli-0.14.0/ocrs-cli-0.14.0-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "3c5eecb2551cf04031964e3f0af0e22c50a2c6020a9d03fb13feb0cd0a4cfff2"
+            "hash": "3cdb7686fbc39f3eb5c5c5cd2c88fbe80e2cfee583b2932d2db25144833c139e"
         }
     },
     "bin": "ocrs.exe",
