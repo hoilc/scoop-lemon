@@ -1,5 +1,5 @@
 {
-    "version": "0.28",
+    "version": "0.29",
     "description": "A tiny mp4 time code editor.",
     "homepage": "https://github.com/nu774/mp4fpsmod",
     "license": {
@@ -8,24 +8,25 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nu774/mp4fpsmod/releases/download/v0.28/mp4fpsmod_0.28_win64.zip",
-            "hash": "fc3f76274c919f12626941f3734f74dda418cc9dd9861cd3cf14666c47b4cb09"
+            "extract_dir": "mp4fpsmod_0.29\\x64"
         },
         "32bit": {
-            "url": "https://github.com/nu774/mp4fpsmod/releases/download/v0.28/mp4fpsmod_0.28_win32.zip",
-            "hash": "d5456fdcff31851115cac2627e8ccd9c7aa3b63f6f90ec11f1bae6ff9888537a"
+            "extract_dir": "mp4fpsmod_0.29\\x86"
         }
     },
+    "url": "https://github.com/nu774/mp4fpsmod/releases/download/v0.29/mp4fpsmod_0.29.zip",
+    "hash": "8a95a596dc968322ffe03e9bb31ff7f7c0a0fa2ee5a90fdfe6e8c103d888bd0d",
     "bin": "mp4fpsmod.exe",
     "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/nu774/mp4fpsmod/releases/download/v$version/mp4fpsmod_$version_win64.zip"
+                "extract_dir": "mp4fpsmod_$version\\x64"
             },
             "32bit": {
-                "url": "https://github.com/nu774/mp4fpsmod/releases/download/v$version/mp4fpsmod_$version_win32.zip"
+                "extract_dir": "mp4fpsmod_$version\\x86"
             }
-        }
+        },
+        "url": "https://github.com/nu774/mp4fpsmod/releases/download/v$version/mp4fpsmod_$version.zip"
     }
 }
