@@ -1,16 +1,16 @@
 {
-    "version": "17.0.1",
+    "version": "17.0.2",
     "description": "A multi-language, code-first toolchain for building, running, and deploying distributed applications.",
     "homepage": "https://aspire.dev",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/microsoft/aspire/releases/download/v17.0.1/aspire-cli-win-x64-17.0.1.zip",
-            "hash": "0fdf0725e1c794966eb3c27946a3a42e30186dff2db9ca423957644b99260bde"
+            "url": "https://github.com/microsoft/aspire/releases/download/v17.0.2/aspire-cli-win-x64-17.0.2.zip",
+            "hash": "e4200df793270dc229a52376a90bb988333eada6084a72498e3aefe2a6730ace"
         },
         "arm64": {
-            "url": "https://github.com/microsoft/aspire/releases/download/v17.0.1/aspire-cli-win-arm64-17.0.1.zip",
-            "hash": "38173aad35fad73a17a8b6bffcd937cd2cbfdfe6b05553cac817196cf37d2fd0"
+            "url": "https://github.com/microsoft/aspire/releases/download/v17.0.2/aspire-cli-win-arm64-17.0.2.zip",
+            "hash": "e2cefa7243f354bc74a37181360607264d110dd8710c854b74705b100a2b442a"
         }
     },
     "bin": "aspire.exe",
