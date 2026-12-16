@@ -1,12 +1,16 @@
 {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "description": "A translation assistant for academic literature reading and fast cross-language communication. | 面向学术文献阅读与跨语言快捷交流的翻译助手",
     "homepage": "https://manggo.pylogmon.cn/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://gitcode.com/Pylogmon/Manggo/releases/download/1.4.0/manggo-setup-1.4.0-amd64.exe#/dl.7z",
-            "hash": "f86c134bcd25f8c7692b8400797ef96e3e21900c01df2810a908d8e8f85ae49a"
+            "url": "https://gitcode.com/Pylogmon/Manggo/releases/download/1.4.1/manggo-setup-1.4.1-amd64.exe#/dl.7z",
+            "hash": "4f29c4494113296d2f79c810a169f6fa3ee4db0e4f495662346369ba66ee10b6"
+        },
+        "arm64": {
+            "url": "https://gitcode.com/Pylogmon/Manggo/releases/download/1.4.1/manggo-setup-1.4.1-arm64.exe#/dl.7z",
+            "hash": "a502ffb27845f9c9fdcd7815b9b4864cad692d24ef0d56f0acfe50e1fe093310"
         }
     },
     "shortcuts": [
@@ -18,14 +22,20 @@
     "post_install": "Remove-Item \"$dir\\uninstall*\", \"$dir\\`$*\" -Force -Recurse -ErrorAction SilentlyContinue",
     "notes": "Manggo is NOT portable.",
     "checkver": {
-        "url": "https://manggo.pylogmon.cn/api/v1/public/homepage",
-        "jsonpath": "$..download.items[?(@.platform == 'Windows' && @.architecture == 'x64')].version"
+        "url": "https://api.gitcode.com/api/v5/repos/Pylogmon/Manggo/releases/latest",
+        "jsonpath": "$.tag_name"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
                 "url": "https://gitcode.com/Pylogmon/Manggo/releases/download/$version/manggo-setup-$version-amd64.exe#/dl.7z"
+            },
+            "arm64": {
+                "url": "https://gitcode.com/Pylogmon/Manggo/releases/download/$version/manggo-setup-$version-arm64.exe#/dl.7z"
             }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
         }
     }
 }
