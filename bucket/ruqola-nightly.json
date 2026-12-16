@@ -1,12 +1,12 @@
 {
-    "version": "13864",
+    "version": "13905",
     "description": "(Nightly Build) A Rocket.Chat client developed by KDE.",
     "homepage": "https://apps.kde.org/ruqola/",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/network/ruqola/master/windows/ruqola-master-13864-windows-cl-msvc2022-x86_64.7z",
-            "hash": "922a7a6e3029e13e4bd62da81eee6673aaefcfa05a134b2ad77337baa8290547"
+            "url": "https://cdn.kde.org/ci-builds/network/ruqola/master/windows/ruqola-master-13905-windows-cl-msvc2026-x86_64.7z",
+            "hash": "d81a3c45fd16525365f488d2791756cf463f3632bad9909297aefe2627dd741f"
         }
     },
     "shortcuts": [
@@ -18,12 +18,12 @@
     "notes": "Ruqola is NOT portable.",
     "checkver": {
         "url": "https://cdn.kde.org/ci-builds/network/ruqola/master/windows/",
-        "regex": "ruqola-master-(\\d+)-windows"
+        "regex": "ruqola-master-(\\d+)-windows-cl-(?<lib>\\w+)-x86_64\\.7z"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://cdn.kde.org/ci-builds/network/ruqola/master/windows/ruqola-master-$version-windows-cl-msvc2022-x86_64.7z"
+                "url": "https://cdn.kde.org/ci-builds/network/ruqola/master/windows/ruqola-master-$version-windows-cl-$matchLib-x86_64.7z"
             }
         },
         "hash": {
