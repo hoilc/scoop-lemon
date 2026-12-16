@@ -1,12 +1,12 @@
 {
-    "version": "7567",
+    "version": "7663",
     "description": "(Nightly Build) A user-friendly and modern chat app developed by KDE.",
     "homepage": "https://kaidan.im/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/network/kaidan/master/windows/kaidan-master-7567-windows-cl-msvc2022-x86_64.7z",
-            "hash": "b395292386f5c0016bf5c3c01e8632a3a5286560852df21a9f04b2becc6eae2d"
+            "url": "https://cdn.kde.org/ci-builds/network/kaidan/master/windows/kaidan-master-7663-windows-cl-msvc2026-x86_64.7z",
+            "hash": "a9a12be36fd1c733216d43236c6a8692034bb0876782d962a5920526b107e6d3"
         }
     },
     "shortcuts": [
@@ -18,12 +18,12 @@
     "notes": "Kaidan is NOT portable.",
     "checkver": {
         "url": "https://cdn.kde.org/ci-builds/network/kaidan/master/windows/",
-        "regex": "kaidan-master-(\\d+)-windows"
+        "regex": "kaidan-master-(\\d+)-windows-cl-(?<lib>\\w+)-x86_64\\.7z"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://cdn.kde.org/ci-builds/network/kaidan/master/windows/kaidan-master-$version-windows-cl-msvc2022-x86_64.7z"
+                "url": "https://cdn.kde.org/ci-builds/network/kaidan/master/windows/kaidan-master-$version-windows-cl-$matchLib-x86_64.7z"
             }
         },
         "hash": {
