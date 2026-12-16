@@ -1,12 +1,12 @@
 {
-    "version": "0.24.0",
+    "version": "0.25.0",
     "description": "A reference implementation of the Score specification for Kubernetes, converts Score files into a YAML file containing Kubernetes manifests",
     "homepage": "https://github.com/score-spec/score-k8s",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/score-spec/score-k8s/releases/download/0.24.0/score-k8s_0.24.0_windows_amd64.zip",
-            "hash": "55be75b8bffab75b78b3c5204885d77818145e58e0669977db9eb45281cbc168"
+            "url": "https://github.com/score-spec/score-k8s/releases/download/0.25.0/score-k8s_0.25.0_windows_amd64.zip",
+            "hash": "154dbaa08d9211c1f1e5d0dfb2afd99f2753879787470d3322506660a8e6ca72"
         }
     },
     "bin": "score-k8s.exe",
