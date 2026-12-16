@@ -1,10 +1,10 @@
 {
-    "version": "8.1.7",
+    "version": "8.1.8",
     "description": "A full-featured painting tool with a huge set of predefined realistic brushes to paint creatively or just experiment.",
     "homepage": "https://www.artweaver.de/en",
     "license": "Liteware",
     "url": "https://www.artweaver.de/direct/Artweaver.exe#/Installer.exe",
-    "hash": "051965e949398e807135b2299aff305bf9d4486ee14a6e0ae78a8b96bbc608e9",
+    "hash": "ea049c93fb9a0cf6920895f04496f652a3790a724965ee9ac5943331c6d4cb17",
     "innosetup": true,
     "shortcuts": [
         [
