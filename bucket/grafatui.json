@@ -1,12 +1,12 @@
 {
-    "version": "0.1.19",
+    "version": "0.1.20",
     "description": "A lightweight, interactive TUI for Prometheus with Grafana dashboard support.",
     "homepage": "https://fedexist.github.io/grafatui/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/fedexist/grafatui/releases/download/v0.1.19/grafatui-x86_64-pc-windows-msvc.zip",
-            "hash": "43157d84ec0f9368e64e0224185bb500588240f3437bfaefbb87c866b6f122bd"
+            "url": "https://github.com/fedexist/grafatui/releases/download/v0.1.20/grafatui-x86_64-pc-windows-msvc.zip",
+            "hash": "26d3240b737a567588c87b89d10344d62c39518f130184386b4de78eccc6a811"
         }
     },
     "bin": "grafatui.exe",
