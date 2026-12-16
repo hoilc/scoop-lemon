@@ -1,12 +1,12 @@
 {
-    "version": "2.15.1",
+    "version": "2.16.0",
     "description": "A tool for creating NATS account and user access configurations.",
     "homepage": "https://github.com/nats-io/nsc",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nats-io/nsc/releases/download/v2.15.1/nsc-windows-amd64.zip",
-            "hash": "6bdeac54da91374fdeccdf875ed2ba3d50501c2b8e82943a168032a2c9c0adaf"
+            "url": "https://github.com/nats-io/nsc/releases/download/v2.16.0/nsc-windows-amd64.zip",
+            "hash": "af48f28b7b35e894d479df9c6e86797658a4d5e50f24abd4244eb260a5303c6f"
         }
     },
     "bin": "nsc.exe",
