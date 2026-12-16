@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/metapac-0.10.3/metapac-0.10.3-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "145d215c3129aadad8267fff6e671bb5354776a1e224d67c2f4b84a081b48fa4"
+            "hash": "3053a860e0faf7796d6b1532a47259ebfd8900d4e3383badf766d01b214b8c8c"
         },
         "arm64": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/metapac-0.10.3/metapac-0.10.3-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "516f8eb3927a3c5814c86e90840f8a1600ea0caffe6102bbf30696b101d73417"
+            "hash": "599859aefce8d69cfe5ac55582411bac82a39af724f0c9e02440a0a0c1187a5b"
         }
     },
     "bin": "metapac.exe",
