@@ -1,20 +1,20 @@
 {
-    "version": "1.10.0",
+    "version": "1.11.0",
     "description": "A camera streaming application with support RTSP, WebRTC, HomeKit, FFmpeg, RTMP, etc.",
     "homepage": "https://github.com/AlexxIT/go2rtc",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AlexxIT/go2rtc/releases/download/v1.10.0/go2rtc_win64.zip",
-            "hash": "59a5db8a77f6c364ec0ff604d42d3bc39455d7bdde344569753d62750bd20a8b"
+            "url": "https://github.com/AlexxIT/go2rtc/releases/download/v1.11.0/go2rtc_win64.zip",
+            "hash": "581e7d4974df534c6412bde40b60feca5ac26f38a0491b5be879e8b680626668"
         },
         "32bit": {
-            "url": "https://github.com/AlexxIT/go2rtc/releases/download/v1.10.0/go2rtc_win32.zip",
-            "hash": "dbb22e172b73b9b4d772294eaf7a94ca05f3429460b65515917d8207ec05634c"
+            "url": "https://github.com/AlexxIT/go2rtc/releases/download/v1.11.0/go2rtc_win32.zip",
+            "hash": "9485bec7144c41a6f6d6e4c0818bc52baf8cec1500152eb07b96cfa464f4dda4"
         },
         "arm64": {
-            "url": "https://github.com/AlexxIT/go2rtc/releases/download/v1.10.0/go2rtc_win_arm64.zip",
-            "hash": "0e5daf970a17f146e8a5a31466e06e47f7d3f63a09bb5b1caf2a8427b0c2f911"
+            "url": "https://github.com/AlexxIT/go2rtc/releases/download/v1.11.0/go2rtc_win_arm64.zip",
+            "hash": "99a4565001e43a0630d2fe57e97051618a6887340a794bc76a4335b3eb1999df"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'go2rtc?*.exe' | Select-Object -First 1 | Rename-Item -NewName 'go2rtc.exe'",
