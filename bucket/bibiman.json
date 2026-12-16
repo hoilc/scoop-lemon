@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/bibiman-0.19.7/bibiman-0.19.7-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "c260a534f4438297d108671e5fd0d2cba3f48da602b03f2865f40ffac2ec151a"
+            "hash": "e600c357bccb69ce24f527f53c3574312979cfd5aa51b22d3c11efec905892f3"
         },
         "arm64": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/bibiman-0.19.7/bibiman-0.19.7-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "554c70c85ab8c1aeb5d5e06f42f8c2e72d3335ef52c8e9188dd683dd51df5d75"
+            "hash": "e7a98ad797aabe7adbe1f8c239d5d6d5045b8b650ff425a343807c4c4cbfd72c"
         }
     },
     "bin": "bibiman.exe",
