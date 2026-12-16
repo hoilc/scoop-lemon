@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/shimmy-2.6.7/shimmy-2.6.7-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "33db10751f6507fdc648f5174557ee215f2f2760a11e6a5d7c3e0a9e88ae76b4"
+            "hash": "a53a98b8bdc80541311e6fd422d406adde5442324e06245db90a7c974b1a1a23"
         },
         "arm64": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/shimmy-2.6.7/shimmy-2.6.7-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "4d95afbbcd2acf78ea4051e23a3903cc1f9fd47db649f99b36e40b38f833b104"
+            "hash": "ddc584393759fcfc6a83e1ea748e021ecde5bad639cccf437f083cb733dbfd16"
         }
     },
     "bin": "shimmy.exe",
