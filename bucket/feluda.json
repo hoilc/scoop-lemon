@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/feluda-1.18.0/feluda-1.18.0-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "3ac56bc8eae0a586ae2e9d578c1f5bc774d28e81ed348bbf1388e98e0461e4f6"
+            "hash": "f1028b71377a930ad557d247d43c4d1603eef6dba5a3d3eb889bf09378eb4c44"
         },
         "arm64": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/feluda-1.18.0/feluda-1.18.0-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "60912987662b9a715b958879789a06aaf0b92062aa0fda887bc68f120901be5b"
+            "hash": "fa720f6505768aef37e15b6bccaacaf6f9197ec5721431161a8974a2d14f5d72"
         }
     },
     "bin": "feluda.exe",
