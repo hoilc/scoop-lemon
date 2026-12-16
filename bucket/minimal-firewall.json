@@ -1,12 +1,12 @@
 {
-    "version": "2.9.5",
+    "version": "2.9.6",
     "description": "Minimal Firewall is a portable Windows firewall frontend that alerts users to internet connections.",
     "homepage": "https://github.com/deminimis/minimalfirewall",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/deminimis/minimalfirewall/releases/download/v2.9.5/Minimal.Firewall.exe",
-            "hash": "0110a19a58bf48680941af40f75d6e97ae60315f4fa57c32db6dd43b2bdb59f2"
+            "url": "https://github.com/deminimis/minimalfirewall/releases/download/v2.9.6/Minimal.Firewall.exe",
+            "hash": "c1e8b676a0cc9f62e316cc2a3154c2219f9d42f285ab049bb34b0ae11609db17"
         }
     },
     "shortcuts": [
