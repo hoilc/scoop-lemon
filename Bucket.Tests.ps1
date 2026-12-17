@@ -71,6 +71,14 @@ function install() {
     $result = @(Invoke-Expression "$command *>&1")
     $exit = $LASTEXITCODE
 
+    # Scoop's startmenu_shortcut only writes a warning when the target or icon
+    # is missing; it does not fail the installation. Treat that warning as an
+    # installation failure so manifests with broken shortcuts are caught.
+    $shortcutFailures = @($result | Where-Object { [string] $_ -match 'Creating shortcut for .* failed:' })
+    if (($exit -eq 0) -and ($shortcutFailures.Count -gt 0)) {
+        $exit = 1
+    }
+
     log
     log "Manifest: $manifest"
     log "Arch: $architecture"
