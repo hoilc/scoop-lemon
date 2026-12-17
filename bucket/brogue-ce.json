@@ -1,15 +1,14 @@
 {
-    "version": "1.15.1",
+    "version": "1.16",
     "description": "Brogue: Community Edition, a community-lead fork of the minimalist roguelike game.",
-    "homepage": "https://github.com/tmewett/BrogueCE",
+    "homepage": "https://github.com/BrogueCE/BrogueCE",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tmewett/BrogueCE/releases/download/v1.15.1/BrogueCE-1.15.1-windows-x86_64.zip",
-            "hash": "29dcbae1791156a040c9125d0a28ae97d67a09b22a52266af1c65e2918bede5f"
+            "url": "https://github.com/BrogueCE/BrogueCE/releases/download/v1.16/BrogueCE-v1.16-windows-x86_64.zip",
+            "hash": "035bcc5f0ec591a6c1c187c404829e8dc52babc35502606a974009d81a80538b"
         }
     },
-    "extract_dir": "BrogueCE-windows",
     "bin": "brogue.exe",
     "shortcuts": [
         [
@@ -20,13 +19,11 @@
     "post_install": "Get-ChildItem \"$persist_dir\\backup\\*\" -Include '*.broguesave', '*.broguerec', '*.png', '*.txt' | Move-Item -Force -Destination \"$dir\"",
     "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include '*.broguesave', '*.broguerec', '*.png', '*.txt' | Move-Item -Force -Destination \"$persist_dir\\backup\"",
     "persist": "backup",
-    "checkver": {
-        "github": "https://github.com/tmewett/BrogueCE"
-    },
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/tmewett/BrogueCE/releases/download/v$version/BrogueCE-$version-windows-x86_64.zip"
+                "url": "https://github.com/BrogueCE/BrogueCE/releases/download/v$version/BrogueCE-v$version-windows-x86_64.zip"
             }
         }
     }
