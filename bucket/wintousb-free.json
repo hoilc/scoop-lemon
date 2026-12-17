@@ -1,21 +1,23 @@
 {
-    "version": "10.9",
+    "version": "10.9.1.2",
     "description": "A free Windows To Go (WTG) Creator which allows you to install and run a fully-functional Windows on external drive.",
     "homepage": "https://www.easyuefi.com/wintousb/index.html",
     "license": "Liteware",
     "url": "https://www.easyuefi.com/wintousb/downloads/WinToUSB_Free.exe",
-    "hash": "504fd3af5f5d886f838b76bedfc34ddad5135508698344b29a4d65d58b2cdc1d",
+    "hash": "635e7412ea4fc8b02d6b59d9f72d76757221f89b90f3f698731344a68c5c95f4",
     "architecture": {
         "64bit": {
             "pre_install": [
                 "Get-ChildItem \"$dir\" '*,2.*' -Recurse | ForEach-Object { Rename-Item $_.Fullname ($_.Name -Replace ',2') }",
+                "Get-Item \"$dir\\bin\\QtWebEngineProcess,3.exe\" | Move-Item -Destination \"$dir\\bin\\QtWebEngineProcess.exe\" -Force",
                 "Get-ChildItem \"$dir\" '*,1.*' -Recurse | Remove-Item"
             ]
         },
         "32bit": {
             "pre_install": [
                 "Get-ChildItem \"$dir\" '*,1.*' -Recurse | ForEach-Object { Rename-Item $_.Fullname ($_.Name -Replace ',1') }",
-                "Get-ChildItem \"$dir\" '*,2.*' -Recurse | Remove-Item"
+                "Get-ChildItem \"$dir\" '*,2.*' -Recurse | Remove-Item",
+                "Get-ChildItem \"$dir\" '*,3.*' -Recurse | Remove-Item"
             ]
         }
     },
@@ -31,8 +33,8 @@
         ]
     ],
     "checkver": {
-        "url": "https://www.easyuefi.com/wintousb/change-logs.html",
-        "regex": "Version ([\\d.]+)"
+        "url": "https://raw.githubusercontent.com/hoilc/scoop-juicer/main/manifests/wintousb-free/state.json",
+        "jsonpath": "$.version"
     },
     "autoupdate": {
         "url": "https://www.easyuefi.com/wintousb/downloads/WinToUSB_Free.exe"
