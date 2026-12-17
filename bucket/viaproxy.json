@@ -1,10 +1,10 @@
 {
-    "version": "3.5.0",
+    "version": "3.5.1",
     "description": "A standalone proxy which allows players to join EVERY Minecraft server version (Classic, Alpha, Beta, Release, Bedrock).",
     "homepage": "https://github.com/ViaVersion/ViaProxy",
     "license": "GPL-3.0-or-later",
-    "url": "https://github.com/ViaVersion/ViaProxy/releases/download/v3.5.0/ViaProxy-3.5.0.jar#/ViaProxy.jar",
-    "hash": "41ca52f09358684ba4d32d91cf8e18ff336e0888085f3aac22f453eb17c27ce3",
+    "url": "https://github.com/ViaVersion/ViaProxy/releases/download/v3.5.1/ViaProxy-3.5.1.jar#/ViaProxy.jar",
+    "hash": "d2e5a69bea90e3b5d9e1c8be182070f9af22b008d1ba2ddae998bd3961be660c",
     "pre_install": [
         "Set-Content -Encoding ASCII -Path \"$dir\\ViaProxy-GUI.bat\" -Value 'cd /d \"%~dp0data\"', '@start javaw.exe -jar \"%~dp0ViaProxy.jar\"'",
         "Set-Content -Encoding ASCII -Path \"$dir\\viaproxy.bat\" -Value \"@java -jar `\"%~dp0ViaProxy.jar`\" %*\"",
