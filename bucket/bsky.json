@@ -1,12 +1,12 @@
 {
-    "version": "0.0.82",
+    "version": "0.0.83",
     "description": "A bluesky CLI client written in Go.",
     "homepage": "https://github.com/mattn/bsky",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mattn/bsky/releases/download/v0.0.82/bsky-windows-0.0.82.zip",
-            "hash": "22efee3e3a7faf13aa4f964fef6edbf1246d69f05e995a1613bc133df705dac7"
+            "url": "https://github.com/mattn/bsky/releases/download/v0.0.83/bsky-windows-0.0.83.zip",
+            "hash": "13f03f11e3057faa3ca4b268eeb564a4cd0ce709418e16bd1086ba3a8a57f200"
         }
     },
     "bin": "bsky.exe",
