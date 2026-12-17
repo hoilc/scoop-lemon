@@ -1,18 +1,18 @@
 {
-    "version": "2.25.0",
+    "version": "2.26.0",
     "description": "A fast, helpful, and open-source document parser.",
     "homepage": "https://github.com/run-llama/liteparse",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/run-llama/liteparse/releases/download/crates-v2.25.0/lit-windows-x64.tar.gz",
+            "url": "https://github.com/run-llama/liteparse/releases/download/crates-v2.26.0/lit-windows-x64.tar.gz",
             "extract_dir": "lit-windows-x64",
-            "hash": "7a724eeb69fe9cfafcb14b6f36337235e58f33a3a13a20ec96ebc1d3250edb0f"
+            "hash": "6ffae77a5e5283ecfc36243e4856d9aca4a20786b81235bf874d7ec1852ace8b"
         },
         "arm64": {
-            "url": "https://github.com/run-llama/liteparse/releases/download/crates-v2.25.0/lit-windows-arm64.tar.gz",
+            "url": "https://github.com/run-llama/liteparse/releases/download/crates-v2.26.0/lit-windows-arm64.tar.gz",
             "extract_dir": "lit-windows-arm64",
-            "hash": "77b59b4b8be516d3312b51c32352cabd7d3a5c69cb0f5ec09bc167c802b9a269"
+            "hash": "cbd3872c91b55a939fd32c90a0fa57a423d2d9502717ff722b4cb77c3c727331"
         }
     },
     "bin": "lit.exe",
