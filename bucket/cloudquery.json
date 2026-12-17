@@ -1,12 +1,12 @@
 {
-    "version": "6.51.1",
+    "version": "6.52.0",
     "description": "The open source high performance ELT framework powered by Apache Arrow.",
     "homepage": "https://cloudquery.io/",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cloudquery/cloudquery/releases/download/cli-v6.51.1/cloudquery_windows_amd64.zip",
-            "hash": "ad4d4a8e5950fd2db68703b27682853d5e557da1f8bdc43f041cf8dbc8c2aeb3"
+            "url": "https://github.com/cloudquery/cloudquery/releases/download/cli-v6.52.0/cloudquery_windows_amd64.zip",
+            "hash": "bf585f623ff14c063afd4be5b44779b9fed1277aa924c9cc51794f49b4ca568a"
         }
     },
     "bin": "cloudquery.exe",
