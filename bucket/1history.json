@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/onehistory-0.4.1/onehistory-0.4.1-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "0f7d85c394fd9f088e057dc98b8dee79f0b4fbd4a61ae7979aeee4bd3eea4b91"
+            "hash": "b2c8681aa693b13da21c9d2ff1f44eed15ddd1a121ef003744991adb70e56422"
         }
     },
     "bin": "onehistory.exe",
