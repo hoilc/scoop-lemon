@@ -1,0 +1,27 @@
+{
+    "version": "2.1.2",
+    "description": "Echolite (formerly Spotify Downloader) is a multi-platform music downloader that downloads songs with their metadata through an easy-to-use GUI. Currently supports Spotify and YouTube.",
+    "homepage": "https://github.com/WilliamSchack/Echolite",
+    "license": "GPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/WilliamSchack/Echolite/releases/download/v2.1.2/Echolite-Windows-x64.zip",
+            "hash": "fbadee33b7efb19ce92c1b11f5fa6e40a5b4784bc9e70353e3a14354f98072cf"
+        }
+    },
+    "shortcuts": [
+        [
+            "Echolite.exe",
+            "Echolite"
+        ]
+    ],
+    "notes": "Echolite is NOT portable.",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/WilliamSchack/Echolite/releases/download/v$version/Echolite-Windows-x64.zip"
+            }
+        }
+    }
+}
