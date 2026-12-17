@@ -1,16 +1,16 @@
 {
-    "version": "0.77.4",
+    "version": "0.77.5",
     "description": "An advanced digital forensic and incident response tool that enhances your visibility into your endpoints.",
     "homepage": "https://docs.velociraptor.app/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Velocidex/velociraptor/releases/download/v0.77.4/velociraptor-v0.77.4-windows-amd64.exe.gz",
-            "hash": "e90820fc0a129bb76e9990560d8620d4a3b7759a902e473c9887e8bcbe128512"
+            "url": "https://github.com/Velocidex/velociraptor/releases/download/v0.77.5/velociraptor-v0.77.5-windows-amd64.exe.gz",
+            "hash": "5e3206ba3d1e2dd51aec74ba3e879e8bc9a2c4af91f1c085edd53b314541ea11"
         },
         "arm64": {
-            "url": "https://github.com/Velocidex/velociraptor/releases/download/v0.77.4/velociraptor-v0.77.4-windows-arm64.exe.gz",
-            "hash": "00d4e81f0f69c05d774a979fc65bf1136d534b7fceaeda56748f305148fa71aa"
+            "url": "https://github.com/Velocidex/velociraptor/releases/download/v0.77.5/velociraptor-v0.77.5-windows-arm64.exe.gz",
+            "hash": "9ed571ad91d5dbb0253fcb803991b2275703435d21f62982d6f6f30988a2b53e"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'velociraptor-*.exe' | Select-Object -First 1 | Rename-Item -NewName 'velociraptor.exe'",
