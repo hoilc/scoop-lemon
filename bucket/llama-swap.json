@@ -1,12 +1,12 @@
 {
-    "version": "283",
+    "version": "284",
     "description": "A light weight, transparent proxy server that provides automatic model swapping to llama.cpp's server.",
     "homepage": "https://github.com/mostlygeek/llama-swap",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mostlygeek/llama-swap/releases/download/v283/llama-swap_283_windows_amd64.zip",
-            "hash": "1c84e90b09f0186ffcd377374dc36e8226aad1e7daa209615edef6dc3d6c733d"
+            "url": "https://github.com/mostlygeek/llama-swap/releases/download/v284/llama-swap_284_windows_amd64.zip",
+            "hash": "8f9c9ce6a1890f8f9d5d60a313d7f97002a9fd17f2e63c998235dcc5ce2a5d4c"
         }
     },
     "bin": "llama-swap.exe",
