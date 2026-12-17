@@ -1,10 +1,10 @@
 {
-    "version": "2.6.0",
+    "version": "2.7.0",
     "description": "A PDF parser for AI-ready data extraction and accessibility automation.",
     "homepage": "https://opendataloader.org",
     "license": "Apache-2.0",
-    "url": "https://github.com/opendataloader-project/opendataloader-pdf/releases/download/v2.6.0/opendataloader-pdf-cli-2.6.0.zip",
-    "hash": "6a72567781c9841adfdcf99818c1abd2af6a0ae5f26c3073dc83c9c269ce4eb5",
+    "url": "https://github.com/opendataloader-project/opendataloader-pdf/releases/download/v2.7.0/opendataloader-pdf-cli-2.7.0.zip",
+    "hash": "5852544e2aae9515edde178da6a311d27a8d0e21aa239b8d0a8bead5bfcfc938",
     "pre_install": [
         "Get-ChildItem \"$dir\" 'opendataloader-pdf-cli*.jar' | Select-Object -First 1 | Rename-Item -NewName 'opendataloader-pdf.jar'",
         "@($manifest.bin) | ForEach-Object { $n = [IO.Path]::GetFileNameWithoutExtension($_); Set-Content -Encoding ASCII -Path \"$dir\\$n.bat\" -Value \"@java -jar `\"%~dp0$n.jar`\" %*\" }"
