@@ -1,5 +1,5 @@
 {
-    "version": "5.0.0",
+    "version": "7.0.1",
     "description": "Batch export LCSC components in formats supported by Altium Designer (AD) and KiCad. | 批量导出立创商城元件为Altium Designer（AD）、KiCad可用的格式",
     "homepage": "https://github.com/ref42/seex",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ref42/seex/releases/download/v5.0.0/seex-v5.0.0-windows-x86_64.zip",
-            "hash": "abeeaacd858b437b5664d82dbd05d74c5d89c037429676273cd302ecd82e7dc4"
+            "url": "https://github.com/ref42/seex/releases/download/v7.0.1/seex-v7.0.1-windows-x86_64.zip",
+            "hash": "a4e8f3c9313dbd8bfeb3eb09b9242a865b7280de632a8cf436e2a6030ec4f023"
         },
         "arm64": {
-            "url": "https://github.com/ref42/seex/releases/download/v5.0.0/seex-v5.0.0-windows-aarch64.zip",
-            "hash": "f5b283bc266fa0700b7c128711de07f09d4d19801e24a9d4c00e69ef243d0ed6"
+            "url": "https://github.com/ref42/seex/releases/download/v7.0.1/seex-v7.0.1-windows-aarch64.zip",
+            "hash": "1eb103dece382ce58a0fa46b93a1f58bc9a12281bdae7ed8b7faf15639c3d73e"
         }
     },
     "shortcuts": [
