@@ -1,12 +1,12 @@
 {
-    "version": "1.0.11",
+    "version": "1.0.15",
     "description": "The new Codefresh (GitOps) CLI tool.",
     "homepage": "https://codefresh.io/docs/docs/installation/gitops/upgrade-gitops-cli/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/codefresh-io/cli-v2/releases/download/v1.0.11/cf-windows-amd64.tar.gz",
-            "hash": "cdc41d69481d03c04040c7e38e710b6e18eb493b52c39c38e3a3aeb92a04b319"
+            "url": "https://github.com/codefresh-io/cli-v2/releases/download/v1.0.15/cf-windows-amd64.tar.gz",
+            "hash": "8a753cbb661b371f66c830edea4caec93a3471525ce7bd7c99343bcd6767daa7"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'cf-*.exe' | Select-Object -First 1 | Rename-Item -NewName 'cf.exe'",
