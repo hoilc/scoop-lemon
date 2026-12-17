@@ -1,20 +1,20 @@
 {
-    "version": "0.12.2",
+    "version": "0.13.0",
     "description": "A custom protocol, rule based network proxy software.",
     "homepage": "https://github.com/ibigbug/clash-rs",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ibigbug/clash-rs/releases/download/v0.12.2/clash-rs-x86_64-pc-windows-msvc.exe#/clash-rs.exe",
-            "hash": "1849f13c7a5a696bcdc97a11e15f525f2d52d0ae42561e21d0dd19799bb8349c"
+            "url": "https://github.com/ibigbug/clash-rs/releases/download/v0.13.0/clash-rs-x86_64-pc-windows-msvc.exe#/clash-rs.exe",
+            "hash": "f0fdbbd8f77ede9d2e796c63a699be7b8e27c9ae9173aca01d10b4706b4c64fa"
         },
         "32bit": {
-            "url": "https://github.com/ibigbug/clash-rs/releases/download/v0.12.2/clash-rs-i686-pc-windows-msvc.exe#/clash-rs.exe",
-            "hash": "8e238894dd0a4adc781ca0aa9c2659682508db87be6e1a8c167f85461e06fdab"
+            "url": "https://github.com/ibigbug/clash-rs/releases/download/v0.13.0/clash-rs-i686-pc-windows-msvc.exe#/clash-rs.exe",
+            "hash": "a8fcadd42ab1acff6922051441341ec200051cd115dd173b36bed0fc2257c173"
         },
         "arm64": {
-            "url": "https://github.com/ibigbug/clash-rs/releases/download/v0.12.2/clash-rs-aarch64-pc-windows-msvc.exe#/clash-rs.exe",
-            "hash": "8dc66f3cb02433d2e855e874d5ad5f6eecbc373ef863008d59518ef864c69d34"
+            "url": "https://github.com/ibigbug/clash-rs/releases/download/v0.13.0/clash-rs-aarch64-pc-windows-msvc.exe#/clash-rs.exe",
+            "hash": "48314c3565661079e3d46eb2c72536a1c0699311ecf83b0f5ad73f2e80abf673"
         }
     },
     "bin": "clash-rs.exe",
