@@ -1,12 +1,12 @@
 {
-    "version": "0.3.9",
+    "version": "0.3.10",
     "description": "CLI for the pushin.eu API (pun), mirroring the gh GitHub CLI's noun-verb shape.",
     "homepage": "https://pushin.eu/pjullrich/pushin-cli",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://pushin.eu/pjullrich/pushin-cli/releases/download/v0.3.9/pun-v0.3.9-windows-x86_64.zip",
-            "hash": "043615ac394c82ea4876835897c1bd88ab8aba2b791b523ded64b52a619dcb41"
+            "url": "https://pushin.eu/pjullrich/pushin-cli/releases/download/v0.3.10/pun-v0.3.10-windows-x86_64.zip",
+            "hash": "2dcd78c90630dda6eeca80147feb1ac5b1ad78372d611f344a496d63ffa229f1"
         }
     },
     "bin": "pun.exe",
