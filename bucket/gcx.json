@@ -1,16 +1,16 @@
 {
-    "version": "1.11.0",
+    "version": "1.12.0",
     "description": "A CLI for managing Grafana and Grafana Cloud resources, optimized for agentic usage.",
     "homepage": "https://github.com/grafana/gcx",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/grafana/gcx/releases/download/v1.11.0/gcx_1.11.0_windows_amd64.zip",
-            "hash": "7caf646be5438aee5a492620ada5157a144a2d467331a76178d4d93c7341b8fd"
+            "url": "https://github.com/grafana/gcx/releases/download/v1.12.0/gcx_1.12.0_windows_amd64.zip",
+            "hash": "c6453b306d2a00cdd6a3445a838e979f20e79af53b6df7ab1693a57340aa2c11"
         },
         "arm64": {
-            "url": "https://github.com/grafana/gcx/releases/download/v1.11.0/gcx_1.11.0_windows_arm64.zip",
-            "hash": "f204b13d6ec4c5b1977b3eb27f4be03434d28681366ef9fc914744753124cdee"
+            "url": "https://github.com/grafana/gcx/releases/download/v1.12.0/gcx_1.12.0_windows_arm64.zip",
+            "hash": "ff916372c828cc7cb1acae5a994291d9289267b5c49be21366517bf36e2289ea"
         }
     },
     "bin": "gcx.exe",
