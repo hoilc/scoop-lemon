@@ -1,22 +1,22 @@
 {
-    "version": "1.3.0",
-    "description": "CodeNomad transforms OpenCode from a terminal tool into a premium desktop workspace.",
+    "version": "2.0.0",
+    "description": "The AI coding cockpit for OpenCode.",
     "homepage": "https://github.com/NeuralNomadsAI/CodeNomad",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v1.3.0/CodeNomad-Electron-windows-x64-1.3.0.zip",
-            "hash": "b2ea5c364ed324f361bef620de6a3171d1fd7d36b28f4a1961277d0b26787cbd"
+            "url": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v2.0.0/CodeNomad-windows-x64-2.0.0-setup.exe#/dl.exe",
+            "hash": "ad0a3562c34017f5812dbcd5cb5995b381405905418bb050014c92dc8a267b9d"
         }
     },
+    "pre_install": "Expand-7zipArchive -Path \"$dir\\dl.exe\" -DestinationPath \"$dir\" -Removal -Switches '-tzip'",
     "shortcuts": [
         [
             "CodeNomad.exe",
             "CodeNomad"
         ]
     ],
-    "post_install": "Remove-Item \"$dir\\`$*\", \"$dir\\resources\\app-update.yml\"  -Force -Recurse -ErrorAction SilentlyContinue",
-    "post_uninstall": "if ($purge) { Remove-Item \"$env:APPDATA\\@neuralnomads\\codenomad-electron-app\\session-data-v2\" -Force -Recurse -ErrorAction SilentlyContinue }",
+    "notes": "CodeNomad is NOT portable.",
     "suggest": {
         "opencode": "main/opencode"
     },
@@ -24,7 +24,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v$version/CodeNomad-Electron-windows-x64-$version.zip"
+                "url": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v$version/CodeNomad-windows-x64-$version-setup.exe#/dl.exe"
             }
         }
     }
