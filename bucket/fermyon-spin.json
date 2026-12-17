@@ -1,12 +1,12 @@
 {
-    "version": "4.3.1",
+    "version": "4.4.0",
     "description": "An open source developer tool for building and running serverless applications powered by WebAssembly.",
     "homepage": "https://github.com/fermyon/spin",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/fermyon/spin/releases/download/v4.3.1/spin-v4.3.1-windows-amd64.zip",
-            "hash": "362f1fcc23554334c6220fbb6b8d0b96d13058896e4c5145603d120b5f866087"
+            "url": "https://github.com/fermyon/spin/releases/download/v4.4.0/spin-v4.4.0-windows-amd64.zip",
+            "hash": "88bbaef1d74cdc0829c116746b316201149bf815e45b942d7bd87027aaf26db4"
         }
     },
     "bin": "spin.exe",
