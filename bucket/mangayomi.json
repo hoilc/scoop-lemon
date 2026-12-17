@@ -1,12 +1,12 @@
 {
-    "version": "1.0.0-beta.1",
+    "version": "1.0.0-rc",
     "description": "(Community Fork) An open-source Flutter app for reading manga, novels, and watching animes.",
     "homepage": "https://github.com/mangayomi-forked/mangayomi-f",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mangayomi-forked/mangayomi-f/releases/download/v1.0.0-beta.1/Mangayomi-v1.0.0-beta.1-windows.zip",
-            "hash": "b70a5c6049373e75b0e5d3b059a6b3e982026cf94d84da6cae1bed0c4dfc520c"
+            "url": "https://github.com/mangayomi-forked/mangayomi-f/releases/download/v1.0.0-rc/Mangayomi-v1.0.0-rc-windows.zip",
+            "hash": "ea7b56ff3e8bfb66624daaf9881eca48370b442ce60c4c9f35eabc9500c1a785"
         }
     },
     "shortcuts": [
