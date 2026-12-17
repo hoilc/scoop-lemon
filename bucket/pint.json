@@ -1,16 +1,16 @@
 {
-    "version": "0.90.0",
+    "version": "0.91.0",
     "description": "Prometheus rule linter",
     "homepage": "https://github.com/cloudflare/pint",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cloudflare/pint/releases/download/v0.90.0/pint-0.90.0-windows-amd64.tar.gz",
-            "hash": "eeb64cfe5d128551fcdec733824814dbb9f86b8c6dcd0e7fc89586c70142e1ac"
+            "url": "https://github.com/cloudflare/pint/releases/download/v0.91.0/pint-0.91.0-windows-amd64.tar.gz",
+            "hash": "d046497da3ac49c28d43c465bdc29449eec4f5d30fbeb6604cdc8399ad5a3bf8"
         },
         "32bit": {
-            "url": "https://github.com/cloudflare/pint/releases/download/v0.90.0/pint-0.90.0-windows-386.tar.gz",
-            "hash": "fcd89a75e735a67cf4e0e1c305099645ee4bc7f102984a1a3faed6f4e682103a"
+            "url": "https://github.com/cloudflare/pint/releases/download/v0.91.0/pint-0.91.0-windows-386.tar.gz",
+            "hash": "e9a3965c68ff12bcebd51461562f0e742992cc2d39d14039cad8c29aa6d1406d"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'pint-windows-*.exe' | Select-Object -First 1 | Rename-Item -NewName 'pint.exe'",
