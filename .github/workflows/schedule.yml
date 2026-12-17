@@ -75,7 +75,7 @@ jobs:
     needs: check_skip
     if: ${{ needs.check_skip.outputs.should_skip != 'true' }}
     runs-on: windows-latest
-    timeout-minutes: 90
+    timeout-minutes: 60
     steps:
     - uses: actions/checkout@v7
       with:
@@ -86,30 +86,6 @@ jobs:
         gh api -H "Accept: application/vnd.github+json" -H "X-GitHub-Api-Version: 2022-11-28" /rate_limit
       env:
         GH_TOKEN: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
-    - name: Wait for GitHub API quota
-      shell: powershell
-      run: |
-        $headers = @{
-          Authorization = "Bearer $env:GH_TOKEN"
-          Accept = 'application/vnd.github+json'
-          'X-GitHub-Api-Version' = '2022-11-28'
-        }
-        $rate = Invoke-RestMethod -Uri 'https://api.github.com/rate_limit' -Headers $headers
-        $remaining = [int] $rate.rate.remaining
-        $reset = [DateTimeOffset]::FromUnixTimeSeconds([long] $rate.rate.reset)
-        $needed = [int] $env:MIN_REMAINING
-        $wait = [int] [Math]::Ceiling(($reset - [DateTimeOffset]::UtcNow).TotalSeconds)
-
-        if ($remaining -lt $needed) {
-          if ($wait -lt 0) { $wait = 0 }
-          Write-Host "GitHub API quota low: $remaining remaining (need $needed). Waiting $wait seconds until reset at $($reset.ToString('u'))..."
-          Start-Sleep -Seconds ($wait + 15)
-        } else {
-          Write-Host "GitHub API quota: $remaining remaining (need $needed); continuing."
-        }
-      env:
-        GH_TOKEN: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
-        MIN_REMAINING: '4000'
     - name: Check Manifests Without Version Variables
       id: check-manifests-without-version-vars
       shell: powershell
