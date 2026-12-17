@@ -1,5 +1,5 @@
 {
-    "version": "13.62",
+    "version": "13.70",
     "description": "Monkey’s Audio is a fast and easy way to compress digital music.",
     "homepage": "https://monkeysaudio.com/",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://monkeysaudio.com/files/MAC_1362_x64.exe#/dl.7z",
-            "hash": "1512a90045d84830f2f95e9cec8d73fb3f10dc4ca4473b42ce868df5f090aac2"
+            "url": "https://monkeysaudio.com/files/MAC_1370_x64.exe#/dl.7z",
+            "hash": "98ea0e148518354d9ec0e1e46018c1842bb77a3992dc1c5f405528f2fb8ace27"
         },
         "32bit": {
-            "url": "https://monkeysaudio.com/files/MAC_1362.exe#/dl.7z",
-            "hash": "49f813273dc056724bc96fa12bede813d6367a7929b3373503dd093702a9ccc3"
+            "url": "https://monkeysaudio.com/files/MAC_1370.exe#/dl.7z",
+            "hash": "a3e9918c396e3b0f0325897502e6ed8223d84af6c6f6f8390d540ccfe6dfde29"
         }
     },
     "persist": "File Lists",
