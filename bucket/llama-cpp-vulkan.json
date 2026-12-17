@@ -1,12 +1,12 @@
 {
-    "version": "b13409",
+    "version": "b13412",
     "description": "(Vulkan Backend) llama.cpp enables LLM inference with minimal setup and state-of-the-art performance on a wide range of hardware.",
     "homepage": "https://github.com/ggml-org/llama.cpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13409/llama-b13409-bin-win-vulkan-x64.zip",
-            "hash": "11a99e65b80cf62eb4b69574a8a4c3314207a63f327ffa1cf2864c1224dae624"
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13412/llama-b13412-bin-win-vulkan-x64.zip",
+            "hash": "20351ab621622250a772884bd3d160818126b6066f291d1e34183f85267868cc"
         }
     },
     "bin": [
