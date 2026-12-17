@@ -1,12 +1,12 @@
 {
-    "version": "0.14.1",
+    "version": "0.14.2",
     "description": "A game tool for Genshin Impact players.",
     "homepage": "https://github.com/BTMuli/TeyvatGuide",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/BTMuli/TeyvatGuide/releases/download/v0.14.1/TeyvatGuide_0.14.1_x64_zh-CN.msi",
-            "hash": "95368c441faeccf7db60c2e92e298f1b2c85302f504109e35959a13464472a21"
+            "url": "https://github.com/BTMuli/TeyvatGuide/releases/download/v0.14.2/TeyvatGuide_0.14.2_x64_zh-CN.msi",
+            "hash": "29df0a05cc66ab6020b15bb18753ece8d0cc4210a67b8265cde259e128d0125b"
         }
     },
     "extract_dir": "PFiles\\TeyvatGuide",
