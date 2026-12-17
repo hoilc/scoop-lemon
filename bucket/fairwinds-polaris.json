@@ -1,12 +1,12 @@
 {
-    "version": "10.2.8",
+    "version": "10.2.9",
     "description": "An open source policy engine for Kubernetes that validates and remediates resource configuration.",
     "homepage": "https://www.fairwinds.com/polaris",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_windows_amd64.tar.gz",
-            "hash": "66db5c7e327c6123c51dadf28411b8c96a21c3b73f016177ea4ca30ccdf73fc8"
+            "url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_windows_amd64.tar.gz",
+            "hash": "0e2cf58b19368613d6dcb87a6fc888672636830629e6fec065f62bcfc62559c3"
         }
     },
     "bin": "polaris.exe",
