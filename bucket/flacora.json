@@ -1,0 +1,27 @@
+{
+    "version": "1.0.8",
+    "description": "Flacora (formerly SpotiFLAC) downloads tracks in true FLAC from Tidal, Qobuz, Amazon Music & Deezer — no account required.",
+    "homepage": "https://github.com/spotbye/Flacora",
+    "license": "GPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/spotbye/Flacora/releases/download/v1.0.8/Flacora-1.0.8-windows-x64.exe#/Flacora.exe",
+            "hash": "56c17b86c1e3feffda2a3e8b6653fb2ccdbbc7b0f8b2582ea9582de42e35d6af"
+        }
+    },
+    "shortcuts": [
+        [
+            "Flacora.exe",
+            "Flacora"
+        ]
+    ],
+    "notes": "Flacora is NOT portable.",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/spotbye/Flacora/releases/download/v$version/Flacora-$version-windows-x64.exe#/Flacora.exe"
+            }
+        }
+    }
+}
