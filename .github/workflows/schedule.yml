@@ -5,6 +5,9 @@ on:
   schedule:
   - cron: '30 1,13 * * *'
 name: Excavator
+concurrency:
+  group: excavator-${{ github.repository }}
+  cancel-in-progress: false
 jobs:
   check_skip:
     name: Check recent run
@@ -72,7 +75,7 @@ jobs:
     needs: check_skip
     if: ${{ needs.check_skip.outputs.should_skip != 'true' }}
     runs-on: windows-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
     - uses: actions/checkout@v7
       with:
@@ -101,7 +104,7 @@ jobs:
         SKIP_UPDATED: '1'
         SCOOP_GH_TOKEN: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
         SCOOP_REPO: 'https://github.com/hoilc/scoop'
-        SCOOP_BRANCH: 'release-v0.5.2'
+        SCOOP_BRANCH: 'release-v0.5.2-throttle'
         THROW_ERROR: '0'
         SPECIAL_SNOWFLAKES: ${{ steps.check-manifests-without-version-vars.outputs.manifestsWithoutVersion }}
     - name: Show rate limit for GitHub API (After)
