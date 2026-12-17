@@ -1,13 +1,13 @@
 {
-    "version": "25.3",
+    "version": "25.4",
     "description": "A new type of shell connection hub and remote file manager that allows you to access your entire server infrastructure from your local machine.",
     "homepage": "https://xpipe.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xpipe-io/xpipe/releases/download/25.3/xpipe-portable-windows-x86_64.zip",
-            "extract_dir": "xpipe-25.3",
-            "hash": "4b1ee5bda85ceb7e6c0187306f99966653de5b3664ed99266fe11c88fe222702"
+            "url": "https://github.com/xpipe-io/xpipe/releases/download/25.4/xpipe-portable-windows-x86_64.zip",
+            "extract_dir": "xpipe-25.4",
+            "hash": "eb047ec507ef4a8403d0d24541a13676254f9b34ed57dfd77eed5070a10af840"
         }
     },
     "bin": "xpipe.exe",
