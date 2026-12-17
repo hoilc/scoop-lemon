@@ -1,16 +1,16 @@
 {
-    "version": "0.16.2.g463a616e-20261216",
+    "version": "0.16.2.g05c9c0ea-20261217",
     "description": "(Nightly Build) A customisable music player.",
     "homepage": "https://github.com/fooyin/fooyin",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/fooyin/fooyin/actions/runs/49805028915/windows-portable-amd64.zip",
-            "hash": "15a291aa78b0a0b7bddfa1f92e1901c46962b5ff6d3290e4275c5c8daae605d6"
+            "url": "https://nightly.link/fooyin/fooyin/actions/runs/50006830059/windows-portable-amd64.zip",
+            "hash": "23be57d973fc604a8a356cf98edad837f3de9a760bed6fa65e0afcc7c5e2b17f"
         },
         "arm64": {
-            "url": "https://nightly.link/fooyin/fooyin/actions/runs/49805028915/windows-portable-arm64.zip",
-            "hash": "c855b2a01cd9543d044ad31058ffb4ae0c90addf016c68fddd0b24ea72489a4f"
+            "url": "https://nightly.link/fooyin/fooyin/actions/runs/50006830059/windows-portable-arm64.zip",
+            "hash": "df7db75980af8f6f6d9a1219aa56a35da1e6ef6cd56f8eabadf3af4d5d864621"
         }
     },
     "installer": {
