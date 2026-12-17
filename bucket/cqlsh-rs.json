@@ -1,13 +1,13 @@
 {
-    "version": "0.5.19",
+    "version": "0.5.20",
     "description": "A ground-up Rust re-implementation of the Python cqlsh — the official interactive CQL shell for Apache Cassandra and compatible databases (ScyllaDB, Amazon Keyspaces, Astra DB).",
     "homepage": "https://scylladb.github.io/cqlsh-rs/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/scylladb/cqlsh-rs/releases/download/v0.5.19/cqlsh-rs-0.5.19-x86_64-pc-windows-msvc.zip",
-            "hash": "da030aac9ff980763cd19ca0685fdc55822ec4c317b591c620caf2680c63f97d",
-            "extract_dir": "cqlsh-rs-0.5.19-x86_64-pc-windows-msvc"
+            "url": "https://github.com/scylladb/cqlsh-rs/releases/download/v0.5.20/cqlsh-rs-0.5.20-x86_64-pc-windows-msvc.zip",
+            "hash": "8851c956fde00d0d731fbc6749e527d43cb5e836e7b6adb4b652cb241f0fb278",
+            "extract_dir": "cqlsh-rs-0.5.20-x86_64-pc-windows-msvc"
         }
     },
     "bin": "cqlsh-rs.exe",
