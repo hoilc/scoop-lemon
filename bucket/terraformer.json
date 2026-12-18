@@ -10,12 +10,5 @@
         }
     },
     "bin": "terraformer.exe",
-    "checkver": "github",
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://github.com/GoogleCloudPlatform/terraformer/releases/download/$version/terraformer-all-windows-amd64#/terraformer.exe"
-            }
-        }
-    }
+    "notes": "As of March 16, 2026, this project has been archived. It is now read-only, and no further updates, security patches, or support will be provided."
 }
