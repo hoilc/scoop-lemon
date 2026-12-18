@@ -1,12 +1,12 @@
 {
-    "version": "0.3.601",
+    "version": "0.3.798",
     "description": "A fast, lightweight text editor built in Rust with its own rendering engine.",
     "homepage": "https://winc.si",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DEEIX-AI/Winc/releases/download/v0.3.601/Winc-0.3.601-windows-x64-portable.zip",
-            "hash": "c6192bd8a7d91369c524899862547c570a6929cb6d1c156fc2c501b75ad0c293"
+            "url": "https://github.com/DEEIX-AI/Winc/releases/download/v0.3.798/Winc-0.3.798-windows-x64-portable.zip",
+            "hash": "1ca4efbbb4508044ae22f017fdebefec851cd6193cc0aab224d3d508ad676e90"
         }
     },
     "bin": "winc.exe",
