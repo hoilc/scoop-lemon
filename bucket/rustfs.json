@@ -1,7 +1,7 @@
 {
     "version": "1.0.7",
     "description": "A high-performance, distributed object storage system built in Rust.",
-    "homepage": "https://github.com/rustfs/rustfs",
+    "homepage": "https://rustfs.com",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
@@ -11,8 +11,7 @@
     },
     "bin": "rustfs.exe",
     "checkver": {
-        "url": "https://github.com/rustfs/rustfs/releases.atom",
-        "regex": "Repository/\\d+/(.+?)<"
+        "github": "https://github.com/rustfs/rustfs"
     },
     "autoupdate": {
         "architecture": {
