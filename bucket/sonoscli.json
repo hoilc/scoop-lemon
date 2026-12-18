@@ -1,16 +1,16 @@
 {
-    "version": "0.4.0",
+    "version": "0.4.1",
     "description": "A modern CLI to discover, group, and control Sonos speakers over your local network.",
     "homepage": "https://sonoscli.sh",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/steipete/sonoscli/releases/download/v0.4.0/sonoscli_0.4.0_windows_amd64.zip",
-            "hash": "b2a7bcfda5f43f51ed7bd7065acb034f055f4db972af3a36ed614485512e6424"
+            "url": "https://github.com/steipete/sonoscli/releases/download/v0.4.1/sonoscli_0.4.1_windows_amd64.zip",
+            "hash": "792abe2d499d8f7f2bb3d01879479f52efd03d917a1c0d561da14f7f35d74cee"
         },
         "arm64": {
-            "url": "https://github.com/steipete/sonoscli/releases/download/v0.4.0/sonoscli_0.4.0_windows_arm64.zip",
-            "hash": "a9999389817bbaa272f85e52053e91855abd8f0ea7f59ac056f35d5368fc511f"
+            "url": "https://github.com/steipete/sonoscli/releases/download/v0.4.1/sonoscli_0.4.1_windows_arm64.zip",
+            "hash": "19ce31585b4280e296570c5dbba89fb8f15e9901accb70a9e4b392789d69c018"
         }
     },
     "bin": "sonos.exe",
