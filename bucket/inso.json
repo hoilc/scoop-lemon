@@ -1,12 +1,12 @@
 {
-    "version": "13.5.0",
+    "version": "13.6.0-beta.0",
     "description": "A CLI for Insomnia, allows you to use Insomnia application functionality in your terminal",
     "homepage": "https://docs.insomnia.rest/inso-cli/introduction",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Kong/insomnia/releases/download/core@13.5.0/inso-windows-13.5.0.zip",
-            "hash": "74e090c3b9b18106e2e78f4e09e87391f2ffa6887ce0bebfeed454786b782b3d"
+            "url": "https://github.com/Kong/insomnia/releases/download/core@13.6.0-beta.0/inso-windows-13.6.0-beta.0.zip",
+            "hash": "95cbcab3d6b683801cda6ad6a90c16ed4491438a936e54928a9ed7a8eccec1b0"
         }
     },
     "bin": "inso.exe",
