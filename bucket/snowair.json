@@ -1,12 +1,12 @@
 {
-    "version": "0.1.33",
+    "version": "0.1.34",
     "description": "A lightweight Windows screenshot and annotation tool with long screenshots, screen recording, OCR, and pinning. | 轻量化的 Windows 截图与标注工具，支持长截图、录屏、OCR、贴图等功能",
     "homepage": "https://github.com/CM-idea/SnowAir",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CM-idea/SnowAir/releases/download/v0.1.33-lite/SnowAir-Lite.exe#/SnowAir.exe",
-            "hash": "aff3a29f3114fc1dd252014f171887fbf1775dc641a74b441a4b0a152845843d"
+            "url": "https://github.com/CM-idea/SnowAir/releases/download/v0.1.34-lite/SnowAir-Lite.exe#/SnowAir.exe",
+            "hash": "028566f669e128a3edc2654892177cd997030255149f973b18cbc84bb988c98e"
         }
     },
     "bin": "SnowAir.exe",
