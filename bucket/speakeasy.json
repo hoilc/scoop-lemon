@@ -1,20 +1,20 @@
 {
-    "version": "1.814.6",
+    "version": "1.814.7",
     "description": "Generate client SDKs in popular languages from your OpenAPI spec with Speakeasy.",
     "homepage": "https://speakeasy.com/",
     "license": "Elastic-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/speakeasy-api/speakeasy/releases/download/v1.814.6/speakeasy_windows_amd64.zip",
-            "hash": "544d1a8c831a5d8038ec81fbfcefaec23a1493d5d0678d6d4da0651cdb4a7d71"
+            "url": "https://github.com/speakeasy-api/speakeasy/releases/download/v1.814.7/speakeasy_windows_amd64.zip",
+            "hash": "23cbdb851119c1172f83ec1db8020ad8fdc64d9259b954c8ddda989f95eb7a28"
         },
         "32bit": {
-            "url": "https://github.com/speakeasy-api/speakeasy/releases/download/v1.814.6/speakeasy_windows_386.zip",
-            "hash": "863223d9d5aacd68b4be1c0ce38eac652c7ad54d7febfb79b99f13ea23c7dadc"
+            "url": "https://github.com/speakeasy-api/speakeasy/releases/download/v1.814.7/speakeasy_windows_386.zip",
+            "hash": "5d1221f51ba5792db949fde6289b8aa7d40f652118e36c75405f06fa75588b29"
         },
         "arm64": {
-            "url": "https://github.com/speakeasy-api/speakeasy/releases/download/v1.814.6/speakeasy_windows_arm64.zip",
-            "hash": "7a770b96fb25c880fe4d41ab6ca82262eb44570c3adf1c28be0751512986b9aa"
+            "url": "https://github.com/speakeasy-api/speakeasy/releases/download/v1.814.7/speakeasy_windows_arm64.zip",
+            "hash": "73db09e0eee315c183df795e42852bdcf9d9fe698b997a388f36d33e0faaed06"
         }
     },
     "bin": "speakeasy.exe",
