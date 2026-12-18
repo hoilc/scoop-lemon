@@ -1,12 +1,12 @@
 {
-    "version": "0.14.3",
+    "version": "0.14.5",
     "description": "A regex debugger for the terminal with step-through execution, ReDoS analysis, 3 engines, code generation, and live stream filtering.",
     "homepage": "https://github.com/brevity1swos/rgx",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/brevity1swos/rgx/releases/download/v0.14.3/rgx-cli-x86_64-pc-windows-msvc.zip",
-            "hash": "19c55052f7c2702de746fb997e2553380db4b02df6431b06ebe45408438855fe"
+            "url": "https://github.com/brevity1swos/rgx/releases/download/v0.14.5/rgx-cli-x86_64-pc-windows-msvc.zip",
+            "hash": "efbd549a443bc2f00d52a96065151d7d98f3dd8d59b252ff6dfe6048e28af9fd"
         }
     },
     "bin": "rgx.exe",
