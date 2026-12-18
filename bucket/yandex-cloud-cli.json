@@ -1,16 +1,16 @@
 {
-    "version": "1.54.0",
+    "version": "1.55.0",
     "description": "Command line interface that helps you interact with Yandex Cloud services.",
     "homepage": "https://cloud.yandex.ru/docs/cli/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://storage.yandexcloud.net/yandexcloud-yc/release/1.54.0/windows/amd64/yc.exe",
-            "hash": "93ab6877083c4919603835c146220d90b502c0ca5a76c18da39f726cecedf3f8"
+            "url": "https://storage.yandexcloud.net/yandexcloud-yc/release/1.55.0/windows/amd64/yc.exe",
+            "hash": "f5d2e69009f88b7c7411c9e24bd631a9b16de3fd5858e3294d47f2b556b09a4b"
         },
         "32bit": {
-            "url": "https://storage.yandexcloud.net/yandexcloud-yc/release/1.54.0/windows/386/yc.exe",
-            "hash": "71621f6760c826fd32d0ff61d031c7cc9ffb23731094a795e4d4641898d020c9"
+            "url": "https://storage.yandexcloud.net/yandexcloud-yc/release/1.55.0/windows/386/yc.exe",
+            "hash": "4639dfb3130f8ae3bf4b37d7debc6322ffb399a5699749c5dc7b1880d70c6e94"
         }
     },
     "bin": [
