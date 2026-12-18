@@ -1,13 +1,13 @@
 {
-    "version": "1.25.400",
+    "version": "1.25.405",
     "description": "A lightweight portable desktop cleaner built on .NET Framework 4.8 with Winapp2.ini and Winapp3.ini support.",
     "homepage": "https://github.com/builtbybel/FluentCleaner",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/builtbybel/FluentCleaner/releases/download/26.12.20/FluentCleaner-Classic-net48.zip",
+            "url": "https://github.com/builtbybel/FluentCleaner/releases/download/26.12.25/FluentCleaner-Classic-net48.zip",
             "extract_dir": "FluentCleaner-Classic-net48",
-            "hash": "90dbc3123614a188b06b37f52324bdeeebdeca907b1fb66f1938a85c65bb7d61"
+            "hash": "4023303ea792e07850fbbf71b1756cabf9ff993f72a515ec058b42609595a318"
         }
     },
     "shortcuts": [
