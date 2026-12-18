@@ -1,12 +1,20 @@
 {
-    "version": "1.30.0",
-    "description": "专为复杂网络环境设计的本地代理工具，旨在为用户提供稳定的访问体验",
-    "homepage": "https://github.com/coolapijust/SniShaper",
-    "license": "MIT",
+    "version": "1.30.3.3",
+    "description": "A local proxy tool that supports multiple methods to bypass SNI blocking, designed specifically for complex network environments.",
+    "homepage": "https://github.com/SnishaperTeam/SniShaper",
+    "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SniShaper/SniShaper/releases/download/v1.30.0/snishaper-windows-amd64.7z",
-            "hash": "e31c5bf1de8db92c0f97c9f5e2b3bc3ee08bd7f7ace7588c81e228e0566cac38"
+            "url": "https://github.com/SnishaperTeam/SniShaper/releases/download/v1.30.3.3/snishaper-windows-amd64.zip",
+            "hash": "23ebac179678b9b92d8353382e542e0446bac5320c852efc517d8d52140d8c30"
+        },
+        "32bit": {
+            "url": "https://github.com/SnishaperTeam/SniShaper/releases/download/v1.30.3.3/snishaper-windows-386.zip",
+            "hash": "08547feceaa29f47edf3c45bb3846be6d6ea4e63974ab4ed04d8aac6cb843eb9"
+        },
+        "arm64": {
+            "url": "https://github.com/SnishaperTeam/SniShaper/releases/download/v1.30.3.3/snishaper-windows-arm64.zip",
+            "hash": "6947d57160ad239959decb57ac9038683c220a09320767c683ffff0c7772f817"
         }
     },
     "shortcuts": [
@@ -17,17 +25,23 @@
     ],
     "persist": [
         "config",
-        "rules",
-        "cert"
+        "rules"
     ],
-    "checkver": {
-        "url": "https://github.com/coolapijust/SniShaper/releases.atom",
-        "regex": "Repository/\\d+/v(.+?)<"
-    },
+    "post_install": [
+        "Remove-Item \"$dir\\SniShaperUpdater.exe\", \"$dir\\updater.json\" -Force -ErrorAction SilentlyContinue",
+        "New-Item \"$dir\\SniShaperUpdater.exe\" -ItemType File | Out-Null"
+    ],
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/SniShaper/SniShaper/releases/download/v$version/snishaper-windows-amd64.7z"
+                "url": "https://github.com/SnishaperTeam/SniShaper/releases/download/v$version/snishaper-windows-amd64.zip"
+            },
+            "32bit": {
+                "url": "https://github.com/SnishaperTeam/SniShaper/releases/download/v$version/snishaper-windows-386.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/SnishaperTeam/SniShaper/releases/download/v$version/snishaper-windows-arm64.zip"
             }
         }
     }
