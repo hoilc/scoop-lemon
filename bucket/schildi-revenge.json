@@ -1,12 +1,12 @@
 {
-    "version": "26.11.22",
+    "version": "26.12.18",
     "description": "A desktop Matrix client written in kotlin.",
     "homepage": "https://schildi.chat/revenge/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SchildiChat/schildi-revenge/releases/download/v26.11.22/SchildiChatRevenge-26.11.22.msi",
-            "hash": "e8342d5b4e9385a35bb25cf4d1e8d32ae531035d7171c5486366f0446d5bce50"
+            "url": "https://github.com/SchildiChat/schildi-revenge/releases/download/v26.12.18/SchildiChatRevenge-26.12.18.msi",
+            "hash": "1323e996bfcf10fe16eef2bff6df22510dc24c0b81d69f4a548fd20d3609f4b9"
         }
     },
     "extract_dir": "SchildiChatRevenge",
