@@ -1,12 +1,12 @@
 {
-    "version": "3.5.33_B1",
+    "version": "3.5.53",
     "description": "A high-performance frameless image viewer based on Avalonia, delivering ultra-smooth switching experience, comprehensive format support.",
-    "homepage": "https://github.com/vvyoko/Vii3",
+    "homepage": "https://meta.appinn.net/t/topic/85440",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vvyoko/Vii3/releases/download/3.5.53/Vii3_3.5.33_B1.zip",
-            "hash": "854e435e921181d92f563e87a012a2f98f432e89ee010254e32f43133280d119"
+            "url": "https://scoop-lemon.tari.xyz/hosted/vii3/Vii3_3.5.53.zip",
+            "hash": "8302a4d241f54f646b3cbb967c0d8dae1e3deca4427fc3bfe12aab91d8e99bf8"
         }
     },
     "extract_dir": "Vii3",
@@ -18,15 +18,5 @@
         ]
     ],
     "persist": "data",
-    "checkver": {
-        "url": "https://api.github.com/repos/vvyoko/Vii3/releases/latest",
-        "regex": "/releases/download/(?<tag>[^/]+)/Vii3_(.+?)\\.zip"
-    },
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://github.com/vvyoko/Vii3/releases/download/$matchTag/Vii3_$version.zip"
-            }
-        }
-    }
+    "notes": "Vii3 has been archived."
 }
