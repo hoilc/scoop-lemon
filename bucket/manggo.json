@@ -22,8 +22,8 @@
     "post_install": "Remove-Item \"$dir\\uninstall*\", \"$dir\\`$*\" -Force -Recurse -ErrorAction SilentlyContinue",
     "notes": "Manggo is NOT portable.",
     "checkver": {
-        "url": "https://api.gitcode.com/api/v5/repos/Pylogmon/Manggo/releases/latest",
-        "jsonpath": "$.tag_name"
+        "url": "https://manggo.pylogmon.cn/assets/update-windows-amd64.json",
+        "jsonpath": "$.version"
     },
     "autoupdate": {
         "architecture": {
