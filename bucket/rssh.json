@@ -1,13 +1,13 @@
 {
-    "version": "1.0.14",
+    "version": "1.0.15",
     "description": "A SSH connection manager with a desktop GUI and built-in CLI.",
     "homepage": "https://github.com/shihuili1218/rssh",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/shihuili1218/rssh/releases/download/v1.0.14/rssh-1.0.14-windows-x86_64-portable.zip",
-            "extract_dir": "rssh-1.0.14-windows-x86_64-portable",
-            "hash": "849cca10c9bfa118c220c6a00675f208a5e55fe1df0665e35354a82aef1039c6"
+            "url": "https://github.com/shihuili1218/rssh/releases/download/v1.0.15/rssh-1.0.15-windows-x86_64-portable.zip",
+            "extract_dir": "rssh-1.0.15-windows-x86_64-portable",
+            "hash": "7944c393991a2db5015ad922b65cfbf98727a4bb2340426eab233c33baa12a20"
         }
     },
     "bin": "rssh-cli.exe",
