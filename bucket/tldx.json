@@ -1,16 +1,16 @@
 {
-    "version": "1.6.1",
+    "version": "1.7.0",
     "description": "tldx helps you brainstorm available domain names fast.",
     "homepage": "https://github.com/brandonyoungdev/tldx",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_1.6.1_windows_amd64.zip",
-            "hash": "b2cd47878803678f327a263b8a18a9faf48bf76ec1e141a60aa68a0fd365a489"
+            "url": "https://github.com/brandonyoungdev/tldx/releases/download/v1.7.0/tldx_1.7.0_windows_amd64.zip",
+            "hash": "82f3a69528f43d97dd46e4df0b321adcc7a2f579e31955a48fe15c20d25d89d4"
         },
         "arm64": {
-            "url": "https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_1.6.1_windows_arm64.zip",
-            "hash": "0701a3672248e9bccbef20252b1579f386a5399549af409421560d3c0c26234f"
+            "url": "https://github.com/brandonyoungdev/tldx/releases/download/v1.7.0/tldx_1.7.0_windows_arm64.zip",
+            "hash": "7bf7da25b2d5cf43f02726895f879fadb02240b799222eeeb3034d37358d9585"
         }
     },
     "bin": "tldx.exe",
