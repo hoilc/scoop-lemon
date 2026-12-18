@@ -23,8 +23,10 @@
     "checkver": {
         "script": [
             "try {",
-            "    $workflows = Invoke-RestMethod 'https://api.github.com/repos/LMMS/lmms/actions/workflows/build.yml/runs?event=push&branch=master&status=success&per_page=1'",
-            "    $artifacts = Invoke-RestMethod ($workflows.workflow_runs[0].url + '/artifacts')",
+            "    $headers = @{}",
+            "    if ($env:GITHUB_TOKEN) { $headers['Authorization'] = \"token $env:GITHUB_TOKEN\" }",
+            "    $workflows = Invoke-RestMethod 'https://api.github.com/repos/LMMS/lmms/actions/workflows/build.yml/runs?event=push&branch=master&status=success&per_page=1' -Headers $headers",
+            "    $artifacts = Invoke-RestMethod ($workflows.workflow_runs[0].url + '/artifacts') -Headers $headers",
             "    $x64 = $artifacts.artifacts | Where-Object { $_.name -like '*msvc*-win64*' } | Select-Object -First 1",
             "    $arm64 = $artifacts.artifacts | Where-Object { $_.name -like '*-arm64.exe' } | Select-Object -First 1",
             "} catch { Write-Host $_.Exception.Message }",
