@@ -1,18 +1,18 @@
 {
-    "version": "1.1.5",
+    "version": "1.2.0",
     "description": "A feature-rich open-source AI chat platform with powerful search enhancement and tool calling capabilities.",
     "homepage": "https://deepchat.thinkinai.xyz/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-windows-x64.exe#/dl.7z",
+            "url": "https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-x64.exe#/dl.7z",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
-            "hash": "05b516d273cad3975e03fc005e53ef020748ea0adb852130d8c104e1c091838e"
+            "hash": "002b16ac9236508eb252d0ce0c6528b57145cbd5eb632b32837aa9f7298e7100"
         },
         "arm64": {
-            "url": "https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-windows-arm64.exe#/dl.7z",
+            "url": "https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-arm64.exe#/dl.7z",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\"",
-            "hash": "fbbdc3d6e7f1f905a00c8aa6fb7f7d3d4f3a3821ab13f39ca0959af3698d9c67"
+            "hash": "72ac9364067857ab6f752b743308a3705546c944ce6d06eab4be2a1bb2a584b2"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$*\", \"$dir\\resources\\app-update.yml\" -Force -Recurse -ErrorAction SilentlyContinue",
