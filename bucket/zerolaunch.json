@@ -1,16 +1,16 @@
 {
-    "version": "1.5.12",
+    "version": "1.5.13",
     "description": "极速精准、轻量纯粹的 Windows 应用程序启动器",
     "homepage": "https://github.com/ghost-him/ZeroLaunch-rs",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ghost-him/ZeroLaunch-rs/releases/download/v1.5.12/ZeroLaunch-portable-1.5.12-x64.zip",
-            "hash": "3bf60edd574d380b8b020e6d3ec2082ac6c609b77f1ff90ab58a94b7a48f39b1"
+            "url": "https://github.com/ghost-him/ZeroLaunch-rs/releases/download/v1.5.13/ZeroLaunch-portable-1.5.13-x64.zip",
+            "hash": "a006ceee6c36a6825a8c873b03a106c056bd16a66ac41f8136bd6be58e936438"
         },
         "arm64": {
-            "url": "https://github.com/ghost-him/ZeroLaunch-rs/releases/download/v1.5.12/ZeroLaunch-portable-1.5.12-arm64.zip",
-            "hash": "d999615085932f2194b86d5319e4c6b4eadeb9f69373dc53c6c075d97008a11e"
+            "url": "https://github.com/ghost-him/ZeroLaunch-rs/releases/download/v1.5.13/ZeroLaunch-portable-1.5.13-arm64.zip",
+            "hash": "6ab553b1dc45402152739025429fb5823db2ade22e0c892b7e493a9d81b07fd5"
         }
     },
     "shortcuts": [
