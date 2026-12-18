@@ -1,10 +1,10 @@
 {
-    "version": "16.3.5",
+    "version": "16.3.6",
     "description": "Azure DevOps Migration Tools allow you to migrate Teams, Backlogs, Tasks, Test Cases, and Plans & Suits from one Project to another in Azure DevOps / TFS both within the same Organisation, and between Organisations.",
     "homepage": "https://marketplace.visualstudio.com/items?itemName=nkdagility.vsts-sync-migration",
     "license": "MIT",
-    "url": "https://github.com/nkdAgility/azure-devops-migration-tools/releases/download/v16.3.5/MigrationTools-16.3.5.zip",
-    "hash": "d7843c3677bef4200f504d93fed959a84ec5a26a71addfe0918ca7ea02dc1d18",
+    "url": "https://github.com/nkdAgility/azure-devops-migration-tools/releases/download/v16.3.6/MigrationTools-16.3.6.zip",
+    "hash": "6c61c52d156d1efecfaada037ee05375f2059c362eff0d5dc477b6acfbff94f3",
     "bin": "devopsmigration.exe",
     "persist": [
         "configuration.json",
