@@ -1,12 +1,12 @@
 {
-    "version": "1.20.0",
+    "version": "1.21.0",
     "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
     "homepage": "https://mcp-toolbox.dev/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://storage.googleapis.com/mcp-toolbox-for-databases/v1.20.0/windows/amd64/toolbox.exe",
-            "hash": "18b02115fc603de2e495b28fe6ca751b9689c1e3c01b0379265de9889e58455e"
+            "url": "https://storage.googleapis.com/mcp-toolbox-for-databases/v1.21.0/windows/amd64/toolbox.exe",
+            "hash": "3d2f945672f0f5e45efd92552c6c20ff015a18d32043784f96b6f7e7e164b24c"
         }
     },
     "bin": "toolbox.exe",
