@@ -1,13 +1,13 @@
 {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "description": "Encrypt/decrypt using ssh keys.",
     "homepage": "https://github.com/ssh-vault/ssh-vault",
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ssh-vault/ssh-vault/releases/download/1.4.0/ssh-vault-1.4.0-x86_64-pc-windows-msvc.zip",
-            "extract_dir": "ssh-vault-1.4.0-x86_64-pc-windows-msvc",
-            "hash": "956a91c5274680732b130257ffb310345b728066ecf46b030cc699aa314fe62d"
+            "url": "https://github.com/ssh-vault/ssh-vault/releases/download/1.4.1/ssh-vault-1.4.1-x86_64-pc-windows-msvc.zip",
+            "extract_dir": "ssh-vault-1.4.1-x86_64-pc-windows-msvc",
+            "hash": "d296805b9a4e70c8cdab4cd43e0e355c480af72dbd99159e037b04d215372d9c"
         }
     },
     "bin": "ssh-vault.exe",
