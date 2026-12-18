@@ -1,12 +1,12 @@
 {
-    "version": "1.3.0",
+    "version": "1.3.1",
     "description": "A powerful, modern video player for your device, NAS and Emby, Jellyfin or Plex servers.",
     "homepage": "https://vidzer.app/",
     "license": "Liteware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vidzer-app/vidzer-releases/releases/download/v1.3.0/Vidzer-1.3.0-windows-x64-Portable.zip",
-            "hash": "7152acb87e131ac2d64510f240719aad5805b0f59fe4d002190696b46975f406"
+            "url": "https://github.com/vidzer-app/vidzer-releases/releases/download/v1.3.1/Vidzer-1.3.1-windows-x64-Portable.zip",
+            "hash": "28204ae9d66a7f0703955d3eb32aba957005d986bc29264546df7e8b62ee7511"
         }
     },
     "shortcuts": [
