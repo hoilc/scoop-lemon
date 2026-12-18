@@ -1,12 +1,12 @@
 {
-    "version": "0.11.9",
+    "version": "0.11.10",
     "description": "Permanent memory for AI agents as a single binary with zero dependencies and native MCP support.",
     "homepage": "https://github.com/rtk-ai/icm",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rtk-ai/icm/releases/download/icm-v0.11.9/icm-x86_64-pc-windows-msvc.zip",
-            "hash": "31a5090608c8beba47b4b0cfe9ec87c09846ac70b146a38b3386bc00bfe65229"
+            "url": "https://github.com/rtk-ai/icm/releases/download/icm-v0.11.10/icm-x86_64-pc-windows-msvc.zip",
+            "hash": "32b55aed44f2b7e966d40430f1c2a897d0b6fd8ea2577d6d1caed9f816425173"
         }
     },
     "bin": "icm.exe",
