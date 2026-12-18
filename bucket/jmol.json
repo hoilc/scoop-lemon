@@ -1,21 +1,17 @@
 {
-    "version": "16.5.7",
+    "version": "16.5.9",
     "description": "An interactive viewer for chemical structures in 3D with features for chemicals, crystals, materials and biomolecules.",
     "homepage": "http://jmol.sourceforge.net/",
     "license": "LGPL-2.0-only",
-    "url": [
-        "https://sourceforge.net/projects/jmol/files/Jmol/Version%2016.5/Jmol%2016.5.7/Jmol-16.5.7-binary.zip",
-        "http://wiki.jmol.org/images/0/07/Jmol_icon_13.ico.zip"
-    ],
-    "hash": [
-        "sha1:f630c34957f99d73470b5a628c9f6bb89ce6c080",
-        "195aa14d65039bc904cfc42faa8629e881d76871ae68492a4b69359e7c19f1fb"
-    ],
-    "extract_dir": "jmol-16.5.7",
+    "url": "https://sourceforge.net/projects/jmol/files/Jmol/Version%2016.5/Jmol-16.5.9/Jmol-16.5.9-binary.zip",
+    "hash": "sha1:cce2274eddadd65aa19fcdbcf3304dc73faa0205",
+    "extract_dir": "jmol-16.5.9",
     "pre_install": [
         "Set-Content -Encoding ASCII -Path \"$dir\\JmolData.bat\" -Value \"@java -jar `\"%~dp0JmolData.jar`\" %*\"",
         "Set-Content -Encoding ASCII -Path \"$dir\\Jmol.bat\" -Value \"@set JMOL_HOME=$dir\", '@start javaw.exe -Xmx512m -jar \"%~dp0Jmol.jar\"'",
-        "Set-Content -Encoding ASCII -Path \"$dir\\JSpecView.bat\" -Value '@pushd \"%~dp0\"', '@start javaw.exe -Xmx512m -jar \"%~dp0JSpecView.jar\"'"
+        "Set-Content -Encoding ASCII -Path \"$dir\\JSpecView.bat\" -Value '@pushd \"%~dp0\"', '@start javaw.exe -Xmx512m -jar \"%~dp0JSpecView.jar\"'",
+        "$iconDir = $null ; if ($bucket) { $iconDir = \"$bucketsdir\\$bucket\\icon\\unformatted\" } else { $iconDir = Convert-Path \"$url\\..\\..\\icon\\unformatted\" }",
+        "Copy-Item \"$iconDir\\jmol.ico\" \"$dir\" -Force"
     ],
     "bin": "JmolData.bat",
     "shortcuts": [
@@ -23,13 +19,13 @@
             "Jmol.bat",
             "Jmol",
             "",
-            "Jmol_icon_win.ico"
+            "jmol.ico"
         ],
         [
             "JSpecView.bat",
             "JSpecView",
             "",
-            "Jmol_icon_win.ico"
+            "jmol.ico"
         ]
     ],
     "persist": "jspecview.properties",
@@ -46,10 +42,7 @@
         "regex": "Jmol-([\\d.]+)-binary.zip"
     },
     "autoupdate": {
-        "url": [
-            "https://sourceforge.net/projects/jmol/files/Jmol/Version%20$majorVersion.$minorVersion/Jmol%20$version/Jmol-$version-binary.zip",
-            "http://wiki.jmol.org/images/0/07/Jmol_icon_13.ico.zip"
-        ],
+        "url": "https://sourceforge.net/projects/jmol/files/Jmol/Version%20$majorVersion.$minorVersion/Jmol-$version/Jmol-$version-binary.zip",
         "extract_dir": "jmol-$version"
     }
 }
