@@ -13,17 +13,10 @@
             "hash": "f6c2f8ec00feb37cd7e7cb20f247222f4b45446a310652b600cc9ccd00bdc211"
         }
     },
-    "bin": [
-        "ag-cli.exe",
-        [
-            "ag-cli.exe",
-            "atomgit"
-        ]
-    ],
+    "bin": "ag-cli.exe",
     "checkver": {
-        "url": "https://atomgit.com/api/v5/repos/hust-open-atom-club/atomgit-cli/releases/latest",
-        "jsonpath": "$.tag_name",
-        "regex": "v([\\d.]+)"
+        "url": "https://registry.npmjs.org/@hust-open-atom-club/atomgit-cli/latest",
+        "jsonpath": "$.version"
     },
     "autoupdate": {
         "architecture": {
