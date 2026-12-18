@@ -1,12 +1,12 @@
 {
-    "version": "1.21.10",
+    "version": "1.21.11",
     "description": "A high-performance, time-series object storage and streaming solution.",
     "homepage": "https://www.reduct.store/",
     "license": "BUSL-1.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/reductstore/reductstore/releases/download/v1.21.10/reductstore.x86_64-pc-windows-gnu.zip",
-            "hash": "b00b77856040019f3f4c52bbb216b77bffc2fd8d8524c5685fbb60e9ded32655"
+            "url": "https://github.com/reductstore/reductstore/releases/download/v1.21.11/reductstore.x86_64-pc-windows-gnu.zip",
+            "hash": "78fb5ce99450bdcbe40e21d4a6de087c860cc46c078fd1fbb42cbb7ed7014781"
         }
     },
     "bin": "reductstore.exe",
