@@ -9,17 +9,5 @@
             "hash": "5db0b7f02db9a3ff39c8abd3acbef12f02dc588c9d652fbbb753e161313aec1d"
         }
     },
-    "bin": "berry.exe",
-    "checkver": {
-        "url": "https://cosmo.zip/pub/cosmos/v/",
-        "regex": "href=\"([\\d.]+)/\"",
-        "reverse": true
-    },
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://cosmo.zip/pub/cosmos/v/$version/bin/berry#/berry.exe"
-            }
-        }
-    }
+    "bin": "berry.exe"
 }
