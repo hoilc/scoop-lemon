@@ -1,20 +1,20 @@
 {
-    "version": "1.11.0",
+    "version": "1.12.0",
     "description": "The implementation of Model Context Protocol (MCP) server for VictoriaLogs.",
     "homepage": "https://github.com/VictoriaMetrics/mcp-victorialogs",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/VictoriaMetrics/mcp-victorialogs/releases/download/v1.11.0/mcp-victorialogs_Windows_x86_64.zip",
-            "hash": "c60232284d91f37d18761eabdb41c1d03e7e8a9d092f22e7d319820703187e55"
+            "url": "https://github.com/VictoriaMetrics/mcp-victorialogs/releases/download/v1.12.0/mcp-victorialogs_Windows_x86_64.zip",
+            "hash": "c6e5f4094495107f8586603ab3cbad4439fc0f8a5fba8951ed07f9c99f4b6c0b"
         },
         "32bit": {
-            "url": "https://github.com/VictoriaMetrics/mcp-victorialogs/releases/download/v1.11.0/mcp-victorialogs_Windows_i386.zip",
-            "hash": "da55459a317f4102a23502ce26b4edd15d914c3ebf693f1bae3bfe2ddf1885c7"
+            "url": "https://github.com/VictoriaMetrics/mcp-victorialogs/releases/download/v1.12.0/mcp-victorialogs_Windows_i386.zip",
+            "hash": "566072e356ce91f9993d999342f91c66b2409e72ecea6cb36d9bc316099beb07"
         },
         "arm64": {
-            "url": "https://github.com/VictoriaMetrics/mcp-victorialogs/releases/download/v1.11.0/mcp-victorialogs_Windows_arm64.zip",
-            "hash": "4386c1e10087f6b07384a2c28039ea0d1ba4fcf40a8a6ce8fe6f6a0ada28864b"
+            "url": "https://github.com/VictoriaMetrics/mcp-victorialogs/releases/download/v1.12.0/mcp-victorialogs_Windows_arm64.zip",
+            "hash": "5a954969eae8954c0e14572975997d3e27d0a037cf8fd282f99cd06f385b7fa8"
         }
     },
     "bin": "mcp-victorialogs.exe",
