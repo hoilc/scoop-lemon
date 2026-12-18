@@ -1,12 +1,12 @@
 {
-    "version": "2.9.64",
+    "version": "2.9.65",
     "description": "CredHub CLI provides a command line interface to interact with CredHub servers.",
     "homepage": "https://github.com/cloudfoundry/credhub-cli",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cloudfoundry/credhub-cli/releases/download/2.9.64/credhub-windows-amd64-2.9.64.tgz",
-            "hash": "7393e5636b10e0fb4590e9cbce410a550e4c6637bf4d91debb1095addd34ae40"
+            "url": "https://github.com/cloudfoundry/credhub-cli/releases/download/2.9.65/credhub-windows-amd64-2.9.65.tgz",
+            "hash": "6b4e3216eaf5e5df2f0191d13cc60407fdae18933a4809f98f4057ce7fa54c56"
         }
     },
     "bin": "credhub.exe",
