@@ -1,12 +1,12 @@
 {
-    "version": "1.70.3",
+    "version": "1.71.0",
     "description": "A command line tool for managing Konnect and Kong Gateway configuration declaratively.",
     "homepage": "https://developer.konghq.com/deck/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Kong/deck/releases/download/v1.70.3/deck_1.70.3_windows_amd64.tar.gz",
-            "hash": "72d3d78807a50ad2cb5a5eb62a140d05888ae6bd3ae69ebb1d0ab6d5941ea689"
+            "url": "https://github.com/Kong/deck/releases/download/v1.71.0/deck_1.71.0_windows_amd64.tar.gz",
+            "hash": "996956d82411569d722fd8479ba277987b92eafc2f9664d759ce533b447d4076"
         }
     },
     "bin": "deck.exe",
