@@ -1,12 +1,12 @@
 {
-    "version": "1.31.0",
+    "version": "1.32.0",
     "description": "CLI for Firecrawl - Add scrape, search, and browsing capabilities to your AI agents.",
     "homepage": "https://docs.firecrawl.dev/cli",
     "license": "ISC",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/firecrawl/cli/releases/download/v1.31.0/firecrawl-windows-x64.exe.zip",
-            "hash": "31b7d1d4b3315c27acb30f9b05102964e9d206add1e6795b3935dc6aec2d6389"
+            "url": "https://github.com/firecrawl/cli/releases/download/v1.32.0/firecrawl-windows-x64.exe.zip",
+            "hash": "a303333f1c0f8152876e6fada97fabe8ad22e38ebcf64c2d984e8a88fb00c76e"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'firecrawl?*.exe' | Select-Object -First 1 | Rename-Item -NewName 'firecrawl.exe'",
