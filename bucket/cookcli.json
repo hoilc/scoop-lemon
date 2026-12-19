@@ -1,20 +1,20 @@
 {
-    "version": "0.43.0",
+    "version": "0.43.1",
     "description": "A command line program which provides a suite of tools to create shopping lists and maintain recipes with Cooklang.",
     "homepage": "https://cooklang.org/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cooklang/cookcli/releases/download/v0.43.0/cook-0.43.0-windows-x86_64.zip",
-            "hash": "02edf74aa98afb9c3509bcb1968a10a38507148008e4671285901e6c7cb92b59"
+            "url": "https://github.com/cooklang/cookcli/releases/download/v0.43.1/cook-0.43.1-windows-x86_64.zip",
+            "hash": "f9b380025bac33d9cf25734e8bd4d2838ec12852a2bdb9477b0dd17e7ea886ff"
         },
         "32bit": {
-            "url": "https://github.com/cooklang/cookcli/releases/download/v0.43.0/cook-0.43.0-windows-i686.zip",
-            "hash": "6deb2687d2ef9065e04df6a724bd07c245586262fa06c032fd0dadbcb3fd632a"
+            "url": "https://github.com/cooklang/cookcli/releases/download/v0.43.1/cook-0.43.1-windows-i686.zip",
+            "hash": "82dc43629de69e25767c8c846c420b606c47fbd231a00c43b15d410285c149b9"
         },
         "arm64": {
-            "url": "https://github.com/cooklang/cookcli/releases/download/v0.43.0/cook-0.43.0-windows-aarch64.zip",
-            "hash": "f774b54744abefee2c7d6791d1bd1e08a59984f699ae35f0d7dca13236cf6452"
+            "url": "https://github.com/cooklang/cookcli/releases/download/v0.43.1/cook-0.43.1-windows-aarch64.zip",
+            "hash": "d907d68ec207613b51f5f876827de38595ab5eb5cf942ba90a5eb321cb0f2cf3"
         }
     },
     "bin": "cook.exe",
