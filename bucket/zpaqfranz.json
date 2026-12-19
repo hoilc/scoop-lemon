@@ -1,5 +1,5 @@
 {
-    "version": "66.5",
+    "version": "66.6",
     "description": "A deduplicating archiver with encryption and paranoid-level tests.",
     "homepage": "https://github.com/fcorbelli/zpaqfranz",
     "license": "MIT",
@@ -10,18 +10,18 @@
                 "zpaqfranzhw.exe"
             ],
             "url": [
-                "https://github.com/fcorbelli/zpaqfranz/releases/download/66.5/zpaqfranz.exe",
-                "https://github.com/fcorbelli/zpaqfranz/releases/download/66.5/zpaqfranzhw.exe"
+                "https://github.com/fcorbelli/zpaqfranz/releases/download/66.6/zpaqfranz.exe",
+                "https://github.com/fcorbelli/zpaqfranz/releases/download/66.6/zpaqfranzhw.exe"
             ],
             "hash": [
-                "903bcd19fcc85c6935e9620a83471dab72162ea89cd4ee87f4f262a67e326aa0",
-                "47003a3101577a6e3b9e57d6ad72ec9642926c9306bf68aa5865037b21d0b8b7"
+                "0dbe01b04e8f2e751a7e6df8ff0c45790ab96f30fa6d47a71fc0fc0f7c69fa9e",
+                "0670bb112ca30528aff063d339e18aea8b40f01041727efea49b2947176e2533"
             ]
         },
         "32bit": {
             "bin": "zpaqfranz.exe",
-            "url": "https://github.com/fcorbelli/zpaqfranz/releases/download/66.5/zpaqfranz32.exe#/zpaqfranz.exe",
-            "hash": "b49f0cf39d50d7490f75e7fc26f792a076c362f57cd38ce6941897a4d8694f5b"
+            "url": "https://github.com/fcorbelli/zpaqfranz/releases/download/66.6/zpaqfranz32.exe#/zpaqfranz.exe",
+            "hash": "93409f437b5f10b0786cb570dd966a930ffe4bee74282e1ce20394c79cc62877"
         }
     },
     "checkver": "github",
