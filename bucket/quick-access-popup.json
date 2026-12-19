@@ -1,5 +1,5 @@
 {
-    "version": "12.4.4",
+    "version": "12.5",
     "description": "A multi-purpose launcher and folder switcher that creates a customizable popup with favorites folders/documents paths and various actions to speed up your work.",
     "homepage": "https://www.quickaccesspopup.com/",
     "license": "Freeware",
@@ -22,7 +22,7 @@
         }
     },
     "url": "https://www.quickaccesspopup.com/download/quickaccesspopup.zip",
-    "hash": "1e542f08205350c228a9e4a11ccb0491cbfd43edbadef9b9dc057454ea2cfd8b",
+    "hash": "0db05495efa40a53c5a8522e2a8585950d488d71987e72db36dfef9ede27954c",
     "bin": "QAPmessenger.exe",
     "shortcuts": [
         [
