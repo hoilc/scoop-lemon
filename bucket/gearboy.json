@@ -1,16 +1,16 @@
 {
-    "version": "3.8.23",
+    "version": "3.8.24",
     "description": "A Game Boy / Game Boy Color / Super Game Boy emulator, debugger and embedded MCP server.",
     "homepage": "https://github.com/drhelius/Gearboy",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/drhelius/Gearboy/releases/download/3.8.23/Gearboy-3.8.23-desktop-windows-x64.zip",
-            "hash": "dd12ab6193625d90ac04a1be543a87722e9e3ab178f254eb2140e278f16810c3"
+            "url": "https://github.com/drhelius/Gearboy/releases/download/3.8.24/Gearboy-3.8.24-desktop-windows-x64.zip",
+            "hash": "2ff4a382a591eed411786d139e10578d1ce8b756e237559af5695f351830f3ec"
         },
         "arm64": {
-            "url": "https://github.com/drhelius/Gearboy/releases/download/3.8.23/Gearboy-3.8.23-desktop-windows-arm64.zip",
-            "hash": "004c268756c91765cf15e32825d077524d9ab60fb79c8de029f473aceb78d73d"
+            "url": "https://github.com/drhelius/Gearboy/releases/download/3.8.24/Gearboy-3.8.24-desktop-windows-arm64.zip",
+            "hash": "2f1439cdc24a7c2059bd5f02efe9b87b4f42153dc22f57d62fd05c38a04e30ac"
         }
     },
     "shortcuts": [
