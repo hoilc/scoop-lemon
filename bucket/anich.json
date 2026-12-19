@@ -1,12 +1,12 @@
 {
-    "version": "1.5.31",
+    "version": "1.5.32",
     "description": "支持超分辨率的在线动漫弹幕APP",
     "homepage": "https://anich.emmmm.eu.org/",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-windows-1.5.31.zip",
-            "hash": "92561fc9816bca169a80d9e898997988736a0dcae58c8b1bc747eb16b7d5c4f8"
+            "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-windows-1.5.32.zip",
+            "hash": "17d9833f474f2482d4d8edcaff73432323670b59f91745e41fdf139b04d44be1"
         }
     },
     "shortcuts": [
