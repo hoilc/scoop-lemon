@@ -11,13 +11,13 @@
     },
     "shortcuts": [
         [
-            "SumatraPDF.exe",
+            "SumatraPDF-Plus.exe",
             "Sumatra PDF Plus"
         ]
     ],
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\SumatraPDF-settings.txt\")) { Set-Content -Encoding ASCII -Path \"$dir\\SumatraPDF-settings.txt\" -Value 'CheckForUpdates = false' }",
-        "if (Test-Path \"$dir\\SumatraPDF.override.exe\") { Move-Item \"$dir\\SumatraPDF.override.exe\" \"$dir\\SumatraPDF.exe\" -Force }"
+        "if (Test-Path \"$dir\\SumatraPDF.override.exe\") { Move-Item \"$dir\\SumatraPDF.override.exe\" \"$dir\\SumatraPDF-Plus.exe\" -Force }"
     ],
     "persist": [
         "SumatraPDF-settings.txt",
