@@ -1,16 +1,16 @@
 {
-    "version": "2.1.7.1",
+    "version": "3.0.0.1",
     "description": "A tabbed notebook with RichText editor, multi-level notes and strong encryption.",
     "homepage": "https://github.com/dpradov/keynote-nf",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dpradov/keynote-nf/releases/download/v2.1.7.1/KeyNote.NF_2.1.7.1_x64.zip",
-            "hash": "7e28e8604344ca24f21cd56e794563fd90aed6732e9048ae280b4a87df31732c"
+            "url": "https://github.com/dpradov/keynote-nf/releases/download/v3.0.0.1/KeyNote.NF_3.0.0.1_x64.zip",
+            "hash": "2e304eb3b17a2ec7ce708f63e02830b24cae34f7c04df7cec3d0a2c2fe4b22ba"
         },
         "32bit": {
-            "url": "https://github.com/dpradov/keynote-nf/releases/download/v2.1.7.1/KeyNote.NF_2.1.7.1_x86.zip",
-            "hash": "d923dda30a94982668259c7a9bd689b8829d86ad8a8126323f74fbcd8d75149a"
+            "url": "https://github.com/dpradov/keynote-nf/releases/download/v3.0.0.1/KeyNote.NF_3.0.0.1_x86.zip",
+            "hash": "c41c5020576be1864cd8249056eb8351246756010890a12ac0213eceef381e58"
         }
     },
     "bin": [
