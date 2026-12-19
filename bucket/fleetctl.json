@@ -1,5 +1,5 @@
 {
-    "version": "5.0.0",
+    "version": "5.0.1",
     "description": "A CLI tool for managing Fleet, an open-source platform for IT, security, and infrastructure teams.",
     "homepage": "https://fleetdm.com/",
     "license": {
@@ -8,14 +8,14 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/fleetdm/fleet/releases/download/fleet-v5.0.0/fleetctl_v5.0.0_windows_amd64.zip",
-            "extract_dir": "fleetctl_v5.0.0_windows_amd64",
-            "hash": "823676483fe3baaca1ca0fa60c0398cfed34c086652a136af01746736fb2593f"
+            "url": "https://github.com/fleetdm/fleet/releases/download/fleet-v5.0.1/fleetctl_v5.0.1_windows_amd64.zip",
+            "extract_dir": "fleetctl_v5.0.1_windows_amd64",
+            "hash": "25be6d21928958cb45d55e45592bfe21573a055620a5908ee857b5b72b368142"
         },
         "arm64": {
-            "url": "https://github.com/fleetdm/fleet/releases/download/fleet-v5.0.0/fleetctl_v5.0.0_windows_arm64.zip",
-            "extract_dir": "fleetctl_v5.0.0_windows_arm64",
-            "hash": "b3a13422d547bb0e0325c6ea28366b14fc60f0a2fe170c06562bd428895050ce"
+            "url": "https://github.com/fleetdm/fleet/releases/download/fleet-v5.0.1/fleetctl_v5.0.1_windows_arm64.zip",
+            "extract_dir": "fleetctl_v5.0.1_windows_arm64",
+            "hash": "600fac6f5330dadf3954bd7d74e72d2db238f57255b143d9a5014844dda8a68d"
         }
     },
     "bin": "fleetctl.exe",
