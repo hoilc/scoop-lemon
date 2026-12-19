@@ -1,0 +1,33 @@
+{
+    "version": "1.6.0",
+    "description": "An unofficial CLI tool for managing files on Quark Cloud Drive. | 非官方夸克网盘文件管理 CLI 工具",
+    "homepage": "https://github.com/zhangjingwei/kuake_cli",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": [
+                "https://github.com/zhangjingwei/kuake_cli/releases/download/v1.6.0/kuake-v1.6.0-windows-amd64.exe#/kuake.exe",
+                "https://github.com/zhangjingwei/kuake_cli/releases/download/v1.6.0/kuake-mcp-windows-amd64.exe#/kuake-mcp.exe"
+            ],
+            "hash": [
+                "f06dadae867af0042d8ced0b4e8a0289b82b6ddfe1ab6f1f346a490dade08065",
+                "b3387b106b3c273ff5e95640883f1c20072dc826bd4c275a1ba9457e97ffac08"
+            ]
+        }
+    },
+    "bin": [
+        "kuake.exe",
+        "kuake-mcp.exe"
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": [
+                    "https://github.com/zhangjingwei/kuake_cli/releases/download/v$version/kuake-v$version-windows-amd64.exe#/kuake.exe",
+                    "https://github.com/zhangjingwei/kuake_cli/releases/download/v$version/kuake-mcp-windows-amd64.exe#/kuake-mcp.exe"
+                ]
+            }
+        }
+    }
+}
