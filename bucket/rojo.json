@@ -1,12 +1,12 @@
 {
-    "version": "7.8.0",
+    "version": "7.8.1",
     "description": "A tool designed to enable Roblox developers to use professional-grade software engineering tools.",
     "homepage": "https://rojo.space/",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rojo-rbx/rojo/releases/download/v7.8.0/rojo-7.8.0-windows-x86_64.zip",
-            "hash": "e0030779d582ab3f1c93eedbe2255ce018225e85c306405e750eccb37366da5a"
+            "url": "https://github.com/rojo-rbx/rojo/releases/download/v7.8.1/rojo-7.8.1-windows-x86_64.zip",
+            "hash": "24e97b03021afe7a24f32823098bb32b050f79b861d2eeb7247c1e491f146ee4"
         }
     },
     "bin": "rojo.exe",
