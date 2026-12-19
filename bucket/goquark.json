@@ -1,0 +1,21 @@
+{
+    "version": "1.4.1",
+    "description": "An unofficial TUI client for Quark Drive. | 非官方夸克网盘 TUI 客户端",
+    "homepage": "https://github.com/ButterFuture/GoQuark",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ButterFuture/GoQuark/releases/download/v1.4.1/goquark_1.4.1_windows_amd64.exe#/goquark.exe",
+            "hash": "a95ee2453d198a659323691e2da5753c8348281a05f6446c624f6ee70aef4daa"
+        }
+    },
+    "bin": "goquark.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ButterFuture/GoQuark/releases/download/v$version/goquark_$version_windows_amd64.exe#/goquark.exe"
+            }
+        }
+    }
+}
