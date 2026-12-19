@@ -1,0 +1,21 @@
+{
+    "version": "2.0",
+    "description": "A Windows command line program for Spleeter, written in pure C with no Python required.",
+    "homepage": "https://github.com/wudicgi/SpleeterMsvcExe",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/wudicgi/SpleeterMsvcExe/releases/download/v2.0/SpleeterMsvcExe-v2.0.zip",
+            "hash": "78a1924da68174dfcca531618aecb81eb1a3cfe0169738e7f5c23c9373331bfd"
+        }
+    },
+    "bin": "Spleeter.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/wudicgi/SpleeterMsvcExe/releases/download/v$version/SpleeterMsvcExe-v$version.zip"
+            }
+        }
+    }
+}
