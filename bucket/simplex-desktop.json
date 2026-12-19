@@ -1,12 +1,12 @@
 {
-    "version": "7.1.7",
+    "version": "7.1.10",
     "description": "The official desktop application for SimpleX Chat, a messaging network operating without user identifiers of any kind.",
     "homepage": "https://simplex.chat/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-windows-x86_64.msi",
-            "hash": "d5b7517120522af7d742ccab051a06cb7f1dd0b3e657f024c339ed6bd984b995"
+            "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-desktop-windows-x86_64.msi",
+            "hash": "a750260de75796027b6066ec0b9ad560768797fca875f056b80dc1db7982000b"
         }
     },
     "extract_dir": "SimpleX",
