@@ -11,7 +11,7 @@
     },
     "shortcuts": [
         [
-            "bin\\Gajim.exe",
+            "Gajim.exe",
             "Gajim (Nightly)"
         ]
     ],
