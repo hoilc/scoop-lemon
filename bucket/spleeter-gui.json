@@ -1,30 +1,33 @@
 {
-    "version": "2.9.4.0",
+    "version": "3.2.1.0",
     "description": "A music source separation desktop app.",
-    "homepage": "https://makenweb.com/SpleeterGUI",
+    "homepage": "https://github.com/thooore/SpleeterGUI",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://makenweb.com/downloads/SpleeterGUI_2.9.4.0.zip",
-            "hash": "1c4bc505bb5e46ca7434c80f5bbc280255a5bd1e3fb01c8b67fbdaa744c91bd2"
+            "url": [
+                "https://github.com/thooore/SpleeterGUI/releases/download/v3.2.1/SpleeterGUI-3_2_1_0.zip",
+                "https://github.com/thooore/SpleeterCore/releases/download/v2.0/SpleeterCore_02.zip"
+            ],
+            "hash": [
+                "083435b10f2232d284bae47f686070da8e76de66e1cb88a45e4c71d20412da16",
+                "479da1937796f404fe52a6135ea9029e857687d37dd077193be543e2c2483409"
+            ]
         }
     },
-    "extract_dir": "SpleeterGUI",
+    "extract_dir": [
+        "",
+        "SpleeterCore_02"
+    ],
+    "extract_to": [
+        "",
+        "SpleeterCore"
+    ],
     "shortcuts": [
         [
             "SpleeterGui.exe",
             "SpleeterGUI"
         ]
     ],
-    "persist": "pretrained_models",
-    "checkver": {
-        "regex": "SpleeterGUI_([\\d.]+).zip"
-    },
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://makenweb.com/downloads/SpleeterGUI_$version.zip"
-            }
-        }
-    }
+    "notes": "SpleeterCore is bundled in '$dir\\SpleeterCore'. After installation, set the core path manually in SpleeterGUI via 'Advanced > Set SpleeterGUI Core path', then restart SpleeterGUI."
 }
