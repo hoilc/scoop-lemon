@@ -1,16 +1,16 @@
 {
-    "version": "5.18.1",
+    "version": "5.19.0",
     "description": "A toolbox for converting, checking and serving map tiles in various formats.",
     "homepage": "https://versatiles.org/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/versatiles-org/versatiles-rs/releases/download/v5.18.1/versatiles-windows-x86_64.tar.gz",
-            "hash": "3b10df647e8592e25a770d2cc9185f01836db02f17d0ecc6365005f289c6a11f"
+            "url": "https://github.com/versatiles-org/versatiles-rs/releases/download/v5.19.0/versatiles-windows-x86_64.tar.gz",
+            "hash": "7d0d613bb699598b4370722d9cc3271a6067571de52abd8aeb4605c6e2be63f4"
         },
         "arm64": {
-            "url": "https://github.com/versatiles-org/versatiles-rs/releases/download/v5.18.1/versatiles-windows-aarch64.tar.gz",
-            "hash": "79acbe0e878d77ba576dd7b85fb5ab4c44ca79faad60a7998b4e16c38e4cfe28"
+            "url": "https://github.com/versatiles-org/versatiles-rs/releases/download/v5.19.0/versatiles-windows-aarch64.tar.gz",
+            "hash": "634c752111794c4dd40e349560c098c6e34af18740038d1ad9a002c356b5cb49"
         }
     },
     "bin": "versatiles.exe",
