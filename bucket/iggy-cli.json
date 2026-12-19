@@ -1,30 +1,30 @@
 {
-    "version": "0.8.13",
+    "version": "0.15.0",
     "description": "CLI for iggy, a persistent message streaming platform.",
     "homepage": "https://iggy.apache.org/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/apache/iggy/releases/download/iggy-cli-0.8.13/iggy-cli-x86_64-pc-windows-msvc.zip",
-            "hash": "a073c7c12c483c1257c368fc3406daf1488ce72342eaf7f240c3b2c4cd1f54fd"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/iggy-cli-0.15.0/iggy-cli-0.15.0-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "9899f571b77b01a715d1598927822fcff035b0673ca0bb8e3e1d2be87e438478"
         },
         "arm64": {
-            "url": "https://github.com/apache/iggy/releases/download/iggy-cli-0.8.13/iggy-cli-aarch64-pc-windows-msvc.zip",
-            "hash": "491965bd54069454381361434b0c3baf0ea6d852995e556a4e14acc2a72b0126"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/iggy-cli-0.15.0/iggy-cli-0.15.0-aarch64-pc-windows-msvc.tar.gz",
+            "hash": "ae26a61c640c0076e68a532cade8e1654ab45096348c84191629af1e11e1de83"
         }
     },
     "bin": "iggy.exe",
     "checkver": {
-        "url": "https://github.com/apache/iggy/releases",
-        "regex": "/apache/iggy/tree/iggy-cli-([^/]+?)\""
+        "url": "https://crates.io/api/v1/crates/iggy-cli?include=default_version",
+        "jsonpath": "$.crate.default_version"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/apache/iggy/releases/download/iggy-cli-$version/iggy-cli-x86_64-pc-windows-msvc.zip"
+                "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/iggy-cli-$version/iggy-cli-$version-x86_64-pc-windows-msvc.tar.gz"
             },
             "arm64": {
-                "url": "https://github.com/apache/iggy/releases/download/iggy-cli-$version/iggy-cli-aarch64-pc-windows-msvc.zip"
+                "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/iggy-cli-$version/iggy-cli-$version-aarch64-pc-windows-msvc.tar.gz"
             }
         }
     }
