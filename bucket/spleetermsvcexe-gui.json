@@ -1,0 +1,25 @@
+{
+    "version": "2.0",
+    "description": "A graphical front-end program for SpleeterMsvcExe, written in C# + WPF with batch processing support.",
+    "homepage": "https://github.com/wudicgi/SpleeterGui",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": [
+                "https://github.com/wudicgi/SpleeterGui/releases/download/v2.0/SpleeterGui-v2.0.zip",
+                "https://github.com/wudicgi/SpleeterMsvcExe/releases/download/v2.0/SpleeterMsvcExe-v2.0.zip"
+            ],
+            "hash": [
+                "512e93aed49e00fb6d86220fe49b38e76c9c38c2a6210532c1d9a4beb9132a11",
+                "78a1924da68174dfcca531618aecb81eb1a3cfe0169738e7f5c23c9373331bfd"
+            ]
+        }
+    },
+    "bin": "Spleeter.exe",
+    "shortcuts": [
+        [
+            "SpleeterGui.exe",
+            "Spleeter GUI"
+        ]
+    ]
+}
