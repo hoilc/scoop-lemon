@@ -1,12 +1,12 @@
 {
-    "version": "0.71.0",
+    "version": "0.72.0",
     "description": "CLI for Oxen, a lightning fast data version control system for structured and unstructured machine learning datasets.",
     "homepage": "https://oxen.ai/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Oxen-AI/Oxen/releases/download/v0.71.0/oxen-windows-x86_64.exe.zip",
-            "hash": "4df95c6fc7cadf5dc89146a2372889ffef4a45e90b61f875c7d3388ce8f32c9c"
+            "url": "https://github.com/Oxen-AI/Oxen/releases/download/v0.72.0/oxen-windows-x86_64.exe.zip",
+            "hash": "70d75e24ab6265c3c0bd487afa450d219a264b1215da5e3bc667d56a71472890"
         }
     },
     "bin": "oxen.exe",
