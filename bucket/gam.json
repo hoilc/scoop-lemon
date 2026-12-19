@@ -1,12 +1,12 @@
 {
-    "version": "7.57.00",
+    "version": "7.57.01",
     "description": "A command line tool that allows administrators to manage many aspects of their Google Workspace (formerly G Suite / Google Apps) Account.",
     "homepage": "https://github.com/GAM-team/GAM",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/GAM-team/GAM/releases/download/v7.57.00/gam-7.57.00-windows-x86_64.zip",
-            "hash": "da6489a47f4e96bc86400f9f7e54dd77da3cc5aa75a291f0621eac393b515bee"
+            "url": "https://github.com/GAM-team/GAM/releases/download/v7.57.01/gam-7.57.01-windows-x86_64.zip",
+            "hash": "9cc21e72a60ebce7009c20066340e50d887bfb9ba2ef0b637b2272dfe357dd23"
         }
     },
     "extract_dir": "gam7",
