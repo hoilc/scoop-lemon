@@ -1,0 +1,49 @@
+{
+    "version": "0.2.0",
+    "description": "Run Linux and Dockerless OCI containers natively on .NET Runtime.",
+    "homepage": "https://github.com/mayuki/Rulidot",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": [
+                "https://github.com/mayuki/Rulidot/releases/download/v0.2.0/rulidot-0.2.0-win-x64.zip",
+                "https://github.com/mayuki/Rulidot/releases/download/v0.2.0/rulic-0.2.0-win-x64.zip"
+            ],
+            "hash": [
+                "946ebe8ccdf3f91824a4447f8f5a22d371f45ff9bfd1baeebc906985c36da94c",
+                "f17e7a60870fb5ecb16f54d239184564b9eca59f9a16239fa42d57344f0659d1"
+            ]
+        },
+        "arm64": {
+            "url": [
+                "https://github.com/mayuki/Rulidot/releases/download/v0.2.0/rulidot-0.2.0-win-arm64.zip",
+                "https://github.com/mayuki/Rulidot/releases/download/v0.2.0/rulic-0.2.0-win-arm64.zip"
+            ],
+            "hash": [
+                "fac5a77f8be3c47f761e98cd6ef75e59d3415b6ce567ef006a67ccca22dc333a",
+                "fe562a29ef6ab1dd0bc6e85c42e5b40225b74941a9db0efb7f018550a5016b6b"
+            ]
+        }
+    },
+    "bin": [
+        "rulidot.exe",
+        "rulic.exe"
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": [
+                    "https://github.com/mayuki/Rulidot/releases/download/v$version/rulidot-$version-win-x64.zip",
+                    "https://github.com/mayuki/Rulidot/releases/download/v$version/rulic-$version-win-x64.zip"
+                ]
+            },
+            "arm64": {
+                "url": [
+                    "https://github.com/mayuki/Rulidot/releases/download/v$version/rulidot-$version-win-arm64.zip",
+                    "https://github.com/mayuki/Rulidot/releases/download/v$version/rulic-$version-win-arm64.zip"
+                ]
+            }
+        }
+    }
+}
