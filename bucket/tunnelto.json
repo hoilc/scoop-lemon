@@ -7,6 +7,10 @@
         "64bit": {
             "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/tunnelto-0.2.1/tunnelto-0.2.1-x86_64-pc-windows-msvc.tar.gz",
             "hash": "1ae38274130abe3204e392c8258b6bc6de52ba35941237f430bb02067a7a27c5"
+        },
+        "arm64": {
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/tunnelto-0.2.1/tunnelto-0.2.1-aarch64-pc-windows-msvc.tar.gz",
+            "hash": "2c4e966328ddfbea62b9f929d48fe8e120b8e1eee8f72675d028ce7949f7e82e"
         }
     },
     "bin": "tunn.exe",
@@ -18,6 +22,9 @@
         "architecture": {
             "64bit": {
                 "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/tunnelto-$version/tunnelto-$version-x86_64-pc-windows-msvc.tar.gz"
+            },
+            "arm64": {
+                "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/tunnelto-$version/tunnelto-$version-aarch64-pc-windows-msvc.tar.gz"
             }
         }
     }
