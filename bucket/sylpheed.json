@@ -1,17 +1,17 @@
 {
-    "version": "3.8.0beta1-20",
+    "version": "3.8.0beta1-21",
     "description": "A simple, lightweight but featureful, and easy-to-use e-mail client.",
     "homepage": "https://sylpheed.sraoss.jp/en/",
     "license": "GPL-3.0-only",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/AlienCowEatCake/sylpheed-windows/releases/download/sylpheed-3.8.0beta1-20/sylpheed-3.8.0beta1-arm64-clangarm64.zip",
-            "hash": "765706aebeae6dc69a4fa7c46830a0deeae120bc4c447aaaaf9f03d0b1d6c333",
+            "url": "https://github.com/AlienCowEatCake/sylpheed-windows/releases/download/sylpheed-3.8.0beta1-21/sylpheed-3.8.0beta1-arm64-clangarm64.zip",
+            "hash": "3c78215f9b44b5fb98803aa3abecf44fa8ad67a4a70cb44880a6bbdc9a72a193",
             "extract_dir": "sylpheed-3.8.0beta1-arm64-clangarm64"
         },
         "64bit": {
-            "url": "https://github.com/AlienCowEatCake/sylpheed-windows/releases/download/sylpheed-3.8.0beta1-20/sylpheed-3.8.0beta1-x64-clang64.zip",
-            "hash": "c1889b0623f0c0bd7c1ec9c5642e512c846e2b5534317391e799e1825429f261",
+            "url": "https://github.com/AlienCowEatCake/sylpheed-windows/releases/download/sylpheed-3.8.0beta1-21/sylpheed-3.8.0beta1-x64-clang64.zip",
+            "hash": "c68fd5e1bbafb617a5f7b65abae435e9eb2f3643c198c780b0f830a03016cd83",
             "extract_dir": "sylpheed-3.8.0beta1-x64-clang64"
         },
         "32bit": {
