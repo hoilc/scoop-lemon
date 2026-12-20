@@ -1,5 +1,5 @@
 {
-    "version": "0.12.3",
+    "version": "0.12.4",
     "description": "Expose your local endpoints to the Internet or to another network, traversing firewalls, proxies, and NAT.",
     "homepage": "https://docs.inlets.dev/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/inlets/inlets-pro/releases/download/0.12.3/inlets-pro.exe",
-            "hash": "383f50a2e3699fea79942a2eedf97eb502d747f5dcde7adabd285508abd2de7c"
+            "url": "https://github.com/inlets/inlets-pro/releases/download/0.12.4/inlets-pro.exe",
+            "hash": "2130fd37db0b3bff00d4ddba19b67b5b58a40fa2aa46bea0b75b00595a60017a"
         }
     },
     "bin": "inlets-pro.exe",
