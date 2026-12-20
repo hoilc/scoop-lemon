@@ -1,16 +1,16 @@
 {
-    "version": "1.1.11",
+    "version": "1.1.12",
     "description": "A UWSC-compatible script executable tool.",
     "homepage": "https://github.com/stuncloud/UWSCR",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/stuncloud/UWSCR/releases/download/1.1.11/UWSCRx64.zip",
-            "hash": "b3b7c39c6eec70e1d701c769c8094c56c129ce14735c53ed7d20a2dbfcb86c87"
+            "url": "https://github.com/stuncloud/UWSCR/releases/download/1.1.12/UWSCRx64.zip",
+            "hash": "b0f1f676ddaa4a3cccacc1a6833f73bcfae3a118b8b16bb438d958d12d738689"
         },
         "32bit": {
-            "url": "https://github.com/stuncloud/UWSCR/releases/download/1.1.11/UWSCRx86.zip",
-            "hash": "4bab8a136406de9c1facf96bb2540cb4690e9e74ddee64e49584ac629db7bf62"
+            "url": "https://github.com/stuncloud/UWSCR/releases/download/1.1.12/UWSCRx86.zip",
+            "hash": "e037d65b4bcb8a89075b1db353c0f2253131b2138e905d2d5514ac351fcdd84c"
         }
     },
     "bin": "uwscr.exe",
