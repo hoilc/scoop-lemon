@@ -1,16 +1,16 @@
 {
-    "version": "3.2.1",
+    "version": "3.3.0",
     "description": "A zippy alternative to cp that focuses on maximizing performance.",
     "homepage": "https://github.com/SUPERCILEX/fuc",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.2.1/x86_64-pc-windows-msvc-cpz.exe#/cpz.exe",
-            "hash": "68494198f85d9991d50d1a61f300589985e4e4c1e030a2790995ea8136ec59e8"
+            "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/x86_64-pc-windows-msvc-cpz.exe#/cpz.exe",
+            "hash": "48dbcd4b4e9162a5bdcb3fb7f60ae16164fddad032fc4ec9cbfcc5fcbac69738"
         },
         "arm64": {
-            "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.2.1/aarch64-pc-windows-msvc-cpz.exe#/cpz.exe",
-            "hash": "7f0e662bdc5674bd16757be4bc5105ea059812f7591ae0aad4863f66a15ee88c"
+            "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/aarch64-pc-windows-msvc-cpz.exe#/cpz.exe",
+            "hash": "a3443456cc2cbf8d4cf04525b3eba36ae3280802f1787d34fef33fdbb6307eba"
         }
     },
     "bin": "cpz.exe",
