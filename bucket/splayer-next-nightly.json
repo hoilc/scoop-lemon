@@ -1,12 +1,12 @@
 {
-    "version": "b325-20261218-398b513",
+    "version": "b326-20261220-ff20e83",
     "description": "（开发版）跨平台桌面音乐播放器，支持丰富歌词与多种音频格式 | (Nightly Build) A desktop music player with rich lyric support and wide audio format compatibility.",
     "homepage": "https://github.com/SPlayer-Dev/SPlayer-Next",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/SPlayer-Dev/SPlayer-Next/actions/runs/50351497611/SPlayer-Next-windows-x64.zip",
-            "hash": "34ba87dff187430bd35656b99198d70434f61048310c01b3427127a82afebbde",
+            "url": "https://nightly.link/SPlayer-Dev/SPlayer-Next/actions/runs/50570466270/SPlayer-Next-windows-x64.zip",
+            "hash": "abae5b51c9bef0e9878e9dbb8a3c0413037e3546ad5f5a24b7ad2ca545d98062",
             "pre_install": [
                 "Get-ChildItem \"$dir\" 'SPlayer-Next-*-setup.exe' | Select-Object -First 1 -ExpandProperty FullName | Expand-7zipArchive -Destination \"$dir\" -Removal",
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
