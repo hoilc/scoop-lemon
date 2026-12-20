@@ -1,5 +1,5 @@
 {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "description": "A tiny free proxy server.",
     "homepage": "https://3proxy.org/",
     "license": {
@@ -8,16 +8,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/3proxy/3proxy/releases/download/1.0.5/3proxy-1.0.5-x64.zip",
-            "hash": "60d7abde3e2b269674b9f47f4d2ca5ae70add33903e1f58c0313543021282300"
+            "url": "https://github.com/3proxy/3proxy/releases/download/1.0.6/3proxy-1.0.6-x64.zip",
+            "hash": "25787fef894f7b270933763feb5cc63339e635c68f3562cf46850507625563d3"
         },
         "32bit": {
-            "url": "https://github.com/3proxy/3proxy/releases/download/1.0.5/3proxy-1.0.5-x86.zip",
-            "hash": "1bd442a05128f394b9b06a6fdf2099ed2dd827946026e8d67f836382db779619"
+            "url": "https://github.com/3proxy/3proxy/releases/download/1.0.6/3proxy-1.0.6-x86.zip",
+            "hash": "9868fd970369a642b80b2c041bef53abe3bba6b3b75ac458c062e6252b0aed76"
         },
         "arm64": {
-            "url": "https://github.com/3proxy/3proxy/releases/download/1.0.5/3proxy-1.0.5-arm64.zip",
-            "hash": "1d0ed1362441ffc2b0159e4e72e2795b41c29b8efbe9998ba08411135a0163bb"
+            "url": "https://github.com/3proxy/3proxy/releases/download/1.0.6/3proxy-1.0.6-arm64.zip",
+            "hash": "4aa13c0d742ad4d1712ecbc588f179235abe31af2969090f131552b04f7e9195"
         }
     },
     "extract_dir": "3proxy",
