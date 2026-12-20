@@ -1,16 +1,16 @@
 {
-    "version": "1.4.1",
+    "version": "1.4.2",
     "description": "A translation assistant for academic literature reading and fast cross-language communication. | 面向学术文献阅读与跨语言快捷交流的翻译助手",
     "homepage": "https://manggo.pylogmon.cn/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://gitcode.com/Pylogmon/Manggo/releases/download/1.4.1/manggo-setup-1.4.1-amd64.exe#/dl.7z",
-            "hash": "4f29c4494113296d2f79c810a169f6fa3ee4db0e4f495662346369ba66ee10b6"
+            "url": "https://gitcode.com/Pylogmon/Manggo/releases/download/1.4.2/manggo-setup-1.4.2-amd64.exe#/dl.7z",
+            "hash": "47fc64d7798c7b78eebe6ed4cb99932a1cb4f83ffa0135da46ac950da96ba0ab"
         },
         "arm64": {
-            "url": "https://gitcode.com/Pylogmon/Manggo/releases/download/1.4.1/manggo-setup-1.4.1-arm64.exe#/dl.7z",
-            "hash": "a502ffb27845f9c9fdcd7815b9b4864cad692d24ef0d56f0acfe50e1fe093310"
+            "url": "https://gitcode.com/Pylogmon/Manggo/releases/download/1.4.2/manggo-setup-1.4.2-arm64.exe#/dl.7z",
+            "hash": "c75fe0f7322942594945a360abbffbfb95791120bce075f4f21d5dcdf5984719"
         }
     },
     "shortcuts": [
