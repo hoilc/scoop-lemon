@@ -1,18 +1,18 @@
 {
-    "version": "2.5.5",
+    "version": "2.5.6",
     "description": "All-in-one terminal workspace — local shells, SSH, SFTP, remote IDE, AI agent, and file manager in a single native binary.",
     "homepage": "https://oxideterm.app/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.5.5/OxideTerm_2.5.5_windows_x64-setup.exe#/dl.7z",
+            "url": "https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.5.6/OxideTerm_2.5.6_windows_x64-setup.exe#/dl.7z",
             "bin": "resources\\cli-bin\\x86_64-pc-windows-msvc\\oxideterm.exe",
-            "hash": "f95fd17b22e3263fefac27abd77be7314046b9fc9e00884aa9cadcb0e956c157"
+            "hash": "f9350253e198e3b885b233ce37983a0a503d2076620a54d392d9f82ecb5174de"
         },
         "arm64": {
-            "url": "https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.5.5/OxideTerm_2.5.5_windows_arm64-setup.exe#/dl.7z",
+            "url": "https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.5.6/OxideTerm_2.5.6_windows_arm64-setup.exe#/dl.7z",
             "bin": "resources\\cli-bin\\aarch64-pc-windows-msvc\\oxideterm.exe",
-            "hash": "f9ff5057e79de0ddaee2507cdbc4002dd716f4140de520eb646437a1e33a7e20"
+            "hash": "34cae3eb6eb1af43524cca0237d91a3d7b1013122fa93c63152bf8b872003522"
         }
     },
     "post_install": "Remove-Item \"$dir\\uninstall*\", \"$dir\\`$*\", \"$dir\\tools\\oxideterm-update-helper.exe\"  -Force -Recurse -ErrorAction SilentlyContinue",
