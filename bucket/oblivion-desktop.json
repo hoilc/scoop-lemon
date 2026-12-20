@@ -27,22 +27,5 @@
             "Oblivion Desktop"
         ]
     ],
-    "checkver": {
-        "url": "https://github.com/bepass-org/oblivion-desktop/releases/latest",
-        "regex": "/oblivion-desktop/tree/v([^/]+?)\""
-    },
-    "notes": "Oblivion Desktop is NOT portable.",
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://github.com/bepass-org/oblivion-desktop/releases/download/v$version/oblivion-desktop-win-x64.zip"
-            },
-            "32bit": {
-                "url": "https://github.com/bepass-org/oblivion-desktop/releases/download/v$version/oblivion-desktop-win-ia32.zip"
-            },
-            "arm64": {
-                "url": "https://github.com/bepass-org/oblivion-desktop/releases/download/v$version/oblivion-desktop-win-arm64.zip"
-            }
-        }
-    }
+    "notes": "Oblivion Desktop is no longer maintained. This project has been archived and no further updates, bug fixes, or new releases will be provided."
 }
