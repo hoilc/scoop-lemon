@@ -1,16 +1,16 @@
 {
-    "version": "3.2.1",
+    "version": "3.3.0",
     "description": "A zippy alternative to rm that focuses on maximizing performance.",
     "homepage": "https://github.com/SUPERCILEX/fuc",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.2.1/x86_64-pc-windows-msvc-rmz.exe#/rmz.exe",
-            "hash": "1469ff8e3a94ba7b927dcc1a8d85ec3cd6049f803c54abd60e3d2ecfa35bd862"
+            "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/x86_64-pc-windows-msvc-rmz.exe#/rmz.exe",
+            "hash": "d06186e0790226e66e97f1576d2a13205c17b0124f3032733f2f56bc8b2d340a"
         },
         "arm64": {
-            "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.2.1/aarch64-pc-windows-msvc-rmz.exe#/rmz.exe",
-            "hash": "d69b82888b72d276c6ba5b6c168cbe6cdd5f7a8ccfdced6ef70c64973a43271a"
+            "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/aarch64-pc-windows-msvc-rmz.exe#/rmz.exe",
+            "hash": "13098136457eeef3ae1fdbb54c5375c8fd06a393c416d45b2d515bb059c32b8a"
         }
     },
     "bin": "rmz.exe",
