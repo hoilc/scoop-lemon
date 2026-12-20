@@ -1,12 +1,12 @@
 {
-    "version": "0.18.0",
+    "version": "0.19.0",
     "description": "A FTP(S) server with a couple of twists written in Rust.",
     "homepage": "https://unftp.rs/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bolcom/unFTP/releases/download/v0.18.0/unftp_x86_64-pc-windows-msvc.exe#/unftp.exe",
-            "hash": "9dabc2098acc3d47ef14ab2f4420c8465745156248bc32766aac601acf0a2339"
+            "url": "https://github.com/bolcom/unFTP/releases/download/v0.19.0/unftp_x86_64-pc-windows-msvc.exe#/unftp.exe",
+            "hash": "c94189d0bf8efd466e9894302968dfac7183d8bf4d472c45efa949d4d8d7aca1"
         }
     },
     "bin": "unftp.exe",
