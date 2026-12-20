@@ -6,11 +6,11 @@
         "identifier": "Freeware",
         "url": "https://www.carifred.com/License.php"
     },
-    "url": "https://www.carifred.com/wau_manager/WAU%20Manager.exe",
+    "url": "https://www.carifred.com/wau_manager/WAU%20Manager.exe#/WAUManager.exe",
     "hash": "60d87f931115f153ae8f1fcccdf2884159726e7464c56f5afb39431435e7f4dc",
     "shortcuts": [
         [
-            "WAU Manager.exe",
+            "WAUManager.exe",
             "WAU Manager"
         ]
     ],
@@ -18,6 +18,6 @@
         "regex": "(?sm)Current version:\\s*([\\d.]+?).? "
     },
     "autoupdate": {
-        "url": "https://www.carifred.com/wau_manager/WAU%20Manager.exe"
+        "url": "https://www.carifred.com/wau_manager/WAU%20Manager.exe#/WAUManager.exe"
     }
 }
