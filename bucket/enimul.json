@@ -1,16 +1,16 @@
 {
-    "version": "0.7.7",
+    "version": "0.7.8",
     "description": "Enimul (formerly Lumine) is a lightweight local proxy server that protects TLS connections over TCP, operating entirely without requiring system privileges.",
     "homepage": "https://github.com/lzpls/enimul",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lzpls/enimul/releases/download/v0.7.7/enimul_v0.7.7_windows_amd64.zip",
-            "hash": "13f0d4596c6cf7585e0f84e2888dfdeebc33990d6a0cd5e36fa458201f70fe31"
+            "url": "https://github.com/lzpls/enimul/releases/download/v0.7.8/enimul_v0.7.8_windows_amd64.zip",
+            "hash": "5ea2fea22ba76e37d92f10dd58b69d7dcce12ef20acfc5054fbdf52fc545a402"
         },
         "32bit": {
-            "url": "https://github.com/lzpls/enimul/releases/download/v0.7.7/enimul_v0.7.7_windows_386.zip",
-            "hash": "f2e0f9e4c5e1f3ad2dd5052832078622f866f339f925739a0d7a085db9e632f1"
+            "url": "https://github.com/lzpls/enimul/releases/download/v0.7.8/enimul_v0.7.8_windows_386.zip",
+            "hash": "c5a355a71900853f38eebc94dce003dad18274cf33ca5c62d96e874e206e40fe"
         }
     },
     "bin": "enimul.exe",
