@@ -1,16 +1,16 @@
 {
-    "version": "20.1.3",
+    "version": "20.1.4",
     "description": "Analyze coding (agent) CLI token usage and costs from local data.",
     "homepage": "https://ccusage.com/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://registry.npmmirror.com/@ccusage/ccusage-win32-x64/-/ccusage-win32-x64-20.1.3.tgz",
-            "hash": "cef68c2642b0c6fe836a91e420a328325cc0ea63dbfac899bf28995a3a395dde"
+            "url": "https://registry.npmmirror.com/@ccusage/ccusage-win32-x64/-/ccusage-win32-x64-20.1.4.tgz",
+            "hash": "a483fa604cb73862c77825fbf3f577c64d0618ddd6ca9b3a430bfb1bb827bdb4"
         },
         "arm64": {
-            "url": "https://registry.npmmirror.com/@ccusage/ccusage-win32-arm64/-/ccusage-win32-arm64-20.1.3.tgz",
-            "hash": "ff22949de34ebb42f09f3366dd1461ede3ea2666a89c404cd711abe8f86e1a70"
+            "url": "https://registry.npmmirror.com/@ccusage/ccusage-win32-arm64/-/ccusage-win32-arm64-20.1.4.tgz",
+            "hash": "d103961dffc8f6e48896689b663f880aa0ccfb0072ccb02c315fbee5bb515eb8"
         }
     },
     "extract_dir": "package\\bin",
