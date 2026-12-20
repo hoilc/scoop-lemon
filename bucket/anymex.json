@@ -1,12 +1,12 @@
 {
-    "version": "3.2.2",
+    "version": "3.2.3",
     "description": "A multiservice tracking client designed exclusively for managing and tracking anime and manga progress across AniList, MyAnimeList, and Simkl.",
     "homepage": "https://github.com/RyanYuuki/AnymeX",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.2/AnymeX-Windows.zip",
-            "hash": "7426bb4afc16d5a62abf082bbfddf210de33f4a67486ca49e711b423ee8c2724"
+            "url": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.3/AnymeX-Windows.zip",
+            "hash": "578b4b4b9c972051a2bb7dc459caf4e26df73e0cf16b11584b8e97495d131985"
         }
     },
     "shortcuts": [
