@@ -1,16 +1,16 @@
 {
-    "version": "7.6.1",
+    "version": "7.7.0",
     "description": "A specification for CLIs.",
     "homepage": "https://usage.jdx.dev/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jdx/usage/releases/download/v7.6.1/usage-x86_64-pc-windows-msvc.zip",
-            "hash": "385c960cb8bdad7d4db4716ffbefb99129e70d376fa54f3ca998794c1d455937"
+            "url": "https://github.com/jdx/usage/releases/download/v7.7.0/usage-x86_64-pc-windows-msvc.zip",
+            "hash": "025d931cae3f68a4b21327c5c444cf607c355d74fac6d66ce66f9085dd59ceeb"
         },
         "arm64": {
-            "url": "https://github.com/jdx/usage/releases/download/v7.6.1/usage-aarch64-pc-windows-msvc.zip",
-            "hash": "3764eff68ee4e72053da5077afc13c9474b4840d1fa5864461b6115bd9c6b1e2"
+            "url": "https://github.com/jdx/usage/releases/download/v7.7.0/usage-aarch64-pc-windows-msvc.zip",
+            "hash": "35772d7929f417d80be6c1931e3e291a6b6e021427c430f62c985459c68471a7"
         }
     },
     "bin": "usage.exe",
