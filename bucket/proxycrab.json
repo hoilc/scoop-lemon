@@ -1,16 +1,16 @@
 {
-    "version": "1.4.0",
+    "version": "1.5.0",
     "description": "An HTTP/HTTPS capture and debugging tool built for collaboration with Agents. | 面向开发者与 AI Agent 的开源流量调试工作台",
     "homepage": "https://github.com/Yricky/proxycrab",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Yricky/proxycrab/releases/download/v1.4.0/ProxyCrab_1.4.0_x64-setup.exe#/dl.7z",
-            "hash": "303fa4295e409529153080e647449f03a9d591d08e847d45fd7bdd2a41e27322"
+            "url": "https://github.com/Yricky/proxycrab/releases/download/v1.5.0/ProxyCrab_1.5.0_x64-setup.exe#/dl.7z",
+            "hash": "2ef56568a9228a5f19514fc7d9c73aad7a02e872cfac05887e4daecf95410542"
         },
         "arm64": {
-            "url": "https://github.com/Yricky/proxycrab/releases/download/v1.4.0/ProxyCrab_1.4.0_arm64-setup.exe#/dl.7z",
-            "hash": "5ed7267692ddd81e93ccedea030111d14749c965b21d54713709445cd501444b"
+            "url": "https://github.com/Yricky/proxycrab/releases/download/v1.5.0/ProxyCrab_1.5.0_arm64-setup.exe#/dl.7z",
+            "hash": "27e754f342b50fbf93c62e23e80384d250aaf56e563b5726898c278782860989"
         }
     },
     "shortcuts": [
