@@ -1,12 +1,12 @@
 {
-    "version": "1.5.0",
+    "version": "1.5.1",
     "description": "直播录制、视频下载和上传的工具, 提供了多种方式，自动化的完成录制上传",
     "homepage": "https://biliup.github.io/biliup/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/biliup/biliup/releases/download/v1.5.0/biliup_1.5.0_x64-setup.exe#/dl.7z",
-            "hash": "243bca4f53782b18e406fd09198ce9324cbfcecfb1d3334de13d1a1d72b61aea"
+            "url": "https://github.com/biliup/biliup/releases/download/v1.5.1/biliup_1.5.1_x64-setup.exe#/dl.7z",
+            "hash": "9772b2913d4b00b566717bb3f822683f8d8d98da2edb699dd7e6f08bc5e31466"
         }
     },
     "shortcuts": [
