@@ -1,12 +1,12 @@
 {
-    "version": "0.19.1",
+    "version": "0.19.2",
     "description": "A fast, modern, cross-platform XMPP client for communities and organizations.",
     "homepage": "https://github.com/processone/fluux-messenger",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/processone/fluux-messenger/releases/download/v0.19.1/Fluux-Messenger_0.19.1_Windows_x64-setup.exe#/dl.7z",
-            "hash": "2b106ff600f7c0509597f0095eeeb86a038cb62583a15332af3e4f7e3c611e80"
+            "url": "https://github.com/processone/fluux-messenger/releases/download/v0.19.2/Fluux-Messenger_0.19.2_Windows_x64-setup.exe#/dl.7z",
+            "hash": "f9de57f2bf1aef5c8978a850a33c7b5a40615aa33a1b2c10b7522db41c4886b4"
         }
     },
     "post_install": "Remove-Item \"$dir\\uninstall*\", \"$dir\\`$*\" -Force -Recurse -ErrorAction SilentlyContinue",
