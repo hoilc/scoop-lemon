@@ -1,12 +1,12 @@
 {
-    "version": "2.34.0",
+    "version": "2.34.1",
     "description": "The official CLI for Resend.",
     "homepage": "https://resend.com/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/resend/resend-cli/releases/download/v2.34.0/resend-windows-x64.zip",
-            "hash": "5b6f5a9bc54192b66a46332529996abcdb09e91941bcd10acfe9e5b2844efb57"
+            "url": "https://github.com/resend/resend-cli/releases/download/v2.34.1/resend-windows-x64.zip",
+            "hash": "cd80d76f389db1c6db3b371ce8e7f653693883a8929815cda66da0b361e09491"
         }
     },
     "bin": "resend.exe",
