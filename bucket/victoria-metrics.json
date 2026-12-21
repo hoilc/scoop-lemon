@@ -1,12 +1,12 @@
 {
-    "version": "1.158.0",
+    "version": "1.159.0",
     "description": "A fast, cost-effective and scalable monitoring solution and time series database.",
     "homepage": "https://docs.victoriametrics.com/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.158.0/victoria-metrics-windows-amd64-v1.158.0.zip",
-            "hash": "fd14a41ace1c2dfb3df0e670484ff64ef3891a19ac31f601df19499d5f2035f4"
+            "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.159.0/victoria-metrics-windows-amd64-v1.159.0.zip",
+            "hash": "5655651ca09124e77ae81b78ab5efa2b10947f023f70b20ce305dfceb84d37d7"
         }
     },
     "bin": "victoria-metrics.exe",
