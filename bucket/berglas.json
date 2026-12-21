@@ -1,16 +1,16 @@
 {
-    "version": "2.0.21",
+    "version": "2.0.22",
     "description": "A tool for managing secrets on Google Cloud.",
     "homepage": "https://github.com/GoogleCloudPlatform/berglas",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/GoogleCloudPlatform/berglas/releases/download/v2.0.21/berglas_2.0.21_windows_amd64.zip",
-            "hash": "sha512:417fe493d2be4400bc021a473633c701cbed5a6657d7d09f368ecb0e86d8d313b204a390dfebdac65c514dc1615b75f41cdc9235dadb58bae55a6139a6257e33"
+            "url": "https://github.com/GoogleCloudPlatform/berglas/releases/download/v2.0.22/berglas_2.0.22_windows_amd64.zip",
+            "hash": "sha512:cd99e5e0ca80b64853793fdadc30d5e55229982c1fc364ce7f0a617e34ec49659c8c25b568c4f2938289092f1db73dff528d3dbac75c4658ea27c80cb9d45825"
         },
         "arm64": {
-            "url": "https://github.com/GoogleCloudPlatform/berglas/releases/download/v2.0.21/berglas_2.0.21_windows_arm64.zip",
-            "hash": "sha512:ca62e7be840ab823934724501f0a29fc5141651a02ecc473898fabe49dcc586a5ab6641f16663274f3b8d0014af645c6542c08f1042296e21e5f09b6399d628b"
+            "url": "https://github.com/GoogleCloudPlatform/berglas/releases/download/v2.0.22/berglas_2.0.22_windows_arm64.zip",
+            "hash": "sha512:4c79fcec40e7ee3a646df6821b14af6244fbd2be92ad7f3ee4e8aa23ac9ba1180065a7ac41a8c418c9e1d1f246998f79992128dfc2bb780a43a30c31cfd55d47"
         }
     },
     "bin": "berglas.exe",
