@@ -1,12 +1,12 @@
 {
-    "version": "1.158.0",
+    "version": "1.159.0",
     "description": "(Cluster version) A fast, cost-effective and scalable monitoring solution and time series database.",
     "homepage": "https://docs.victoriametrics.com/Cluster-VictoriaMetrics.html",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.158.0/victoria-metrics-windows-amd64-v1.158.0-cluster.zip",
-            "hash": "4ee6fdcbbb86f358d47a12786a04187915e644e8be6634dfba72ac8075e72683"
+            "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.159.0/victoria-metrics-windows-amd64-v1.159.0-cluster.zip",
+            "hash": "0ff12ca3017d9586c0a53543d3bd1f7d3613f10e6b99ef29038c495065a82569"
         }
     },
     "bin": [
