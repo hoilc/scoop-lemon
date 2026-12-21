@@ -1,15 +1,15 @@
 {
-    "version": "1.16.1",
+    "version": "1.17.0",
     "description": "SPIRE (the SPIFFE Runtime Environment) is a toolchain of APIs for establishing trust between software systems across a wide variety of hosting platforms.",
     "homepage": "https://github.com/spiffe/spire",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/spiffe/spire/releases/download/v1.16.1/spire-1.16.1-windows-amd64.zip",
-            "hash": "cf19cffafd77df5ec732fa573dea03d3d4c58a4115d8fcee0b67f202dee3f2af"
+            "url": "https://github.com/spiffe/spire/releases/download/v1.17.0/spire-1.17.0-windows-amd64.zip",
+            "hash": "ec75f75b04b2658de44c3c18c36ba3d053a15be53248cfdd933b2d216b2799b4"
         }
     },
-    "extract_dir": "spire-1.16.1",
+    "extract_dir": "spire-1.17.0",
     "bin": [
         "bin\\spire-server.exe",
         "bin\\spire-agent.exe"
