@@ -1,12 +1,12 @@
 {
-    "version": "5.0.22",
+    "version": "5.0.23",
     "description": "A lightweight, S3-compatible object storage server with built-in web dashboard.",
     "homepage": "https://www.vaults3.com",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Kodiqa-Solutions/VaultS3/releases/download/v5.0.22/vaults3-windows-amd64.tar.gz",
-            "hash": "3b4d9cd9502c336744ae8870becd1b36677ac51a1c918598d7bbd6d0236b7e3c",
+            "url": "https://github.com/Kodiqa-Solutions/VaultS3/releases/download/v5.0.23/vaults3-windows-amd64.tar.gz",
+            "hash": "d4586aed35d9e02b1ba200620719be9188b1141f149e7e8b008e7a50eeb7583d",
             "pre_install": "Get-ChildItem \"$dir\" '*.exe' | ForEach-Object { Rename-Item $_.Fullname ($_.Name -Replace '-windows-amd64') }"
         }
     },
