@@ -142,13 +142,13 @@ Describe 'Changed manifests installation' {
     if ($env:TEST_MANIFESTS) {
         Write-Host "[Manual] Testing specified manifests: $env:TEST_MANIFESTS"
         $changedFiles = $env:TEST_MANIFESTS -split ',' | ForEach-Object {
-            $name = $_.Trim()
+            $name = $_.Trim() -replace '\.json$', ''
             if ($name) {
-                $file = ".\bucket\$name.json"
-                if (Test-Path $file) {
-                    $file
+                $files = @(Get-ChildItem -Path ".\bucket\$name.json" -File -ErrorAction SilentlyContinue)
+                if ($files.Count -gt 0) {
+                    $files.FullName
                 } else {
-                    Write-Host "Manifest not found: $file" -ForegroundColor Yellow
+                    Write-Host "Manifest not found: .\bucket\$name.json" -ForegroundColor Yellow
                 }
             }
         }
@@ -168,7 +168,7 @@ Describe 'Changed manifests installation' {
         Write-Host "Get changed file in $env:GITHUB_SHA"
         $changedFiles = Get-GitChangedFile -Commit $env:GITHUB_SHA -Include '*.json'
     }
-    $changedFiles = $changedFiles | Where-Object { ($_ -inotmatch $INSTALL_FILES_EXCLUSIONS) }
+    $changedFiles = $changedFiles | Where-Object { ($_ -inotmatch $INSTALL_FILES_EXCLUSIONS) } | Select-Object -Unique
 
     if ($changedFiles.Count -gt 0) {
         scoop config lastupdate (([System.DateTime]::Now).ToString('o')) # Disable scoop auto update when installing manifests
