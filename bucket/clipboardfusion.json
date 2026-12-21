@@ -1,13 +1,13 @@
 {
-    "version": "6.4.2",
+    "version": "6.4.3",
     "description": "ClipboardFusion makes it easy to remove clipboard text formatting, replace clipboard text or run powerful macros on your clipboard contents.",
     "homepage": "https://www.clipboardfusion.com",
     "license": "Liteware",
     "architecture": {
         "64bit": {
             "extract_dir": "ClipboardFusion64",
-            "url": "https://binaryfortressdownloads.com/Download/BFSFiles/104/ClipboardFusion-6.4.2-x64.zip",
-            "hash": "543321542657ba33709e57386119ec902227ed1d0103024e4588af26a640d0f8"
+            "url": "https://binaryfortressdownloads.com/Download/BFSFiles/104/ClipboardFusion-6.4.3-x64.zip",
+            "hash": "e324ab09b9733fd64a8d466476c9274e4308d3a4370e7678a899ae8d934131b8"
         }
     },
     "shortcuts": [
