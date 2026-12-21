@@ -1,10 +1,10 @@
 {
-    "version": "20261214",
+    "version": "20261221",
     "description": "A tool for transforming and moving code between repositories.",
     "homepage": "https://github.com/google/copybara",
     "license": "Apache-2.0",
-    "url": "https://github.com/google/copybara/releases/download/v20261214/copybara_deploy.jar#/copybara.jar",
-    "hash": "422baf6aa14bfe1196e3ba6d66a01c9a0f4f9e9a7a2fd6b2027f46cee9e10b9a",
+    "url": "https://github.com/google/copybara/releases/download/v20261221/copybara_deploy.jar#/copybara.jar",
+    "hash": "d3ae64cdd38c9e058d8f3795613ac2ba0de2efc59a8f03745a83bd028c71bc8c",
     "pre_install": "@($manifest.bin) | ForEach-Object { $n = [IO.Path]::GetFileNameWithoutExtension($_); Set-Content -Encoding ASCII -Path \"$dir\\$n.bat\" -Value \"@java -jar `\"%~dp0$n.jar`\" %*\" }",
     "bin": "copybara.bat",
     "suggest": {
