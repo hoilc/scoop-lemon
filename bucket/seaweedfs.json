@@ -1,12 +1,12 @@
 {
-    "version": "4.58",
+    "version": "4.59",
     "description": "A fast distributed storage system for blobs, objects, files, and data lake, for billions of files.",
     "homepage": "https://github.com/seaweedfs/seaweedfs",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/seaweedfs/seaweedfs/releases/download/4.58/windows_amd64_large_disk.zip",
-            "hash": "md5:b8fbdb6ed3c9a379bc9833dcf78da016"
+            "url": "https://github.com/seaweedfs/seaweedfs/releases/download/4.59/windows_amd64_large_disk.zip",
+            "hash": "md5:a24e337594a6a26bdcb3a6f87cd644cf"
         }
     },
     "bin": "weed.exe",
