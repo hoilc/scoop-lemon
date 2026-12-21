@@ -1,16 +1,16 @@
 {
-    "version": "0.18.0",
+    "version": "0.19.0",
     "description": "A security layer for Git repositories.",
     "homepage": "https://gittuf.dev/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gittuf/gittuf/releases/download/v0.18.0/gittuf_0.18.0_windows_amd64.exe#/gittuf.exe",
-            "hash": "de1e53c2d22a3177ebede3a829247bca1e469df89e8cc7c32a0bab677b677d23"
+            "url": "https://github.com/gittuf/gittuf/releases/download/v0.19.0/gittuf_0.19.0_windows_amd64.exe#/gittuf.exe",
+            "hash": "3d388aea18ffd151e4f4f72492743b9f2fe6519bfd7cf0c75d7ce6cfaad4a83b"
         },
         "arm64": {
-            "url": "https://github.com/gittuf/gittuf/releases/download/v0.18.0/gittuf_0.18.0_windows_arm64.exe#/gittuf.exe",
-            "hash": "a4e30f29cacafab793da569fe1aac47214697a0e88d4538b934fef11b6dfd1f8"
+            "url": "https://github.com/gittuf/gittuf/releases/download/v0.19.0/gittuf_0.19.0_windows_arm64.exe#/gittuf.exe",
+            "hash": "ca5eee05a6ea579aa4dd6a3e74e8740c30b076bef56eda05f5b175a5385b1c9c"
         }
     },
     "bin": "gittuf.exe",
