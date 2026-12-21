@@ -1,16 +1,16 @@
 {
-    "version": "0.0.10",
+    "version": "0.0.11",
     "description": "A fast SVG toolchain for optimisation, minification, linting, and actions.",
     "homepage": "https://github.com/noahbald/oxvg",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/oxvg-0.0.10/oxvg-0.0.10-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "dbd9bdb7665addb0263fdffa9b0fab37c21a3711f00aa79a47e84812878f79af"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/oxvg-0.0.11/oxvg-0.0.11-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "88937dd03bc0218b9e0ae8aaa13acd8258b0eb3c6231046033967804693bd4e1"
         },
         "arm64": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/oxvg-0.0.10/oxvg-0.0.10-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "13b25dc7122b9dd699dd2a34e907ba87eb6bb7f5be00c9c0d3d41e963e94f295"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/oxvg-0.0.11/oxvg-0.0.11-aarch64-pc-windows-msvc.tar.gz",
+            "hash": "fb340fcd6e7d745cda3f54b797fa9e0f507c08d799d6079f184618f07cfdb652"
         }
     },
     "bin": "oxvg.exe",
