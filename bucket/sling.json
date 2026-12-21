@@ -1,12 +1,12 @@
 {
-    "version": "1.6.9",
+    "version": "1.6.10",
     "description": "A CLI tool that extracts data from a source storage/database and loads it in a target storage/database.",
     "homepage": "https://docs.slingdata.io/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/slingdata-io/sling-cli/releases/download/v1.6.9/sling_windows_amd64.tar.gz",
-            "hash": "9f03cb556a8c96d9062330eb442072e3f2f9006270b92a6c7753050af2585eac"
+            "url": "https://github.com/slingdata-io/sling-cli/releases/download/v1.6.10/sling_windows_amd64.tar.gz",
+            "hash": "253cdf9899f575c0ecdf5eb77af9bb005043d571887b73fb1f580bbab3a8b6c3"
         }
     },
     "bin": "sling.exe",
