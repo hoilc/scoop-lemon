@@ -1,6 +1,6 @@
 {
     "##": "TODO: remove cnquery manifest",
-    "version": "14.22.0",
+    "version": "14.23.0",
     "description": "A cloud-native tool for querying your entire infrastructure.",
     "homepage": "https://github.com/mondoohq/cnquery",
     "license": {
@@ -9,12 +9,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mondoohq/cnquery/releases/download/v14.22.0/mql_14.22.0_windows_amd64.zip",
-            "hash": "fb7ece1f888d3b370fb3a4bb552ea3a741a9e13767cd19eb0a6eb5834ade270c"
+            "url": "https://github.com/mondoohq/cnquery/releases/download/v14.23.0/mql_14.23.0_windows_amd64.zip",
+            "hash": "e09a651e9fd5cd17d9827e8e244ed5037342969eaaa4d6f66f02856a6f48793f"
         },
         "arm64": {
-            "url": "https://github.com/mondoohq/cnquery/releases/download/v14.22.0/mql_14.22.0_windows_arm64.zip",
-            "hash": "be0415b3b6ef01b9852f13c12923d65843d7a0592a78b58e0399485b2373fe50"
+            "url": "https://github.com/mondoohq/cnquery/releases/download/v14.23.0/mql_14.23.0_windows_arm64.zip",
+            "hash": "5d2dd33bbe86cf3db010b5b68d9eb1bb5195a58e78f1e9740c7aafaaa9ba1ee9"
         }
     },
     "bin": "mql.exe",
