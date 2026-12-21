@@ -5,8 +5,8 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bestruirui/BestSub/releases/download/v2.0.3/bestsub-windows-amd64.zip",
-            "hash": "564c688431406375849a29ea4fffaabd6ffb245155eeeab85edca1b12b70122e"
+            "url": "https://github.com/bestruirui/BestSub/releases/download/v2.0.6/bestsub-windows-amd64.zip",
+            "hash": "e18ef33cfc9c7a20fb4974153c12889e3a17fc6a7c2f46309a39196269924ac9"
         }
     },
     "bin": "bestsub.exe",
@@ -15,7 +15,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/bestruirui/BestSub/releases/download/v2.0.3/bestsub-windows-amd64.zip"
+                "url": "https://github.com/bestruirui/BestSub/releases/download/v$version/bestsub-windows-amd64.zip"
             }
         }
     }
