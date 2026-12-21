@@ -1,16 +1,16 @@
 {
-    "version": "0.10.0",
+    "version": "0.11.0",
     "description": "A linter for the Zig programming language.",
     "homepage": "https://github.com/DonIsaac/zlint",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DonIsaac/zlint/releases/download/v0.10.0/zlint-windows-x86_64.exe#/zlint.exe",
-            "hash": "b9b76e065f6b531662cfed64bbb6491506d7680dd41ab60070508286898b92a2"
+            "url": "https://github.com/DonIsaac/zlint/releases/download/v0.11.0/zlint-windows-x86_64.exe#/zlint.exe",
+            "hash": "2b53358a901579f953a0e3429a34f41fbae6d439a2219f1a28e7e915fb068e56"
         },
         "arm64": {
-            "url": "https://github.com/DonIsaac/zlint/releases/download/v0.10.0/zlint-windows-aarch64.exe#/zlint.exe",
-            "hash": "950e4a88d6b7982c08b19fe971f3c229e64ae167b54ef5b7daa7cb67e4935bb0"
+            "url": "https://github.com/DonIsaac/zlint/releases/download/v0.11.0/zlint-windows-aarch64.exe#/zlint.exe",
+            "hash": "2ebcfc7d3300321dd4febf9b811eb53bfbfc548923090c52d1d02f532da8c9c2"
         }
     },
     "bin": "zlint.exe",
