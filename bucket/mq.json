@@ -1,29 +1,29 @@
 {
-    "version": "0.11.1",
+    "version": "0.12.0",
     "description": "A jq-like Markdown query language for command-line processing.",
     "homepage": "https://mqlang.org",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/harehare/mq/releases/download/v0.11.1/mq-x86_64-pc-windows-msvc.exe#/mq.exe",
-                "https://github.com/harehare/mq/releases/download/v0.11.1/mq-check-x86_64-pc-windows-msvc.exe#/mq-check.exe",
-                "https://github.com/harehare/mq/releases/download/v0.11.1/mq-crawl-x86_64-pc-windows-msvc.exe#/mq-crawl.exe",
-                "https://github.com/harehare/mq/releases/download/v0.11.1/mq-dbg-x86_64-pc-windows-msvc.exe#/mq-dbg.exe",
-                "https://github.com/harehare/mq/releases/download/v0.11.1/mq-fmt-x86_64-pc-windows-msvc.exe#/mq-fmt.exe",
-                "https://github.com/harehare/mq/releases/download/v0.11.1/mq-lint-x86_64-pc-windows-msvc.exe#/mq-lint.exe",
-                "https://github.com/harehare/mq/releases/download/v0.11.1/mq-lsp-x86_64-pc-windows-msvc.exe#/mq-lsp.exe",
-                "https://github.com/harehare/mq/releases/download/v0.11.1/mq-test-x86_64-pc-windows-msvc.exe#/mq-test.exe"
+                "https://github.com/harehare/mq/releases/download/v0.12.0/mq-x86_64-pc-windows-msvc.exe#/mq.exe",
+                "https://github.com/harehare/mq/releases/download/v0.12.0/mq-check-x86_64-pc-windows-msvc.exe#/mq-check.exe",
+                "https://github.com/harehare/mq/releases/download/v0.12.0/mq-crawl-x86_64-pc-windows-msvc.exe#/mq-crawl.exe",
+                "https://github.com/harehare/mq/releases/download/v0.12.0/mq-dbg-x86_64-pc-windows-msvc.exe#/mq-dbg.exe",
+                "https://github.com/harehare/mq/releases/download/v0.12.0/mq-fmt-x86_64-pc-windows-msvc.exe#/mq-fmt.exe",
+                "https://github.com/harehare/mq/releases/download/v0.12.0/mq-lint-x86_64-pc-windows-msvc.exe#/mq-lint.exe",
+                "https://github.com/harehare/mq/releases/download/v0.12.0/mq-lsp-x86_64-pc-windows-msvc.exe#/mq-lsp.exe",
+                "https://github.com/harehare/mq/releases/download/v0.12.0/mq-test-x86_64-pc-windows-msvc.exe#/mq-test.exe"
             ],
             "hash": [
-                "22189e14bc075b6f00368c00226d7b7c8d6b91370265d5857f9aaf91b8dc83a2",
-                "18aa5977cf358754cd505546cac6a595e9498b71897c6cfca27239f239b73b42",
-                "a724ed11b6929feefd129f87a0b31eb59855f82a6ec6ebbb206522db22875429",
-                "d6afb55ac0859168139588c57309de610b60a594698e70837309b19a83c82b98",
-                "46f86e5df9f5766064a7570ed3f2bd3df9f28ec9bc3e4a96785c86b9e55df71e",
-                "24e505ecba55b3edaaa92a34502bdc689c1f3ab670edf6bbc90e3294da5e8e37",
-                "ae1948892aa05399cc93660b9c611e870177519106bd2536d0853d672025d3d1",
-                "f6d271dea4ecb7bc8297ee53b08e5768f514426ee8937de82f3edc549233f89f"
+                "ccb6a153c5cc1fdd597f6eb47e0988dcf0de6b5446c91b37bf87930b165a1874",
+                "32898758e6d5b4ead8d6613d4486b22ae032733e8bf740141780d4b03def3da7",
+                "28fc72ad7e327d61fc067c384def2dd62be43a392d8134b9daf2982db54b606a",
+                "e31b1dd5d239a0a0419f590125d287eabdcd23cd1a9263eabdc4990448f2e7df",
+                "b208eddc086d529d5ff0192a25778af40e463c97bd3e4aaa6b95d0450cd9b739",
+                "2d3626e3ea53b9ab3a107deafdbf8e186af3650591c2620849d2de0d58005b6d",
+                "fe059ee34a57e0f349c941ee0950e95dd90097693844753cbc5bfa3865b49f50",
+                "3fc88084acea36d6d598c4cf88644c2a22a03af4da662019079d164f1c75b906"
             ]
         }
     },
