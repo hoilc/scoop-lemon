@@ -1,12 +1,12 @@
 {
-    "version": "0.8.37",
+    "version": "0.8.38",
     "description": "A lightweight, cross-platform IDE for the AI era, with on-demand tools and services.",
     "homepage": "https://github.com/1lck/Lithe-IDEA",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/1lck/Lithe-IDEA/releases/download/desktop-v0.8.37/lithe-0.8.37-windows-amd64.zip",
-            "hash": "71f8548213e4ece06636fe35801b80b03c5d095253db7b60ecd205d09e4e24ab"
+            "url": "https://github.com/1lck/Lithe-IDEA/releases/download/desktop-v0.8.38/lithe-0.8.38-windows-amd64.zip",
+            "hash": "6dffa8cf40247b2836f272b7d94416e786f693ef1e9d5337e6c0c109659c9e77"
         }
     },
     "shortcuts": [
