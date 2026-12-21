@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://sourceforge.net/projects/hotkeyp/files/hotkeyp_64bit.zip",
-            "hash": "sha1:267c4acb59b0a20fd6c6c466c67c1188c35a28ff"
+            "hash": "21d0f2a07fe79901e93775095ef2b782e5811b5eaba8114e2bdbcaf83705c9ce"
         },
         "32bit": {
             "url": "https://sourceforge.net/projects/hotkeyp/files/hotkeyp.zip",
