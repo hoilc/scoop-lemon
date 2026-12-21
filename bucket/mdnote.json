@@ -1,12 +1,12 @@
 {
-    "version": "2.8.0",
+    "version": "2.9.0",
     "description": "A fast, lightweight Markdown and TXT editor, just like Notepad.",
     "homepage": "https://github.com/Lahai-Roi/MDNote",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Lahai-Roi/MDNote/releases/download/v2.8.0/MDNote-2.8.0-portable.zip",
-            "hash": "a12ef10652b166261cb5479cd82f0d3dbda2dc01585456c72d5b2fc798f2a62b"
+            "url": "https://github.com/Lahai-Roi/MDNote/releases/download/v2.9.0/MDNote-2.9.0-portable.zip",
+            "hash": "0fac2667d28a30bc33b39838c5ad731a3cde4f7b896d0704788076b3a83aa8cb"
         }
     },
     "shortcuts": [
