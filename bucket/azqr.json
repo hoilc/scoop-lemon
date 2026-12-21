@@ -1,18 +1,18 @@
 {
-    "version": "4.3.3",
+    "version": "4.4.0",
     "description": "Azure Quick Review (azqr) is a CLI tool specifically designed to analyze Azure resources and identify whether they comply with Azure's best practices and recommendations.",
     "homepage": "https://azure.github.io/azqr",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Azure/azqr/releases/download/v.4.3.3/azqr-win-amd64.zip",
+            "url": "https://github.com/Azure/azqr/releases/download/v.4.4.0/azqr-win-amd64.zip",
             "extract_dir": "bin\\windows_amd64",
-            "hash": "d47fe57c8eb2efb9ceb56597a7543c256382fee38bf0fd4445b4c69105098aef"
+            "hash": "a08e94ebb91f36dc1432d91b17194e93d922acfc1decda61149f29e2288dd821"
         },
         "arm64": {
-            "url": "https://github.com/Azure/azqr/releases/download/v.4.3.3/azqr-win-arm64.zip",
+            "url": "https://github.com/Azure/azqr/releases/download/v.4.4.0/azqr-win-arm64.zip",
             "extract_dir": "bin\\windows_arm64",
-            "hash": "cf6a10607a9d0841dc0491ec17e5fe0695a60c6ef27283d5a297ce2063531c33"
+            "hash": "d6e544526bf00cdfddb4763f69cea5bb9e94086b6bba0aa5bc8c193c686fa92e"
         }
     },
     "bin": "azqr.exe",
