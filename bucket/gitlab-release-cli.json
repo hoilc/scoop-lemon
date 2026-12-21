@@ -14,18 +14,5 @@
         }
     },
     "bin": "release-cli.exe",
-    "checkver": {
-        "url": "https://gitlab.com/api/v4/projects/gitlab-org%2Frelease-cli/releases/?per_page=1",
-        "regex": "\"v([\\d.]+)\""
-    },
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://gitlab.com/api/v4/projects/gitlab-org%2Frelease-cli/packages/generic/release-cli/latest/release-cli-windows-amd64.exe#/release-cli.exe"
-            },
-            "32bit": {
-                "url": "https://gitlab.com/api/v4/projects/gitlab-org%2Frelease-cli/packages/generic/release-cli/latest/release-cli-windows-386.exe#/release-cli.exe"
-            }
-        }
-    }
+    "notes": "This project is deprecated. Use the GitLab CLI instead: https://gitlab.com/gitlab-org/cli."
 }
