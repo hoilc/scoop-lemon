@@ -1,12 +1,12 @@
 {
-    "version": "1.3.0-rc2",
+    "version": "1.3.0-rc3",
     "description": "A cloud native observability platform built specifically for logs, metrics, traces, analytics, RUM designed to work at petabyte scale.",
     "homepage": "https://openobserve.ai/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://downloads.openobserve.ai/releases/openobserve/v1.3.0-rc2/openobserve-v1.3.0-rc2-windows-amd64.zip",
-            "hash": "9151dbdc86c1244385f9ea74765537705961ec9fafb9137ef2d394433bc713a7"
+            "url": "https://downloads.openobserve.ai/releases/openobserve/v1.3.0-rc3/openobserve-v1.3.0-rc3-windows-amd64.zip",
+            "hash": "177af2dae80e9a6b546f5be4b84370b82f128279d91c42c5fe83f5416a6e7c59"
         }
     },
     "bin": "openobserve.exe",
