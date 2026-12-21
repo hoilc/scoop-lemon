@@ -1,12 +1,12 @@
 {
-    "version": "1.13.4",
+    "version": "1.13.5",
     "description": "简简单单的看直播（SimpleLive续）",
     "homepage": "https://github.com/June6699/dart_simple_live",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/SimpleLive-Windows-v1.13.4.zip",
-            "hash": "2ce15378f185ebc250249326074e21367a16bd44e0119c6b13b349acb6a9d3d0"
+            "url": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-Windows-v1.13.5.zip",
+            "hash": "c185ad00ec985374d9c9e914079cde219d555e814bf3391323ab8e4e9826eaa6"
         }
     },
     "shortcuts": [
