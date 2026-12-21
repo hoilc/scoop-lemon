@@ -12,7 +12,7 @@
     "extract_dir": "incy",
     "shortcuts": [
         [
-            "incy-desktop.exe",
+            "incy.exe",
             "INCY"
         ]
     ],
