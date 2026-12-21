@@ -1,12 +1,12 @@
 {
-    "version": "4.2.2",
+    "version": "4.2.3",
     "description": "A fast, open-source timeseries data visualization tool for robotics.",
     "homepage": "https://www.plotjuggler.io/",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/PlotJuggler/PlotJuggler/releases/download/4.2.2/PlotJuggler-4.2.2-Windows-x64.exe",
-            "hash": "1e25eeaf73b7e2091b930adeadc61b76c4fc0a17842313e5ee5908e2ee119302"
+            "url": "https://github.com/PlotJuggler/PlotJuggler/releases/download/4.2.3/PlotJuggler-4.2.3-Windows-x64.exe",
+            "hash": "7573ee664e132b00ccb1b3f9dbcdba6aac69b848da17c17eed1c8029a8571fcb"
         }
     },
     "installer": {
