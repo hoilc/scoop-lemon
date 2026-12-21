@@ -1,18 +1,18 @@
 {
     "##": "The 64-bit version is just a placeholder to pass CI checks.",
-    "version": "0.13.0",
+    "version": "0.14.0",
     "description": "An on-device Gen AI inference runtime for Qualcomm devices.",
     "homepage": "https://github.com/qualcomm/GenieX",
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/qualcomm/GenieX/releases/download/v0.13.0/geniex-cli-setup-windows-arm64-v0.13.0.exe",
+            "url": "https://github.com/qualcomm/GenieX/releases/download/v0.14.0/geniex-cli-setup-windows-arm64-v0.14.0.exe",
             "pre_install": "warn 'You are trying to install the 64-bit (x64) version, but this manifest only supports ARM64.'; Exit",
-            "hash": "6f13b9c59a14008988883abe235c077511a18edf13fac3edaa1df205de22413e"
+            "hash": "922268ce4521cf4b860e56af65558a6c11b91c1f8b7bd918457f4485dc8d3a49"
         },
         "arm64": {
-            "url": "https://github.com/qualcomm/GenieX/releases/download/v0.13.0/geniex-cli-setup-windows-arm64-v0.13.0.exe",
-            "hash": "6f13b9c59a14008988883abe235c077511a18edf13fac3edaa1df205de22413e"
+            "url": "https://github.com/qualcomm/GenieX/releases/download/v0.14.0/geniex-cli-setup-windows-arm64-v0.14.0.exe",
+            "hash": "922268ce4521cf4b860e56af65558a6c11b91c1f8b7bd918457f4485dc8d3a49"
         }
     },
     "innosetup": true,
