@@ -1,12 +1,12 @@
 {
-    "version": "0.6.1",
+    "version": "0.6.2",
     "description": "Better `pre-commit`, re-engineered in Rust.",
     "homepage": "https://github.com/j178/prek",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/j178/prek/releases/download/v0.6.1/prek-x86_64-pc-windows-msvc.zip",
-            "hash": "7dffc5584ae903ea91263cc9c4f79cd74a0bc1b7e568fad863991773a2f35aaf"
+            "url": "https://github.com/j178/prek/releases/download/v0.6.2/prek-x86_64-pc-windows-msvc.zip",
+            "hash": "6e3af1e13c9388a3de8fa1caf5bc2a23dbe4a3f8aa8089c2a492ab21d1a47a1f"
         }
     },
     "bin": "prek.exe",
