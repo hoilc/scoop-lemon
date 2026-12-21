@@ -1,16 +1,16 @@
 {
-    "version": "0.11.0",
+    "version": "0.12.0",
     "description": "A fast, lightweight native code editor built in Go with no WebView. | 基于 Go 原生渲染、无 WebView 的轻量极速跨平台代码编辑器",
     "homepage": "https://huncrow.com",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Licoy/huncrow/releases/download/v0.11.0/huncrow-0.11.0-windows-amd64-portable.zip",
-            "hash": "464ccb9a6d148a33a95b41b87ee703b6d556ff5e94e78c23836b73b2001e87c4"
+            "url": "https://github.com/Licoy/huncrow/releases/download/v0.12.0/huncrow-0.12.0-windows-amd64-portable.zip",
+            "hash": "8103d9e1d3f66931793051465ef741158d8064cd6252efc7d9362281b72bc08f"
         },
         "arm64": {
-            "url": "https://github.com/Licoy/huncrow/releases/download/v0.11.0/huncrow-0.11.0-windows-arm64-portable.zip",
-            "hash": "5f4886503102f46eebb6cccdf5f2bb2d0bb94577d3e06eeff9515095d6d23c81"
+            "url": "https://github.com/Licoy/huncrow/releases/download/v0.12.0/huncrow-0.12.0-windows-arm64-portable.zip",
+            "hash": "37cde22cbd3b88f22c5f3b27ebe86b594d2307b004efbe9a49cef3b9da055e65"
         }
     },
     "bin": "Huncrow.exe",
