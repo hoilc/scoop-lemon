@@ -5,6 +5,7 @@
     "license": "Liteware",
     "url": "https://free.cmsoft.cn/download/cmsoft/assistant/uartassist5.15.zip",
     "hash": "2fdb9c429c24f156f0e495d4bd5f2619ae2a8f551908f4aa78965f03bf1c347a",
+    "pre_install": "Get-ChildItem \"$dir\" 'uartassist?*.exe' | Select-Object -First 1 | Rename-Item -NewName 'UartAssist.exe'",
     "shortcuts": [
         [
             "UartAssist.exe",
