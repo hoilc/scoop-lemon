@@ -1,16 +1,16 @@
 {
-    "version": "0.14.1",
+    "version": "0.14.2",
     "description": "A fast, GPU-rendered file explorer for Windows built with Rust and GPUI.",
     "homepage": "https://github.com/Koimsurai/Arke",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Koimsurai/Arke/releases/download/v0.14.1/arke-0.14.1.exe#/arke.exe",
-            "hash": "7b7ee2a1ff84917b2829c230576eb20bff2abefde82afcdb57f7df8cb8392d8c"
+            "url": "https://github.com/Koimsurai/Arke/releases/download/v0.14.2/arke-0.14.2.exe#/arke.exe",
+            "hash": "152ecc1b60b11fb12c65608ce736326c32b654d764f1341a57e3e3afab7aa3b3"
         },
         "arm64": {
-            "url": "https://github.com/Koimsurai/Arke/releases/download/v0.14.1/arke-0.14.1-arm64.exe#/arke.exe",
-            "hash": "b80d0a702855be9dfe2cb91bfdef9b292892cb80576081d07433b6601a5821f3"
+            "url": "https://github.com/Koimsurai/Arke/releases/download/v0.14.2/arke-0.14.2-arm64.exe#/arke.exe",
+            "hash": "7509598646750eade36cbb16a104001fdbf02ad4db6ec0a88e054f32f1b5bb69"
         }
     },
     "bin": "arke.exe",
