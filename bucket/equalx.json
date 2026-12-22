@@ -3,6 +3,7 @@
     "description": "A powerful interactive tool that lets you create mathematical notation for word processing, web pages, desktop publishing, presentations in TeX, LaTeX.",
     "homepage": "https://equalx.sourceforge.io/",
     "license": "GPL-3.0-only",
+    "innosetup": true,
     "architecture": {
         "64bit": {
             "url": "https://sourceforge.net/projects/equalx/files/EqualX-0.7/Installer-Equalx-0.7.0_64.exe",
