@@ -1,12 +1,12 @@
 {
-    "version": "3.21.0",
+    "version": "3.21.1",
     "description": "Command line interface for Tigris object storage.",
     "homepage": "https://www.tigrisdata.com",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tigrisdata/storage/releases/download/%40tigrisdata%2Fcli%403.21.0/tigris-windows-x64.zip",
-            "hash": "f0b6ea7c67aa414b32b410c85ae5822e5bec67797367c23a03ef42db913f94f1"
+            "url": "https://github.com/tigrisdata/storage/releases/download/%40tigrisdata%2Fcli%403.21.1/tigris-windows-x64.zip",
+            "hash": "96f52e6ad09ba8dc954f6964dd3f310ef2f0220864804890f5bd60a64de29d1b"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'tigris?*.exe' | Select-Object -First 1 | Rename-Item -NewName 'tigris.exe'",
