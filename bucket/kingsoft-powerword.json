@@ -5,7 +5,7 @@
     "homepage": "https://cp.iciba.com/",
     "license": "Proprietary",
     "url": "https://download.iciba.com/pc/personal2016/PowerWord.800.12012.exe#/dl.exe",
-    "hash": "5b85fd644cfecf09c03b183bd9a4c38dffbbd955ea930857d8067f32ce9fa2a4",
+    "hash": "65501713a4c7d73f7c84c91cc82581403192ea9350d88534c542656b0f455497",
     "installer": {
         "script": [
             "Expand-7zipArchive -Path \"$dir\\dl.exe\" -DestinationPath \"$dir\" -Removal -Switches '-t# *.7z'",
