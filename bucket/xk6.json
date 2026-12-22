@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/grafana/xk6/releases/download/v1.5.3/xk6_1.5.3_windows_amd64.zip",
-            "hash": "95e6459c1be51513943d294557bd799423e818964150db7afa45c91d23e1b87f"
+            "hash": "047578fa4c98c72b881feea93a185e00d7ef51266c93c5f10b82d6c1573575db"
         },
         "arm64": {
             "url": "https://github.com/grafana/xk6/releases/download/v1.5.3/xk6_1.5.3_windows_arm64.zip",
-            "hash": "25540b0f2e9903bd0a53df4788e40ae318b298dd671f0d037a95d11746fbce58"
+            "hash": "1c4404d94e9df75493e148dd45d118c3d548a998b25d64eff47415dc5fd7523f"
         }
     },
     "bin": "xk6.exe",
