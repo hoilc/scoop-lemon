@@ -4,7 +4,7 @@
     "homepage": "https://diffractor.com/",
     "license": "LGPL-2.1-or-later",
     "url": "https://github.com/diffractor/diffractor/releases/download/v1.27.5/diffractor.zip",
-    "hash": "bfd066186cb05d030fc0caa89d30f7721a2323d2b0e0ad4c5ca7346ad371f7b8",
+    "hash": "131a139b26760f07470e7d4aa8ae06fecb7c138d189ff21d658c194961f64787",
     "architecture": {
         "64bit": {
             "shortcuts": [
