@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/fumiama/base16384/releases/download/v2.3.2/base16384.com#/base16384.exe",
-            "hash": "e9a8ba4f555d966524e9a84ecaaa341df6490397841825deb456c50eb62ddeab"
+            "hash": "ec76d50782d6de8aef4ebf75b5bd8ad098b6d91ad2a8fc4dc2e6eb605ad6e4eb"
         }
     },
     "bin": "base16384.exe",
