@@ -6,6 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/lincity-ng/lincity-ng/releases/download/lincity-ng-2.15.0/lincity-ng-2.15.0-win64.zip",
+            "extract_dir": "lincity-ng-2.15.0-win64",
             "hash": "e66afbff00656475a7050912bc99d6c7bc86e3a9e6de4bad444f1c711764bc4c"
         }
     },
