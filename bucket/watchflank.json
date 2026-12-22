@@ -1,0 +1,37 @@
+{
+    "version": "0.2.7",
+    "description": "VALORANT rank tracker, match history and stream widget for Windows 10 and 11.",
+    "homepage": "https://watchflank.com/pc",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://watchflank.com/terms"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.7/Watchflank_0.2.7_x64-setup.exe",
+            "hash": "21ddd1e9240dad27f5bf63ff60396ac155a6cb35c0d877066e47aa98f947c3a1"
+        }
+    },
+    "installer": {
+        "args": "/S"
+    },
+    "uninstaller": {
+        "script": [
+            "$entry = Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Watchflank' -ErrorAction SilentlyContinue",
+            "if ($entry) { Start-Process -FilePath $entry.UninstallString.Trim('\"') -ArgumentList '/S' -Wait }"
+        ]
+    },
+    "checkver": {
+        "github": "https://github.com/ImSynem/watchflank-pc"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ImSynem/watchflank-pc/releases/download/v$version/Watchflank_$version_x64-setup.exe"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
