@@ -16,7 +16,7 @@
     "bin": "nfdc.exe",
     "shortcuts": [
         [
-            "NauzFileDetector.exe",
+            "nfd.exe",
             "Nauz File Detector (Beta)"
         ]
     ],
