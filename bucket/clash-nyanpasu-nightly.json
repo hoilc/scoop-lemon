@@ -1,16 +1,16 @@
 {
-    "version": "2.0.2-alpha+9cc7baf",
+    "version": "2.0.2-alpha+6408e01",
     "description": "An opinionated Clash GUI based on Tauri.",
     "homepage": "https://nyanpasu.elaina.moe/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/libnyanpasu/clash-nyanpasu/releases/download/pre-release/Clash.Nyanpasu_2.0.2-alpha+9cc7baf_x86_64_portable.zip",
-            "hash": "158263423465c57511ef7e3c676c8ef0d53baa5c0d7c17a5bf2221e0edfd556e"
+            "url": "https://github.com/libnyanpasu/clash-nyanpasu/releases/download/pre-release/Clash.Nyanpasu_2.0.2-alpha+6408e01_x86_64_portable.zip",
+            "hash": "c988db3cbe05c649c6346f0bb71a878fe462c9adf43b8bece0a036f42369908a"
         },
         "arm64": {
-            "url": "https://github.com/libnyanpasu/clash-nyanpasu/releases/download/pre-release/Clash.Nyanpasu_2.0.2-alpha+9cc7baf_aarch64_portable.zip",
-            "hash": "876d480a8514acfe13fe218bb8e3b33f6735f51f382daa9f1251e2729b584b51"
+            "url": "https://github.com/libnyanpasu/clash-nyanpasu/releases/download/pre-release/Clash.Nyanpasu_2.0.2-alpha+6408e01_aarch64_portable.zip",
+            "hash": "b0707b8198c7b6cf14525834394a9853cf4258e420aeb734257f56f253f270ea"
         }
     },
     "shortcuts": [
