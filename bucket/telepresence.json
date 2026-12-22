@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://app.getambassador.io/download/tel2/windows/amd64/2.20.2/telepresence.zip",
-            "hash": "2baba594524d5e93f991bc774f6516761e88dc2d72fc57d69bcbc671ed98c255"
+            "hash": "c5c13cc61bfc105b64dc1f6bb8cb9e7e1cf179803f9362d25a7c3d5898aac493"
         }
     },
     "post_install": "Remove-Item \"$dir\\*.msi\", \"$dir\\*.ps1\" -Force -Recurse",
