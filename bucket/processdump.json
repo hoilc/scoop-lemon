@@ -1,10 +1,10 @@
 {
-    "version": "2.1",
+    "version": "3.0.0",
     "description": "Process Dump is a Windows reverse-engineering tool to dump malware memory components back to disk for analysis.",
-    "homepage": "http://split-code.com/processdump.html",
+    "homepage": "https://www.split-code.com/processdump.html",
     "license": "MIT",
-    "url": "http://www.split-code.com/files/pd_v2_1.zip",
-    "hash": "2060f6713c082e78b2c18e6cb4e195602296af7ff9b096931f5f9f70a145b487",
+    "url": "https://www.split-code.com/files/pd_v3_0_0.zip",
+    "hash": "0aef0c26107189eeee4a8593f2c8a0db7b61564199748c02c10561bf7a441b91",
     "architecture": {
         "64bit": {
             "installer": {
