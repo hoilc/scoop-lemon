@@ -5,16 +5,16 @@
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/anywherelan/awl/releases/download/v0.21.0/awl-windows-amd64-v0.21.0.zip",
-            "hash": "e6d2160446281dd9650616d2c2427ba5bc0f0edab45a393a73f25b136d9368e4"
+            "url": "https://github.com/anywherelan/awl/releases/download/v0.21.0/awl-tray-windows-amd64-v0.21.0.zip",
+            "hash": "911c30aeea5cc4c6486e149cb845ae49cea78c22f6a08c048a1b4dab2a9c6508"
         },
         "32bit": {
-            "url": "https://github.com/anywherelan/awl/releases/download/v0.21.0/awl-windows-386-v0.21.0.zip",
-            "hash": "35de8af0c30d91c015d842f6656d7abd0fb111aaf11ffcc7a9a9a8a79ffdb3f4"
+            "url": "https://github.com/anywherelan/awl/releases/download/v0.21.0/awl-tray-windows-386-v0.21.0.zip",
+            "hash": "ad64ad9ad2b7a049ad52da296f35ae3ae0b0a5c28b01b24cfe88bed72717d788"
         },
         "arm64": {
-            "url": "https://github.com/anywherelan/awl/releases/download/v0.21.0/awl-windows-arm64-v0.21.0.zip",
-            "hash": "b24e75af8cfd716e5c5d7e49a91cbbf8a845e8ab82a0a6d561239392b25425eb"
+            "url": "https://github.com/anywherelan/awl/releases/download/v0.21.0/awl-tray-windows-arm64-v0.21.0.zip",
+            "hash": "4708c3109374cef11c893c709b9cdf996b7b74da517fc1212bc73198444e6d1e"
         }
     },
     "shortcuts": [
@@ -31,13 +31,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/anywherelan/awl/releases/download/v$version/awl-windows-amd64-v$version.zip"
+                "url": "https://github.com/anywherelan/awl/releases/download/v$version/awl-tray-windows-amd64-v$version.zip"
             },
             "32bit": {
-                "url": "https://github.com/anywherelan/awl/releases/download/v$version/awl-windows-386-v$version.zip"
+                "url": "https://github.com/anywherelan/awl/releases/download/v$version/awl-tray-windows-386-v$version.zip"
             },
             "arm64": {
-                "url": "https://github.com/anywherelan/awl/releases/download/v$version/awl-windows-arm64-v$version.zip"
+                "url": "https://github.com/anywherelan/awl/releases/download/v$version/awl-tray-windows-arm64-v$version.zip"
             }
         }
     }
