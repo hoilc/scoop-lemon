@@ -1,12 +1,12 @@
 {
-    "version": "7.11.4",
+    "version": "7.11.5",
     "description": "The command line tool used for interacting with all things BOSH, from deployment operations to software release management.",
     "homepage": "https://bosh.io/docs/cli-v2/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.4/bosh-cli-7.11.4-windows-amd64.exe#/bosh.exe",
-            "hash": "469114531f9c7ffbf2d63ba8767bfee3826def89f22789048843ee18fe4652be"
+            "url": "https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.5/bosh-cli-7.11.5-windows-amd64.exe#/bosh.exe",
+            "hash": "cbffca6d95737d5b72ac01a4458970720c7896df79910b0cd2f748651e51e27e"
         }
     },
     "bin": "bosh.exe",
