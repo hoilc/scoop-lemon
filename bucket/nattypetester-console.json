@@ -1,13 +1,13 @@
 {
-    "version": "10.0.10",
+    "version": "11.0.0",
     "description": "A commandline tool that tests out what your NAT type is. / 命令行版测试当前网络的 NAT 类型（STUN）",
     "homepage": "https://github.com/HMBSbige/NatTypeTester",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/HMBSbige/NatTypeTester/releases/download/10.0.10/NatTypeTester.Console-10.0.10-win-x64.7z",
+            "url": "https://github.com/HMBSbige/NatTypeTester/releases/download/11.0.0/NatTypeTester.Console-11.0.0-win-x64.7z",
             "extract_dir": "NatTypeTester.Console-win-x64",
-            "hash": "a3a7099a6879e23a2c6ff7d70de552fe8db33118feab522a8614b6e4055f57bb"
+            "hash": "ec1af00e81f94ba72addbfa387dc0a6d0ac91ec8439e0f6a626b5ad339067d1e"
         }
     },
     "bin": "NatTypeTester.Console.exe",
