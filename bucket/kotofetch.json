@@ -1,12 +1,12 @@
 {
-    "version": "0.2.23",
+    "version": "0.2.24",
     "description": "A small, configurable CLI tool that displays Japanese quotes in the terminal.",
     "homepage": "https://github.com/hxpe-dev/kotofetch",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hxpe-dev/kotofetch/releases/download/v0.2.23/kotofetch.exe",
-            "hash": "fba370a24a5053dea56755da36e68242ccde579beef207368c3fd116215a7ef6"
+            "url": "https://github.com/hxpe-dev/kotofetch/releases/download/v0.2.24/kotofetch.exe",
+            "hash": "46b6b0362c8f67b310c6f38c73ee06ee010ece0641faa24df737540a2e62734b"
         }
     },
     "bin": "kotofetch.exe",
