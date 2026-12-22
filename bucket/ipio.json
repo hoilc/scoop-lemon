@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/txthinking/ipio/releases/download/v20270101/ipio_windows_amd64.exe#/ipio.exe",
-            "hash": "5ef930a98746ed3ae5eb8ee6ac6987f335e69ded270b90dd4212c2e657b4e3d9"
+            "hash": "afc0abbfeddfe7ad0a1b1305b0e5ce822c6e82ba2739701a0fdaa2ac695ef8e4"
         },
         "arm64": {
             "url": "https://github.com/txthinking/ipio/releases/download/v20270101/ipio_windows_arm64.exe#/ipio.exe",
-            "hash": "f48d5bb10abe33cf74ad9d45b515184ab4d1c665df240ae7d9e1d13dc62e9279"
+            "hash": "9d1ac4d8d39ca7d231cc37b0d0085263f103246a918a55ce83d78a5fe721cbfe"
         }
     },
     "bin": "ipio.exe",
