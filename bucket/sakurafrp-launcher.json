@@ -4,7 +4,7 @@
     "homepage": "https://www.natfrp.com/",
     "license": "Shareware",
     "url": "https://nya.globalslb.net/natfrp/client/launcher-windows/3.2.0.2/SakuraLauncher.exe#/dl.exe",
-    "hash": "25d943a11c8b7c58bee705750a2ce0b9f9ee5ca4b7a2139b2b72821fbc615d61",
+    "hash": "d26db33c2e1eec48c2c86676e3e7434b2289bb70e52db8550208cc6819ecdbb4",
     "architecture": {
         "64bit": {
             "pre_install": "Get-ChildItem \"$dir\" '*,2.*' | ForEach-Object { Rename-Item $_.Fullname ($_.Name -Replace ',2') }"
