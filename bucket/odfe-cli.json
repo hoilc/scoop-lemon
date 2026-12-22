@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://d3g5vo6xdbdb9a.cloudfront.net/downloads/elasticsearch-clients/opendistro-cli/opendistro-odfe-cli-1.1.0-windows-x64.zip",
-            "hash": "b21b440aa36f57d6abef1cde39263d7b6104e0b43498966e7f3164c87492711c"
+            "hash": "69cb94f4eb0f7b5e387c4a46e2e028414ae65d117a9436506a3ff635d31f5fd1"
         },
         "32bit": {
             "url": "https://d3g5vo6xdbdb9a.cloudfront.net/downloads/elasticsearch-clients/opendistro-cli/opendistro-odfe-cli-1.1.0-windows-x86.zip",
-            "hash": "f7075362e094448e9c2f84abcc217d4c4b314f4441e114317d93d03281b29056"
+            "hash": "69cb94f4eb0f7b5e387c4a46e2e028414ae65d117a9436506a3ff635d31f5fd1"
         }
     },
     "bin": "odfe-cli.exe",
