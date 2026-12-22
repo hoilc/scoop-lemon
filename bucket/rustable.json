@@ -1,13 +1,13 @@
 {
-    "version": "0.5.10",
+    "version": "0.5.11",
     "description": "A native database client for PostgreSQL, MySQL, MariaDB, SQLite, and Redis.",
     "homepage": "https://rustable.app",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/RustableApp/Rustable/releases/download/v0.5.10/Rustable-windows-x86_64.zip",
+            "url": "https://github.com/RustableApp/Rustable/releases/download/v0.5.11/Rustable-windows-x86_64.zip",
             "extract_dir": "Rustable-windows-x86_64",
-            "hash": "26c2a2df8d6b7d83110a918f13fcd0f4e0cdbb68bf8253484466b14d5077350a"
+            "hash": "91e2a15732df20a0effb91964dfdfcf2df79d1a954f6d0d951bbfd54695bd67e"
         }
     },
     "shortcuts": [
