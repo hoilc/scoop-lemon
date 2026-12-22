@@ -6,32 +6,31 @@
         "identifier": "Proprietary",
         "url": "https://watchflank.com/terms"
     },
+    "notes": [
+        "Settings and saved matches are stored in '%LOCALAPPDATA%\\Watchflank'.",
+        "Update with 'scoop update watchflank' rather than 'Restart to update' in the app, so that Scoop knows the version installed."
+    ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.7/Watchflank_0.2.7_x64-setup.exe",
+            "url": "https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.7/Watchflank_0.2.7_x64-setup.exe#/dl.7z",
             "hash": "21ddd1e9240dad27f5bf63ff60396ac155a6cb35c0d877066e47aa98f947c3a1"
         }
     },
-    "installer": {
-        "args": "/S"
-    },
-    "uninstaller": {
-        "script": [
-            "$entry = Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Watchflank' -ErrorAction SilentlyContinue",
-            "if ($entry) { Start-Process -FilePath $entry.UninstallString.Trim('\"') -ArgumentList '/S' -Wait }"
+    "post_install": "Remove-Item \"$dir\\uninst*\", \"$dir\\`$*\" -Force -Recurse -ErrorAction SilentlyContinue",
+    "shortcuts": [
+        [
+            "watchflank.exe",
+            "Watchflank"
         ]
-    },
+    ],
     "checkver": {
         "github": "https://github.com/ImSynem/watchflank-pc"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/ImSynem/watchflank-pc/releases/download/v$version/Watchflank_$version_x64-setup.exe"
+                "url": "https://github.com/ImSynem/watchflank-pc/releases/download/v$version/Watchflank_$version_x64-setup.exe#/dl.7z"
             }
-        },
-        "hash": {
-            "url": "$baseurl/SHA256SUMS.txt"
         }
     }
 }
