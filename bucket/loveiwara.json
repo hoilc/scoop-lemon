@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/FoxSensei001/LoveIwara/releases/download/0.9.0/i_iwara-0.9.0-windows-setup.exe",
-            "hash": "93b64150f9de1591e886e2a81eb905966906c9aca70a6110684ea4e675172252"
+            "hash": "00490e49af80f4a249a6e30a9697365330242f172d89d129d3fca7d941accae8"
         }
     },
     "innosetup": true,
