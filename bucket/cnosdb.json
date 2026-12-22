@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cnosdb/cnosdb/releases/download/v2.5.0/cnosdb-community-2.5.0-windows_x86_64.zip",
-            "hash": "028c8f8003c64dedc2a8871d9bf6411a27f710bc3c7524409673898eb291ffaa"
+            "hash": "4fd44d32ac6cfd692c32c192f074bc0050a20e661545c8894b3544fe016d1b0e"
         }
     },
     "bin": [
