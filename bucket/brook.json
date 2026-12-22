@@ -6,15 +6,15 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/txthinking/brook/releases/download/v20270101/brook_windows_amd64.exe#/brook.exe",
-            "hash": "4120e88660c0bcdfef792a4b407284509334fbec03c0ebbfff75a193c0488bc5"
+            "hash": "21bbf4b29c3fdcf7d751a319b278b4b6155151a5cf3eef699105d6f3b41a7e29"
         },
         "32bit": {
             "url": "https://github.com/txthinking/brook/releases/download/v20270101/brook_windows_386.exe#/brook.exe",
-            "hash": "5ca6932445967f9eb99b5cda74e9fb9cae048abfa26cb491ead27808fca2af13"
+            "hash": "f45ef5b7cffb57551db9c42fae03165c67ab3994a26dc47f3b5d558e641f3e58"
         },
         "arm64": {
             "url": "https://github.com/txthinking/brook/releases/download/v20270101/brook_windows_arm64.exe#/brook.exe",
-            "hash": "4e6e6fa9bb60017b8cc9ff980b0c480bfc88417d8f9d436e729dab46c1cb3808"
+            "hash": "9474d1349d31558543e0a1e237df19ba2b6caa943e7e28284b7f12f4cc1c59dd"
         }
     },
     "bin": "brook.exe",
