@@ -9,20 +9,26 @@
     "architecture": {
         "64bit": {
             "url": "http://fontmassive.ru/download.php?prog=FontMassive64#/dl.zip",
-            "hash": "d677efa9ec68e9a721c0a0e457758d9bcf785f0b833f85f30f93e0a0522a4e6b"
+            "hash": "d677efa9ec68e9a721c0a0e457758d9bcf785f0b833f85f30f93e0a0522a4e6b",
+            "shortcuts": [
+                [
+                    "FontMassive64.exe",
+                    "FontMassive"
+                ]
+            ]
         },
         "32bit": {
             "url": "http://fontmassive.ru/download.php?prog=FontMassive#/dl.zip",
-            "hash": "81324a3b0c0499abd2d2f7975ec1f7c85ee3a2b6f30ebae2c91d08c4733af646"
+            "hash": "81324a3b0c0499abd2d2f7975ec1f7c85ee3a2b6f30ebae2c91d08c4733af646",
+            "shortcuts": [
+                [
+                    "FontMassive.exe",
+                    "FontMassive"
+                ]
+            ]
         }
     },
     "extract_dir": "FontMassive Pack",
-    "shortcuts": [
-        [
-            "FontMassive.exe",
-            "FontMassive"
-        ]
-    ],
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\FM3_data\")) { New-Item -ItemType \"directory\" -Path \"$persist_dir\\FM3_data\" }",
         "if (!(Test-Path \"$persist_dir\\FM3_data\\colorstyles.ini\")) { Set-Content -Encoding ASCII -Path \"$dir\\FM3_data\\colorstyles.ini\" -Value $null }",
