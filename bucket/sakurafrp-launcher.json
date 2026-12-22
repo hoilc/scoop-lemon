@@ -11,9 +11,6 @@
         },
         "32bit": {
             "pre_install": "Get-ChildItem \"$dir\" '*,1.*' | ForEach-Object { Rename-Item $_.Fullname ($_.Name -Replace ',1') }"
-        },
-        "arm64": {
-            "pre_install": "Get-ChildItem \"$dir\" '*,3.*' | ForEach-Object { Rename-Item $_.Fullname ($_.Name -Replace ',3') }"
         }
     },
     "post_install": "Remove-Item \"$dir\\*,*.exe\", \"$dir\\*,*.sig\"  -Force -Recurse",
