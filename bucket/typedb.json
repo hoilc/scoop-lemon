@@ -1,13 +1,13 @@
 {
-    "version": "3.16.0-rc1",
+    "version": "3.16.0-rc2",
     "description": "A strongly-typed database with a rich type system and TypeQL query language.",
     "homepage": "https://typedb.com",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://repo.typedb.com/public/public-release/raw/names/typedb-all-windows-x86_64/versions/3.16.0-rc1/typedb-all-windows-x86_64-3.16.0-rc1.zip",
-            "hash": "6c7754877ef568419b31d4a2fb00fa932ddf4c37ff26ee7751f40ea140ea3429",
-            "extract_dir": "typedb-all-windows-x86_64-3.16.0-rc1"
+            "url": "https://repo.typedb.com/public/public-release/raw/names/typedb-all-windows-x86_64/versions/3.16.0-rc2/typedb-all-windows-x86_64-3.16.0-rc2.zip",
+            "hash": "a5a18c4dbdedfa51e97fc31528635300ca67658eb9cade1978fd2b7ce87c71e3",
+            "extract_dir": "typedb-all-windows-x86_64-3.16.0-rc2"
         }
     },
     "bin": "typedb.bat",
