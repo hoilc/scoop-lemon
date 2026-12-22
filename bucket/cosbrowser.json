@@ -4,7 +4,7 @@
     "homepage": "https://cloud.tencent.com/document/product/436/11366",
     "license": "Proprietary",
     "url": "https://cos5.cloud.tencent.com/cosbrowser/cosbrowser-setup-2.13.2.exe#/dl.7z",
-    "hash": "sha512:cf32410a54b2c166685dd572debe7b707244e4a0da4e917d35d7352a5bbcb4f19406acae49a4fc8ee95ef0c54a34c9c73d5e70deafcd1762c3442bbe15cc519a",
+    "hash": "sha512:4cc394f36cedbbef867987c4ca864d1cdfbef494c6e75d92c977ac6eec115e5c693d6ea4cf5a9055db2fc915ed4ad2330b349e7b6b1f075b926e92b65b6e10ac",
     "architecture": {
         "64bit": {
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
