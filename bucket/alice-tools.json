@@ -13,7 +13,7 @@
     "bin": "alice.exe",
     "shortcuts": [
         [
-            "galice.exe",
+            "galice\\galice.exe",
             "alice-tools"
         ]
     ],
