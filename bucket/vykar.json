@@ -5,8 +5,14 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/borgbase/vykar/releases/download/v0.31.0/vykar-v0.31.0-x86_64-pc-windows-msvc.zip",
-            "hash": "185d5bd39b91e02662fe3397328ad7867e3fb8a9ef81762cbf783327d1014071"
+            "url": [
+                "https://github.com/borgbase/vykar/releases/download/v0.31.0/vykar-v0.31.0-x86_64-pc-windows-msvc.zip",
+                "https://github.com/borgbase/vykar/releases/download/v0.31.0/Vykar-Windows-x64.exe#/vykar-gui.exe"
+            ],
+            "hash": [
+                "185d5bd39b91e02662fe3397328ad7867e3fb8a9ef81762cbf783327d1014071",
+                "b86d87e741abbc795232c37f67811f41bd3f218d245849b3145481e70424ea41"
+            ]
         }
     },
     "bin": "vykar.exe",
@@ -22,7 +28,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/borgbase/vykar/releases/download/v$version/vykar-v$version-x86_64-pc-windows-msvc.zip"
+                "url": [
+                    "https://github.com/borgbase/vykar/releases/download/v$version/vykar-v$version-x86_64-pc-windows-msvc.zip",
+                    "https://github.com/borgbase/vykar/releases/download/v$version/Vykar-Windows-x64.exe#/vykar-gui.exe"
+                ]
             }
         }
     }
