@@ -13,6 +13,7 @@
             "hash": "ee8ae8b52589990f4afe5b6369c9189f5b57356d78181169d91371b2e9853f09"
         }
     },
+    "extract_dir": "xpeviewer",
     "shortcuts": [
         [
             "xpeviewer.exe",
