@@ -5,12 +5,12 @@
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://web.archive.org/web/20220726204756/http://www.quicklz.com/qpress64.exe#/qpress.exe",
-            "hash": "fe46d0568e42ebaf1319db39711c62b5d38aad5871af651985422af7763cb4f6"
+            "url": "https://scoop-lemon.tari.xyz/hosted/qpress/qpress64_v1.1.exe#/qpress.exe",
+            "hash": "308e8d0467496f9d9120a0890e09068d3631d5828b1533a30365ecc2a0b72c10"
         },
         "32bit": {
-            "url": "https://web.archive.org/web/20220726204756/http://www.quicklz.com/qpress.exe",
-            "hash": "9d02d52975136f01ab2bc5fcb95bd2d119b4278488475d9872aec90324c2eba1"
+            "url": "https://scoop-lemon.tari.xyz/hosted/qpress/qpress_v1.1.exe#/qpress.exe",
+            "hash": "6669288da1ab604c9086e85c223e2c511615cd1c19f10e8efdb2741fc9528878"
         }
     },
     "bin": "qpress.exe"
