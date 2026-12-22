@@ -5,8 +5,8 @@
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://web.archive.org/web/20220726204734/http://www.quicklz.com/exdupe/exdupe.exe",
-            "hash": "752f4420b9f505a7068a850be8e3f2ebcee8936eb3cdea77c9c0eb9cf0c39ef1"
+            "url": "https://scoop-lemon.tari.xyz/hosted/exdupe/exdupe_v0.5.0.exe#/exdupe.exe",
+            "hash": "9f5af44138a74d12cca8c270eb7b27f806589ab09ffe5060a5df94aec651f6ce"
         }
     },
     "bin": "exdupe.exe"
