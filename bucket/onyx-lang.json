@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/onyx-lang/onyx/releases/download/v2611-beta/onyx-windows-wasmer-amd64.zip",
-            "hash": "8a174fee6ada1f40af9aa7adb065eb613579481abd6efa6fce72c27dc42377c6"
+            "hash": "b50dcb5ea924b045907bbacdfe88c5847bb9b6c8141aa8c78b56f8134cb78118"
         }
     },
     "extract_dir": "dist",
