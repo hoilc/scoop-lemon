@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://cosmo.zip/pub/cosmos/zip/cosmos-5.1.0.zip#/dl.zip.dontautoexpand",
-            "hash": "320dce19d6815d6ee90bf18263bf18dfb711754659b846f68486a89c34421854"
+            "hash": "564369cc9493e4b3317e649d8b6c00c55e4ed4e578fe635b997ea31bcffa43e4"
         }
     },
     "pre_install": "Expand-7zipArchive -Path \"$dir\\dl.zip.dontautoexpand\" -DestinationPath \"$dir\" -Removal -Switches '-snld20'",
