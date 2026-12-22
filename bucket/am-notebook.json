@@ -5,6 +5,7 @@
     "license": "Freeware",
     "url": "https://www.aignes.com/download/notesetup.exe",
     "hash": "57259328ca8b001050b6d9a77bac9fcdd36c2b2d841fe6b15d143f53536384d3",
+    "innosetup": true,
     "shortcuts": [
         [
             "notebook.exe",
