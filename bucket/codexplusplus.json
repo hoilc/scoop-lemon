@@ -13,10 +13,6 @@
         [
             "codex-plus-plus.exe",
             "Codex++"
-        ],
-        [
-            "codex-plus-plus-manager.exe",
-            "Codex++ Manager"
         ]
     ],
     "post_install": "Remove-Item \"$dir\\uninstall*\", \"$dir\\`$*\" -Force -Recurse -ErrorAction SilentlyContinue",
