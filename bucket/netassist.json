@@ -5,6 +5,7 @@
     "license": "Liteware",
     "url": "https://free.cmsoft.cn/download/cmsoft/assistant/netassist5.15.zip",
     "hash": "addc35bbc1fddd92a7bc672216e93c64686e514e410d5ab31c0b4e6ac8891885",
+    "pre_install": "Get-ChildItem \"$dir\" 'netassist?*.exe' | Select-Object -First 1 | Rename-Item -NewName 'NetAssist.exe'",
     "shortcuts": [
         [
             "NetAssist.exe",
