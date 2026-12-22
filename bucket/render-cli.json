@@ -1,20 +1,20 @@
 {
-    "version": "2.45.0",
+    "version": "2.46.0",
     "description": "The official command-line interface for Render cloud hosting platform",
     "homepage": "https://render.com/docs/cli",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/render-oss/cli/releases/download/v2.45.0/cli_2.45.0_windows_amd64.zip",
-            "hash": "ae4ce59870a7e0983a6c16d00d67f867cdafb6a32772d5a9d10175c7a4b75ec4"
+            "url": "https://github.com/render-oss/cli/releases/download/v2.46.0/cli_2.46.0_windows_amd64.zip",
+            "hash": "468420623cbf77de208026d26b0373e275192c89883d18cbb96bd01467e5e6db"
         },
         "32bit": {
-            "url": "https://github.com/render-oss/cli/releases/download/v2.45.0/cli_2.45.0_windows_386.zip",
-            "hash": "9991d3c3c2d2bfd111bd28ccbf68dab633b2a6e940d2380515e4db45bb63adc1"
+            "url": "https://github.com/render-oss/cli/releases/download/v2.46.0/cli_2.46.0_windows_386.zip",
+            "hash": "e34d66ede82a4f57e20ff65b5231a39b59ff50262c2f7d91a5849fa9f7b6e283"
         },
         "arm64": {
-            "url": "https://github.com/render-oss/cli/releases/download/v2.45.0/cli_2.45.0_windows_arm64.zip",
-            "hash": "dacad6477d7b7bf947033bc66c4b666b3032e58b77474c024428438c7ad053a9"
+            "url": "https://github.com/render-oss/cli/releases/download/v2.46.0/cli_2.46.0_windows_arm64.zip",
+            "hash": "eed12a23a9c9e55e59bc26543505a3c787da51189ff80ef21d2228dc865c6589"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'cli?*.exe' | Select-Object -First 1 | Rename-Item -NewName 'render.exe'",
