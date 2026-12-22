@@ -9,6 +9,7 @@
             "hash": "fadd4726aaae1bb197d004f5d493ff37228d049795ffe119f729bcba802016d4"
         }
     },
+    "extract_dir": "windows",
     "shortcuts": [
         [
             "chameleonultragui.exe",
