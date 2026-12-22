@@ -9,6 +9,7 @@
             "hash": "11a523fa6f13194ff09cc33eb81de7808b04497e1577017924e4a98bab631b6c"
         }
     },
+    "extract_dir": "$PLUGINSDIR\\payload",
     "shortcuts": [
         [
             "hypomux.exe",
