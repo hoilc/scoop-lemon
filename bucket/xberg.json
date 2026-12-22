@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/xberg-io/xberg/releases/download/v1.5.5/xberg-cli-x86_64-pc-windows-msvc.zip",
-            "hash": "007f2eb429d982bd1d5858ca5599c23f544bff922dc3e37996eb77e315be3d6b",
+            "hash": "2f5caa7ee73ddfc7123f454587ade2227759a80edbc194ef6adc49980d64d6f3",
             "extract_dir": "xberg-cli-x86_64-pc-windows-msvc"
         }
     },
