@@ -1,12 +1,12 @@
 {
-    "version": "0.6.0",
+    "version": "1.0.0+25",
     "description": "BeyondTranslate (formerly Biyi) is a fast, native-experience translation app, built with Flutter and Rust.",
     "homepage": "https://beyondtranslate.com/",
     "license": "Liteware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/beyondtranslate/beyondtranslate-ce/releases/download/v0.6.0/beyondtranslate-0.6.0+19-windows-setup.exe",
-            "hash": "c413ea8cd8a6ab0759b950c75592e05be2ae17edf808d713f2ed5b1bf83adf35"
+            "url": "https://github.com/beyondtranslate/beyondtranslate-ce/releases/download/v1.0.0+25/beyondtranslate-windows-x64-c4769ca43abdf766b5c071386eaf0130d9826b97fef9a79361dea81d84dd9428.exe",
+            "hash": "c4769ca43abdf766b5c071386eaf0130d9826b97fef9a79361dea81d84dd9428"
         }
     },
     "innosetup": true,
@@ -18,12 +18,12 @@
     ],
     "checkver": {
         "url": "https://api.github.com/repos/beyondtranslate/beyondtranslate-ce/releases/latest",
-        "regex": "beyondtranslate-([\\d.]+)\\+(?<build>\\d+)-windows"
+        "regex": "(?s)\"tag_name\":\\s*\"v(?<version>[\\d.]+\\+\\d+)\".*?beyondtranslate-windows-x64-(?<hash>[a-f0-9]{64})\\.exe"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/beyondtranslate/beyondtranslate-ce/releases/download/v$version/beyondtranslate-$version+$matchBuild-windows-setup.exe"
+                "url": "https://github.com/beyondtranslate/beyondtranslate-ce/releases/download/v$version/beyondtranslate-windows-x64-$matchHash.exe"
             }
         }
     }
