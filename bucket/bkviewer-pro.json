@@ -1,12 +1,12 @@
 {
-    "version": "9.2b",
+    "version": "9.3",
     "description": "(PRO版本)小巧精悍的数码照片浏览器",
     "homepage": "http://www.bykeer.com/app/bkviewer/index.php",
     "license": "Freeware",
     "architecture": {
         "64bit": {
             "url": "http://www.bykeer.com/app/bkviewer/bkviewer.pro.exe",
-            "hash": "76839f82af46a53b7910f2830e25e4e9f99c7564f0d2ce5e603edd09e8586495"
+            "hash": "889a5bb6a9ada3b91e250478c395d2de5099a4f4f41a27b60009d7203fde81bf"
         }
     },
     "bin": "bkviewer.pro.exe",
