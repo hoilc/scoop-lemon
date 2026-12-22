@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://ftp.vector.co.jp/79/20/2290/petaclone_v20261031_1.9.0.zip",
-            "hash": "48264f30a27960b043d941b5d1a4992dfb486b2e96117f70cb414ab028085302"
+            "hash": "49e2fe36a59cb86701e1443fde60d3cf8bba48f601e5c8f2d5adeb621ef0949e"
         }
     },
     "extract_dir": "Petaclone",
