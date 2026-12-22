@@ -1,16 +1,16 @@
 {
-    "version": "0.11.5",
+    "version": "0.11.6",
     "description": "A fast all-in-one toolkit that augments Node.js instead of replacing it.",
     "homepage": "https://nubjs.com",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nubjs/nub/releases/download/v0.11.5/nub-win32-x64.zip",
-            "hash": "95ea760dc3e9e8005291c288fc4aebd1fcdc0c9efee33636f02bc25b23ee320a"
+            "url": "https://github.com/nubjs/nub/releases/download/v0.11.6/nub-win32-x64.zip",
+            "hash": "0b9bb0197182b2323fc6d3b1e2bf36fa5224de1d767df48a258d2b6d203dbf39"
         },
         "arm64": {
-            "url": "https://github.com/nubjs/nub/releases/download/v0.11.5/nub-win32-arm64.zip",
-            "hash": "b52024abeab1fc5350cfc90ed1b049483b9bc92e2625cac29513bf42f20da183"
+            "url": "https://github.com/nubjs/nub/releases/download/v0.11.6/nub-win32-arm64.zip",
+            "hash": "cd7da7aa50da693695bf6bc741b28e4435d392e72fabc5439824ab6a27fada95"
         }
     },
     "pre_install": "if (!(Test-Path \"$dir\\bin\\nubx.exe\")) { Copy-Item \"$dir\\bin\\nub.exe\" \"$dir\\bin\\nubx.exe\" -ErrorAction SilentlyContinue }",
