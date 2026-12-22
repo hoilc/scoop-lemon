@@ -5,11 +5,11 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Class-Widgets/Class-Widgets/releases/download/1.2.0.5/ClassWidgets-Windows-x64_21400908131.zip",
+            "url": "https://github.com/Class-Widgets/Class-Widgets/releases/download/1.2.0.5/ClassWidgets-Windows-x64.zip",
             "hash": "3207fcd3342367554207c5ca6242912fac860fff6ab61dc9c61fdc5bce414092"
         },
         "32bit": {
-            "url": "https://github.com/Class-Widgets/Class-Widgets/releases/download/1.2.0.5/ClassWidgets-Windows-x86_21400908131.zip",
+            "url": "https://github.com/Class-Widgets/Class-Widgets/releases/download/1.2.0.5/ClassWidgets-Windows-x86.zip",
             "hash": "f3cec110bf888ca51ec309a0b41784bff37398b0911c9d9f7aed0e8f4cbe3ba5"
         }
     },
@@ -29,15 +29,15 @@
     "post_install": "if (!(Test-Path \"$persist_dir\\config\\config.ini\")) { Set-Content -Encoding ASCII -Path \"$dir\\config\\config.ini\" -Value '[Version]','auto_check_update = 0', '[Other]','initialstartup = 0' }",
     "checkver": {
         "url": "https://github.com/Class-Widgets/Class-Widgets/releases.atom",
-        "regex": "(?sm)Repository/\\d+/([\\d.]+).*?ClassWidgets-Windows-x64_(?<build>\\d+).zip"
+        "regex": "(?sm)Repository/\\d+/([\\d.]+).*?ClassWidgets-Windows-x64\\.zip"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/Class-Widgets/Class-Widgets/releases/download/$version/ClassWidgets-Windows-x64_$matchBuild.zip"
+                "url": "https://github.com/Class-Widgets/Class-Widgets/releases/download/$version/ClassWidgets-Windows-x64.zip"
             },
             "32bit": {
-                "url": "https://github.com/Class-Widgets/Class-Widgets/releases/download/$version/ClassWidgets-Windows-x86_$matchBuild.zip"
+                "url": "https://github.com/Class-Widgets/Class-Widgets/releases/download/$version/ClassWidgets-Windows-x86.zip"
             }
         }
     }
