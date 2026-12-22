@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/opcr-io/policy/releases/download/v0.4.7/policy_windows_amd64.zip",
-            "hash": "4a7f466e8f69fd1049f7a3432202598163ef3caee0ce5bb45cfaebc1e8f85a22"
+            "hash": "b8081868cd7088c9cff545dfd9a04a60502eefc1360706b1407813f99f049f59"
         }
     },
     "bin": "policy.exe",
