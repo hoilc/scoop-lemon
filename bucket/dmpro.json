@@ -4,7 +4,7 @@
     "homepage": "https://cy-email.com/",
     "license": "Shareware",
     "url": "https://download.cy-email.cn/dmpro_setup6.26.12.16.exe",
-    "hash": "d0b5662e7a74bdbb471f12e2729594086d75703e2eb1badc5212bc9250b6a685",
+    "hash": "997f1026b8e6b424dd1f08c3543b3179dfd53615b4f4677c863d07d0134189e1",
     "innosetup": true,
     "persist": "User",
     "shortcuts": [
