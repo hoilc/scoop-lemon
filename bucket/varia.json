@@ -3,10 +3,11 @@
     "description": "A download manager for files, torrents and videos.",
     "homepage": "https://giantpinkrobots.github.io/varia/",
     "license": "MPL-2.0",
+    "innosetup": true,
     "architecture": {
         "64bit": {
-            "url": "https://github.com/giantpinkrobots/varia/releases/download/v2026.11.16/varia-windows-portable-amd64.zip",
-            "hash": "0d41e6d6b8d68ef8f06af64dff34458371f6e722d11c5bfa13f0d8e371b689c7"
+            "url": "https://github.com/giantpinkrobots/varia/releases/download/v2026.11.16/varia-windows-setup-amd64.exe",
+            "hash": "663eaa443e087bbbbed8c97386e620de5d15cc98b79e50801e8a3d62322bde41"
         }
     },
     "shortcuts": [
@@ -15,6 +16,7 @@
             "Varia"
         ]
     ],
+    "post_install": "Remove-Item \"$dir\\updater-function-enabled\" -Force -ErrorAction SilentlyContinue",
     "notes": "Varia is NOT portable.",
     "checkver": {
         "url": "https://github.com/giantpinkrobots/varia/releases.atom",
@@ -23,7 +25,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/giantpinkrobots/varia/releases/download/v$version/varia-windows-portable-amd64.zip"
+                "url": "https://github.com/giantpinkrobots/varia/releases/download/v$version/varia-windows-setup-amd64.exe"
             }
         }
     }
