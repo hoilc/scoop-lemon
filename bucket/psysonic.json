@@ -3,9 +3,10 @@
     "description": "A gorgeous, modern, and blazing fast Navidrome desktop client.",
     "homepage": "https://www.psysonic.de/",
     "license": "GPL-3.0-or-later",
+    "innosetup": true,
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Psychotoxical/psysonic/releases/download/app-v1.57.0/Psysonic_1.57.0_x64-setup.exe#/dl.7z",
+            "url": "https://github.com/Psychotoxical/psysonic/releases/download/app-v1.57.0/Psysonic_1.57.0_x64-setup.exe",
             "hash": "30baf93583270e59a25904cd0d530765f24862be4724e39382b7ac06125686ca"
         }
     },
@@ -28,7 +29,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/Psychotoxical/psysonic/releases/download/app-v$version/Psysonic_$version_x64-setup.exe#/dl.7z"
+                "url": "https://github.com/Psychotoxical/psysonic/releases/download/app-v$version/Psysonic_$version_x64-setup.exe"
             }
         }
     }
