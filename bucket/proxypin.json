@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/wanghongenpin/proxypin/releases/download/v1.4.2/proxypin-windows-1.4.2.zip",
-            "hash": "df420caeb8567620ac3b39c26c0191fd98a2215830ece9330b420bf44cba91dd"
+            "hash": "59b2e9cbc7ac6722f4825c8c22f756b011fb04a3401194e095a05623c8d50153"
         }
     },
     "shortcuts": [
