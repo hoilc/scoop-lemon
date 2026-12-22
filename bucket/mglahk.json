@@ -1,5 +1,5 @@
 {
-    "version": "2.00",
+    "version": "2.01",
     "description": "MouseGestureL.ahk is a general-purpose mouse gesture software.",
     "homepage": "https://github.com/pyonky/MouseGestureL.ahk",
     "license": "GPL-3.0-only",
@@ -11,8 +11,8 @@
             "pre_install": "Copy-Item \"$dir\\AutoHotkey\\AutoHotkey32.exe\" \"$dir\\MouseGestureL.exe\" | Out-Null"
         }
     },
-    "url": "https://github.com/pyonky/MouseGestureL.ahk/releases/download/v2.00/MouseGestureL_2.00.zip",
-    "hash": "e4dd9b6ce6d2616b98d496d04a967ae09b8b9ad2f3b43b0dce63b1dd54ef31e3",
+    "url": "https://github.com/pyonky/MouseGestureL.ahk/releases/download/v2.01/MouseGestureL_2.01.zip",
+    "hash": "a25eedddd41de53d9ab541e75cf0ba7587b3fc42e7220bf70fadbac8fa67abaf",
     "persist": [
         "Config",
         "Plugins"
