@@ -1,12 +1,12 @@
 {
-    "version": "1.6.2",
+    "version": "1.6.3",
     "description": "An Active Directory security-assessment toolkit in Rust with PingCastle-class audit and authorized red-team validation.",
     "homepage": "https://github.com/icedracon/adhammer",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/icedracon/adhammer/releases/download/v1.6.2/adhammer-x86_64-pc-windows-msvc.exe#/adhammer.exe",
-            "hash": "66d48b409dc060cb833a287f65bcdc91d661cac2dd7fd75905d5622b7301ff19"
+            "url": "https://github.com/icedracon/adhammer/releases/download/v1.6.3/adhammer-x86_64-pc-windows-msvc.exe#/adhammer.exe",
+            "hash": "892454ab729f6743ee5789d1ac1c561623b1fdd0b882dc8f924f1815f2d0fc56"
         }
     },
     "bin": "adhammer.exe",
