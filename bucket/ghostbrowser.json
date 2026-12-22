@@ -1,12 +1,12 @@
 {
-    "version": "2.4.1.2",
+    "version": "2.5.2.1",
     "description": "Ghost Browser helps you focus on the task at hand and get stuff done in a private clutter free environment.",
     "homepage": "https://ghostbrowser.com/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://downloads.ghostbrowser.com/GhostBrowser-2.4.1.2_x64.exe#/dl.7z",
-            "hash": "63f82d889c4ac11104cadd1f0d0d1354bbf9ca2b83ac56df62568c14edc67bd2"
+            "url": "https://downloads.ghostbrowser.com/GhostBrowser-2.5.2.1_x64.exe#/dl.7z",
+            "hash": "7814ba8eb96b32d758cc27ebb163cb0bcb9a541572c21ea146d69245296098e0"
         }
     },
     "installer": {
