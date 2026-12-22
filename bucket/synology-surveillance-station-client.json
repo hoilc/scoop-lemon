@@ -11,7 +11,7 @@
     },
     "shortcuts": [
         [
-            "Synology Surveillance Station Client.exe",
+            "bin\\Synology Surveillance Station Client.exe",
             "Synology Surveillance Station Client"
         ]
     ],
