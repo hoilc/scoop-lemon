@@ -15,7 +15,6 @@
     },
     "bin": [
         "fuc.exe",
-        "fuc-quite.exe",
         "fus.exe"
     ],
     "checkver": {
