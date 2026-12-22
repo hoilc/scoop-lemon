@@ -4,7 +4,7 @@
     "homepage": "https://www.cross-plus-a.com/btext.htm",
     "license": "Freeware",
     "url": "https://www.cross-plus-a.com/blb2txt.zip",
-    "hash": "97a6bbc2212da912914f3075a9d94cf91752891a2905da6290f28b55507a42db",
+    "hash": "1e4954fb8a934a53d8228219fd457336e18fed1fb463b4f04c12e71346359e04",
     "bin": "blb2txt.exe",
     "checkver": {
         "url": "https://www.cross-plus-a.com/blb2txt/changelog.txt",
