@@ -1,5 +1,5 @@
 {
-    "version": "X3.2.0",
+    "version": "X4.0.0",
     "description": "A free Desktop Mate alternative with a lightweight interface and custom VRM support, though with more features.",
     "homepage": "https://github.com/shinyflvre/Mate-Engine",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/shinyflvre/Mate-Engine/releases/download/Public-Release-X3.2.0/Public.Release.X3.2.0.zip",
-            "hash": "2a22db853d411146e05228583e1045eb2fe42e1f4dee90a8f78a28eb0eedf8fe"
+            "url": "https://github.com/shinyflvre/Mate-Engine/releases/download/Public-Release-X4.0.0/MateEngine.x4.0.zip",
+            "hash": "4073397f7f29aefc5672e3a62c959a61cd44f8fe9c13ab8ce6de2f016e3ad534"
         }
     },
     "shortcuts": [
@@ -33,7 +33,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/shinyflvre/Mate-Engine/releases/download/Public-Release-$version/Public.Release.$version.zip"
+                "url": "https://github.com/shinyflvre/Mate-Engine/releases/download/Public-Release-$version/MateEngine.x4.0.zip"
             }
         }
     }
