@@ -1,11 +1,11 @@
 {
-    "version": "16.5.9",
+    "version": "16.5.11",
     "description": "An interactive viewer for chemical structures in 3D with features for chemicals, crystals, materials and biomolecules.",
     "homepage": "http://jmol.sourceforge.net/",
     "license": "LGPL-2.0-only",
-    "url": "https://sourceforge.net/projects/jmol/files/Jmol/Version%2016.5/Jmol-16.5.9/Jmol-16.5.9-binary.zip",
-    "hash": "sha1:cce2274eddadd65aa19fcdbcf3304dc73faa0205",
-    "extract_dir": "jmol-16.5.9",
+    "url": "https://sourceforge.net/projects/jmol/files/Jmol/Version%2016.5/Jmol-16.5.11/Jmol-16.5.11-binary.zip",
+    "hash": "sha1:709c640521360c24f9ac5e7b3a06c1913913cbbd",
+    "extract_dir": "jmol-16.5.11",
     "pre_install": [
         "Set-Content -Encoding ASCII -Path \"$dir\\JmolData.bat\" -Value \"@java -jar `\"%~dp0JmolData.jar`\" %*\"",
         "Set-Content -Encoding ASCII -Path \"$dir\\Jmol.bat\" -Value \"@set JMOL_HOME=$dir\", '@start javaw.exe -Xmx512m -jar \"%~dp0Jmol.jar\"'",
