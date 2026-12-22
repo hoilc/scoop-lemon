@@ -1,12 +1,12 @@
 {
-    "version": "2868",
+    "version": "2880",
     "description": "(Nightly Build) A graphical file compression/decompression utility developed by KDE.",
     "homepage": "https://apps.kde.org/ark/",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/utilities/ark/master/windows/ark-master-2868-windows-cl-msvc2026-x86_64.7z",
-            "hash": "886cf8655d4dd125d80b60d3be1359a4e85b4bcf1607e861c08dc6e42b01b04a"
+            "url": "https://cdn.kde.org/ci-builds/utilities/ark/master/windows/ark-master-2880-windows-cl-msvc2026-x86_64.7z",
+            "hash": "2e38911c7799b3b263b4d249fbc4a3ea02f2b9155c6e67923486220058964f69"
         }
     },
     "shortcuts": [
