@@ -1,12 +1,12 @@
 {
-    "version": "2.6",
+    "version": "2.6.20260914",
     "description": "PC端语音输入工具，离线识别，高准确率、低延迟，支持热词、LLM润色。按住CapsLock或鼠标侧键X2说话，松开自动上屏",
     "homepage": "https://github.com/HaujetZhao/CapsWriter-Offline",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/HaujetZhao/CapsWriter-Offline/releases/download/v2.6/CapsWriter-Offline-20260531.zip",
-            "hash": "a4ddb46c06ecaef88d3305ca95018458fb9c3f672e8daf80ee3753f6c5355389"
+            "url": "https://github.com/HaujetZhao/CapsWriter-Offline/releases/download/v2.6/CapsWriter-Offline-20260914.zip",
+            "hash": "40a46100e2b221ed487d85aa923a38f8f722090bf1fa86975b701baceafbb6f4"
         }
     },
     "extract_dir": "CapsWriter-Offline",
@@ -53,12 +53,13 @@
     },
     "checkver": {
         "url": "https://api.github.com/repos/HaujetZhao/CapsWriter-Offline/releases/latest",
-        "regex": "/releases/download/v([\\d.]+)/CapsWriter-Offline-(?<date>\\d+)\\.zip"
+        "regex": "/releases/download/v(?<version>[\\d.]+)/CapsWriter-Offline-(?<date>\\d+)\\.zip",
+        "replace": "${version}.${date}"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/HaujetZhao/CapsWriter-Offline/releases/download/v$version/CapsWriter-Offline-$matchDate.zip"
+                "url": "https://github.com/HaujetZhao/CapsWriter-Offline/releases/download/v$matchVersion/CapsWriter-Offline-$matchDate.zip"
             }
         }
     }
