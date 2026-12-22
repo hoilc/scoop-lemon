@@ -1,5 +1,5 @@
 {
-    "version": "2026.12.21.1",
+    "version": "2026.12.22.1",
     "description": "A multi platform (Linux/Mac OS X/Windows) Qt based frontend for a bunch of other tools which can convert nearly every input to x265/x264/Xvid/VP8 + ac3/ogg/mp3/aac/flac inside an mp4/m2ts/mkv/webm container, a Blu-ray or an AVCHD structure.",
     "homepage": "http://www.selur.de/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://www.selur.de/files/hybrid_downloads/Hybrid_2026.12.21.1_SETUP.exe",
-            "hash": "d48f835eed8966e5475701702105f8bb318cdfb6b4307f59a70f4d53e059ede2"
+            "url": "https://www.selur.de/files/hybrid_downloads/Hybrid_2026.12.22.1_SETUP.exe",
+            "hash": "f4b95ef6144da33c68dfc00f395a65e2ea7af2cfdd57e1cce6e46b229bc6e923"
         }
     },
     "innosetup": true,
