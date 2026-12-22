@@ -1,13 +1,13 @@
 {
-    "version": "42.5",
+    "version": "46.3",
     "description": "An image viewer that allows you to view images of folders and compressed files as if you read books.",
-    "homepage": "https://bitbucket.org/neelabo/neeview/wiki/Home",
+    "homepage": "https://github.com/neelabo/NeeView",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://bitbucket.org/neelabo/neeview/downloads/NeeView42.5.zip",
-            "extract_dir": "NeeView42.5",
-            "hash": "5c29f64f648e6809f9f883553b7a7f9b9f2874ede0337e2c03458fdafc774c8f"
+            "url": "https://github.com/neelabo/NeeView/releases/download/46.3/NeeView46.3.zip",
+            "extract_dir": "NeeView46.3",
+            "hash": "db690747c06c8e2f4873f58335d47a325b97273e734365fdbd06922d5fe0ba72"
         }
     },
     "bin": "NeeView.exe",
@@ -19,13 +19,12 @@
     ],
     "persist": "Profile",
     "checkver": {
-        "url": "https://api.bitbucket.org/2.0/repositories/neelabo/neeview/refs/tags?sort=-target.date",
-        "jsonpath": "$.values[0].name"
+        "github": "https://github.com/neelabo/NeeView"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://bitbucket.org/neelabo/neeview/downloads/NeeView$version.zip",
+                "url": "https://github.com/neelabo/NeeView/releases/download/$version/NeeView$version.zip",
                 "extract_dir": "NeeView$version"
             }
         }
