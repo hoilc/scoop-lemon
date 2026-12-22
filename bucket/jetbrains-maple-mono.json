@@ -4,7 +4,7 @@
     "homepage": "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono",
     "license": "OFL-1.1",
     "url": "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono/releases/download/1.2304.79/JetBrainsMapleMono-XX-XX-XX-XX.zip",
-    "hash": "f06e73dbfc4fc6cfcbf8950dc7793c25ca618615a1994f7b307ecb0809fe3004",
+    "hash": "2beff6fddda57239eb85e87e2e6b0b8fc2d1e2de377a3e1b3404ae0608a9ea6d",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono/releases/download/$version/JetBrainsMapleMono-XX-XX-XX-XX.zip"
