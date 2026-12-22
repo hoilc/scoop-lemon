@@ -9,9 +9,10 @@
             "hash": "c07e641d2e2fbae8b1c3bbcba7a608836598fba9f79465ae22204308a08d162d"
         }
     },
+    "extract_dir": "FlyoobeApp",
     "shortcuts": [
         [
-            "FlyOOBE.exe",
+            "Flyoobe.exe",
             "FlyOOBE"
         ]
     ],
