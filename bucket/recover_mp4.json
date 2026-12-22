@@ -4,7 +4,7 @@
     "homepage": "https://www.videohelp.com/software/recover-mp4-to-h264",
     "license": "Freeware",
     "url": "https://www.videohelp.com/download/recover_mp4_192.zip",
-    "hash": "087272bc24b94d633d52feb701241f66e51a49a556efe5ee1c2380c59315d6a2",
+    "hash": "bccbc8a6f0d5ef7d72564dce4f4aa059738be985598502114bb389f60f284247",
     "architecture": {
         "64bit": {
             "pre_install": "Remove-Item -Force \"$dir\\recover_mp4_x86.exe\""
