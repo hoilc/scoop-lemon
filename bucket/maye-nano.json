@@ -6,6 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/25H/MayeNano/releases/download/7.3.0.261208/MayeNano-7.3.0.261208.zip",
+            "extract_dir": "MayeNano-7.3.0.261208",
             "hash": "03e8e977cfdd55500e96f62337a83f2a0ca9aa1a0e71768a7a620edbff9dbe93"
         }
     },
@@ -24,7 +25,8 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/25H/MayeNano/releases/download/$version/MayeNano-$version.zip"
+                "url": "https://github.com/25H/MayeNano/releases/download/$version/MayeNano-$version.zip",
+                "extract_dir": "MayeNano-$version"
             }
         }
     }
