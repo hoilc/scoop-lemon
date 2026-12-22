@@ -1,13 +1,13 @@
 {
-    "version": "2.16.5",
+    "version": "2.16.6",
     "description": "A digital painting software that is widely suitable for beginners to advanced users.",
     "homepage": "https://firealpaca.com/",
     "license": "Freeware",
     "architecture": {
         "64bit": {
             "url": "https://firealpaca.com/download/win64_zip#/dl.zip",
-            "hash": "7a0418cd81ba240c51b68a81b05a1a20f9fdc5ef385929d0dda13335d1dea6d8",
-            "extract_dir": "FireAlpacaWin64_2_16_5"
+            "hash": "fbebeb6715373ea035231b234e9cac1a6830a88ce6924a2a9a28e02ebe1c5555",
+            "extract_dir": "FireAlpacaWin64_2_16_6"
         }
     },
     "bin": "FireAlpaca.exe",
