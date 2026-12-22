@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/ComicSparks/wax/releases/download/v1.3.21/wax-v1.3.21-windows-x86_64.zip",
-            "hash": "39337b254d7f3bddb9e74de363193cbd25060a39f6827359e1c998b11f9bc05a"
+            "hash": "acd89ba2ce2428b75a9f5e746650c0101b3005b23ff708c8ee9b076e723a2d43"
         }
     },
     "shortcuts": [
