@@ -7,7 +7,7 @@
         "64bit": {
             "url": "https://github.com/otfried/ipe/releases/download/7.3.2/ipe-7.3.2-win64.zip",
             "extract_dir": "ipe-7.3.2",
-            "hash": "87902c712d0addabc74c22b9a36be6d6ec8a6223538f12703c44a8a5282c6228"
+            "hash": "72bdcb24c6e7e441639ca17a498bf2f1e0474305ba7e9e06a6bc6986b697eb53"
         }
     },
     "bin": [
