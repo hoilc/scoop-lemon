@@ -1,16 +1,16 @@
 {
-    "version": "0.31.1",
+    "version": "0.32.0",
     "description": "Review/Check GGUF files and estimate the memory usage and maximum tokens per second.",
     "homepage": "https://github.com/gpustack/gguf-parser-go",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gpustack/gguf-parser-go/releases/download/v0.31.1/gguf-parser-windows-amd64.exe#/gguf-parser.exe",
-            "hash": "654ddda4fa332f428b92585ca496d811bbbc45cb6f41ff095bc8d0e967aa3cad"
+            "url": "https://github.com/gpustack/gguf-parser-go/releases/download/v0.32.0/gguf-parser-windows-amd64.exe#/gguf-parser.exe",
+            "hash": "ebbcb5454ebc163322f4bd02a4a3673feb5729b2016d383d5e6b66b7973e2c4e"
         },
         "arm64": {
-            "url": "https://github.com/gpustack/gguf-parser-go/releases/download/v0.31.1/gguf-parser-windows-arm64.exe#/gguf-parser.exe",
-            "hash": "cc8c1efcd0a77f9f9a6185cb095b89e487a24a4224267c1dd30aa153cdc4329c"
+            "url": "https://github.com/gpustack/gguf-parser-go/releases/download/v0.32.0/gguf-parser-windows-arm64.exe#/gguf-parser.exe",
+            "hash": "72ef83a355c857c775b038012aa7625e08a2ef11caac7969fcdb080dd9c1eba6"
         }
     },
     "bin": "gguf-parser.exe",
