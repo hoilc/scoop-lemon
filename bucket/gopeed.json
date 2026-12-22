@@ -9,13 +9,16 @@
             "hash": "db6c7a282a8eb8f2a0b918a8d87cff9354e474f0aa5a4b243e122b96cbede4da"
         }
     },
+    "pre_install": [
+        "if (!(Test-Path \"$persist_dir\\gopeed.db\")) { Set-Content -Encoding ASCII -Path \"$dir\\gopeed.db\" -Value $null }",
+        "Get-ChildItem \"$dir\" 'Gopeed-*-windows-amd64.exe' | Select-Object -First 1 | Rename-Item -NewName 'gopeed.exe'"
+    ],
     "shortcuts": [
         [
             "gopeed.exe",
             "Gopeed"
         ]
     ],
-    "pre_install": "if (!(Test-Path \"$persist_dir\\gopeed.db\")) { Set-Content -Encoding ASCII -Path \"$dir\\gopeed.db\" -Value $null }",
     "persist": "gopeed.db",
     "checkver": "github",
     "autoupdate": {
