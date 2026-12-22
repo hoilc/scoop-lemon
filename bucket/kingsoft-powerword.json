@@ -1,23 +1,23 @@
 {
-    "##": "#updateManually",
-    "version": "2024.11.7.0",
+    "version": "12.0.8",
     "description": "金山词霸是一款准确、便捷的查词翻译软件",
     "homepage": "https://cp.iciba.com/",
     "license": "Proprietary",
-    "url": "https://download.iciba.com/pc/personal2016/PowerWord.800.12012.exe#/dl.exe",
+    "url": "https://download.iciba.com/pc/personal2016/flutter/ciba_windows_12.0.8_408_setup.exe",
     "hash": "65501713a4c7d73f7c84c91cc82581403192ea9350d88534c542656b0f455497",
-    "installer": {
-        "script": [
-            "Expand-7zipArchive -Path \"$dir\\dl.exe\" -DestinationPath \"$dir\" -Removal -Switches '-t# *.7z'",
-            "Get-ChildItem \"$dir\" '*.7z' | Sort-Object Length -Descending | Select-Object -First 1 -ExpandProperty FullName | Expand-7zipArchive -DestinationPath \"$dir\" -Removal"
-        ]
-    },
-    "post_install": "Remove-Item \"$dir\\pwupdater.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
+    "innosetup": true,
     "notes": "KingSoft PowerWord is NOT portable.",
     "shortcuts": [
         [
-            "PowerWord.exe",
+            "Ciba.exe",
             "金山词霸"
         ]
-    ]
+    ],
+    "checkver": {
+        "url": "https://report2.iciba.com/report/pc/versionUpdate2?version=12.0.8",
+        "regex": "ciba_windows_([\\d.]+)_(?<build>\\d+)_setup\\.exe"
+    },
+    "autoupdate": {
+        "url": "https://download.iciba.com/pc/personal2016/flutter/ciba_windows_$version_$matchBuild_setup.exe"
+    }
 }
