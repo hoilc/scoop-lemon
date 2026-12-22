@@ -5,7 +5,7 @@
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.spline.design/_assets/Spline-0.20.48.win.exe#/dl.7z",
+            "url": "https://s3.us-east-1.amazonaws.com/updater.spline.design/Spline-0.20.48.win.exe#/dl.7z",
             "hash": "sha512:8d2d7e5a12382fcb2e8baffdd0304d7457f0abbd77c6d7cad674d04d74f628b36de91143d31c867a90b10dda6cbb008fdd930b6b024c3e7e136898153eea7dcd",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
@@ -35,7 +35,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://cdn.spline.design/_assets/Spline-$version.win.exe#/dl.7z"
+                "url": "https://s3.us-east-1.amazonaws.com/updater.spline.design/Spline-$version.win.exe#/dl.7z"
             }
         },
         "hash": {
