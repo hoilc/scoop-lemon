@@ -1,16 +1,16 @@
 {
-    "version": "0.32.6",
+    "version": "0.32.7",
     "description": "An MCP server that exposes OpenAPI definition endpoints as MCP tools.",
     "homepage": "https://gitlab.com/lx-industries/rmcp-openapi",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/rmcp-openapi-server-0.32.6/rmcp-openapi-server-0.32.6-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "81f5f71075d57af8b1ce1e82e1db68bbb0019b7de20b4b68be268f21240fa5c9"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/rmcp-openapi-server-0.32.7/rmcp-openapi-server-0.32.7-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "b29ae63a8b059f265e0fc874330f323c74e6f21e85b0245e38d3feaf6a0b7d2e"
         },
         "arm64": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/rmcp-openapi-server-0.32.6/rmcp-openapi-server-0.32.6-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "80ebb09ca04ca62710fbc7f56e869748d55e78d5758af6bb60468c1ae13a45fb"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/rmcp-openapi-server-0.32.7/rmcp-openapi-server-0.32.7-aarch64-pc-windows-msvc.tar.gz",
+            "hash": "beb17c4c9c61aab7a167d9c45d3afef9991b92e5f84294c905e2f9bb5d7446e3"
         }
     },
     "bin": "rmcp-openapi-server.exe",
