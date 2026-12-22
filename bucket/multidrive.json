@@ -5,7 +5,7 @@
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://dl.atola.com/multidrive/MultiDrive_2.0.zip",
+            "url": "https://github.com/atola-technology/multidrive/releases/download/v2.0/MultiDrive_2.0.zip",
             "hash": "f43a68ad11e11f94cd75953c6a51446c1b7cb2190e39c5dc16b9f152a0216831"
         }
     },
@@ -18,14 +18,11 @@
         ]
     ],
     "post_install": "Remove-Item \"$dir\\mdupdater.exe\" -Force -ErrorAction SilentlyContinue",
-    "checkver": {
-        "url": "https://multidrive.io/download",
-        "regex": "MultiDrive_([\\d.]+).zip"
-    },
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://dl.atola.com/multidrive/MultiDrive_$version.zip"
+                "url": "https://github.com/atola-technology/multidrive/releases/download/v$version/MultiDrive_$version.zip"
             }
         }
     }
