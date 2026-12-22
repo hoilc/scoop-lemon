@@ -1,23 +1,24 @@
 {
     "version": "2.4.3",
     "description": "Qmmp (Qt-based Multimedia Player) is an audio-player whose user interface is similar to winamp or xmms.",
-    "homepage": "http://qmmp.ylsoftware.com/",
+    "homepage": "https://qmmp.ylsoftware.com/",
     "license": "GPL-2.0-only",
-    "url": "http://qmmp.ylsoftware.com/files/windows/2.4/qmmp-2.4.3-win32.exe#/dl.7z",
+    "url": "https://qmmp.ylsoftware.com/files/windows/2.4/qmmp-2.4.3-win32.exe#/dl.7z",
     "hash": "6e5ea0f79c525dfc4930a42343c29b2e1ef3e0d3fba5deb6896e534f4583c254",
+    "pre_install": "if (!(Test-Path \"$dir\\qmmp_portable.txt\")) { Set-Content -Encoding ASCII -Path \"$dir\\qmmp_portable.txt\" -Value $null }",
     "shortcuts": [
         [
-            "qmmp.exe",
+            "bin\\qmmp.exe",
             "Qmmp"
         ]
     ],
-    "pre_install": "if (!(Test-Path \"$dir\\qmmp_portable.txt\")) { Set-Content -Encoding ASCII -Path \"$dir\\qmmp_portable.txt\" -Value $null }",
-    "persist": ".qmmp",
+    "persist": "bin\\.qmmp",
+    "post_install": "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
     "checkver": {
-        "url": "http://qmmp.ylsoftware.com/downloads.php",
+        "url": "https://qmmp.ylsoftware.com/downloads.php",
         "regex": "qmmp-([\\d.]+).tar.bz2"
     },
     "autoupdate": {
-        "url": "http://qmmp.ylsoftware.com/files/windows/$majorVersion.$minorVersion/qmmp-$version-win32.exe#/dl.7z"
+        "url": "https://qmmp.ylsoftware.com/files/windows/$majorVersion.$minorVersion/qmmp-$version-win32.exe#/dl.7z"
     }
 }
