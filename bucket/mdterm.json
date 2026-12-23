@@ -1,16 +1,16 @@
 {
-    "version": "2.0.0",
+    "version": "2.5.0",
     "description": "A terminal-based Markdown viewer written in Rust with syntax highlighting, styled formatting, and interactive navigation.",
     "homepage": "https://github.com/bahdotsh/mdterm",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bahdotsh/mdterm/releases/download/v2.0.0/mdterm-x86_64-pc-windows-msvc.zip",
-            "hash": "b3e90f0c7ad589c399991d54027a89a15e8e3e560e93d7254c0b75280a690836"
+            "url": "https://github.com/bahdotsh/mdterm/releases/download/v2.5.0/mdterm-x86_64-pc-windows-msvc.zip",
+            "hash": "5d04d0dc7efa9b2862b3a9db25542725e545df836bdef224f66653b55858bc64"
         },
         "arm64": {
-            "url": "https://github.com/bahdotsh/mdterm/releases/download/v2.0.0/mdterm-aarch64-pc-windows-msvc.zip",
-            "hash": "63e7340902b05f19b69c578751988bdf7a549a684dea9ac7d25f8da55e465654"
+            "url": "https://github.com/bahdotsh/mdterm/releases/download/v2.5.0/mdterm-aarch64-pc-windows-msvc.zip",
+            "hash": "6f8f10ede933c2ed97a9c9ef5374bbdbca9a0acae69050c6a70dc463b5c9f33b"
         }
     },
     "bin": "mdterm.exe",
