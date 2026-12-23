@@ -11,6 +11,9 @@ jobs:
     name: Excavate
     runs-on: windows-latest
     timeout-minutes: 60
+    permissions:
+      contents: read
+      issues: write
     steps:
     - uses: actions/checkout@v7
       with:
@@ -31,7 +34,15 @@ jobs:
         CHECK_END_TIME: '03:00'
         CHECK_BLACKLIST: ${{ vars.DAILY_CHECK_ALWAYS_BLACKLIST }}
         CHECK_ALWAYS_MANIFESTS: ${{ vars.DAILY_CHECK_ALWAYS_MANIFESTS }}
+    - name: Load acknowledged failures
+      id: failure-tracker
+      if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+      shell: pwsh
+      run: bin/excavator-issues.ps1 -Mode Prepare
+      env:
+        GH_TOKEN: ${{ github.token }}
     - name: Excavate
+      id: excavate
       uses: ScoopInstaller/Scoop-GithubActions@main
       env:
         USER_EMAIL: hoilc@foxmail.com
@@ -42,6 +53,16 @@ jobs:
         SCOOP_BRANCH: 'release-v0.5.2-throttle'
         THROW_ERROR: '0'
         SPECIAL_SNOWFLAKES: ${{ steps.check-manifests-without-version-vars.outputs.manifestsWithoutVersion }}
+        SCOOP_CHECKVER_SKIP_FILE: ${{ steps.failure-tracker.outputs.skip-file }}
+        SCOOP_CHECKVER_ERRORS_FILE: ${{ steps.failure-tracker.outputs.errors-file }}
+    - name: Record manifest failures
+      if: ${{ !cancelled() && steps.failure-tracker.outcome == 'success' && steps.excavate.outcome != 'skipped' }}
+      shell: pwsh
+      run: bin/excavator-issues.ps1 -Mode Publish
+      env:
+        GH_TOKEN: ${{ github.token }}
+        EXCAVATOR_STATE_DIR: ${{ steps.failure-tracker.outputs.state-dir }}
+        EXCAVATOR_OUTCOME: ${{ steps.excavate.outcome }}
     - name: Show rate limit for GitHub API (After)
       shell: powershell
       run: |
