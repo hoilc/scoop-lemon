@@ -1,5 +1,5 @@
 {
-    "version": "1.5.6",
+    "version": "1.5.7",
     "description": "An advanced scientific programmable calculator, based on Free42.",
     "homepage": "https://thomasokken.com/plus42/",
     "license": "MIT",
@@ -7,12 +7,12 @@
         "64bit": {
             "url": "https://thomasokken.com/plus42/download/Plus42Windows.zip",
             "extract_dir": "Plus42Windows",
-            "hash": "fd59cf4b51336caa61ff20e5b72aa4fd13bac24cf2afdb0d1931fce8c84711c6"
+            "hash": "58c99b48e452111c2ee6a278aecdf224ae8722a71803ccabfebe3dd8536ccbba"
         },
         "32bit": {
             "url": "https://thomasokken.com/plus42/download/Plus42Windows-32bit.zip",
             "extract_dir": "Plus42Windows-32bit",
-            "hash": "0268051c09a55740e74477851db91d5aff035858511960ecbffb1ba2f3381bf9"
+            "hash": "d12e4a88156273a3e606d3019f4e7b934e95fc9ca4e970c1df629479428ba0e0"
         }
     },
     "shortcuts": [
