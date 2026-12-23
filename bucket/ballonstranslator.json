@@ -1,13 +1,13 @@
 {
-    "version": "1.5.27",
+    "version": "1.5.28",
     "description": "深度学习辅助漫画翻译工具, 支持一键机翻和简单的图像/文本编辑 | Yet another computer-aided comic/manga translation tool powered by deeplearning.",
     "homepage": "https://github.com/dmMaze/BallonsTranslator",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dmMaze/BallonsTranslator/releases/download/v1.5.27/Ballonstranslator_win_minium.zip",
+            "url": "https://github.com/dmMaze/BallonsTranslator/releases/download/v1.5.28/Ballonstranslator_win_minium.zip",
             "extract_dir": "Ballonstranslator_win_minium",
-            "hash": "e78c837f659c69e6daa90e2ca03a500642376ddf6eab70464910f19f275e8c09"
+            "hash": "d426844e646fa5f31dab60f19a1e6c1b5beb1a80cd673645023abe7cc4fee059"
         }
     },
     "pre_install": [
