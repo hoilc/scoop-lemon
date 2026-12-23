@@ -1,18 +1,18 @@
 {
-    "version": "3.0.0.75",
+    "version": "3.0.1",
     "description": "Xbox 下载助手，支持Xbox、微软商店、PSN、NS、EA Desktop & Origin、战网国际服、Epic 下载加速。",
     "homepage": "https://github.com/skydevil88/XboxDownload",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/skydevil88/XboxDownload/releases/download/v3.0.0.75/XboxDownload-windows-x64.zip",
+            "url": "https://github.com/skydevil88/XboxDownload/releases/download/v3.0.1/XboxDownload-windows-x64.zip",
             "extract_dir": "XboxDownload-windows-x64",
-            "hash": "5e1c5e5fdb23139f47d421c8e47149eaa69e987fdc20a10d1de756dcd4db1539"
+            "hash": "fe40b58406fdd75d4b070948c8f5c2338c2c88f99ed69c5ae2fb9fcbb46e6b0c"
         },
         "arm64": {
-            "url": "https://github.com/skydevil88/XboxDownload/releases/download/v3.0.0.75/XboxDownload-windows-arm64.zip",
+            "url": "https://github.com/skydevil88/XboxDownload/releases/download/v3.0.1/XboxDownload-windows-arm64.zip",
             "extract_dir": "XboxDownload-windows-arm64",
-            "hash": "646d451ac93ddf761ba4f8ee635fe4eccbe434518a279bf9b63a9aa91a7d58eb"
+            "hash": "e7de1edd05436123fdf59a2d8d9f5c8a3712295c8cedb8b47dfb8a23a152e6f2"
         }
     },
     "shortcuts": [
