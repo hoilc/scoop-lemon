@@ -1,16 +1,16 @@
 {
-    "version": "0.21.1",
+    "version": "0.21.2",
     "description": "A realtime log viewer with web UI, tail -f for logs with a web interface browser.",
     "homepage": "https://logdy.dev",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/logdyhq/logdy-core/releases/download/v0.21.1/logdy_windows_amd64.exe#/logdy.exe",
-            "hash": "13f4b5bb837a167c703a9a1d27aef9b5b843e648f54ad80f10327258eede9e13"
+            "url": "https://github.com/logdyhq/logdy-core/releases/download/v0.21.2/logdy_windows_amd64.exe#/logdy.exe",
+            "hash": "442439067835b765ba6733a8a81b1ab31504a9c2e47aee846d2834a99415996b"
         },
         "32bit": {
-            "url": "https://github.com/logdyhq/logdy-core/releases/download/v0.21.1/logdy_windows_386.exe#/logdy.exe",
-            "hash": "5934874b36ff747c50927f02cd7c89177d2df63531d32d8280112d92bb1053fc"
+            "url": "https://github.com/logdyhq/logdy-core/releases/download/v0.21.2/logdy_windows_386.exe#/logdy.exe",
+            "hash": "de5df194f74b1c13f91d5ccc1c96ba445f5794c888814a380153e9c19dba05ab"
         }
     },
     "bin": "logdy.exe",
