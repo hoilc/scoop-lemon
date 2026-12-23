@@ -1,12 +1,12 @@
 {
-    "version": "0.20.0",
+    "version": "0.21.0",
     "description": "A tool which enables ssh to be used with OpenID Connect.",
     "homepage": "https://github.com/openpubkey/opkssh",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/openpubkey/opkssh/releases/download/v0.20.0/opkssh-windows-amd64.exe#/opkssh.exe",
-            "hash": "96c1ef2bb17aa5254a3a2c2f4a2418682ebbeaef54c346b8deaa6deec5dd189e"
+            "url": "https://github.com/openpubkey/opkssh/releases/download/v0.21.0/opkssh-windows-amd64.exe#/opkssh.exe",
+            "hash": "6ca07e921382e37f26757c656d1ce3e733601bec03da671a73eda5f9f8cfc26d"
         }
     },
     "bin": "opkssh.exe",
