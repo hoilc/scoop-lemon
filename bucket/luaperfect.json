@@ -1,32 +1,20 @@
 {
     "version": "1.047",
-    "description": "A pure C++ Lua IDE project, aimed to be the fastest and lightest Lua IDE in the world.",
+    "description": "A pure C++ Lua IDE. | 基于纯C++实现的独立的Lua编辑和调试工具",
     "homepage": "https://luaperfect.net/",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "http://134.175.92.147/Versions/LuaPerfect_V1.047.zip",
-            "hash": "46554ff34b4b0719bb5727fba6d0fdb1c8ed221117973127b069a62fa1b2ae0a"
+            "url": "https://github.com/jiangzheng1986/LuaPerfect/archive/b6f0ed9f163f2e915b2c41e8c7113816681bdca2.zip",
+            "hash": "307bec8e9e152d4e6c9b49e3e43d853fa26ca2d2014ce232920f8f58290d4bc9"
         }
     },
-    "extract_dir": "LuaPerfect_V1.047\\LuaPerfect",
+    "extract_dir": "LuaPerfect-b6f0ed9f163f2e915b2c41e8c7113816681bdca2\\LuaPerfect",
     "shortcuts": [
         [
             "LuaPerfect.exe",
             "LuaPerfect"
         ]
     ],
-    "persist": "Data",
-    "checkver": {
-        "url": "https://luaperfect.net/article/ReleaseNotes/",
-        "regex": "LuaPerfect_V([\\d.]+).zip"
-    },
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "http://134.175.92.147/Versions/LuaPerfect_V$version.zip"
-            }
-        },
-        "extract_dir": "LuaPerfect_V$version\\LuaPerfect"
-    }
+    "persist": "Data"
 }
