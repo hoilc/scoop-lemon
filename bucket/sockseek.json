@@ -1,12 +1,12 @@
 {
-    "version": "3.1.0",
+    "version": "4.0.0",
     "description": "An advanced download tool for Soulseek, soon a client.",
     "homepage": "https://github.com/fiso64/sockseek",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/fiso64/sockseek/releases/download/v3.1.0/sockseek_3.1.0_win-x64.zip",
-            "hash": "c41fffed99a79708c666dd199f54d2cee3c65dc80661b3c29f594487967da75a"
+            "url": "https://github.com/fiso64/sockseek/releases/download/v4.0.0/sockseek_4.0.0_win-x64.zip",
+            "hash": "8d5b2d4fa229745178cf80f96e85c8a9a9e4b8532ca13f81d56dddc704e94eec"
         }
     },
     "bin": "sockseek.exe",
