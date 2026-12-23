@@ -1,16 +1,16 @@
 {
-    "version": "2.83.0",
+    "version": "2.84.0",
     "description": "The Phrase CLI tool lets you navigate your projects and translations quickly from the command line.",
     "homepage": "https://phrase.com/cli/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/phrase/phrase-cli/releases/download/2.83.0/phrase_windows_amd64.exe#/phrase.exe",
-            "hash": "8d44321a9f039d475c8511ea7ff2aec539c08055feca6ab194c98ef7f59b028c"
+            "url": "https://github.com/phrase/phrase-cli/releases/download/2.84.0/phrase_windows_amd64.exe#/phrase.exe",
+            "hash": "0831b035aca22fa1f2695781277d4c8cbd2ecc720a7983586231c4efea742484"
         },
         "32bit": {
-            "url": "https://github.com/phrase/phrase-cli/releases/download/2.83.0/phrase_windows_386.exe#/phrase.exe",
-            "hash": "863a4b48514004893673f42e9333adc5554b71176c19b5f32edb96d2b3040efb"
+            "url": "https://github.com/phrase/phrase-cli/releases/download/2.84.0/phrase_windows_386.exe#/phrase.exe",
+            "hash": "8ae6d38180686de12795c3402b892c5ce4b20183640a93e8dcfcdfcd5087968f"
         }
     },
     "bin": "phrase.exe",
