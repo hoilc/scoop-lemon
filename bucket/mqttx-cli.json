@@ -1,16 +1,16 @@
 {
-    "version": "1.14.0",
+    "version": "1.14.1",
     "description": "A powerful and easy-to-use MQTT 5.0 command line tool.",
     "homepage": "https://mqttx.app/cli",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://www.emqx.com/en/downloads/MQTTX/v1.14.0/mqttx-cli-win-x64.exe#/mqttx.exe",
-            "hash": "a639dd6def8e23db317c3bada6c82e30eaf676f932c31b8b3b78ec473e4776e5"
+            "url": "https://www.emqx.com/en/downloads/MQTTX/v1.14.1/mqttx-cli-win-x64.exe#/mqttx.exe",
+            "hash": "cc22b309570fae15c1c80a3eeb194094b2dce3d7e6a8b99e8ee57ac618e69cb2"
         },
         "arm64": {
-            "url": "https://www.emqx.com/en/downloads/MQTTX/v1.14.0/mqttx-cli-win-arm64.exe#/mqttx.exe",
-            "hash": "76490912894b15d6360aea3d7fa9c4443330fbd707360f07b5745e03bd230069"
+            "url": "https://www.emqx.com/en/downloads/MQTTX/v1.14.1/mqttx-cli-win-arm64.exe#/mqttx.exe",
+            "hash": "53dc9bc7e8ec6c61f6588acd869a86505f7ab40ada55494035276679e544b767"
         }
     },
     "bin": "mqttx.exe",
