@@ -1,13 +1,13 @@
 {
-    "version": "0.6.79",
+    "version": "0.6.80",
     "description": "岛仔 Daozai：Rust 构建的 Windows 桌面信息岛，音乐歌词、邮件验证码、日程提醒、待办与 AI 额度都轻轻出现在屏幕顶部",
     "homepage": "https://github.com/Renly1994/xiaotang-daozai",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Renly1994/xiaotang-daozai/releases/download/v0.6.79/Daozai-v0.6.79-windows-x64.zip",
-            "hash": "61f6f0df4c843c95e2a7c51fe735f9b40437222f499d3a3415317a29cd297d9f",
-            "extract_dir": "Daozai-v0.6.79-windows-x64"
+            "url": "https://github.com/Renly1994/xiaotang-daozai/releases/download/v0.6.80/Daozai-v0.6.80-windows-x64.zip",
+            "hash": "fe9d95a5272525b17ccbba5b02815316e1c0545cf3b9a400ee2751c57746ece2",
+            "extract_dir": "Daozai-v0.6.80-windows-x64"
         }
     },
     "shortcuts": [
