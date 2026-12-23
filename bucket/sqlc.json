@@ -1,12 +1,12 @@
 {
-    "version": "1.31.1",
+    "version": "1.32.0",
     "description": "Generate type-safe code from SQL.",
     "homepage": "https://sqlc.dev/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://downloads.sqlc.dev/sqlc_1.31.1_windows_amd64.zip",
-            "hash": "352711fa7dcb05dcdfefca0ad71b2c9a74fd090f8d7fc609419de4cbc725429f"
+            "url": "https://downloads.sqlc.dev/sqlc_1.32.0_windows_amd64.zip",
+            "hash": "18cd7fc354f8c46fd0a2d1c66c13747793237c3788984706394a2233696bfc57"
         }
     },
     "bin": "sqlc.exe",
