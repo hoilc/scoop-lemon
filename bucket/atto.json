@@ -10,9 +10,7 @@
         }
     },
     "bin": "atto.exe",
-    "checkver": {
-        "github": "https://github.com/codesoap/atto"
-    },
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
