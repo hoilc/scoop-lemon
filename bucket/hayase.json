@@ -1,13 +1,13 @@
 {
-    "version": "6.5.11",
+    "version": "6.5.12",
     "description": "A bring-your-own-content torrent streaming client for anime.",
     "homepage": "https://hayase.watch/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://api.hayase.watch/files/win-hayase-6.5.11-installer.exe#/dl.7z",
+            "url": "https://api.hayase.watch/files/win-hayase-6.5.12-installer.exe#/dl.7z",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
-            "hash": "sha512:ff56f494652821cbcf451062f3689d25f0fb0212904b14f7b664ad76cfaf41bb1cc47905b3c05050b8e26e532aa1d8c6cceed5edff72c85b9ac796fb1e61e028"
+            "hash": "sha512:6d807b46fa3e3220fe1fb6a81b930aeefba7a4e3c6858d44acf8c8708e62b574c8af8daa784cb9b0c466dfb4253ca2bc70a35896dd57dcab1c2fc87f156fd954"
         }
     },
     "shortcuts": [
