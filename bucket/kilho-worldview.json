@@ -1,12 +1,12 @@
 {
-    "version": "1.2.1",
+    "version": "1.2.2",
     "description": "A fast and convenient image viewer for images, archives, and PDF documents.",
     "homepage": "https://v2.kilho.net/en/worldview",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://down.kilho.net/WorldView-1.2.1.zip",
-            "hash": "08a9e59968dc734397c48a0fc9a3b34c41410d80774d0a9a642b7b1dbedf51dc"
+            "url": "https://down.kilho.net/WorldView-1.2.2.zip",
+            "hash": "bea8163faae19c9f5ab26000cbc29562b259934b53d4b9d11360c1591047283b"
         }
     },
     "shortcuts": [
