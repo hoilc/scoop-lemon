@@ -1,23 +1,23 @@
 {
-    "version": "1.14.10",
+    "version": "1.14.11",
     "description": "The universal proxy platform.",
     "homepage": "https://sing-box.sagernet.org",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-windows-amd64.zip",
-            "extract_dir": "sing-box-1.14.10-windows-amd64",
-            "hash": "d7511909646e200c4e37ca518755d9c111d890eb41db7314e88c92c5f8005a77"
+            "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.11/sing-box-1.14.11-windows-amd64.zip",
+            "extract_dir": "sing-box-1.14.11-windows-amd64",
+            "hash": "8cccfc8e6c8f1fe5c52095f62140b86c0b507a94b94010db4281b7dec7c27405"
         },
         "32bit": {
-            "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-windows-386.zip",
-            "extract_dir": "sing-box-1.14.10-windows-386",
-            "hash": "a334f907ba38fd64d57e07511b33c68f6f24f0c34e0cb12bb46f414f56d2bead"
+            "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.11/sing-box-1.14.11-windows-386.zip",
+            "extract_dir": "sing-box-1.14.11-windows-386",
+            "hash": "03a2353b29911a04cc2bfcc2c929cd8fa8e9ff0c8e66dbed2cdc09fae98d83d1"
         },
         "arm64": {
-            "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-windows-arm64.zip",
-            "extract_dir": "sing-box-1.14.10-windows-arm64",
-            "hash": "d222b986517aaf285e3ded7caa957dadf6f2a5b589ccad853b02fcf33025e2b4"
+            "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.11/sing-box-1.14.11-windows-arm64.zip",
+            "extract_dir": "sing-box-1.14.11-windows-arm64",
+            "hash": "a5f7c429fd35d258310f47ecd5a2ba94e1758dd41ae7ef2608072389010c3312"
         }
     },
     "bin": "sing-box.exe",
