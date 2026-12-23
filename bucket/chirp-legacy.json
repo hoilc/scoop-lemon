@@ -6,7 +6,7 @@
         "identifier": "GPL-3.0-only",
         "url": "https://chirp.danplanet.com/projects/chirp/repository/entry/COPYING"
     },
-    "url": "https://trac.chirp.danplanet.com/chirp_daily/LATEST/chirp-legacy-20221217-win32.zip",
+    "url": "https://scoop-lemon.tari.xyz/hosted/chirp-legacy/chirp-legacy-20221217-win32.zip",
     "hash": "0669f61a90510653fea14e9f714bdeca579ca97a74e63eb886fd32a65587f67a",
     "bin": [
         [
@@ -20,5 +20,5 @@
             "CHIRP"
         ]
     ],
-    "notes": "CHIRP is NOT portable."
+    "notes": "It is not advised to use CHIRP-legacy unless you have a specific reason to do so."
 }
