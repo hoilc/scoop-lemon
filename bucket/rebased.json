@@ -1,12 +1,12 @@
 {
-    "version": "1.1.25",
+    "version": "1.1.26",
     "description": "An open-source remake of the short-lived JetBrains Git client.",
     "homepage": "https://github.com/DetachHead/rebased",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DetachHead/rebased/releases/download/1.1.25/rebased.exe#/dl.7z",
-            "hash": "40d3930966822c60f0e516e470affbceeccec30971cf4d13055b2120b3122bff"
+            "url": "https://github.com/DetachHead/rebased/releases/download/1.1.26/rebased.exe#/dl.7z",
+            "hash": "8bb86353bc92d6d0ad1431b29a31ebff5ff7532c7b6abead9b1e251738d3f118"
         }
     },
     "shortcuts": [
