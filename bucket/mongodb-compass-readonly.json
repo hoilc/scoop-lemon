@@ -1,5 +1,5 @@
 {
-    "version": "1.54.1",
+    "version": "1.55.0",
     "description": "The GUI (Readonly Edition) for MongoDB, which allows you to make smarter decisions about document structure, querying, indexing, document validation, and more.",
     "homepage": "https://www.mongodb.com/products/compass",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://downloads.mongodb.com/compass/mongodb-compass-readonly-1.54.1-win32-x64.zip",
-            "hash": "f91b36c7f3edabdcc9e9685eb96cf46984ebd5e8751afbfdae491ab2f4a4c5e4"
+            "url": "https://downloads.mongodb.com/compass/mongodb-compass-readonly-1.55.0-win32-x64.zip",
+            "hash": "be866874ab0f5a9631b5b84832893815437f221cdff0e01cb86b14348d9eb822"
         }
     },
     "shortcuts": [
