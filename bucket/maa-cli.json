@@ -1,16 +1,16 @@
 {
-    "version": "0.7.8",
+    "version": "0.7.9",
     "description": "明日方舟小助手命令行版本，全日常一键长草 | A CLI tool for the daily tasks of Arknights.",
     "homepage": "https://github.com/MaaAssistantArknights/maa-cli",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MaaAssistantArknights/maa-cli/releases/download/v0.7.8/maa_cli-v0.7.8-x86_64-pc-windows-msvc-winget.zip",
-            "hash": "b0bbbaa18c136520304a754d0948284d37153893fc85428b7f767f7579e9906d"
+            "url": "https://github.com/MaaAssistantArknights/maa-cli/releases/download/v0.7.9/maa_cli-v0.7.9-x86_64-pc-windows-msvc-winget.zip",
+            "hash": "5ff5d49dc3736b17b8875db20f4d7231bd444df89290bebcaa0de5eb87dd679c"
         },
         "arm64": {
-            "url": "https://github.com/MaaAssistantArknights/maa-cli/releases/download/v0.7.8/maa_cli-v0.7.8-aarch64-pc-windows-msvc-winget.zip",
-            "hash": "fd9306599caaa58e9732db4673349e0883386157b961b072a57d1d08227da777"
+            "url": "https://github.com/MaaAssistantArknights/maa-cli/releases/download/v0.7.9/maa_cli-v0.7.9-aarch64-pc-windows-msvc-winget.zip",
+            "hash": "77dbea7071860700b63cbf1c8409c73558d06c6b5cd8328a37ed282a0ce7df9e"
         }
     },
     "bin": "maa-cli.exe",
