@@ -1,12 +1,12 @@
 {
-    "version": "2.42.0",
+    "version": "2.43.0",
     "description": "The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.",
     "homepage": "https://www.bettercap.org/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bettercap/bettercap/releases/download/v2.42.0/bettercap_windows_amd64.zip",
-            "hash": "8fa6f4c18ca7289c70afe4a94d8395f7420eb7a8ad8a17235f81b7affb705933"
+            "url": "https://github.com/bettercap/bettercap/releases/download/v2.43.0/bettercap_windows_amd64.zip",
+            "hash": "2b02df0ab0adc58f95cadab6b317c9fd0dcf57fb2c7d9442dc8038423298eafe"
         }
     },
     "bin": "bettercap.exe",
