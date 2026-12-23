@@ -1,12 +1,12 @@
 {
-    "version": "2.7.9",
+    "version": "2.8.0",
     "description": "Word文档智能排版工具 (Word-Formatter-Pro) 是一款桌面应用程序，可将格式混乱的 Word 文档（及兼容格式）一键转换为符合规范的专业文档，实现排版工作自动化",
     "homepage": "https://github.com/cwyalpha/Word-Formatter-Pro",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cwyalpha/Word-Formatter-Pro/releases/download/v2.7.9/Word-Formatter-Pro.v2.7.9.exe#/Word-Formatter-Pro.exe",
-            "hash": "34bcf2ddc700e05e9f340b68e0f64f844b480a1a6708b584706026545deee5b7"
+            "url": "https://github.com/cwyalpha/Word-Formatter-Pro/releases/download/v2.8.0/Word-Formatter-Pro.v2.8.0.exe#/Word-Formatter-Pro.exe",
+            "hash": "1db7b2e11c75fa253803654762ae6bb6c57099d3963d8524f350de7cc4ff06de"
         }
     },
     "shortcuts": [
