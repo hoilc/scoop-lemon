@@ -1,12 +1,12 @@
 {
-    "version": "0.59.0",
+    "version": "0.59.1",
     "description": "A high-performance PDF content extraction tool that converts to Markdown, text, and JSON.",
     "homepage": "https://github.com/iyulab/unpdf",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/iyulab/unpdf/releases/download/v0.59.0/unpdf-windows-x86_64-v0.59.0.zip",
-            "hash": "1367a86dfa561941cad2b8e027f6c940cadfed8a1b60808b1d0d5369507fdd70"
+            "url": "https://github.com/iyulab/unpdf/releases/download/v0.59.1/unpdf-windows-x86_64-v0.59.1.zip",
+            "hash": "08edb9b775b26ff218ed3df97fd88f111a994f32f6439462100bc3cf3681e466"
         }
     },
     "bin": "unpdf.exe",
