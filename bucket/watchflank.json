@@ -1,5 +1,5 @@
 {
-    "version": "0.2.7",
+    "version": "0.2.8",
     "description": "VALORANT rank tracker, match history and stream widget for Windows 10 and 11.",
     "homepage": "https://watchflank.com/pc",
     "license": {
@@ -8,12 +8,12 @@
     },
     "notes": [
         "Settings and saved matches are stored in '%LOCALAPPDATA%\\Watchflank'.",
-        "Update with 'scoop update watchflank' rather than 'Restart to update' in the app, so that Scoop knows the version installed."
+        "On a PC without Microsoft Edge WebView2, Watchflank offers Microsoft's installer the first time it opens."
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.7/Watchflank_0.2.7_x64-setup.exe#/dl.7z",
-            "hash": "21ddd1e9240dad27f5bf63ff60396ac155a6cb35c0d877066e47aa98f947c3a1"
+            "url": "https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.8/Watchflank_0.2.8_x64-setup.exe#/dl.7z",
+            "hash": "97df6e3d096265f0542d907dcb78d57ab6e1760c86425a4244b7112c81172c37"
         }
     },
     "post_install": "Remove-Item \"$dir\\uninst*\", \"$dir\\`$*\" -Force -Recurse -ErrorAction SilentlyContinue",
