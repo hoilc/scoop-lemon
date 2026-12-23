@@ -1,12 +1,12 @@
 {
-    "version": "2.2.0",
+    "version": "2.2.1",
     "description": "Change image formats in one click.",
     "homepage": "https://v2.kilho.net/en/imageconverter",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://down.kilho.net/ImageConverter-2.2.0.zip",
-            "hash": "7a0f967b5e7dc76e053a8c1a6aedc359f706039a95bcbdc9359eada92584468b"
+            "url": "https://down.kilho.net/ImageConverter-2.2.1.zip",
+            "hash": "053dfe133eee4c46d8e12dd8a35b95035f62a81729c6e9904865cc60f979790a"
         }
     },
     "shortcuts": [
