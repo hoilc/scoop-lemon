@@ -1,20 +1,20 @@
 {
-    "version": "2.11.14",
+    "version": "2.11.15",
     "description": "A website link checker which scrapes and inspects all pages in a website recursively.",
     "homepage": "https://raviqqe.com/muffet",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/raviqqe/muffet/releases/download/v2.11.14/muffet_windows_amd64.zip",
-            "hash": "118d9739b911be7a6062c30292b5941ebea70131e68d078f028774df07eaaa89"
+            "url": "https://github.com/raviqqe/muffet/releases/download/v2.11.15/muffet_windows_amd64.zip",
+            "hash": "d4f36930c18325a278df2cd41aa2fb87a3e991d14758754a331664b758b2b161"
         },
         "32bit": {
-            "url": "https://github.com/raviqqe/muffet/releases/download/v2.11.14/muffet_windows_386.zip",
-            "hash": "2b43c29d9e860404e39f81a7f8b3931bb4d15a0fd76d920bfb173bfbf3b14ac6"
+            "url": "https://github.com/raviqqe/muffet/releases/download/v2.11.15/muffet_windows_386.zip",
+            "hash": "49663d50f4117916f8cb21af145f390cf47459cbadffdc84ab9baed611fc9e9a"
         },
         "arm64": {
-            "url": "https://github.com/raviqqe/muffet/releases/download/v2.11.14/muffet_windows_arm64.zip",
-            "hash": "cb2c3ba0a033cdfecc64ecb8cf99dece777b8c11ad22a1282227f8244b230dce"
+            "url": "https://github.com/raviqqe/muffet/releases/download/v2.11.15/muffet_windows_arm64.zip",
+            "hash": "e52729d8c1a2982ee16a2b155642de3cef01d041f9c933e3923515be1b5d261a"
         }
     },
     "bin": "muffet.exe",
