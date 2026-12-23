@@ -1,12 +1,12 @@
 {
-    "version": "0.9.13",
+    "version": "0.9.15",
     "description": "A local-first note-taking and whiteboard app with multidimensional tables. | Windows 桌面笔记 + 画板软件，支持多维表格与知识工作台",
     "homepage": "https://github.com/CrazyFigure/NoteBoard",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CrazyFigure/NoteBoard/releases/download/v0.9.13/NoteBoard_0.9.13_windows_x64_portable.exe#/NoteBoard.exe",
-            "hash": "99ff9534318ea509955fd91cbcd4eb949973db183b6e341d6d351a997630b971"
+            "url": "https://github.com/CrazyFigure/NoteBoard/releases/download/v0.9.15/NoteBoard_0.9.15_windows_x64_portable.exe#/NoteBoard.exe",
+            "hash": "bbe42eaf283d5a1e18d2257e85dd2d896b16013ca3af461e9753d860921283e1"
         }
     },
     "shortcuts": [
