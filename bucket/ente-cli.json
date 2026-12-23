@@ -1,16 +1,16 @@
 {
-    "version": "0.4.9",
+    "version": "0.4.10",
     "description": "A Command Line Utility for exporting data from Ente, an alternative to Apple and Google Photos.",
     "homepage": "https://github.com/ente/ente/tree/main/cli",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ente/ente/releases/download/ente-cli-v0.4.9/ente-cli-v0.4.9-windows-amd64.zip",
-            "hash": "93c629dbdc3b644b0a87c7b286841affd2fcc1893869f4dd52a2225ddb725a90"
+            "url": "https://github.com/ente/ente/releases/download/ente-cli-v0.4.10/ente-cli-v0.4.10-windows-amd64.zip",
+            "hash": "95b8fdac45f440b271953430cdda1a7f7dbf9e6b484e43201228c484544af32a"
         },
         "arm64": {
-            "url": "https://github.com/ente/ente/releases/download/ente-cli-v0.4.9/ente-cli-v0.4.9-windows-arm64.zip",
-            "hash": "060c94961a821aded5b1a3a4684ce9517f836af5a85b0b0ba8c27043fb94e60f"
+            "url": "https://github.com/ente/ente/releases/download/ente-cli-v0.4.10/ente-cli-v0.4.10-windows-arm64.zip",
+            "hash": "b74f2d7561fad3fb49c137f6559dc5135e85473492d41be0ff493fd680d907f5"
         }
     },
     "bin": "ente.exe",
