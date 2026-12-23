@@ -77,8 +77,13 @@ $manifestFiles = Get-ChildItem -Path $AppPath -Filter *.json | Select-Object -Ex
 $manifestsWithoutVersion = @()
 
 foreach ($manifestFile in $manifestFiles) {
-    $manifestContentString = Get-Content -Path $manifestFile -Encoding UTF8
-    $manifestContent = $manifestContentString | ConvertFrom-Json
+    try {
+        $manifestContentString = Get-Content -LiteralPath $manifestFile -Encoding UTF8 -ErrorAction Stop
+        $manifestContent = $manifestContentString | ConvertFrom-Json -ErrorAction Stop
+    } catch {
+        Write-Warning "Could not read '$manifestFile'; leaving it for checkver to report."
+        continue
+    }
 
     if ($manifestContent.autoupdate) {
         $hasVersionVar = $false
