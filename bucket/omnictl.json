@@ -1,12 +1,12 @@
 {
-    "version": "1.15.1",
+    "version": "1.15.2",
     "description": "CLI for the Sidero Omni Kubernetes management platform.",
     "homepage": "https://omni.siderolabs.com/",
     "license": "BUSL-1.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/siderolabs/omni/releases/download/v1.15.1/omnictl-windows-amd64.exe#/omnictl.exe",
-            "hash": "6d2c2c95adc6ff45c6b3f3f6815f0e811745db159973b12328998ba5cfe0a6b6"
+            "url": "https://github.com/siderolabs/omni/releases/download/v1.15.2/omnictl-windows-amd64.exe#/omnictl.exe",
+            "hash": "c55702769d879488b6dcb33edc4b56f65bddadfe4611c2e63728a723ee7ff0e4"
         }
     },
     "bin": "omnictl.exe",
