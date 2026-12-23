@@ -1,9 +1,9 @@
 {
-    "version": "2437",
-    "description": "Neat, Safe, High Performance Media Player with Smart Translation (Legacy Version).",
-    "homepage": "http://splayer.org/en",
+    "version": "3.7.0.2437",
+    "description": "射手影音经典版是一款小巧、绿色、智能的开源本地播放器",
+    "homepage": "https://www.splayer.org/",
     "license": "Freeware",
-    "url": "https://file.splayer.org/splayer.7z?2437.7z#/2437.7z",
+    "url": "https://scoop-lemon.tari.xyz/hosted/splayer-legacy/splayer_v3.7.0.2437.7z",
     "hash": "b0937e68664758f3fe0c8f8a377685d910e4141a2af5e7789f0fe5d317452df7",
     "extract_dir": "splayer",
     "pre_install": [
@@ -17,19 +17,7 @@
     "shortcuts": [
         [
             "splayer.exe",
-            "SPlayer Legacy"
+            "射手影音经典版"
         ]
-    ],
-    "bin": [
-        [
-            "splayer.exe",
-            "splayer-legacy"
-        ]
-    ],
-    "checkver": {
-        "regex": "SPlayerSetupInt(\\d+)_701266.exe"
-    },
-    "autoupdate": {
-        "url": "https://file.splayer.org/splayer.7z?$version.7z#/$version.7z"
-    }
+    ]
 }
