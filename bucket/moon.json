@@ -1,12 +1,12 @@
 {
-    "version": "3.0.0-alpha.2",
+    "version": "3.0.0-alpha.3",
     "description": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
     "homepage": "https://moonrepo.dev/moon",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/moonrepo/moon/releases/download/v3.0.0-alpha.2/moon_cli-x86_64-pc-windows-msvc.zip",
-            "hash": "4e1b64f31df7e90f848cc07c02d9b046ba1390c4f342659744fd45f31eb3aa2f"
+            "url": "https://github.com/moonrepo/moon/releases/download/v3.0.0-alpha.3/moon_cli-x86_64-pc-windows-msvc.zip",
+            "hash": "ea4643e171e2c1a6f64946ed76dd3b4c65140516c9f4990dd946c3a0f2565b27"
         }
     },
     "bin": [
