@@ -1,13 +1,13 @@
 {
-    "version": "0.32.0",
+    "version": "0.33.0",
     "description": "A human-friendly companion that helps to interact with NEAR Protocol from command line.",
     "homepage": "https://github.com/near/near-cli-rs",
     "license": "Apache-2.0|MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/near/near-cli-rs/releases/download/v0.32.0/near-cli-rs-x86_64-pc-windows-msvc.tar.gz",
+            "url": "https://github.com/near/near-cli-rs/releases/download/v0.33.0/near-cli-rs-x86_64-pc-windows-msvc.tar.gz",
             "extract_dir": "near-cli-rs-x86_64-pc-windows-msvc",
-            "hash": "b69f9435e6048d2ee79cc3b36fab2956fa5aba62e16e1218f96260d7add1f6c1"
+            "hash": "f0124d856394aabb96b5b57ea25e0456a9f7ca20906eabf4ece203fc912a1721"
         }
     },
     "bin": "near.exe",
