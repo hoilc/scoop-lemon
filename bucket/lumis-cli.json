@@ -1,16 +1,16 @@
 {
-    "version": "0.8.12",
+    "version": "0.8.13",
     "description": "CLI for Lumis, a syntax highlighter powered by Tree-sitter and Neovim themes.",
     "homepage": "https://lumis.sh/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/leandrocp/lumis/releases/download/cargo-lumis-cli%2Fv0.8.12/lumis-x86_64-pc-windows-msvc.zip",
-            "hash": "ec206275e57de3ec24244a7be83e9c41a1e05a9caf3767f40afa1b61d804615b"
+            "url": "https://github.com/leandrocp/lumis/releases/download/cargo-lumis-cli%2Fv0.8.13/lumis-x86_64-pc-windows-msvc.zip",
+            "hash": "cd13fb06151d13852bc4329a8c57017aefaa89ad5cc328ffcfbe60926b2f59a4"
         },
         "arm64": {
-            "url": "https://github.com/leandrocp/lumis/releases/download/cargo-lumis-cli%2Fv0.8.12/lumis-aarch64-pc-windows-msvc.zip",
-            "hash": "de2ff1eaf82dbfc9d3157c50a317ed0507e55073992521a12e1a217762152733"
+            "url": "https://github.com/leandrocp/lumis/releases/download/cargo-lumis-cli%2Fv0.8.13/lumis-aarch64-pc-windows-msvc.zip",
+            "hash": "0dfebd1b6f70fd880c1cf105f6746410eb5c1923b89c878587d9d9daab965e47"
         }
     },
     "bin": "lumis.exe",
