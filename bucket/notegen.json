@@ -1,12 +1,12 @@
 {
-    "version": "0.41.0",
+    "version": "0.42.0",
     "description": "A cross-platform Markdown note-taking application dedicated to using AI to bridge recording and writing, organizing fragmented knowledge into a readable note.",
     "homepage": "https://github.com/codexu/note-gen/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/codexu/note-gen/releases/download/note-gen-v0.41.0/NoteGen_0.41.0_x64-setup.exe#/dl.7z",
-            "hash": "0549b62bca856df38914206d59c6457b93f228b041ee3715ef3d2e336431c822"
+            "url": "https://github.com/codexu/note-gen/releases/download/note-gen-v0.42.0/NoteGen_0.42.0_x64-setup.exe#/dl.7z",
+            "hash": "ba2a42ea3d960190d4af2da7c8493c0b56a588de7201252dd7fa2f249a54a979"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninst*\" -Force -Recurse",
