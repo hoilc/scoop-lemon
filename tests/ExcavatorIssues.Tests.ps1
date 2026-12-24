@@ -10,15 +10,15 @@ Describe 'Excavator failure issue' {
             $global:LASTEXITCODE = $global:ExcavatorIssuesTestApiExitCode
             if ($global:ExcavatorIssuesTestApiExitCode) { return }
             if ($args -contains '--paginate') {
-                $jqIndex = [Array]::IndexOf($args, '--jq')
-                if ($jqIndex -lt 0 -or $args[$jqIndex + 1] -cne '[.[][]]') {
-                    throw 'Tracking API request did not flatten paginated issue results.'
+                if ($args -contains '--jq' -or $args -notcontains '--slurp') {
+                    throw 'Tracking API request must use --paginate --slurp without --jq.'
                 }
-                $issues = @(@{ title = 'Excavator failures'; user = @{ login = 'other' }; body = 'Unrelated issue' })
+                $pages = @()
+                $pages += ,@(@{ title = 'Excavator failures'; user = @{ login = 'other' }; body = 'Unrelated issue' })
                 if ($global:ExcavatorIssuesTestIssueBody) {
-                    $issues += @{ title = 'Excavator failures'; user = @{ login = 'github-actions[bot]' }; number = 42; body = $global:ExcavatorIssuesTestIssueBody }
+                    $pages += ,@(@{ title = 'Excavator failures'; user = @{ login = 'github-actions[bot]' }; number = 42; body = $global:ExcavatorIssuesTestIssueBody })
                 }
-                return ConvertTo-Json -InputObject $issues -Depth 8 -Compress
+                return ConvertTo-Json -InputObject $pages -Depth 8 -Compress
             }
             $global:ExcavatorIssuesTestWrites.Add([pscustomobject] @{
                 Endpoint = $args[1]
