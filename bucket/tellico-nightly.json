@@ -1,12 +1,12 @@
 {
-    "version": "2439",
+    "version": "2446",
     "description": "(Nightly Build) A collection management software developed by KDE.",
     "homepage": "https://tellico-project.org/",
     "license": "GPL-2.0-only|GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/office/tellico/master/windows/tellico-master-2439-windows-cl-msvc2026-x86_64.7z",
-            "hash": "f5b5cb623ae0eec9e521283dbdc04597f3e0ae6d5340d8002dd68d5173d5e667"
+            "url": "https://cdn.kde.org/ci-builds/office/tellico/master/windows/tellico-master-2446-windows-cl-msvc2026-x86_64.7z",
+            "hash": "8bd8cf8f84f64e879b7e71bc85ab79653813bd6377a4b448de00aaf9229270f3"
         }
     },
     "shortcuts": [
