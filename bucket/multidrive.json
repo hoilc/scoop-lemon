@@ -18,7 +18,9 @@
         ]
     ],
     "post_install": "Remove-Item \"$dir\\mdupdater.exe\" -Force -ErrorAction SilentlyContinue",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/atola-technology/multidrive"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
