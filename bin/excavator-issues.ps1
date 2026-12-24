@@ -1,6 +1,6 @@
 param(
     [Parameter(Mandatory)]
-    [ValidateSet('Prepare', 'Publish')]
+    [ValidateSet('Initialize', 'LoadAcknowledged', 'Publish', 'Summary')]
     [string] $Mode,
     [string] $StateDirectory = $env:EXCAVATOR_STATE_DIR
 )
@@ -71,23 +71,120 @@ function Get-ChecklistEntry([string] $Tasks) {
     }
 }
 
-if ($Mode -eq 'Prepare') {
+if ($Mode -eq 'Initialize') {
     if (!$StateDirectory) { $StateDirectory = Join-Path $env:RUNNER_TEMP "excavator-$([guid]::NewGuid())" }
+    $null = [System.IO.Directory]::CreateDirectory($StateDirectory)
+    $errorsFile = Join-Path $StateDirectory 'errors.jsonl'
+    [System.IO.File]::WriteAllText($errorsFile, [string]::Empty)
+    Add-Content -LiteralPath $env:GITHUB_OUTPUT -Encoding utf8 -Value @(
+        "state-dir=$StateDirectory"
+        "errors-file=$errorsFile"
+    )
+    Write-Output 'Initialized the Excavator manifest report.'
+    return
+}
+
+if ($Mode -eq 'LoadAcknowledged') {
+    if (!$StateDirectory) { throw 'An Excavator state directory is required to load acknowledged failures.' }
     $issue = Get-TrackingIssue
     $acknowledged = @(if ($issue) {
         Get-ChecklistEntry (Get-TaskBlock $issue.body).Value | Where-Object Acknowledged | Select-Object -ExpandProperty Key
     })
-    New-Item -ItemType Directory -Path $StateDirectory | Out-Null
     $skipFile = Join-Path $StateDirectory 'skip.txt'
-    $errorsFile = Join-Path $StateDirectory 'errors.jsonl'
     [System.IO.File]::WriteAllLines($skipFile, [string[]] $acknowledged)
-    [System.IO.File]::WriteAllText($errorsFile, [string]::Empty)
-    Add-Content -LiteralPath $env:GITHUB_OUTPUT -Encoding utf8 -Value @(
-        "state-dir=$StateDirectory"
-        "skip-file=$skipFile"
-        "errors-file=$errorsFile"
-    )
+    Add-Content -LiteralPath $env:GITHUB_OUTPUT -Encoding utf8 -Value "skip-file=$skipFile"
     Write-Output "Loaded $($acknowledged.Count) acknowledged entries."
+    return
+}
+
+if ($Mode -eq 'Summary') {
+    if (!$env:GITHUB_STEP_SUMMARY) { throw 'GITHUB_STEP_SUMMARY is not set.' }
+    $summary = [System.Collections.Generic.List[string]]::new()
+    $summary.Add('## Excavate manifest results')
+    if ($env:EXCAVATOR_OUTCOME) {
+        $summary.Add(('**Excavate outcome:** {0}' -f [System.Net.WebUtility]::HtmlEncode($env:EXCAVATOR_OUTCOME)))
+        if ($env:EXCAVATOR_OUTCOME -cne 'success') {
+            $summary.Add('**Note:** Auto-update events do not confirm push completion because the overall Excavate run did not succeed.')
+        }
+    }
+    $summary.Add('')
+
+    $successes = [System.Collections.Generic.List[object]]::new()
+    $failures = [System.Collections.Generic.List[object]]::new()
+    $acknowledgedSkips = [System.Collections.Generic.List[object]]::new()
+    $checkverStarted = $false
+    $errorsFile = if ($StateDirectory) { Join-Path $StateDirectory 'errors.jsonl' } else { $null }
+    if ($errorsFile -and (Test-Path -LiteralPath $errorsFile -PathType Leaf)) {
+        foreach ($line in [System.IO.File]::ReadLines($errorsFile)) {
+            if ([string]::IsNullOrWhiteSpace($line)) { continue }
+            $record = ConvertFrom-Json -InputObject $line
+            $type = [string] $record.type
+            if ($type -ceq 'checkver-started') {
+                $checkverStarted = $true
+                continue
+            }
+            if ($type -cnotin @('failure', 'update-succeeded', 'acknowledged-skip')) { throw 'Invalid record type in Excavator manifest report.' }
+            $app = [string] $record.app
+            $version = [string] $record.version
+            if ($app -notmatch "\A$namePattern\z" -or ($version -and $version -notmatch "\A$versionPattern\z")) {
+                throw 'Invalid manifest name or version in Excavator manifest report.'
+            }
+            if (($type -ceq 'update-succeeded') -and !$version) { throw 'Successful update is missing its version in Excavator manifest report.' }
+            $item = [pscustomobject] @{
+                App = $app
+                Version = $version
+                Message = [string] $record.message
+            }
+            if ($type -ceq 'failure') { $failures.Add($item) }
+            elseif ($type -ceq 'update-succeeded') { $successes.Add($item) }
+            else { $acknowledgedSkips.Add($item) }
+        }
+    }
+
+    function ConvertTo-SummaryCell([string] $Value) {
+        $value = ($Value -replace '[\r\n\t]+', ' ')
+        if ($value.Length -gt 500) { $value = $value.Substring(0, 497) + '...' }
+        return [System.Net.WebUtility]::HtmlEncode($value).Replace('|', '&#124;').Replace('`', '&#96;')
+    }
+
+    $summary.Add(('### Successful auto-updates ({0})' -f $successes.Count))
+    if ($successes.Count) {
+        $summary.Add('| Manifest | Updated version |')
+        $summary.Add('| --- | --- |')
+        foreach ($item in $successes) {
+            $summary.Add(('| <code>{0}</code> | <code>{1}</code> |' -f (ConvertTo-SummaryCell $item.App), (ConvertTo-SummaryCell $item.Version)))
+        }
+    } else { $summary.Add('None.') }
+    $summary.Add('')
+
+    $summary.Add(('### Failed checks or updates ({0})' -f $failures.Count))
+    if ($failures.Count) {
+        $summary.Add('| Manifest | Target version | Reason |')
+        $summary.Add('| --- | --- | --- |')
+        foreach ($item in $failures) {
+            $version = if ($item.Version) { ConvertTo-SummaryCell $item.Version } else { 'Not resolved' }
+            $reason = if ($item.Message) { ConvertTo-SummaryCell $item.Message } else { 'No reason provided by checkver.' }
+            $summary.Add(('| <code>{0}</code> | {1} | {2} |' -f (ConvertTo-SummaryCell $item.App), $version, $reason))
+        }
+    } else { $summary.Add('None.') }
+    $summary.Add('')
+
+    $summary.Add(('### Skipped by ACK ({0})' -f $acknowledgedSkips.Count))
+    if ($acknowledgedSkips.Count) {
+        $summary.Add('| Manifest | Acknowledged key |')
+        $summary.Add('| --- | --- |')
+        foreach ($item in $acknowledgedSkips) {
+            $key = $item.App
+            if ($item.Version) { $key += '@' + $item.Version }
+            $summary.Add(('| <code>{0}</code> | <code>{1}</code> |' -f (ConvertTo-SummaryCell $item.App), (ConvertTo-SummaryCell $key)))
+        }
+    } else { $summary.Add('None.') }
+    if (!$checkverStarted) {
+        $summary.Add('')
+        $summary.Add('No manifest report was produced by checkver.')
+    }
+    $summary.Add('')
+    [System.IO.File]::AppendAllText($env:GITHUB_STEP_SUMMARY, ($summary -join "`n"), [System.Text.UTF8Encoding]::new($false))
     return
 }
 
@@ -107,7 +204,7 @@ foreach ($line in [System.IO.File]::ReadLines($errorsFile)) {
         $checkverStarted = $true
         continue
     }
-    if ($type -cnotin @('failure', 'update-succeeded')) { throw 'Invalid record type in Excavator failure report.' }
+    if ($type -cnotin @('failure', 'update-succeeded', 'acknowledged-skip')) { throw 'Invalid record type in Excavator failure report.' }
 
     $app = [string] $record.app
     $version = [string] $record.version
@@ -117,6 +214,7 @@ foreach ($line in [System.IO.File]::ReadLines($errorsFile)) {
     if (($type -ceq 'update-succeeded') -and !$version) {
         throw 'Successful update is missing its version in Excavator failure report.'
     }
+    if ($type -ceq 'acknowledged-skip') { continue }
 
     $app = $app.ToLowerInvariant()
     if (($type -ceq 'failure') -or ($env:EXCAVATOR_OUTCOME -ceq 'success')) {

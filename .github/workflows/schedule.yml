@@ -34,13 +34,18 @@ jobs:
         CHECK_END_TIME: '03:00'
         CHECK_BLACKLIST: ${{ vars.DAILY_CHECK_ALWAYS_BLACKLIST }}
         CHECK_ALWAYS_MANIFESTS: ${{ vars.DAILY_CHECK_ALWAYS_MANIFESTS }}
+    - name: Prepare Excavate report
+      id: excavator-report
+      shell: pwsh
+      run: bin/excavator-issues.ps1 -Mode Initialize
     - name: Load acknowledged failures
       id: failure-tracker
       if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
       shell: pwsh
-      run: bin/excavator-issues.ps1 -Mode Prepare
+      run: bin/excavator-issues.ps1 -Mode LoadAcknowledged
       env:
         GH_TOKEN: ${{ github.token }}
+        EXCAVATOR_STATE_DIR: ${{ steps.excavator-report.outputs.state-dir }}
     - name: Excavate
       id: excavate
       uses: ScoopInstaller/Scoop-GithubActions@main
@@ -54,14 +59,21 @@ jobs:
         THROW_ERROR: '0'
         SPECIAL_SNOWFLAKES: ${{ steps.check-manifests-without-version-vars.outputs.manifestsWithoutVersion }}
         SCOOP_CHECKVER_SKIP_FILE: ${{ steps.failure-tracker.outputs.skip-file }}
-        SCOOP_CHECKVER_ERRORS_FILE: ${{ steps.failure-tracker.outputs.errors-file }}
-    - name: Record manifest failures
+        SCOOP_CHECKVER_ERRORS_FILE: ${{ steps.excavator-report.outputs.errors-file }}
+    - name: Summarize Excavate results
+      if: always()
+      shell: pwsh
+      run: bin/excavator-issues.ps1 -Mode Summary
+      env:
+        EXCAVATOR_STATE_DIR: ${{ steps.excavator-report.outputs.state-dir }}
+        EXCAVATOR_OUTCOME: ${{ steps.excavate.outcome }}
+    - name: Update tracking issue
       if: ${{ !cancelled() && steps.failure-tracker.outcome == 'success' && steps.excavate.outcome != 'skipped' }}
       shell: pwsh
       run: bin/excavator-issues.ps1 -Mode Publish
       env:
         GH_TOKEN: ${{ github.token }}
-        EXCAVATOR_STATE_DIR: ${{ steps.failure-tracker.outputs.state-dir }}
+        EXCAVATOR_STATE_DIR: ${{ steps.excavator-report.outputs.state-dir }}
         EXCAVATOR_OUTCOME: ${{ steps.excavate.outcome }}
     - name: Show rate limit for GitHub API (After)
       shell: powershell

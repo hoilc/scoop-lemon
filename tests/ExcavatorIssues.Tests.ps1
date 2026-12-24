@@ -31,17 +31,20 @@ Describe 'Excavator failure issue' {
 
     BeforeEach {
         $script:OriginalEnv = @{}
-        foreach ($name in @('GITHUB_REPOSITORY', 'GITHUB_SERVER_URL', 'GITHUB_OUTPUT', 'EXCAVATOR_OUTCOME')) {
+        foreach ($name in @('GITHUB_REPOSITORY', 'GITHUB_SERVER_URL', 'GITHUB_OUTPUT', 'GITHUB_STEP_SUMMARY', 'EXCAVATOR_OUTCOME')) {
             $script:OriginalEnv[$name] = [Environment]::GetEnvironmentVariable($name)
         }
         $env:GITHUB_REPOSITORY = 'example/bucket'
         $env:GITHUB_SERVER_URL = 'https://github.example'
         $env:GITHUB_OUTPUT = Join-Path $TestDrive 'outputs'
+        $env:GITHUB_STEP_SUMMARY = Join-Path $TestDrive 'summary.md'
+        [System.IO.File]::WriteAllText($env:GITHUB_STEP_SUMMARY, [string]::Empty)
         $env:EXCAVATOR_OUTCOME = 'success'
         $script:State = Join-Path $TestDrive ([guid]::NewGuid().ToString())
         $global:ExcavatorIssuesTestIssueBody = $null
         $global:ExcavatorIssuesTestApiExitCode = 0
         $global:ExcavatorIssuesTestWrites = [System.Collections.Generic.List[object]]::new()
+        & $script:IssueScript -Mode Initialize -StateDirectory $script:State
     }
 
     AfterEach {
@@ -52,14 +55,14 @@ Describe 'Excavator failure issue' {
 
     It 'loads only checked rows in the trusted issue block and preserves version case' {
         $global:ExcavatorIssuesTestIssueBody = (Format-TrackerBody @('- [x] `whole.App`', '- [X] `specific@2.0-LTS+42`', '- [ ] `pending`')) + "`n- [x] ``outside``"
-        & $script:IssueScript -Mode Prepare -StateDirectory $script:State
+        & $script:IssueScript -Mode LoadAcknowledged -StateDirectory $script:State
         $skips = Get-Content (Join-Path $script:State 'skip.txt')
         ($skips -join ',') | Should -BeExactly 'whole.app,specific@2.0-LTS+42'
         $global:ExcavatorIssuesTestWrites.Count | Should -Be 0
     }
 
     It 'creates one issue and deduplicates failures of both kinds' {
-        & $script:IssueScript -Mode Prepare -StateDirectory $script:State
+        & $script:IssueScript -Mode LoadAcknowledged -StateDirectory $script:State
         (Get-Item (Join-Path $script:State 'skip.txt')).Length | Should -Be 0
         Set-Content (Join-Path $script:State 'errors.jsonl') @(
             '{"type":"checkver-started","app":"*"}'
@@ -80,7 +83,7 @@ Describe 'Excavator failure issue' {
 
     It 'replaces an older version for the same manifest and resets its ACK' {
         $global:ExcavatorIssuesTestIssueBody = Format-TrackerBody @('- [x] `llama-cpp@b13677`', '- [ ] `llama-cpp@b13676`')
-        & $script:IssueScript -Mode Prepare -StateDirectory $script:State
+        & $script:IssueScript -Mode LoadAcknowledged -StateDirectory $script:State
         $global:ExcavatorIssuesTestIssueBody = (Format-TrackerBody @('- [x] `llama-cpp@b13677`', '- [ ] `llama-cpp@b13676`')) + "`nMaintainer note."
         Set-Content (Join-Path $script:State 'errors.jsonl') @('{"type":"checkver-started","app":"*"}', '{"type":"failure","app":"llama-cpp","version":"b13677"}', '{"type":"failure","app":"llama-cpp","version":"b14000"}')
         & $script:IssueScript -Mode Publish -StateDirectory $script:State
@@ -103,7 +106,7 @@ Describe 'Excavator failure issue' {
 
     It 'removes successfully updated manifests while retaining other failures' {
         $global:ExcavatorIssuesTestIssueBody = Format-TrackerBody @('- [x] `app@1.0`', '- [ ] `other@2.0`')
-        & $script:IssueScript -Mode Prepare -StateDirectory $script:State
+        & $script:IssueScript -Mode LoadAcknowledged -StateDirectory $script:State
         $global:ExcavatorIssuesTestIssueBody = (Format-TrackerBody @('- [x] `app@1.0`', '- [ ] `other@2.0`')) + "`nMaintainer note."
         Set-Content (Join-Path $script:State 'errors.jsonl') @(
             '{"type":"checkver-started","app":"*"}'
@@ -121,7 +124,7 @@ Describe 'Excavator failure issue' {
 
     It 'keeps the last reported failure when a later check fails after an update' {
         $global:ExcavatorIssuesTestIssueBody = Format-TrackerBody @('- [x] `app@1.0`')
-        & $script:IssueScript -Mode Prepare -StateDirectory $script:State
+        & $script:IssueScript -Mode LoadAcknowledged -StateDirectory $script:State
         $global:ExcavatorIssuesTestIssueBody = Format-TrackerBody @('- [x] `app@1.0`')
         Set-Content (Join-Path $script:State 'errors.jsonl') @(
             '{"type":"checkver-started","app":"*"}'
@@ -137,7 +140,7 @@ Describe 'Excavator failure issue' {
 
     It 'keeps records when the overall Excavator run fails after an update attempt' {
         $global:ExcavatorIssuesTestIssueBody = Format-TrackerBody @('- [ ] `app@1.0`')
-        & $script:IssueScript -Mode Prepare -StateDirectory $script:State
+        & $script:IssueScript -Mode LoadAcknowledged -StateDirectory $script:State
         $global:ExcavatorIssuesTestIssueBody = Format-TrackerBody @('- [ ] `app@1.0`')
         $env:EXCAVATOR_OUTCOME = 'failure'
         Set-Content (Join-Path $script:State 'errors.jsonl') @(
@@ -149,7 +152,7 @@ Describe 'Excavator failure issue' {
     }
 
     It 'does not create an issue for a successful update when no issue exists' {
-        & $script:IssueScript -Mode Prepare -StateDirectory $script:State
+        & $script:IssueScript -Mode LoadAcknowledged -StateDirectory $script:State
         Set-Content (Join-Path $script:State 'errors.jsonl') @(
             '{"type":"checkver-started","app":"*"}'
             '{"type":"update-succeeded","app":"app","version":"2.0"}'
@@ -160,20 +163,62 @@ Describe 'Excavator failure issue' {
 
     It 'does not treat a GitHub API failure as an empty ACK list' {
         $global:ExcavatorIssuesTestApiExitCode = 1
-        { & $script:IssueScript -Mode Prepare -StateDirectory $script:State } | Should -Throw 'Could not access the Excavator tracking issue.'
-        Test-Path $script:State | Should -BeFalse
+        { & $script:IssueScript -Mode LoadAcknowledged -StateDirectory $script:State } | Should -Throw 'Could not access the Excavator tracking issue.'
+        Test-Path (Join-Path $script:State 'skip.txt') | Should -BeFalse
     }
 
     It 'does not silently accept a successful Excavator run without a report' {
-        & $script:IssueScript -Mode Prepare -StateDirectory $script:State
+        & $script:IssueScript -Mode LoadAcknowledged -StateDirectory $script:State
         { & $script:IssueScript -Mode Publish -StateDirectory $script:State } | Should -Throw 'Scoop completed without running the failure-reporting checkver fork.'
         $global:ExcavatorIssuesTestWrites.Count | Should -Be 0
     }
 
     It 'does not create an issue for an empty failure report' {
-        & $script:IssueScript -Mode Prepare -StateDirectory $script:State
+        & $script:IssueScript -Mode LoadAcknowledged -StateDirectory $script:State
         Set-Content -LiteralPath (Join-Path $script:State 'errors.jsonl') -Value '{"type":"checkver-started","app":"healthy"}'
         & $script:IssueScript -Mode Publish -StateDirectory $script:State
         $global:ExcavatorIssuesTestWrites.Count | Should -Be 0
+    }
+
+    It 'summarizes successful updates, failures with reasons, and acknowledged skips' {
+        $env:EXCAVATOR_OUTCOME = 'failure'
+        Set-Content -LiteralPath (Join-Path $script:State 'errors.jsonl') -Value @(
+            '{"type":"checkver-started","app":"*"}'
+            '{"type":"update-succeeded","app":"updated-app","version":"2.0"}'
+            '{"type":"failure","app":"broken-app","version":"3.1","message":"HTTP 404 | <script>alert(1)</script> `**oops**`"}'
+            '{"type":"acknowledged-skip","app":"whole-app","version":""}'
+            '{"type":"acknowledged-skip","app":"version-app","version":"4.2"}'
+        )
+        & $script:IssueScript -Mode Summary -StateDirectory $script:State
+        $summary = [System.IO.File]::ReadAllText($env:GITHUB_STEP_SUMMARY)
+        $summary.Contains('**Excavate outcome:** failure') | Should -BeTrue
+        $summary.Contains('Auto-update events do not confirm push completion') | Should -BeTrue
+        $summary.Contains('<code>updated-app</code>') | Should -BeTrue
+        $summary.Contains('<code>2.0</code>') | Should -BeTrue
+        $summary.Contains('HTTP 404 &#124; &lt;script&gt;') | Should -BeTrue
+        $summary.Contains('<script>') | Should -BeFalse
+        $summary.Contains('<code>whole-app</code>') | Should -BeTrue
+        $summary.Contains('<code>version-app@4.2</code>') | Should -BeTrue
+    }
+
+    It 'does not modify tracking issues for manifests skipped by ACK' {
+        $global:ExcavatorIssuesTestIssueBody = Format-TrackerBody @('- [x] `app@2.0`')
+        & $script:IssueScript -Mode LoadAcknowledged -StateDirectory $script:State
+        Set-Content -LiteralPath (Join-Path $script:State 'errors.jsonl') -Value @(
+            '{"type":"checkver-started","app":"*"}'
+            '{"type":"acknowledged-skip","app":"app","version":"2.0"}'
+        )
+        & $script:IssueScript -Mode Publish -StateDirectory $script:State
+        $global:ExcavatorIssuesTestWrites.Count | Should -Be 0
+        & $script:IssueScript -Mode Summary -StateDirectory $script:State
+        $summary = [System.IO.File]::ReadAllText($env:GITHUB_STEP_SUMMARY)
+        $summary.Contains('Skipped by ACK (1)') | Should -BeTrue
+        $summary.Contains('<code>app@2.0</code>') | Should -BeTrue
+    }
+
+    It 'writes a summary when no manifest report was produced' {
+        Remove-Item -LiteralPath (Join-Path $script:State 'errors.jsonl')
+        & $script:IssueScript -Mode Summary -StateDirectory $script:State
+        [System.IO.File]::ReadAllText($env:GITHUB_STEP_SUMMARY).Contains('No manifest report was produced by checkver.') | Should -BeTrue
     }
 }
