@@ -101,6 +101,63 @@ Describe 'Excavator failure issue' {
         $global:ExcavatorIssuesTestWrites.Count | Should -Be 0
     }
 
+    It 'removes successfully updated manifests while retaining other failures' {
+        $global:ExcavatorIssuesTestIssueBody = Format-TrackerBody @('- [x] `app@1.0`', '- [ ] `other@2.0`')
+        & $script:IssueScript -Mode Prepare -StateDirectory $script:State
+        $global:ExcavatorIssuesTestIssueBody = (Format-TrackerBody @('- [x] `app@1.0`', '- [ ] `other@2.0`')) + "`nMaintainer note."
+        Set-Content (Join-Path $script:State 'errors.jsonl') @(
+            '{"type":"checkver-started","app":"*"}'
+            '{"type":"update-succeeded","app":"app","version":"3.0"}'
+            '{"type":"failure","app":"other","version":"2.1"}'
+        )
+        & $script:IssueScript -Mode Publish -StateDirectory $script:State
+        $global:ExcavatorIssuesTestWrites.Count | Should -Be 1
+        $body = $global:ExcavatorIssuesTestWrites[0].Payload.body
+        $body.Contains('app@1.0') | Should -BeFalse
+        $body.Contains('- [ ] `other@2.1`') | Should -BeTrue
+        $body.Contains('other@2.0') | Should -BeFalse
+        $body.EndsWith('Maintainer note.') | Should -BeTrue
+    }
+
+    It 'keeps the last reported failure when a later check fails after an update' {
+        $global:ExcavatorIssuesTestIssueBody = Format-TrackerBody @('- [x] `app@1.0`')
+        & $script:IssueScript -Mode Prepare -StateDirectory $script:State
+        $global:ExcavatorIssuesTestIssueBody = Format-TrackerBody @('- [x] `app@1.0`')
+        Set-Content (Join-Path $script:State 'errors.jsonl') @(
+            '{"type":"checkver-started","app":"*"}'
+            '{"type":"update-succeeded","app":"app","version":"2.0"}'
+            '{"type":"failure","app":"app","version":"2.1"}'
+        )
+        & $script:IssueScript -Mode Publish -StateDirectory $script:State
+        $global:ExcavatorIssuesTestWrites.Count | Should -Be 1
+        $body = $global:ExcavatorIssuesTestWrites[0].Payload.body
+        $body.Contains('- [ ] `app@2.1`') | Should -BeTrue
+        $body.Contains('app@1.0') | Should -BeFalse
+    }
+
+    It 'keeps records when the overall Excavator run fails after an update attempt' {
+        $global:ExcavatorIssuesTestIssueBody = Format-TrackerBody @('- [ ] `app@1.0`')
+        & $script:IssueScript -Mode Prepare -StateDirectory $script:State
+        $global:ExcavatorIssuesTestIssueBody = Format-TrackerBody @('- [ ] `app@1.0`')
+        $env:EXCAVATOR_OUTCOME = 'failure'
+        Set-Content (Join-Path $script:State 'errors.jsonl') @(
+            '{"type":"checkver-started","app":"*"}'
+            '{"type":"update-succeeded","app":"app","version":"2.0"}'
+        )
+        & $script:IssueScript -Mode Publish -StateDirectory $script:State
+        $global:ExcavatorIssuesTestWrites.Count | Should -Be 0
+    }
+
+    It 'does not create an issue for a successful update when no issue exists' {
+        & $script:IssueScript -Mode Prepare -StateDirectory $script:State
+        Set-Content (Join-Path $script:State 'errors.jsonl') @(
+            '{"type":"checkver-started","app":"*"}'
+            '{"type":"update-succeeded","app":"app","version":"2.0"}'
+        )
+        & $script:IssueScript -Mode Publish -StateDirectory $script:State
+        $global:ExcavatorIssuesTestWrites.Count | Should -Be 0
+    }
+
     It 'does not treat a GitHub API failure as an empty ACK list' {
         $global:ExcavatorIssuesTestApiExitCode = 1
         { & $script:IssueScript -Mode Prepare -StateDirectory $script:State } | Should -Throw 'Could not access the Excavator tracking issue.'

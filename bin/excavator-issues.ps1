@@ -99,29 +99,44 @@ if (!(Test-Path -LiteralPath $errorsFile -PathType Leaf)) {
 }
 
 $checkverStarted = $false
-$failures = @(foreach ($line in [System.IO.File]::ReadLines($errorsFile)) {
+$manifestResults = [System.Collections.Generic.Dictionary[string, object]]::new([StringComparer]::Ordinal)
+foreach ($line in [System.IO.File]::ReadLines($errorsFile)) {
     $record = ConvertFrom-Json -InputObject $line
-    if ($record.type -ceq 'checkver-started') {
+    $type = [string] $record.type
+    if ($type -ceq 'checkver-started') {
         $checkverStarted = $true
         continue
     }
-    if ($record.type -cne 'failure') { throw 'Invalid record type in Excavator failure report.' }
+    if ($type -cnotin @('failure', 'update-succeeded')) { throw 'Invalid record type in Excavator failure report.' }
+
     $app = [string] $record.app
     $version = [string] $record.version
     if ($app -notmatch "\A$namePattern\z" -or ($version -and $version -notmatch "\A$versionPattern\z")) {
         throw 'Invalid manifest name or version in Excavator failure report.'
     }
-    Get-FailureKey $app $version
-})
+    if (($type -ceq 'update-succeeded') -and !$version) {
+        throw 'Successful update is missing its version in Excavator failure report.'
+    }
+
+    $app = $app.ToLowerInvariant()
+    if (($type -ceq 'failure') -or ($env:EXCAVATOR_OUTCOME -ceq 'success')) {
+        $manifestResults[$app] = [pscustomobject] @{
+            Type = $type
+            Key = Get-FailureKey $app $version
+        }
+    }
+}
 if (!$checkverStarted) {
     if ($env:EXCAVATOR_OUTCOME -eq 'success') { throw 'Scoop completed without running the failure-reporting checkver fork.' }
     Write-Warning 'Excavator stopped before the Scoop fork reported running checkver.'
     return
 }
-if (!$failures.Count) { return }
+if (!$manifestResults.Count) { return }
 
 # Fetch again rather than writing a stale copy over ACKs made during excavation.
 $issue = Get-TrackingIssue
+$hasFailures = @($manifestResults.Values | Where-Object Type -eq 'failure').Count -gt 0
+if (!$issue -and !$hasFailures) { return }
 $body = if ($issue) { $issue.body } else {
     @(
         "See the [Excavator workflow runs]($env:GITHUB_SERVER_URL/$env:GITHUB_REPOSITORY/actions/workflows/schedule.yml) for error details."
@@ -136,33 +151,40 @@ $body = if ($issue) { $issue.body } else {
 }
 $tasks = Get-TaskBlock $body
 $entries = @(Get-ChecklistEntry $tasks.Value)
-$failureByManifest = [System.Collections.Generic.Dictionary[string, string]]::new([StringComparer]::Ordinal)
-foreach ($key in $failures) {
-    $app = ($key -split '@', 2)[0].ToLowerInvariant()
-    # Keep the last failure reported for a manifest in this run.
-    $failureByManifest[$app] = $key
-}
-
 $taskText = $tasks.Value
 $newRows = [System.Collections.Generic.List[string]]::new()
-foreach ($app in ($failureByManifest.Keys | Sort-Object -CaseSensitive)) {
-    $key = $failureByManifest[$app]
+$edits = [System.Collections.Generic.List[object]]::new()
+foreach ($app in ($manifestResults.Keys | Sort-Object -CaseSensitive)) {
+    $result = $manifestResults[$app]
     $existing = @($entries | Where-Object { $_.App -ceq $app })
-    if (!$existing.Count) {
-        $newRows.Add(('- [ ] `{0}`' -f $key))
+
+    if ($result.Type -ceq 'update-succeeded') {
+        foreach ($entry in $existing) {
+            $edits.Add([pscustomobject] @{ Index = $entry.Index; Length = $entry.Length; Text = [string]::Empty })
+        }
         continue
     }
 
-    $previous = $existing | Where-Object { $_.Key -ceq $key } | Select-Object -First 1
+    if (!$existing.Count) {
+        $newRows.Add(('- [ ] `{0}`' -f $result.Key))
+        continue
+    }
+
+    $previous = $existing | Where-Object { $_.Key -ceq $result.Key } | Select-Object -First 1
     if (!$previous) { $previous = $existing[0] }
-    $acknowledged = $previous.Acknowledged -and ($previous.Key -ceq $key)
-    $replacement = if ($acknowledged) { '- [x] `{0}`' -f $key } else { '- [ ] `{0}`' -f $key }
+    $acknowledged = $previous.Acknowledged -and ($previous.Key -ceq $result.Key)
+    $replacement = if ($acknowledged) { '- [x] `{0}`' -f $result.Key } else { '- [ ] `{0}`' -f $result.Key }
     $replacement += $previous.LineEnding
 
-    foreach ($entry in ($existing | Sort-Object Index -Descending)) {
+    foreach ($entry in $existing) {
         $row = if ($entry.Index -eq $previous.Index) { $replacement } else { [string]::Empty }
-        $taskText = $taskText.Remove($entry.Index, $entry.Length).Insert($entry.Index, $row)
+        $edits.Add([pscustomobject] @{ Index = $entry.Index; Length = $entry.Length; Text = $row })
     }
+}
+
+# Apply original offsets from right to left so removing one manifest cannot shift another's rows.
+foreach ($edit in ($edits | Sort-Object Index -Descending)) {
+    $taskText = $taskText.Remove($edit.Index, $edit.Length).Insert($edit.Index, $edit.Text)
 }
 
 if ($newRows.Count) {
@@ -179,4 +201,4 @@ if ($issue) {
 } else {
     $null = Invoke-IssuesApi @($issuesPath, '--method', 'POST') @{ title = $title; body = $body }
 }
-Write-Output "Added $($newRows.Count) entries to the Excavator tracking issue."
+Write-Output 'Updated the Excavator tracking issue.'
