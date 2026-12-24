@@ -25,16 +25,19 @@ function Invoke-IssuesApi([string[]] $Arguments, $Payload) {
 }
 
 function Get-TrackingIssue {
-    $json = Invoke-IssuesApi @("${issuesPath}?state=open&creator=github-actions%5Bbot%5D&per_page=100", '--paginate', '--slurp')
-    $pages = ConvertFrom-Json -InputObject $json -NoEnumerate
-    $issues = @(foreach ($page in $pages) {
-        foreach ($issue in $page) {
-            if ($issue.user.login -ceq 'github-actions[bot]' -and !$issue.pull_request -and
-                ($issue.title -ceq $title -or $issue.body -clike "*$startMarker*")) {
-                $issue
-            }
+    # Flatten the paginated response in gh so ConvertFrom-Json works on Windows PowerShell 5.1.
+    $json = Invoke-IssuesApi @(
+        "${issuesPath}?state=open&creator=github-actions%5Bbot%5D&per_page=100",
+        '--paginate', '--slurp', '--jq', '[.[][]]'
+    )
+    $parsedIssues = ConvertFrom-Json -InputObject $json
+    $issues = @()
+    foreach ($issue in $parsedIssues) {
+        if ($issue.user.login -ceq 'github-actions[bot]' -and !$issue.pull_request -and
+            ($issue.title -ceq $title -or $issue.body -clike "*$startMarker*")) {
+            $issues += $issue
         }
-    })
+    }
     if ($issues.Count -gt 1) { throw 'More than one Excavator tracking issue is open. Keep only one open.' }
     return $issues | Select-Object -First 1
 }
