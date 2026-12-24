@@ -1,12 +1,12 @@
 {
-    "version": "2026.12.21-8f7da60",
+    "version": "2026.12.24-47c81ac",
     "description": "A fast Spotify client with native GUI.",
     "homepage": "https://github.com/jpochyla/psst",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": "https://github.com/jpochyla/psst/releases/download/rolling/Psst.exe",
-            "hash": "cf81b79cc30b16505fd35857bcdcdd520655ee2e00d0a10a4be08802e52fff45"
+            "hash": "fa0fdfa54698b9ff886270cc240aa16819d80d134f972f961864ccc9bf440f27"
         }
     },
     "shortcuts": [
