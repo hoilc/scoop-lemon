@@ -15,7 +15,7 @@
         "models"
     ],
     "post_install": "if (Test-Path \"$persist_dir\") { Get-ChildItem \"$persist_dir\\*\" -Include '*.cfg', '*.bin.gz' | Move-Item -Force -Destination $dir }",
-    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include '*.cfg', '*.bin.gz' | Move-Item -Force -Destination $persist_dir",
+    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include '*.cfg', '*.bin.gz' | Copy-Item -Force -Recurse -Destination $persist_dir",
     "suggest": {
         "neural networks": "lemon/katago-models"
     },

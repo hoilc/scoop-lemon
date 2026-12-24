@@ -14,7 +14,7 @@
         ]
     ],
     "post_install": "Get-ChildItem \"$persist_dir\\*\" -Include '*.ini' | Move-Item -Force -Destination \"$dir\"",
-    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include '*.ini' | Move-Item -Force -Destination \"$persist_dir\"",
+    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include '*.ini' | Copy-Item -Force -Recurse -Destination \"$persist_dir\"",
     "persist": "data",
     "checkver": "github",
     "autoupdate": {

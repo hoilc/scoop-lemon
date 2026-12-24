@@ -13,6 +13,6 @@
         ]
     ],
     "post_install": "if (Test-Path \"$persist_dir\") { Get-ChildItem \"$persist_dir\\*\" -Include '*.db' | Move-Item -Force -Destination $dir }",
-    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include '*.db' | Move-Item -Force -Destination $persist_dir",
+    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include '*.db' | Copy-Item -Force -Recurse -Destination $persist_dir",
     "persist": "settings.txt"
 }

@@ -22,7 +22,7 @@
         "if (!(Test-Path \"$persist_dir\\duke3d.cfg\")) { Set-Content -Encoding ASCII -Path \"$dir\\duke3d.cfg\" -Value $null }"
     ],
     "post_install": "Get-ChildItem \"$persist_dir\\*\" -Include '*.grp', '*.con', '*.ogg' | Move-Item -Force -Destination $dir",
-    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include '*.grp', '*.con', '*.ogg' | Move-Item -Force -Destination $persist_dir",
+    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include '*.grp', '*.con', '*.ogg' | Copy-Item -Force -Recurse -Destination $persist_dir",
     "persist": "duke3d.cfg",
     "checkver": {
         "regex": "jfduke3d-([^-]+?)-win.zip"

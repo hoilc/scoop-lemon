@@ -22,7 +22,7 @@
         "if (!(Test-Path \"$persist_dir\\sw.cfg\")) { Set-Content -Encoding ASCII -Path \"$dir\\sw.cfg\" -Value $null }"
     ],
     "post_install": "Get-ChildItem \"$persist_dir\\*\" -Include '*.grp', '*.ogg' | Move-Item -Force -Destination $dir",
-    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include '*.grp', '*.ogg' | Move-Item -Force -Destination $persist_dir",
+    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include '*.grp', '*.ogg' | Copy-Item -Force -Recurse -Destination $persist_dir",
     "persist": "sw.cfg",
     "checkver": {
         "regex": "jfsw-([^-]+?)-win.zip"

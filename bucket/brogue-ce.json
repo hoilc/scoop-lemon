@@ -17,7 +17,7 @@
         ]
     ],
     "post_install": "Get-ChildItem \"$persist_dir\\backup\\*\" -Include '*.broguesave', '*.broguerec', '*.png', '*.txt' | Move-Item -Force -Destination \"$dir\"",
-    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include '*.broguesave', '*.broguerec', '*.png', '*.txt' | Move-Item -Force -Destination \"$persist_dir\\backup\"",
+    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include '*.broguesave', '*.broguerec', '*.png', '*.txt' | Copy-Item -Force -Recurse -Destination \"$persist_dir\\backup\"",
     "persist": "backup",
     "checkver": "github",
     "autoupdate": {

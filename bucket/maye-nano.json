@@ -18,7 +18,7 @@
     ],
     "persist": "cache",
     "post_install": "if (Test-Path \"$persist_dir\") { Get-ChildItem \"$persist_dir\\*\" -Include 'cfg.json', 'MDB.json' | Move-Item -Force -Destination $dir }",
-    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include 'cfg.json', 'MDB.json' | Move-Item -Force -Destination $persist_dir",
+    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include 'cfg.json', 'MDB.json' | Copy-Item -Force -Recurse -Destination $persist_dir",
     "checkver": {
         "github": "https://github.com/25H/MayeNano"
     },

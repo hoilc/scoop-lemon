@@ -16,7 +16,7 @@
         ]
     ],
     "post_install": "Get-ChildItem \"$persist_dir\\*\" -Include 'config.json' | Move-Item -Force -Destination \"$dir\"",
-    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include 'config.json' | Move-Item -Force -Destination \"$persist_dir\"",
+    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include 'config.json' | Copy-Item -Force -Recurse -Destination \"$persist_dir\"",
     "post_uninstall": "if ($purge) { Remove-Item \"$env:APPDATA\\BADownloaderUI.exe\" -Force -Recurse -ErrorAction SilentlyContinue }",
     "persist": [
         "Download",

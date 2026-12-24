@@ -23,7 +23,7 @@
         ]
     ],
     "post_install": "Get-ChildItem \"$persist_dir\\backup\\*\" -Include '*.toml' | Move-Item -Force -Destination \"$dir\"",
-    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include '*.toml' | Move-Item -Force -Destination \"$persist_dir\\backup\"",
+    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include '*.toml' | Copy-Item -Force -Recurse -Destination \"$persist_dir\\backup\"",
     "persist": "backup",
     "checkver": {
         "github": "https://github.com/dccif/KeySteer"
