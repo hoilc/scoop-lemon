@@ -1,12 +1,12 @@
 {
-    "version": "0.2.6",
+    "version": "0.2.7",
     "description": "Official Elixir Language Server Protocol implementation.",
     "homepage": "https://www.expert-lsp.org",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/expert-lsp/expert/releases/download/v0.2.6/expert_windows_amd64.exe#/expert.exe",
-            "hash": "f5f47a4df091d94eb4e45dfa72b8574de624a1a00882651731252c174f799c87"
+            "url": "https://github.com/expert-lsp/expert/releases/download/v0.2.7/expert_windows_amd64.exe#/expert.exe",
+            "hash": "850e920e918321b1b1a4628a579f89f7544a77ed5f96b3067c2da5ee6303d4c3"
         }
     },
     "bin": "expert.exe",
