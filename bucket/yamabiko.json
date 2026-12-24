@@ -1,0 +1,35 @@
+{
+    "version": "310.34",
+    "description": "A client for tsubasa tunnels, with split routing and a desktop panel.",
+    "homepage": "https://github.com/AFK-in-RL/yamabiko",
+    "license": "PolyForm-Noncommercial-1.0.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/AFK-in-RL/yamabiko/releases/download/v310.34/yamabiko-310.34-windows-amd64.zip",
+            "extract_dir": "yamabiko-310.34-windows-amd64",
+            "hash": "f9ae5132679627e681c6afde6cd43c0f3c0a2dcbd8ccb10a2c00c5a978927dc1"
+        }
+    },
+    "bin": "yamabiko.exe",
+    "shortcuts": [
+        [
+            "yamabiko_gui.exe",
+            "yamabiko"
+        ]
+    ],
+    "post_install": "Get-ChildItem \"$persist_dir\\backup\\*\" -Include 'yamabiko.toml' | Move-Item -Force -Destination \"$dir\"",
+    "pre_uninstall": "Get-ChildItem \"$dir\\*\" -Include 'yamabiko.toml' | Copy-Item -Force -Destination \"$persist_dir\\backup\"",
+    "persist": "backup",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/AFK-in-RL/yamabiko/releases/download/v$version/yamabiko-$version-windows-amd64.zip",
+                "extract_dir": "yamabiko-$version-windows-amd64"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS-$version"
+        }
+    }
+}
