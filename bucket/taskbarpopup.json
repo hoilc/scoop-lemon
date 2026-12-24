@@ -1,16 +1,16 @@
 {
-    "version": "1.2.3",
+    "version": "1.2.4",
     "description": "A Windows 10/11 taskbar enhancement that hides the taskbar for maximized windows and shows a liquid-glass mini taskbar when Win is held. | Windows 10/11 任务栏增强：窗口最大化时自动藏起任务栏、铺满整块屏幕；长按 Win 弹出液态玻璃风格的迷你任务栏",
     "homepage": "https://github.com/DM74164/TaskbarPopup",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DM74164/TaskbarPopup/releases/download/v1.2.3/TaskbarPopup_v1.2.3.zip",
-            "hash": "e172372d6d07e46591b9194fe045e95108306fccfd174164814bc060e1d947a7"
+            "url": "https://github.com/DM74164/TaskbarPopup/releases/download/v1.2.4/TaskbarPopup_v1.2.4.zip",
+            "hash": "929a08c40fad45e60babb7f1f0a18500f2a045804ed7dd3923155cd7551b7075"
         },
         "arm64": {
-            "url": "https://github.com/DM74164/TaskbarPopup/releases/download/v1.2.3/TaskbarPopup-arm64_v1.2.3.zip",
-            "hash": "b9288fd164821ea48f63d036c4e8c4c2547961d8d45f211d926dc40ada9111be"
+            "url": "https://github.com/DM74164/TaskbarPopup/releases/download/v1.2.4/TaskbarPopup-arm64_v1.2.4.zip",
+            "hash": "d1d7d7bf8fd4e17f1e23d9ce9d26c07c44671c6751eb2350c8702080021d4e16"
         }
     },
     "extract_dir": "TaskbarPopup",
