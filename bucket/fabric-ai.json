@@ -1,20 +1,20 @@
 {
-    "version": "1.4.633",
+    "version": "1.4.634",
     "description": "An open-source framework for augmenting humans using AI.",
     "homepage": "https://github.com/danielmiessler/fabric",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/danielmiessler/Fabric/releases/download/v1.4.633/fabric_Windows_x86_64.zip",
-            "hash": "490ebcabb6a517571ddb0196686b61637b92f13eb31623c6cb27407aeeb1505b"
+            "url": "https://github.com/danielmiessler/Fabric/releases/download/v1.4.634/fabric_Windows_x86_64.zip",
+            "hash": "6c4cb1c3778b8b03458fe2d8a6802a25b52194c3c89ddc94d66e785cf7d1021d"
         },
         "32bit": {
-            "url": "https://github.com/danielmiessler/Fabric/releases/download/v1.4.633/fabric_Windows_i386.zip",
-            "hash": "55add313b2798b9ed590f0e32c48c3b55ec2f07cc8c99ff94b4e78a10354a1f6"
+            "url": "https://github.com/danielmiessler/Fabric/releases/download/v1.4.634/fabric_Windows_i386.zip",
+            "hash": "c31aca017984e616f53ad03384967f0ac3669548abefcc101d05d8e3b0f6adba"
         },
         "arm64": {
-            "url": "https://github.com/danielmiessler/Fabric/releases/download/v1.4.633/fabric_Windows_arm64.zip",
-            "hash": "e2d965c724f80a486200ef5884a5f861424872936fe871695699f8180126d237"
+            "url": "https://github.com/danielmiessler/Fabric/releases/download/v1.4.634/fabric_Windows_arm64.zip",
+            "hash": "6b8709eda046c65963f7f5b9eb4909632fded8e492e889536d5980420cfab4fb"
         }
     },
     "bin": "fabric.exe",
