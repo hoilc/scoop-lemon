@@ -1,27 +1,27 @@
 {
-    "version": "2.0.0",
+    "version": "2.0.1",
     "description": "将下载的网易云音乐缓存文件（ncm）转换为 mp3 或 flac 格式",
     "homepage": "https://github.com/taurusxin/ncmdump",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/taurusxin/ncmdump/releases/download/v2.0.0/ncmdump-cli-2.0.0-windows-x64.zip",
-                "https://github.com/taurusxin/ncmdump/releases/download/v2.0.0/ncmdump-gui-2.0.0-windows-x64.zip"
+                "https://github.com/taurusxin/ncmdump/releases/download/v2.0.1/ncmdump-cli-2.0.1-windows-x64.zip",
+                "https://github.com/taurusxin/ncmdump/releases/download/v2.0.1/ncmdump-gui-2.0.1-windows-x64.zip"
             ],
             "hash": [
-                "46070b537a6a159e11af42fa04edd1a325078a353befbe08aee9810003e92752",
-                "487a5abf7ac3b794bcb96648b2696754e7487bcb3b6c24a4103eeddaa5947c41"
+                "f1fb90a3a8e2edec3a913f40ea8085e6111a390be18fd6d0182a0ac394fcc858",
+                "5d47e40d4c493ed478cced591c93ef633cc8d0f55492c61485d2e3bc943af199"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/taurusxin/ncmdump/releases/download/v2.0.0/ncmdump-cli-2.0.0-windows-arm64.zip",
-                "https://github.com/taurusxin/ncmdump/releases/download/v2.0.0/ncmdump-gui-2.0.0-windows-arm64.zip"
+                "https://github.com/taurusxin/ncmdump/releases/download/v2.0.1/ncmdump-cli-2.0.1-windows-arm64.zip",
+                "https://github.com/taurusxin/ncmdump/releases/download/v2.0.1/ncmdump-gui-2.0.1-windows-arm64.zip"
             ],
             "hash": [
-                "01e2c0f33638ef110ae77f1dc5f7b249a00339c86030ed31bc7cdbf6f8fe1229",
-                "ec56a93bda4a850ccb499e4413bc2340b2d2be09756208ce2823afffce295bea"
+                "23d3806b25381b717ae8679996c7b9df43cf4f06dc5c8d4281261e24c77f2024",
+                "a7bf82ee8fd92f8de4cc959e26eb11bf8a3b9d1a975672ac5d2ed45cfde23fab"
             ]
         }
     },
