@@ -1,16 +1,16 @@
 {
-    "version": "1.2.2",
+    "version": "1.3.0",
     "description": "A command-line tool that allows developers to analyze their local Git repositories and generate a visual contributions graph.",
     "homepage": "https://github.com/knbr13/gitcs",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/knbr13/gitcs/releases/download/v1.2.2/gitcs_windows_amd64.exe#/gitcs.exe",
-            "hash": "ef07fb767a286ba6076c25ba55ed03a203fe3bf206ad5a3fbe56dd8c41c79898"
+            "url": "https://github.com/knbr13/gitcs/releases/download/v1.3.0/gitcs_windows_amd64.exe#/gitcs.exe",
+            "hash": "6e8affea9d470d30cd2bad32d91c25f4e133a1639814868c8cc4067904f07b0c"
         },
         "32bit": {
-            "url": "https://github.com/knbr13/gitcs/releases/download/v1.2.2/gitcs_windows_386.exe#/gitcs.exe",
-            "hash": "66cc1d846e349d551e4055c08b17abd9a6af5dc41c087a33dcf97705e6529b63"
+            "url": "https://github.com/knbr13/gitcs/releases/download/v1.3.0/gitcs_windows_386.exe#/gitcs.exe",
+            "hash": "1a67f7c0af2839f4f53a294f33a06823e6250940fc08222abb4de6579a4298b7"
         }
     },
     "bin": "gitcs.exe",
