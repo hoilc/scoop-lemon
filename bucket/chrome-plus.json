@@ -1,10 +1,10 @@
 {
-    "version": "1.20.2",
+    "version": "1.21.0",
     "description": "Chrome++ Next is a DLL hijack that enables full Chrome portability and tab enhancements.",
     "homepage": "https://github.com/Bush2021/chrome_plus",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/Bush2021/chrome_plus/releases/download/1.20.2/Chrome++_v1.20.2_x86_x64_arm64.7z",
-    "hash": "f5121199dddbff0f89b60e720c30827c2dda14a76280141e3ef851f65e20ab1c",
+    "url": "https://github.com/Bush2021/chrome_plus/releases/download/1.21.0/Chrome++_v1.21.0_x86_x64_arm64.7z",
+    "hash": "a14499818e7c59d4c7c28177a845b9582b4c1106cb4adb1a338bfd70d6bba263",
     "architecture": {
         "64bit": {
             "extract_dir": "x64\\App"
