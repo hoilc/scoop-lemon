@@ -1,0 +1,81 @@
+on:
+  workflow_dispatch:
+    inputs:
+      manifests:
+        description: "Optional comma-separated manifests to force-update (leave empty to scan automatically)"
+        required: false
+        default: ""
+        type: string
+  repository_dispatch:
+    types: [ExcavateForceUpdate]
+  schedule:
+    - cron: '0 1 * * *'
+name: Excavator Force Update
+concurrency:
+  group: excavator-${{ github.repository }}
+  cancel-in-progress: false
+jobs:
+  excavate-force-update:
+    name: Excavate Force Update
+    runs-on: windows-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      issues: write
+    steps:
+    - uses: actions/checkout@v7
+      with:
+        persist-credentials: false
+    - name: Collect manifests for force update
+      id: collect-manifests
+      shell: pwsh
+      run: |
+        bin/excavator-force-targets.ps1 -Include $env:FORCE_INCLUDE -Exclude $env:FORCE_EXCLUDE -Manifests $env:INPUT_MANIFESTS
+      env:
+        FORCE_INCLUDE: ${{ vars.EXCAVATOR_FORCE_INCLUDE }}
+        FORCE_EXCLUDE: ${{ vars.EXCAVATOR_FORCE_EXCLUDE }}
+        INPUT_MANIFESTS: ${{ github.event.inputs.manifests }}
+    - name: Prepare Excavate report
+      id: excavator-report
+      if: steps.collect-manifests.outputs.manifests != ''
+      shell: pwsh
+      run: bin/excavator-issues.ps1 -Mode Initialize
+    - name: Load acknowledged failures
+      id: failure-tracker
+      if: steps.collect-manifests.outputs.manifests != '' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+      shell: pwsh
+      run: bin/excavator-issues.ps1 -Mode LoadAcknowledged
+      env:
+        GH_TOKEN: ${{ github.token }}
+        EXCAVATOR_STATE_DIR: ${{ steps.excavator-report.outputs.state-dir }}
+    - name: Excavate
+      id: excavate
+      if: steps.collect-manifests.outputs.manifests != ''
+      uses: ScoopInstaller/Scoop-GithubActions@main
+      env:
+        USER_EMAIL: hoilc@foxmail.com
+        GITHUB_TOKEN: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
+        SKIP_UPDATED: '1'
+        SCOOP_GH_TOKEN: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
+        SCOOP_REPO: 'https://github.com/hoilc/scoop'
+        SCOOP_BRANCH: 'release-v0.5.2-throttle'
+        THROW_ERROR: '0'
+        SPECIAL_SNOWFLAKES: ${{ steps.collect-manifests.outputs.manifests }}
+        SCOOP_AUTO_PR_SPECIAL_SNOWFLAKES_ONLY: '1'
+        SCOOP_CHECKVER_SKIP_FILE: ${{ steps.failure-tracker.outputs.skip-file }}
+        SCOOP_CHECKVER_ERRORS_FILE: ${{ steps.excavator-report.outputs.errors-file }}
+    - name: Summarize Excavate results
+      if: always() && steps.collect-manifests.outputs.manifests != ''
+      shell: pwsh
+      run: bin/excavator-issues.ps1 -Mode Summary
+      env:
+        EXCAVATOR_STATE_DIR: ${{ steps.excavator-report.outputs.state-dir }}
+        EXCAVATOR_OUTCOME: ${{ steps.excavate.outcome }}
+    - name: Update tracking issue
+      if: ${{ !cancelled() && steps.collect-manifests.outputs.manifests != '' && steps.failure-tracker.outcome == 'success' && steps.excavate.outcome != 'skipped' }}
+      shell: pwsh
+      run: bin/excavator-issues.ps1 -Mode Publish
+      env:
+        GH_TOKEN: ${{ github.token }}
+        EXCAVATOR_STATE_DIR: ${{ steps.excavator-report.outputs.state-dir }}
+        EXCAVATOR_OUTCOME: ${{ steps.excavate.outcome }}
