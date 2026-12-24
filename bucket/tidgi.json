@@ -1,16 +1,16 @@
 {
-    "version": "0.14.9",
+    "version": "0.15.0",
     "description": "TidGi is an auto-git-backup, privatcy-in-mind, freely-deployed Tiddlywiki knowledgement Desktop app, with local REST API.",
     "homepage": "https://github.com/tiddly-gittly/TidGi-Desktop",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.14.9/Install-TidGi-Windows-x64.exe#/dl.7z",
-            "hash": "265d7081a9de57b282fd3c235c66e41104b592a7f3d5c2478fd99008e2ad9838"
+            "url": "https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.15.0/Install-TidGi-Windows-x64.exe#/dl.7z",
+            "hash": "805f6336d5bc28d0caea7842bcd28c642f6fe5eee34d4c65119c3501651206a5"
         },
         "arm64": {
-            "url": "https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.14.9/Install-TidGi-Windows-arm64.exe#/dl.7z",
-            "hash": "093b066cb9372976b0e7ed801108ed3176087255f30e2e9792f00cc0a286bf31"
+            "url": "https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.15.0/Install-TidGi-Windows-arm64.exe#/dl.7z",
+            "hash": "4fb14912739d7d105cb7e999bbc3ca9f705a4bef3c1ea60738f7f00baadfb596"
         }
     },
     "pre_install": [
