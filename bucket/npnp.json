@@ -1,5 +1,5 @@
 {
-    "version": "3.1.0",
+    "version": "4.0.0",
     "description": "CLI tool to batch export LCSC components into formats supported by Altium Designer (AD) and KiCad. | 批量导出立创商城元件为 Altium Designer（AD）、KiCad 可用格式的命令行工具",
     "homepage": "https://github.com/ref42/npnp",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ref42/npnp/releases/download/v3.1.0/npnp-v3.1.0-windows-x86_64.zip",
-            "hash": "217b3bbffe0bccd60649562c3901322f21eb7f74d0925fceadc73656ba6cbd25"
+            "url": "https://github.com/ref42/npnp/releases/download/v4.0.0/npnp-v4.0.0-windows-x86_64.zip",
+            "hash": "34bfcc12e1ce619ba45c38430da2835ffd6414c6a2b06395fa79a8931b427524"
         },
         "arm64": {
-            "url": "https://github.com/ref42/npnp/releases/download/v3.1.0/npnp-v3.1.0-windows-aarch64.zip",
-            "hash": "564cf38fc96f50593fe87d6a774142e4fcb3c4652aaa648232068bd59a622fa5"
+            "url": "https://github.com/ref42/npnp/releases/download/v4.0.0/npnp-v4.0.0-windows-aarch64.zip",
+            "hash": "e0042160e37123d18612063ba95c48f4dbf5a401091abb8d80a4141c3b657e87"
         }
     },
     "bin": "npnp.exe",
