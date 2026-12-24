@@ -25,8 +25,9 @@
     ],
     "persist": "data",
     "checkver": {
-        "url": "https://github.com/UniClipboard/UniClipboard/releases/latest/download/release-manifest.json",
-        "regex": "uniclipboard-([\\d.]+-build\\.\\d+)-windows"
+        "url": "https://release.uniclipboard.app/v1/desktop/stable.json",
+        "jsonpath": "$.artifacts[?(@.platform == 'windows-amd64')].filename",
+        "regex": "uniclipboard-(.+?)-windows-amd64"
     },
     "autoupdate": {
         "architecture": {
