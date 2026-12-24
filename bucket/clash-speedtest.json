@@ -1,20 +1,20 @@
 {
-    "version": "1.8.8",
+    "version": "1.9.0",
     "description": "基于 Clash 核心的测速工具，快速测试你的 Clash 节点速度",
     "homepage": "https://github.com/faceair/clash-speedtest",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/faceair/clash-speedtest/releases/download/v1.8.8/clash-speedtest_Windows_x86_64.zip",
-            "hash": "c7ddf5f71b2a398fe4eb77afbcae23c0e0612afc912ea5c045bb882b74741b71"
+            "url": "https://github.com/faceair/clash-speedtest/releases/download/v1.9.0/clash-speedtest_Windows_x86_64.zip",
+            "hash": "68b46146c0c034bb1a069e36537c96faa86cf22b5298e09f431970dd2c6a9a43"
         },
         "32bit": {
-            "url": "https://github.com/faceair/clash-speedtest/releases/download/v1.8.8/clash-speedtest_Windows_i386.zip",
-            "hash": "a9ed7398f261e6f927e4cd002fa47adaa0e87f4b30d96fdf0d6833faa68e73df"
+            "url": "https://github.com/faceair/clash-speedtest/releases/download/v1.9.0/clash-speedtest_Windows_i386.zip",
+            "hash": "fad313b241c4324fc554fe5f594e67f536927b94c3fec868fc54d5324727bf4e"
         },
         "arm64": {
-            "url": "https://github.com/faceair/clash-speedtest/releases/download/v1.8.8/clash-speedtest_Windows_arm64.zip",
-            "hash": "7244da31747f065ed75c784383688a177226f3c2c9b4fcb40c3d6aaaf8b3684c"
+            "url": "https://github.com/faceair/clash-speedtest/releases/download/v1.9.0/clash-speedtest_Windows_arm64.zip",
+            "hash": "3dada2c62bdfb84145cb37aaeec5a5d788c1bdf116ffb35f82f9c3204d30316b"
         }
     },
     "bin": "clash-speedtest.exe",
