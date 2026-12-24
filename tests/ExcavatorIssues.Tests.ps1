@@ -110,6 +110,7 @@ Describe 'Excavator failure issue' {
         $global:ExcavatorIssuesTestIssueBody = (Format-TrackerBody @('- [x] `app@1.0`', '- [ ] `other@2.0`')) + "`nMaintainer note."
         Set-Content (Join-Path $script:State 'errors.jsonl') @(
             '{"type":"checkver-started","app":"*"}'
+            '{"type":"check-succeeded","app":"app","version":"3.0"}'
             '{"type":"update-succeeded","app":"app","version":"3.0"}'
             '{"type":"failure","app":"other","version":"2.1"}'
         )
@@ -120,6 +121,38 @@ Describe 'Excavator failure issue' {
         $body.Contains('- [ ] `other@2.1`') | Should -BeTrue
         $body.Contains('other@2.0') | Should -BeFalse
         $body.EndsWith('Maintainer note.') | Should -BeTrue
+    }
+
+    It 'clears a checkver failure after a successful check but keeps update failures until autoupdate succeeds' {
+        $global:ExcavatorIssuesTestIssueBody = Format-TrackerBody @('- [ ] `check-app`', '- [ ] `update-app@2.0`')
+        & $script:IssueScript -Mode LoadAcknowledged -StateDirectory $script:State
+        $global:ExcavatorIssuesTestIssueBody = Format-TrackerBody @('- [ ] `check-app`', '- [ ] `update-app@2.0`')
+        Set-Content (Join-Path $script:State 'errors.jsonl') @(
+            '{"type":"checkver-started","app":"*"}'
+            '{"type":"check-succeeded","app":"check-app","version":"1.0"}'
+            '{"type":"check-succeeded","app":"update-app","version":"1.0"}'
+        )
+        & $script:IssueScript -Mode Publish -StateDirectory $script:State
+        $global:ExcavatorIssuesTestWrites.Count | Should -Be 1
+        $body = $global:ExcavatorIssuesTestWrites[0].Payload.body
+        $body.Contains('`check-app`') | Should -BeFalse
+        $body.Contains('- [ ] `update-app@2.0`') | Should -BeTrue
+    }
+
+    It 'replaces a check failure with a versioned update failure when the update attempt fails' {
+        $global:ExcavatorIssuesTestIssueBody = Format-TrackerBody @('- [ ] `app`')
+        & $script:IssueScript -Mode LoadAcknowledged -StateDirectory $script:State
+        $global:ExcavatorIssuesTestIssueBody = Format-TrackerBody @('- [ ] `app`')
+        Set-Content (Join-Path $script:State 'errors.jsonl') @(
+            '{"type":"checkver-started","app":"*"}'
+            '{"type":"check-succeeded","app":"app","version":"2.0"}'
+            '{"type":"update-failed","app":"app","version":"2.0","message":"asset download returned 404"}'
+        )
+        & $script:IssueScript -Mode Publish -StateDirectory $script:State
+        $global:ExcavatorIssuesTestWrites.Count | Should -Be 1
+        $body = $global:ExcavatorIssuesTestWrites[0].Payload.body
+        $body.Contains('- [ ] `app@2.0`') | Should -BeTrue
+        [regex]::Matches($body, [regex]::Escape('`app')).Count | Should -Be 1
     }
 
     It 'keeps the last reported failure when a later check fails after an update' {
@@ -145,6 +178,7 @@ Describe 'Excavator failure issue' {
         $env:EXCAVATOR_OUTCOME = 'failure'
         Set-Content (Join-Path $script:State 'errors.jsonl') @(
             '{"type":"checkver-started","app":"*"}'
+            '{"type":"check-succeeded","app":"app","version":"2.0"}'
             '{"type":"update-succeeded","app":"app","version":"2.0"}'
         )
         & $script:IssueScript -Mode Publish -StateDirectory $script:State
@@ -185,7 +219,8 @@ Describe 'Excavator failure issue' {
         Set-Content -LiteralPath (Join-Path $script:State 'errors.jsonl') -Value @(
             '{"type":"checkver-started","app":"*"}'
             '{"type":"update-succeeded","app":"updated-app","version":"2.0"}'
-            '{"type":"failure","app":"broken-app","version":"3.1","message":"HTTP 404 | <script>alert(1)</script> `**oops**`"}'
+            '{"type":"check-failed","app":"broken-check","version":"","message":"Could not resolve a version"}'
+            '{"type":"update-failed","app":"broken-app","version":"3.1","message":"HTTP 404 | <script>alert(1)</script> `**oops**`"}'
             '{"type":"acknowledged-skip","app":"whole-app","version":""}'
             '{"type":"acknowledged-skip","app":"version-app","version":"4.2"}'
         )
@@ -195,7 +230,10 @@ Describe 'Excavator failure issue' {
         $summary.Contains('Auto-update events do not confirm push completion') | Should -BeTrue
         $summary.Contains('<code>updated-app</code>') | Should -BeTrue
         $summary.Contains('<code>2.0</code>') | Should -BeTrue
+        $summary.Contains('| Autoupdate |') | Should -BeTrue
+        $summary.Contains('| Checkver |') | Should -BeTrue
         $summary.Contains('HTTP 404 &#124; &lt;script&gt;') | Should -BeTrue
+        $summary.Contains('Could not resolve a version') | Should -BeTrue
         $summary.Contains('<script>') | Should -BeFalse
         $summary.Contains('<code>whole-app</code>') | Should -BeTrue
         $summary.Contains('<code>version-app@4.2</code>') | Should -BeTrue

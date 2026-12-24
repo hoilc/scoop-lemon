@@ -123,21 +123,27 @@ if ($Mode -eq 'Summary') {
                 $checkverStarted = $true
                 continue
             }
-            if ($type -cnotin @('failure', 'update-succeeded', 'acknowledged-skip')) { throw 'Invalid record type in Excavator manifest report.' }
+            if ($type -cnotin @('failure', 'check-failed', 'update-failed', 'check-succeeded', 'update-succeeded', 'acknowledged-skip')) {
+                throw 'Invalid record type in Excavator manifest report.'
+            }
             $app = [string] $record.app
             $version = [string] $record.version
             if ($app -notmatch "\A$namePattern\z" -or ($version -and $version -notmatch "\A$versionPattern\z")) {
                 throw 'Invalid manifest name or version in Excavator manifest report.'
             }
-            if (($type -ceq 'update-succeeded') -and !$version) { throw 'Successful update is missing its version in Excavator manifest report.' }
+            if (($type -cin @('update-failed', 'check-succeeded', 'update-succeeded')) -and !$version) {
+                throw 'Manifest report event is missing its version.'
+            }
+            if ($type -ceq 'failure') { $type = if ($version) { 'update-failed' } else { 'check-failed' } }
             $item = [pscustomobject] @{
                 App = $app
                 Version = $version
+                Stage = if ($type -ceq 'update-failed') { 'Autoupdate' } else { 'Checkver' }
                 Message = [string] $record.message
             }
-            if ($type -ceq 'failure') { $failures.Add($item) }
+            if ($type -cin @('check-failed', 'update-failed')) { $failures.Add($item) }
             elseif ($type -ceq 'update-succeeded') { $successes.Add($item) }
-            else { $acknowledgedSkips.Add($item) }
+            elseif ($type -ceq 'acknowledged-skip') { $acknowledgedSkips.Add($item) }
         }
     }
 
@@ -159,12 +165,12 @@ if ($Mode -eq 'Summary') {
 
     $summary.Add(('### Failed checks or updates ({0})' -f $failures.Count))
     if ($failures.Count) {
-        $summary.Add('| Manifest | Target version | Reason |')
-        $summary.Add('| --- | --- | --- |')
+        $summary.Add('| Stage | Manifest | Target version | Reason |')
+        $summary.Add('| --- | --- | --- | --- |')
         foreach ($item in $failures) {
             $version = if ($item.Version) { ConvertTo-SummaryCell $item.Version } else { 'Not resolved' }
             $reason = if ($item.Message) { ConvertTo-SummaryCell $item.Message } else { 'No reason provided by checkver.' }
-            $summary.Add(('| <code>{0}</code> | {1} | {2} |' -f (ConvertTo-SummaryCell $item.App), $version, $reason))
+            $summary.Add(('| {0} | <code>{1}</code> | {2} | {3} |' -f $item.Stage, (ConvertTo-SummaryCell $item.App), $version, $reason))
         }
     } else { $summary.Add('None.') }
     $summary.Add('')
@@ -204,24 +210,32 @@ foreach ($line in [System.IO.File]::ReadLines($errorsFile)) {
         $checkverStarted = $true
         continue
     }
-    if ($type -cnotin @('failure', 'update-succeeded', 'acknowledged-skip')) { throw 'Invalid record type in Excavator failure report.' }
+    if ($type -cnotin @('failure', 'check-failed', 'update-failed', 'check-succeeded', 'update-succeeded', 'acknowledged-skip')) {
+        throw 'Invalid record type in Excavator manifest report.'
+    }
 
     $app = [string] $record.app
     $version = [string] $record.version
     if ($app -notmatch "\A$namePattern\z" -or ($version -and $version -notmatch "\A$versionPattern\z")) {
-        throw 'Invalid manifest name or version in Excavator failure report.'
+        throw 'Invalid manifest name or version in Excavator manifest report.'
     }
-    if (($type -ceq 'update-succeeded') -and !$version) {
-        throw 'Successful update is missing its version in Excavator failure report.'
-    }
+    if (($type -ceq 'update-failed') -and !$version) { throw 'Failed update is missing its version in Excavator manifest report.' }
+    if (($type -ceq 'check-succeeded') -and !$version) { throw 'Successful check is missing its version in Excavator manifest report.' }
+    if (($type -ceq 'update-succeeded') -and !$version) { throw 'Successful update is missing its version in Excavator manifest report.' }
     if ($type -ceq 'acknowledged-skip') { continue }
 
+    if ($type -ceq 'failure') { $type = if ($version) { 'update-failed' } else { 'check-failed' } }
     $app = $app.ToLowerInvariant()
-    if (($type -ceq 'failure') -or ($env:EXCAVATOR_OUTCOME -ceq 'success')) {
-        $manifestResults[$app] = [pscustomobject] @{
-            Type = $type
-            Key = Get-FailureKey $app $version
-        }
+    $result = [pscustomobject] @{
+        Type = $type
+        Key = Get-FailureKey $app $version
+    }
+
+    if ($type -ceq 'check-succeeded') {
+        $previous = $manifestResults[$app]
+        if (!$previous -or $previous.Type -in @('check-failed', 'check-succeeded')) { $manifestResults[$app] = $result }
+    } elseif (($type -cne 'update-succeeded') -or ($env:EXCAVATOR_OUTCOME -ceq 'success')) {
+        $manifestResults[$app] = $result
     }
 }
 if (!$checkverStarted) {
@@ -233,14 +247,14 @@ if (!$manifestResults.Count) { return }
 
 # Fetch again rather than writing a stale copy over ACKs made during excavation.
 $issue = Get-TrackingIssue
-$hasFailures = @($manifestResults.Values | Where-Object Type -eq 'failure').Count -gt 0
+$hasFailures = @($manifestResults.Values | Where-Object { $_.Type -in @('check-failed', 'update-failed') }).Count -gt 0
 if (!$issue -and !$hasFailures) { return }
 $body = if ($issue) { $issue.body } else {
     @(
         "See the [Excavator workflow runs]($env:GITHUB_SERVER_URL/$env:GITHUB_REPOSITORY/actions/workflows/schedule.yml) for error details."
         ''
         'Check `app` to skip all checks for that manifest, or `app@version` to skip only that exact update.'
-        'Each manifest keeps only its latest failed version. A newer failure replaces the old row and requires a new acknowledgement.'
+        'Checkver failures are recorded by manifest; autoupdate failures include the target version. A newer failure replaces the old row and requires a new acknowledgement.'
         'Uncheck or remove a row to retry.'
         ''
         $startMarker
@@ -255,6 +269,13 @@ $edits = [System.Collections.Generic.List[object]]::new()
 foreach ($app in ($manifestResults.Keys | Sort-Object -CaseSensitive)) {
     $result = $manifestResults[$app]
     $existing = @($entries | Where-Object { $_.App -ceq $app })
+
+    if ($result.Type -ceq 'check-succeeded') {
+        foreach ($entry in ($existing | Where-Object { $_.Key -ceq $app })) {
+            $edits.Add([pscustomobject] @{ Index = $entry.Index; Length = $entry.Length; Text = [string]::Empty })
+        }
+        continue
+    }
 
     if ($result.Type -ceq 'update-succeeded') {
         foreach ($entry in $existing) {
