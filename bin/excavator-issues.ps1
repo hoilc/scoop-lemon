@@ -56,9 +56,15 @@ function Get-FailureKey([string] $Name, [string] $Version) {
 
 function Get-ChecklistEntry([string] $Tasks) {
     foreach ($row in [regex]::Matches($Tasks, $taskPattern)) {
+        $app = $row.Groups['app'].Value.ToLowerInvariant()
+        $version = $row.Groups['version'].Value
         [pscustomobject] @{
-            Key = Get-FailureKey $row.Groups['app'].Value $row.Groups['version'].Value
+            App = $app
+            Key = Get-FailureKey $app $version
             Acknowledged = $row.Groups['ack'].Value -ne ' '
+            LineEnding = if ($row.Value.EndsWith("`r")) { "`r" } else { [string]::Empty }
+            Index = $row.Index
+            Length = $row.Length
         }
     }
 }
@@ -119,23 +125,52 @@ $body = if ($issue) { $issue.body } else {
         "See the [Excavator workflow runs]($env:GITHUB_SERVER_URL/$env:GITHUB_REPOSITORY/actions/workflows/schedule.yml) for error details."
         ''
         'Check `app` to skip all checks for that manifest, or `app@version` to skip only that exact update.'
-        'Uncheck or remove a row to retry. Old rows are kept until you remove them.'
+        'Each manifest keeps only its latest failed version. A newer failure replaces the old row and requires a new acknowledgement.'
+        'Uncheck or remove a row to retry.'
         ''
         $startMarker
         $endMarker
     ) -join "`n"
 }
 $tasks = Get-TaskBlock $body
-$seen = [System.Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
-foreach ($entry in (Get-ChecklistEntry $tasks.Value)) {
-    $null = $seen.Add($entry.Key)
+$entries = @(Get-ChecklistEntry $tasks.Value)
+$failureByManifest = [System.Collections.Generic.Dictionary[string, string]]::new([StringComparer]::Ordinal)
+foreach ($key in $failures) {
+    $app = ($key -split '@', 2)[0].ToLowerInvariant()
+    # Keep the last failure reported for a manifest in this run.
+    $failureByManifest[$app] = $key
 }
-$newRows = @(foreach ($key in ($failures | Sort-Object -CaseSensitive)) {
-    if ($seen.Add($key)) { '- [ ] `{0}`' -f $key }
-})
-if (!$newRows.Count) { return }
 
-$body = $body.Insert($tasks.Index + $tasks.Length, ($newRows -join "`n") + "`n")
+$taskText = $tasks.Value
+$newRows = [System.Collections.Generic.List[string]]::new()
+foreach ($app in ($failureByManifest.Keys | Sort-Object -CaseSensitive)) {
+    $key = $failureByManifest[$app]
+    $existing = @($entries | Where-Object { $_.App -ceq $app })
+    if (!$existing.Count) {
+        $newRows.Add(('- [ ] `{0}`' -f $key))
+        continue
+    }
+
+    $previous = $existing | Where-Object { $_.Key -ceq $key } | Select-Object -First 1
+    if (!$previous) { $previous = $existing[0] }
+    $acknowledged = $previous.Acknowledged -and ($previous.Key -ceq $key)
+    $replacement = if ($acknowledged) { '- [x] `{0}`' -f $key } else { '- [ ] `{0}`' -f $key }
+    $replacement += $previous.LineEnding
+
+    foreach ($entry in ($existing | Sort-Object Index -Descending)) {
+        $row = if ($entry.Index -eq $previous.Index) { $replacement } else { [string]::Empty }
+        $taskText = $taskText.Remove($entry.Index, $entry.Length).Insert($entry.Index, $row)
+    }
+}
+
+if ($newRows.Count) {
+    $newline = if ($tasks.Value.Contains("`r`n")) { "`r`n" } else { "`n" }
+    if ($taskText.Length -gt 0 -and !$taskText.EndsWith("`n")) { $taskText += $newline }
+    $taskText += ($newRows -join $newline) + $newline
+}
+$updatedBody = $body.Remove($tasks.Index, $tasks.Length).Insert($tasks.Index, $taskText)
+if ($updatedBody -ceq $body) { return }
+$body = $updatedBody
 if ($body.Length -gt 65536) { throw 'The Excavator tracking issue is full. Remove obsolete checklist rows and retry.' }
 if ($issue) {
     $null = Invoke-IssuesApi @("$issuesPath/$($issue.number)", '--method', 'PATCH') @{ body = $body }

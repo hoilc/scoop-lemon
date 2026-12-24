@@ -78,19 +78,27 @@ Describe 'Excavator failure issue' {
         $global:ExcavatorIssuesTestWrites.Count | Should -Be 1
     }
 
-    It 'merges with current ACKs, keeps manual text, and adds later versions separately' {
-        $global:ExcavatorIssuesTestIssueBody = Format-TrackerBody @('- [ ] `app@2.0`')
+    It 'replaces an older version for the same manifest and resets its ACK' {
+        $global:ExcavatorIssuesTestIssueBody = Format-TrackerBody @('- [x] `llama-cpp@b13677`', '- [ ] `llama-cpp@b13676`')
         & $script:IssueScript -Mode Prepare -StateDirectory $script:State
-        $global:ExcavatorIssuesTestIssueBody = (Format-TrackerBody @('- [x] `app@2.0`')) + "`nMaintainer note."
-        Set-Content (Join-Path $script:State 'errors.jsonl') @('{"type":"checkver-started","app":"*"}', '{"type":"failure","app":"app","version":"2.0"}', '{"type":"failure","app":"app","version":"2.1"}')
+        $global:ExcavatorIssuesTestIssueBody = (Format-TrackerBody @('- [x] `llama-cpp@b13677`', '- [ ] `llama-cpp@b13676`')) + "`nMaintainer note."
+        Set-Content (Join-Path $script:State 'errors.jsonl') @('{"type":"checkver-started","app":"*"}', '{"type":"failure","app":"llama-cpp","version":"b13677"}', '{"type":"failure","app":"llama-cpp","version":"b14000"}')
         & $script:IssueScript -Mode Publish -StateDirectory $script:State
         $global:ExcavatorIssuesTestWrites.Count | Should -Be 1
         $global:ExcavatorIssuesTestWrites[0].Method | Should -BeExactly 'PATCH'
         $global:ExcavatorIssuesTestWrites[0].Endpoint | Should -BeExactly 'repos/example/bucket/issues/42'
         $body = $global:ExcavatorIssuesTestWrites[0].Payload.body
-        $body.Contains('- [x] `app@2.0`') | Should -BeTrue
-        $body.Contains('- [ ] `app@2.1`') | Should -BeTrue
+        $body.Contains('- [ ] `llama-cpp@b14000`') | Should -BeTrue
+        $body.Contains('llama-cpp@b13677') | Should -BeFalse
+        $body.Contains('llama-cpp@b13676') | Should -BeFalse
+        [regex]::Matches($body, [regex]::Escape('`llama-cpp@')).Count | Should -Be 1
         $body.EndsWith('Maintainer note.') | Should -BeTrue
+
+        $global:ExcavatorIssuesTestIssueBody = (Format-TrackerBody @('- [x] `llama-cpp@b14000`')) + "`nMaintainer note."
+        Set-Content (Join-Path $script:State 'errors.jsonl') @('{"type":"checkver-started","app":"*"}', '{"type":"failure","app":"llama-cpp","version":"b14000"}')
+        $global:ExcavatorIssuesTestWrites.Clear()
+        & $script:IssueScript -Mode Publish -StateDirectory $script:State
+        $global:ExcavatorIssuesTestWrites.Count | Should -Be 0
     }
 
     It 'does not treat a GitHub API failure as an empty ACK list' {

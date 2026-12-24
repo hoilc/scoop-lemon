@@ -20,17 +20,6 @@ scoop install lemon/<app_name>
 
 > Some packages, such as those whose original links are no longer available or cannot be downloaded directly, are hosted on Keybase Filesystem (KBFS) at `/keybase/team/scoop_lemon/hosted`
 
-## Excavator failure tracking
-
-On the default branch, Excavator adds failures to a single **Excavator failures** issue.
-A checked `app` entry skips version checks for that manifest. A checked `app@version`
-entry still checks for new versions, but skips updating to that exact version, including forced updates.
-Uncheck or remove an entry to retry it. Remove obsolete entries by editing the issue body;
-keep the checklist markers and leave the issue open to retain its acknowledgements.
-
-The workflow requires the configured Scoop fork to support `SCOOP_CHECKVER_SKIP_FILE`
-and `SCOOP_CHECKVER_ERRORS_FILE`.
-
 ## Apps
 
 <!-- <apps> -->
