@@ -1,16 +1,16 @@
 {
-    "version": "1.20.5",
+    "version": "1.20.6",
     "description": "A network debugging and rule-based traffic splitting client powered by the Mihomo",
     "homepage": "https://github.com/appshubcc/Bettbox",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.5/Bettbox-1.20.5-windows-amd64-standard-setup.exe",
-            "hash": "1ccbef063815bd941681e36dd74c49ceb8e5c4b8f3fca578b6f1c10b9e1f315e"
+            "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.6/Bettbox-1.20.6-windows-amd64-standard-setup.exe",
+            "hash": "9a4a8a9bc699ca79db6abd69c15e400a20708b18f20a5dbf8f20a672c387517e"
         },
         "arm64": {
-            "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.5/Bettbox-1.20.5-windows-arm64-standard-setup.exe",
-            "hash": "accac9166815b8622d03f74dedbe89f42d2f3b1166ca8b724845c86b1274772d"
+            "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.6/Bettbox-1.20.6-windows-arm64-standard-setup.exe",
+            "hash": "7bd2cbda0d5b5f2aee4a58c96cc42a0bc6065906f4474817714076e3fe3184ce"
         }
     },
     "innosetup": true,
