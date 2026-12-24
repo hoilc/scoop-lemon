@@ -1,12 +1,12 @@
 {
-    "version": "0.26.3",
+    "version": "0.26.4",
     "description": "A local-first Markdown editor with live rendering and lossless source editing.",
     "homepage": "https://github.com/AniChikage/open-markdown-lane",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AniChikage/open-markdown-lane/releases/download/v0.26.3/Open-Markdown-Lane-0.26.3-windows-x64.zip",
-            "hash": "bd0f83887533b159d2eb3a6e4bd18c0a6d2c5ba971ce9734d014cc56816628ad"
+            "url": "https://github.com/AniChikage/open-markdown-lane/releases/download/v0.26.4/Open-Markdown-Lane-0.26.4-windows-x64.zip",
+            "hash": "a22a679c98075b3fac97684ddb4fc6d45b241a82bcde7b4a6a4faea361f1576b"
         }
     },
     "shortcuts": [
