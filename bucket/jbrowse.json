@@ -1,12 +1,12 @@
 {
-    "version": "4.3.0",
+    "version": "4.3.1",
     "description": "A modern genome browser.",
     "homepage": "https://jbrowse.org/jb2/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/GMOD/jbrowse-components/releases/download/v4.3.0/jbrowse-desktop-v4.3.0-win.exe#/dl.7z",
-            "hash": "1f95af5eb323838f41052ed6890a0255c91eba35f75457535ec4f07b26d8c7c3"
+            "url": "https://github.com/GMOD/jbrowse-components/releases/download/v4.3.1/jbrowse-desktop-v4.3.1-win.exe#/dl.7z",
+            "hash": "8e76224df5635aef19b86618f88ba5df4c49546cb89cab90540b48415f3e4a23"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\", \"$dir\\resources\\app-update.yml\" -Force -Recurse -ErrorAction SilentlyContinue",
