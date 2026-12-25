@@ -1,16 +1,16 @@
 {
-    "version": "0.0.43",
+    "version": "0.0.44",
     "description": "A high-performance CSS toolchain written in Rust, inspired by oxc.",
     "homepage": "https://csskit.rs/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/csskit/csskit/releases/download/v0.0.43/csskit-win32-x64.exe#/csskit.exe",
-            "hash": "5c1962bac9c38d46b79f54443243584a5f0109b4d9bc4d6e33f604812ec6870d"
+            "url": "https://github.com/csskit/csskit/releases/download/v0.0.44/csskit-win32-x64.exe#/csskit.exe",
+            "hash": "d6a67424a9a21d3c3da814f8926bb22b52fb1f8dfa5f4b63cc980018b53c4474"
         },
         "arm64": {
-            "url": "https://github.com/csskit/csskit/releases/download/v0.0.43/csskit-win32-arm64.exe#/csskit.exe",
-            "hash": "82dc5eff06aed4475e41f9765cabdc34467d895ac9ac60254c9ff8bf31754675"
+            "url": "https://github.com/csskit/csskit/releases/download/v0.0.44/csskit-win32-arm64.exe#/csskit.exe",
+            "hash": "ccb0ae46d5da65adc7f7a0c71d6c0d0d1df9a7826c8de7ad865ddd3a25a15d75"
         }
     },
     "bin": "csskit.exe",
