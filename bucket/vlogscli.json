@@ -1,13 +1,13 @@
 {
-    "version": "1.56.0",
+    "version": "1.57.0",
     "description": "An interactive command-line tool for querying VictoriaLogs.",
     "homepage": "https://docs.victoriametrics.com/victorialogs/querying/vlogscli/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/VictoriaMetrics/VictoriaLogs/releases/download/v1.56.0/vlutils-windows-amd64-v1.56.0.zip",
+            "url": "https://github.com/VictoriaMetrics/VictoriaLogs/releases/download/v1.57.0/vlutils-windows-amd64-v1.57.0.zip",
             "pre_install": "Get-ChildItem \"$dir\" '*.exe' | ForEach-Object { Rename-Item $_.Fullname ($_.Name -Replace '-windows-amd64-prod') }",
-            "hash": "4beb04f952bb9b379d0894e8795e84683dd3aa0b0bc74376f053f4ffffb560ef"
+            "hash": "5933e2abf2fee9e85da9682ca42fda0d17bbeff3298be46d78a39f65b81c464f"
         }
     },
     "bin": "vlogscli.exe",
