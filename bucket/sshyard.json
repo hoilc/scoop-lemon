@@ -1,16 +1,16 @@
 {
-    "version": "1.17.0",
+    "version": "1.18.0",
     "description": "A native desktop SSH / SFTP client that brings terminals, file management and AI assistance into one app. | 桌面 SSH / SFTP 客户端，将终端、文件管理与 AI 助手集成于一体",
     "homepage": "https://sshyard.com",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Licoy/sshyard/releases/download/v1.17.0/sshyard-1.17.0-windows-amd64-portable.zip",
-            "hash": "d61cc5da8e7b716499c191a9b02d3103a3da49babd2219f46d01061c1709a757"
+            "url": "https://github.com/Licoy/sshyard/releases/download/v1.18.0/sshyard-1.18.0-windows-amd64-portable.zip",
+            "hash": "18a9ae708179fcd1607ad39a6bc66b04849a90228ac96a3d625003423faa21d5"
         },
         "arm64": {
-            "url": "https://github.com/Licoy/sshyard/releases/download/v1.17.0/sshyard-1.17.0-windows-arm64-portable.zip",
-            "hash": "ee67ecbae7a72754e58be3b3b029e2f0c0d5fd3de59f57fbf4fab2c07e9c3cae"
+            "url": "https://github.com/Licoy/sshyard/releases/download/v1.18.0/sshyard-1.18.0-windows-arm64-portable.zip",
+            "hash": "980aac7791e8f3ddf60ecca316e6ae301f915435e51c264a8f8bf1bcc4597642"
         }
     },
     "shortcuts": [
