@@ -1,16 +1,16 @@
 {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "description": "(Desktop Version) A simple and efficient comic reader.",
     "homepage": "https://github.com/yumenaka/comigo",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yumenaka/comigo/releases/download/v1.4.0/comigo-desktop_v1.4.0_Windows_x86_64.zip",
-            "hash": "49ea07ec40089ea5ca97d05c5f370ba3d9231b8a786e55e1e4c2eadd3683c133"
+            "url": "https://github.com/yumenaka/comigo/releases/download/v1.4.1/comigo-desktop_v1.4.1_Windows_x86_64.zip",
+            "hash": "96c5dbefbb661707df7f803a4653800d4ad7a8d545af33e0126e618dda6c6f6e"
         },
         "arm64": {
-            "url": "https://github.com/yumenaka/comigo/releases/download/v1.4.0/comigo-desktop_v1.4.0_Windows_arm64.zip",
-            "hash": "7a142340b91ccc736cbf3773e3bf2e6defaa72140dd1744b227a078188b0fda9"
+            "url": "https://github.com/yumenaka/comigo/releases/download/v1.4.1/comigo-desktop_v1.4.1_Windows_arm64.zip",
+            "hash": "3fed03b0e77f4dce42fe2c8e7828303899e68d2df8657f02ab5e91f255b29705"
         }
     },
     "shortcuts": [
