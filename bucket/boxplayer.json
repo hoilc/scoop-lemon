@@ -1,12 +1,12 @@
 {
-    "version": "6.0.10",
+    "version": "6.0.11",
     "description": "小白羊网盘 BoxPlayer - 多网盘统一管理 + 智能媒体库 + 媒体服务器 + 高速下载",
     "homepage": "https://github.com/gaozhangmin/boxplayer",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.10/boxplayer-6.0.10-win-x64.exe#/dl.7z",
-            "hash": "30ecbb45ef835580ff3b64ba872af3a4e23f3c5dc66b14d91a925ee515f9b98b"
+            "url": "https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.11/boxplayer-6.0.11-win-x64.exe#/dl.7z",
+            "hash": "8168f4065ee1854ccdc48490afa60bccb4ab2bca3c1eaf9d95889bc56315a790"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
