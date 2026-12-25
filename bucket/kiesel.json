@@ -1,20 +1,20 @@
 {
-    "version": "202612240014",
+    "version": "202612251245",
     "description": "A small, well-rounded JS engine written in Zig.",
     "homepage": "https://kiesel.dev/",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": "https://files.kiesel.dev/kiesel-windows-x86_64.exe#/kiesel.exe",
-            "hash": "4310f97c39a16123e77485dba22160aaa9c44db03f1012c6f1741a6201190399"
+            "hash": "855f9487bb534234450f3695fa50ca21ba68857a5307de8046e68c23571a63c1"
         },
         "32bit": {
             "url": "https://files.kiesel.dev/kiesel-windows-x86.exe#/kiesel.exe",
-            "hash": "c3ef093de638c5a71aa81275a3e65b3e51a438680b636db6f97fdf694fc553fa"
+            "hash": "f3a434ef84fb163ecba17a5705ab8ba4e339be7296b099a21b1e5bb9f5b3495b"
         },
         "arm64": {
             "url": "https://files.kiesel.dev/kiesel-windows-aarch64.exe#/kiesel.exe",
-            "hash": "3e64602fc38cf472061bd655d3551d533d3a382e457814e6cf7d4e3af7c77775"
+            "hash": "6d61acd622cb877164b8b15d6c05050cbf37b236442d82d2cefdc7253e2b1e2e"
         }
     },
     "bin": "kiesel.exe",
