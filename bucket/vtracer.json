@@ -1,12 +1,12 @@
 {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "An open source software to convert raster images (like jpg & png) into vector graphics (svg).",
     "homepage": "https://github.com/visioncortex/vtracer",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/visioncortex/vtracer/releases/download/1.0.0/vtracer-x86_64-pc-windows-msvc.zip",
-            "hash": "3aa7a15f816c75d551915c743c01a5b44f042c632a193dd1b2738def5cff2008"
+            "url": "https://github.com/visioncortex/vtracer/releases/download/1.1.0/vtracer-x86_64-pc-windows-msvc.zip",
+            "hash": "35be4cefa831da55f9c32327ac633f2596f59810cf6e6aa942f89df1f494204e"
         }
     },
     "bin": "vtracer.exe",
