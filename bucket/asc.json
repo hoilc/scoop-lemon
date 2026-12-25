@@ -1,12 +1,12 @@
 {
-    "version": "7.22.0",
+    "version": "7.22.1",
     "description": "A fast, scriptable CLI for App Store Connect and Apple Ads.",
     "homepage": "https://asccli.sh",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.22.0/asc_7.22.0_windows_amd64.exe#/asc.exe",
-            "hash": "256ede190fa666cbb596767605a7621d1ddda4f9a8b3ed300b9447ae97e325fa"
+            "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.22.1/asc_7.22.1_windows_amd64.exe#/asc.exe",
+            "hash": "5294342a2108c279e004508a5303d5168b88b2d75dc400456304b40e7979c0ae"
         }
     },
     "bin": "asc.exe",
