@@ -1,10 +1,10 @@
 {
-    "version": "1.4.2",
+    "version": "1.4.3",
     "description": "Starts a process in the SYSTEM context.",
     "homepage": "https://www.uwe-sieber.de/misc_tools_e.html#runassystem",
     "license": "Freeware",
     "url": "https://www.uwe-sieber.de/files/RunAsSystem.zip",
-    "hash": "cf0258af71f0df4c99459b6cc9fc77701c20d510bb0a519a83592cdfd1b04e42",
+    "hash": "b3d7955785ebd3fd3f451e12ca5c21e80baa53ad7027442f65d419a911de0ba2",
     "architecture": {
         "64bit": {
             "extract_dir": "x64"
