@@ -1,13 +1,13 @@
 {
-    "version": "0.8.8",
+    "version": "0.8.9",
     "description": "A lightweight, low-memory SSH / terminal client inspired by FinalShell. | 轻量级、低内存占用的 SSH / 终端客户端，灵感来自 FinalShell",
     "homepage": "https://github.com/yituorou/meatshell",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yituorou/meatshell/releases/download/v0.8.8/meatshell-v0.8.8-windows-x86_64.zip",
-            "extract_dir": "meatshell-v0.8.8-windows-x86_64",
-            "hash": "8dee17d8f1b38d4bacaa4ca7cae8344c4439508777003a184aeaa725a3e4ec54"
+            "url": "https://github.com/yituorou/meatshell/releases/download/v0.8.9/meatshell-v0.8.9-windows-x86_64.zip",
+            "extract_dir": "meatshell-v0.8.9-windows-x86_64",
+            "hash": "8792b57e409e85badc3f9e4ca422abf99c22cb3fce71c0f72d120e75f237321a"
         }
     },
     "bin": "meatshell.exe",
