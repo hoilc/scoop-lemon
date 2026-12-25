@@ -1,16 +1,16 @@
 {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "description": "(Tray Version) A simple and efficient comic reader.",
     "homepage": "https://github.com/yumenaka/comigo",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yumenaka/comigo/releases/download/v1.4.0/comigo-tray_v1.4.0_Windows_x86_64.zip",
-            "hash": "fa9892bdb75b478803741edb3428d4893d856293ce63fec7d2a6c4e36a430265"
+            "url": "https://github.com/yumenaka/comigo/releases/download/v1.4.1/comigo-tray_v1.4.1_Windows_x86_64.zip",
+            "hash": "dafd1ad88ce310262c399fa01793bc78649d1d062788fc61651062728f23d481"
         },
         "arm64": {
-            "url": "https://github.com/yumenaka/comigo/releases/download/v1.4.0/comigo-tray_v1.4.0_Windows_arm64.zip",
-            "hash": "5e9473d3f9368d405134b3cbc1615444e35500b68e8376307c2d8965ffcf22fc"
+            "url": "https://github.com/yumenaka/comigo/releases/download/v1.4.1/comigo-tray_v1.4.1_Windows_arm64.zip",
+            "hash": "796286bcb6c5f42d674d1ef7c4b022660863a9777b59071e18678284335a1cac"
         }
     },
     "shortcuts": [
