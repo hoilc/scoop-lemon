@@ -1,12 +1,12 @@
 {
-    "version": "0.2.2",
+    "version": "0.2.3",
     "description": "A native, local-first WYSIWYG Markdown editor. | 原生的轻量本地 Markdown 读写器",
     "homepage": "https://github.com/markverse-app/markverse",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/markverse-app/markverse/releases/download/v0.2.2/MarkVerse-v0.2.2-windows-x64.zip",
-            "hash": "83c212213536905b492009672fa1de4a1fe12a3ae17ef01ace4e64ca5d6b1b77"
+            "url": "https://github.com/markverse-app/markverse/releases/download/v0.2.3/MarkVerse-v0.2.3-windows-x64.zip",
+            "hash": "fc6d1684615e05a183476573f37875fc93881224455477022fa8a096bd81414f"
         }
     },
     "extract_dir": "MarkVerse-windows",
