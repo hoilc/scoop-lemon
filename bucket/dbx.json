@@ -1,12 +1,12 @@
 {
-    "version": "0.6.84",
+    "version": "0.6.85",
     "description": "A lightweight database client with support for MySQL, PostgreSQL, Redis, MongoDB, DuckDB, ClickHouse, SQL Server, and more.",
     "homepage": "https://github.com/t8y2/dbx",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.84/DBX_0.6.84_x64-portable.zip",
-            "hash": "76272f4a8b749b2846599ff8269d022b84897e2e84e75ca16c0eecac304aeaca"
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.85/DBX_0.6.85_x64-portable.zip",
+            "hash": "285c01c8eb677f39c472d399237bceff5485f6f2a87773dc428e6a71dcfb0d2d"
         }
     },
     "shortcuts": [
