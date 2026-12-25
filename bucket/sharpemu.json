@@ -1,12 +1,12 @@
 {
-    "version": "0.0.10-obsidian",
+    "version": "0.0.10-release.2",
     "description": "An experimental PlayStation 5 emulator.",
     "homepage": "https://sharpemu.app",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sharpemu/sharpemu/releases/download/v0.0.10-obsidian/sharpemu-0.0.10-obsidian-win-x64.zip",
-            "hash": "23ca9dc77b16922c8008d2fe3a9e4e8a5225bd7552f9691474e6877d55de7a01"
+            "url": "https://github.com/sharpemu/sharpemu/releases/download/v0.0.10-release.2/sharpemu-0.0.10-release.2-win-x64.zip",
+            "hash": "9cc88121a11a6a2d9e5ef0f4e208a5a029c1d3970826687492428e33a2171794"
         }
     },
     "bin": "SharpEmu.exe",
