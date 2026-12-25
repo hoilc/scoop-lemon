@@ -1,12 +1,12 @@
 {
-    "version": "0.8.3",
+    "version": "0.8.4",
     "description": "A native Markdown reader and editor for Windows with WYSIWYG and rich table editing. | Windows 原生 Markdown 阅读与编辑器，打开就读、落笔就写，支持所见即所得与丰富的表格编辑",
     "homepage": "https://github.com/yakoye/Shazao-markdown",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yakoye/Shazao-markdown/releases/download/v0.8.3/Shazao-markdown.exe#/Shazao.exe",
-            "hash": "a1a6685ca6c9e5aed2522e1fc747314ebfecf1310dc6019e61999ecc86aefeb9"
+            "url": "https://github.com/yakoye/Shazao-markdown/releases/download/v0.8.4/Shazao-markdown.exe#/Shazao.exe",
+            "hash": "3edbf3706b581668ed687cb54c2f73f5f6e4bafd593a2eb8d0762765257ffe5b"
         }
     },
     "shortcuts": [
