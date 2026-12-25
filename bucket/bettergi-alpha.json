@@ -1,12 +1,12 @@
 {
-    "version": "0.68.1-alpha.1",
+    "version": "0.69.0",
     "description": "（测试版）BetterGI · 更好的原神 - UI Automation Testing Tools For Genshin Impact",
     "homepage": "https://bettergi.com/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://cnb.cool/bettergi/better-genshin-impact/-/releases/download/v0.68.1-alpha.1/BetterGI_v0.68.1-alpha.1.7z",
-            "hash": "e9e0e9433f28c8df47bf0b05e80b3bcdd194166e7d98410cadbdcadb40d7594d"
+            "url": "https://cnb.cool/bettergi/better-genshin-impact/-/releases/download/v0.69.0/BetterGI_v0.69.0.7z",
+            "hash": "097154fd65d577148446809f4fa7427580c9c81a5c856c4aa9988dcacd1c946a"
         }
     },
     "post_install": "Remove-Item \"$dir\\BetterGI.update.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
