@@ -1,13 +1,13 @@
 {
-    "version": "1.56.0",
+    "version": "1.57.0",
     "description": "VictoriaLogs is an open source user-friendly database for logs from VictoriaMetrics.",
     "homepage": "https://docs.victoriametrics.com/victorialogs/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/VictoriaMetrics/VictoriaLogs/releases/download/v1.56.0/victoria-logs-windows-amd64-v1.56.0.zip",
+            "url": "https://github.com/VictoriaMetrics/VictoriaLogs/releases/download/v1.57.0/victoria-logs-windows-amd64-v1.57.0.zip",
             "pre_install": "Get-ChildItem \"$dir\" '*.exe' | ForEach-Object { Rename-Item $_.Fullname ($_.Name -Replace '-windows-amd64-prod') }",
-            "hash": "8f48c415ae8b88e43e2366f1781f01367750e0f9d552ba1597ac19d788c27464"
+            "hash": "48cb73566bec1b6ef08ecf1a36d1b4d846bdcdfdf76ab6b6687faa80baf0b883"
         }
     },
     "bin": "victoria-logs.exe",
