@@ -1,12 +1,12 @@
 {
-    "version": "0.99.5",
+    "version": "0.99.6",
     "description": "A free file search for Windows with fast first-time queries and Korean initial-consonant search.",
     "homepage": "https://fastfind.kr/en",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://fastfind.kr/downloads/local/FastFind-0.99.5-x64.zip",
-            "hash": "b8d99f427ab366ab2c150cd871ad2bf12786671152ca630b4d4c607a80b46d5f"
+            "url": "https://fastfind.kr/downloads/local/FastFind-0.99.6-x64.zip",
+            "hash": "549bfb21481ac1c8d540689bd2d7cab9e5dc42476a8abbec2f23f9ca64b6c839"
         }
     },
     "shortcuts": [
