@@ -1,12 +1,12 @@
 {
-    "version": "1185",
+    "version": "1188",
     "description": "(Nightly Build) A logic-based symbol placement puzzle developed by KDE.",
     "homepage": "https://apps.kde.org/ksudoku/",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/games/ksudoku/master/windows/ksudoku-master-1185-windows-cl-msvc2026-x86_64.7z",
-            "hash": "ff4ffc032cf16152ed49744ced07792721f6c0a57ae302f2b0a7466c7102c5a6"
+            "url": "https://cdn.kde.org/ci-builds/games/ksudoku/master/windows/ksudoku-master-1188-windows-cl-msvc2026-x86_64.7z",
+            "hash": "ee2e8b14747ea33e530efe802c6a16f2fd31b5070a74d24ccbfe3c4760475ddc"
         }
     },
     "shortcuts": [
