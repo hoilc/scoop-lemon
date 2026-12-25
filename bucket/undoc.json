@@ -1,12 +1,12 @@
 {
-    "version": "0.34.0",
+    "version": "0.36.0",
     "description": "A high-performance tool for extracting content from DOCX, XLSX, and PPTX into Markdown, plain text, or JSON.",
     "homepage": "https://github.com/iyulab/undoc",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/iyulab/undoc/releases/download/v0.34.0/undoc-windows-x86_64-v0.34.0.zip",
-            "hash": "58852e1437d24b4c2a1580e4acf7350fe0921b88ddd30fdc0192daaad2aa6eed"
+            "url": "https://github.com/iyulab/undoc/releases/download/v0.36.0/undoc-windows-x86_64-v0.36.0.zip",
+            "hash": "04e0dea8b003a1d59ec82a61b35f99a2ec084d1ce9daebc2797473b2af9ae6f9"
         }
     },
     "bin": "undoc.exe",
