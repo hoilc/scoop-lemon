@@ -1,5 +1,5 @@
 {
-    "version": "7.8.0.0",
+    "version": "7.8.0.1",
     "description": "A tags editor that allows you to easily rename, tag and classify your MP3, FLAC, Ogg Vorbis, Opus, WMA and M4A audio files.",
     "homepage": "https://www.luminescence-software.org/en/metatogger",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://www.luminescence-software.org/download/metatogger/Metatogger-Installer-7800.msi",
-            "hash": "df7d12edb19b4263faa0b753cbc3c361da9a37b7e2365f7af4211b5454a85775"
+            "url": "https://www.luminescence-software.org/download/metatogger/Metatogger-Installer-7801.msi",
+            "hash": "7d5b0dc60b5f1de265da1eababe297c131dadcba23e31cc4d9b64ba87c17c9dc"
         }
     },
     "extract_dir": "PFiles64\\Metatogger 7.8",
