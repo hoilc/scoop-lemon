@@ -1,12 +1,12 @@
 {
-    "version": "2.6.5",
+    "version": "2.6.6",
     "description": "Cueaxis (formerly WhisperSubTranslate) is a free, local desktop app to extract subtitles (SRT) from video and translate them into any language — unlimited use, no signup, no cloud.",
     "homepage": "https://github.com/Blue-B/Cueaxis",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Blue-B/Cueaxis/releases/download/v2.6.5/Cueaxis-v2.6.5-win-x64.zip",
-            "hash": "eaecf21219b0c4ed177eb752b0a35d25246e597e8bec8e8f3a56586d52c1670f"
+            "url": "https://github.com/Blue-B/Cueaxis/releases/download/v2.6.6/Cueaxis-v2.6.6-win-x64.zip",
+            "hash": "e03025d707f29663d0991bb5f5ff9d1366e7eee949dad02fb682e4f68db2c543"
         }
     },
     "shortcuts": [
