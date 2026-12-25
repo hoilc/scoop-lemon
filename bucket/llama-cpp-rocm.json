@@ -1,12 +1,12 @@
 {
-    "version": "b13708",
+    "version": "b13710",
     "description": "(AMD ROCm/HIP Backend) llama.cpp enables LLM inference with minimal setup and state-of-the-art performance on a wide range of hardware.",
     "homepage": "https://github.com/ggml-org/llama.cpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13708/llama-b13708-bin-win-rocm-10.0-x64.zip",
-            "hash": "009d7c74a614fe12cc4ca7b583d9499110e5bb6b6d0032ae9d0a21162da78b2f"
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13710/llama-b13710-bin-win-rocm-10.0-x64.zip",
+            "hash": "9206d52c60cf63dbc6e5edc996709f0a4b10add5982ecb189c622276fff7fe7e"
         }
     },
     "bin": [
