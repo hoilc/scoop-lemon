@@ -1,16 +1,16 @@
 {
-    "version": "26.10",
+    "version": "26.12",
     "description": "Monitors a number of web pages and tracks changes based on the content of the web pages.",
     "homepage": "https://sourceforge.net/projects/webchangemon/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://sourceforge.net/projects/webchangemon/files/Windows/WebChangeMonitor_26_10-64bit.zip",
-            "hash": "sha1:4d58e2d78381e05e143142461c7d85da36cf205e"
+            "url": "https://sourceforge.net/projects/webchangemon/files/Windows/WebChangeMonitor_26_12-64bit.zip",
+            "hash": "sha1:182f395cb8d0e1a60ac9af8055c560ddd2db3fae"
         },
         "32bit": {
-            "url": "https://sourceforge.net/projects/webchangemon/files/Windows/WebChangeMonitor_26_10-32bit.zip",
-            "hash": "sha1:2e658810eabf8d0ff56e274d01a5971c14941870"
+            "url": "https://sourceforge.net/projects/webchangemon/files/Windows/WebChangeMonitor_26_12-32bit.zip",
+            "hash": "sha1:5e97d579e6ab008fcf6e93cd651b8c0f4a9e8e75"
         }
     },
     "shortcuts": [
