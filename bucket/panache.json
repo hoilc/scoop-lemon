@@ -1,12 +1,12 @@
 {
-    "version": "1.29.0",
+    "version": "1.30.0",
     "description": "Turns text, equations, tables, and circuit diagrams into handwritten pages.",
     "homepage": "https://heliannuits.me/Panache/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SXP-Simon/Panache/releases/download/v1.29.0/Flutter-Panache-1.29.0-windows-x64.zip",
-            "hash": "fbc41939e09028a1f9903ac9f24e13c805dab0d89055346b8adc4e459e2434c1"
+            "url": "https://github.com/SXP-Simon/Panache/releases/download/v1.30.0/Flutter-Panache-1.30.0-windows-x64.zip",
+            "hash": "20129610c33aaabe77dfaca9af79a5c06ee1240ed4d2717f648b1998311d1247"
         }
     },
     "extract_dir": "Panache",
