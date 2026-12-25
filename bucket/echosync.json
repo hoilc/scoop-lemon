@@ -1,5 +1,5 @@
 {
-    "version": "9.1.0.0",
+    "version": "9.1.0.1",
     "description": "A simple and fast software for differential file synchronization.",
     "homepage": "https://www.luminescence-software.org/en/echosync/about/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://drive.luminescence-software.org/echosync/Echosync-Portable-9100.zip",
-            "hash": "c9ca12953d314f0c003d514511c49de1f65281baa686695e182daf3356b35228"
+            "url": "https://drive.luminescence-software.org/echosync/Echosync-Portable-9101.zip",
+            "hash": "44488281e1dbfc6db26186e7ac229c262770da8bd43a0049f6b8a3dcb89ecd4b"
         }
     },
     "extract_dir": "Echosync91",
