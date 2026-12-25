@@ -1,16 +1,16 @@
 {
-    "version": "0.3.0+26.4-26.70",
+    "version": "0.3.1+26.4.1-26.70",
     "description": "A Minecraft server built entirely in Rust, offering a fast, efficient, and customizable experience.",
     "homepage": "https://pumpkinmc.org/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Pumpkin-MC/Pumpkin/releases/download/0.3.0+26.4-26.70/pumpkin-X64-Windows.exe#/pumpkin.exe",
-            "hash": "ad006e79c42ce080fab60cf88704b7a740981d85ad6c57e56ba91a7e26d022d2"
+            "url": "https://github.com/Pumpkin-MC/Pumpkin/releases/download/0.3.1+26.4.1-26.70/pumpkin-X64-Windows.exe#/pumpkin.exe",
+            "hash": "092e9b125b565419c14ed9e207eb96dfe73f259f34e47bdca14d68bc29256d26"
         },
         "arm64": {
-            "url": "https://github.com/Pumpkin-MC/Pumpkin/releases/download/0.3.0+26.4-26.70/pumpkin-ARM64-Windows.exe#/pumpkin.exe",
-            "hash": "c9cda62736b3d4a3e99f0f7a048dde1f44c67ee0c2072fb344eca20442329172"
+            "url": "https://github.com/Pumpkin-MC/Pumpkin/releases/download/0.3.1+26.4.1-26.70/pumpkin-ARM64-Windows.exe#/pumpkin.exe",
+            "hash": "1ff6c0af94f48889e0895468f81e777c64a2eeab4e798ca64400bd79537eb000"
         }
     },
     "pre_install": [
