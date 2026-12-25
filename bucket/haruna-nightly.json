@@ -1,12 +1,12 @@
 {
-    "version": "2133",
+    "version": "2142",
     "description": "(Nightly Build) An open source media player built with Qt/QML and libmpv.",
     "homepage": "https://apps.kde.org/haruna/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/multimedia/haruna/master/windows/haruna-master-2133-windows-mingw-x86_64.7z",
-            "hash": "5ce3176ed05872afca38a6972f85c7f89d1b87066e62aae3d7fb36ac5153ead2"
+            "url": "https://cdn.kde.org/ci-builds/multimedia/haruna/master/windows/haruna-master-2142-windows-mingw-x86_64.7z",
+            "hash": "076b2906ff4cb65ef6e83ab1551c518e58dfa3188db0c03483c1c1b5f844c40e"
         }
     },
     "bin": "bin\\haruna.exe",
