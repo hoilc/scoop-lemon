@@ -1,23 +1,23 @@
 {
-    "version": "1.2.0",
+    "version": "1.2.1",
     "description": "A powerful terminal-based AI assistant for developers, providing intelligent coding assistance directly in your terminal.",
     "homepage": "https://github.com/charmbracelet/crush",
     "license": "FSL-1.1-MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/charmbracelet/crush/releases/download/v1.2.0/crush_1.2.0_Windows_x86_64.zip",
-            "extract_dir": "crush_1.2.0_Windows_x86_64",
-            "hash": "89ab212e7f59f2ddd9d1ca29838f3b3f6b58e53a790ef1268de3899ebf66ead7"
+            "url": "https://github.com/charmbracelet/crush/releases/download/v1.2.1/crush_1.2.1_Windows_x86_64.zip",
+            "extract_dir": "crush_1.2.1_Windows_x86_64",
+            "hash": "9df6cf3880bb82dc3bdb63588090217e77c6780a4b49882436b42a9fbc1b2ae3"
         },
         "32bit": {
-            "url": "https://github.com/charmbracelet/crush/releases/download/v1.2.0/crush_1.2.0_Windows_i386.zip",
-            "extract_dir": "crush_1.2.0_Windows_i386",
-            "hash": "fbc8078fbd5ccbb88234edce44474f8b8384248c0752307a696f792b3851b47a"
+            "url": "https://github.com/charmbracelet/crush/releases/download/v1.2.1/crush_1.2.1_Windows_i386.zip",
+            "extract_dir": "crush_1.2.1_Windows_i386",
+            "hash": "2aea15244534002ee972fef7c8c0a724d4a990779d17d71ad29e3f6ff9f38e78"
         },
         "arm64": {
-            "url": "https://github.com/charmbracelet/crush/releases/download/v1.2.0/crush_1.2.0_Windows_arm64.zip",
-            "extract_dir": "crush_1.2.0_Windows_arm64",
-            "hash": "f9457205947862d15fe7ff2e85bc3879c6a32eb8571e7b31fe1ea6c4f6e9cb3d"
+            "url": "https://github.com/charmbracelet/crush/releases/download/v1.2.1/crush_1.2.1_Windows_arm64.zip",
+            "extract_dir": "crush_1.2.1_Windows_arm64",
+            "hash": "acdddac37e4cc3a4d98ed398e246751c8261d6fda3c6ca1dc669d16bb471f1a7"
         }
     },
     "bin": "crush.exe",
