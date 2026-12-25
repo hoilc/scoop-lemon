@@ -1,12 +1,12 @@
 {
-    "version": "2.0.2",
+    "version": "2.0.3",
     "description": "The missing CLI for downloading your Humble Bundle purchases.",
     "homepage": "https://github.com/smbl64/humble-cli",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/smbl64/humble-cli/releases/download/v2.0.2/humble-cli-windows-amd64.exe.zip",
-            "hash": "703b01ccba6267ac478009c21ea2a71f35f47fd8817e07b696e707eb3e1f2767"
+            "url": "https://github.com/smbl64/humble-cli/releases/download/v2.0.3/humble-cli-windows-amd64.exe.zip",
+            "hash": "d3be5812b553a6ebf7f9f169018aa7b797a7118cad05edcedd3be7e854902824"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'humble-cli-*.exe' | Select-Object -First 1 | Rename-Item -NewName 'humble-cli.exe'",
