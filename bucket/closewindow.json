@@ -1,16 +1,16 @@
 {
-    "version": "1.2.1",
+    "version": "1.3.0",
     "description": "CloseWindow closes windows by commandline.",
     "homepage": "https://www.uwe-sieber.de/misc_tools_e.html#closewindow",
     "license": "Freeware",
     "architecture": {
         "64bit": {
             "url": "https://www.uwe-sieber.de/files/CloseWindow_x64.zip",
-            "hash": "6f26bf748e780f85dc0e9d90a62f3ff7645860591d510e7a3fd49c32a2ab52bd"
+            "hash": "e86ecfbaec24f531d70c283727fa218ea5b2d571251bf8fbed0fc9b30be02082"
         },
         "32bit": {
             "url": "https://www.uwe-sieber.de/files/CloseWindow_Win32.zip",
-            "hash": "4f604a30e283a68b3a828e9d63701006790a7099523690ea3fd9319a35e70fd6"
+            "hash": "d33cc1d7fd294c311e1b39813dae43d6dc22aa73854873b2bd42dd0aa440e052"
         }
     },
     "bin": [
