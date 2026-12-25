@@ -1,12 +1,12 @@
 {
-    "version": "1.4.1",
+    "version": "1.4.3",
     "description": "A command-line tool to inspect and generate templated code based on a database schema or a custom database query.",
     "homepage": "https://github.com/xo/dbtpl",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xo/dbtpl/releases/download/v1.4.1/dbtpl-1.4.1-windows-amd64.zip",
-            "hash": "8d9b7051de1170d9deb2bade5e1d4a43c6973d15b59d6659e76082e69f14c9eb"
+            "url": "https://github.com/xo/dbtpl/releases/download/v1.4.3/dbtpl-1.4.3-windows-amd64.zip",
+            "hash": "2803fc536d7564c121d598e1fabd571b90916ca8bf569453e86449ae518f6553"
         }
     },
     "bin": "dbtpl.exe",
