@@ -1,16 +1,16 @@
 {
-    "version": "0.0.71",
+    "version": "0.0.72",
     "description": "A TUI and CLI client for PikPak cloud storage.",
     "homepage": "https://app.snaix.homes/pikpaktui/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-x86_64-windows.zip",
-            "hash": "1ccb0ffa6ad2088b63cffc4dbaa5352854a8bd95adfa5ed44a1de995ad3a1a7e"
+            "url": "https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.72/pikpaktui-x86_64-windows.zip",
+            "hash": "422c99548a90ba771eb205c54c986776bf3cf4ff6b686d8ad500bd84a281b8d1"
         },
         "arm64": {
-            "url": "https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-aarch64-windows.zip",
-            "hash": "be94e269b70d62f608ed6c8cfc93f0ad2df0aee5c534b7687c33ed963e8383b5"
+            "url": "https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.72/pikpaktui-aarch64-windows.zip",
+            "hash": "34ab4df76af75d0ecc33198ec51419f526ebede619d3f435c5834f527bf33060"
         }
     },
     "bin": "pikpaktui.exe",
