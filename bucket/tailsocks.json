@@ -1,16 +1,16 @@
 {
-    "version": "1.8.0",
+    "version": "1.9.0",
     "description": "Route traffic using a local SOCKS5 or HTTP proxy through a Tailscale exit node or a tailcat server.",
     "homepage": "https://github.com/ItalyPaleAle/tailsocks",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ItalyPaleAle/tailsocks/releases/download/v1.8.0/tailsocks-1.8.0-windows-x64.zip",
-            "hash": "a00d31d3a6cd3babb3e3ae6e33065244d5751f6e121a7318df6bd6fe842f33d3"
+            "url": "https://github.com/ItalyPaleAle/tailsocks/releases/download/v1.9.0/tailsocks-1.9.0-windows-x64.zip",
+            "hash": "b099bdc1bcb1a63bcf418febaf43541826180bd9405d5de01dff427ddc7ad878"
         },
         "arm64": {
-            "url": "https://github.com/ItalyPaleAle/tailsocks/releases/download/v1.8.0/tailsocks-1.8.0-windows-arm64.zip",
-            "hash": "24983e3d0a50f75ca0c1c0c20999b64a08ca2529dbf9b7eeaadf9d93d96e8e23"
+            "url": "https://github.com/ItalyPaleAle/tailsocks/releases/download/v1.9.0/tailsocks-1.9.0-windows-arm64.zip",
+            "hash": "172d0292bf5141f72063e93668edf52247e60bd3e3720a53965cb9a39d86caae"
         }
     },
     "bin": "tailsocks.exe",
