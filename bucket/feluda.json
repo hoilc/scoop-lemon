@@ -1,16 +1,16 @@
 {
-    "version": "1.18.0",
+    "version": "1.19.0",
     "description": "Detect license usage restrictions in your project.",
     "homepage": "https://github.com/anistark/feluda",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/feluda-1.18.0/feluda-1.18.0-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "f1028b71377a930ad557d247d43c4d1603eef6dba5a3d3eb889bf09378eb4c44"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/feluda-1.19.0/feluda-1.19.0-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "624a39297bdd69d7c67522b77d45e7fed4b03130f9b1aa7bb999c35c78834c7c"
         },
         "arm64": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/feluda-1.18.0/feluda-1.18.0-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "fa720f6505768aef37e15b6bccaacaf6f9197ec5721431161a8974a2d14f5d72"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/feluda-1.19.0/feluda-1.19.0-aarch64-pc-windows-msvc.tar.gz",
+            "hash": "542053370931d0f339f857be77c73a18d0869d5a0dfc1299b1b4e5b181f62a53"
         }
     },
     "bin": "feluda.exe",
