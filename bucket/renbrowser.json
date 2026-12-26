@@ -1,12 +1,12 @@
 {
-    "version": "0.6.4",
+    "version": "0.6.7",
     "description": "Ren Browser is a modern browser for Reticulum Network using Reticulum-Go and Micron-Parser-Go.",
     "homepage": "https://renbrowser.quad4.io/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Quad4-Software/Ren-Browser/releases/download/v0.6.4/renbrowser-windows-amd64.exe#/renbrowser.exe",
-            "hash": "2cf432f145c68b02150a59efe42f3cdf96dd3bc647ea20d218c47ce076efe3b9"
+            "url": "https://github.com/Quad4-Software/Ren-Browser/releases/download/v0.6.7/renbrowser-windows-amd64.exe#/renbrowser.exe",
+            "hash": "863945b0bab86a3f5f318c47172e838bce72b1594c56eb332026816cdf2e1069"
         }
     },
     "shortcuts": [
