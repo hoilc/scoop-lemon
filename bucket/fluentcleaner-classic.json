@@ -1,5 +1,5 @@
 {
-    "version": "1.25.406",
+    "version": "1.25.416",
     "description": "A lightweight portable desktop cleaner built on .NET Framework 4.8 with Winapp2.ini and Winapp3.ini support.",
     "homepage": "https://github.com/builtbybel/FluentCleaner",
     "license": "MIT",
