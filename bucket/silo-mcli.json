@@ -1,16 +1,16 @@
 {
-    "version": "2026-12-16T00-00-00Z",
+    "version": "2026-12-26T00-00-00Z",
     "description": "CLI client for Silo, a conservatively maintained MinIO fork.",
     "homepage": "https://silo.pigsty.io/",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pgsty/mc/releases/download/RELEASE.2026-12-16T00-00-00Z/mcli_20261216000000.0.0_windows_amd64.zip",
-            "hash": "09659e7cebd7683849d49ff2ea4cf1d6b26a4e5515ac7d0aaf23f03dba764f29"
+            "url": "https://github.com/pgsty/mc/releases/download/RELEASE.2026-12-26T00-00-00Z/mcli_20261226000000.0.0_windows_amd64.zip",
+            "hash": "cfa68a2d1e5ac504f94f7ade13d694f78a25a6830392e50fbe55e3779f69dc36"
         },
         "arm64": {
-            "url": "https://github.com/pgsty/mc/releases/download/RELEASE.2026-12-16T00-00-00Z/mcli_20261216000000.0.0_windows_arm64.zip",
-            "hash": "1106f54a157510a1fe617c674d984d9cb05303190e9bfd54353d437a7be723ed"
+            "url": "https://github.com/pgsty/mc/releases/download/RELEASE.2026-12-26T00-00-00Z/mcli_20261226000000.0.0_windows_arm64.zip",
+            "hash": "ec6a95a1ad7b0da233d3cd75137528298efde5166a518d251c3a0f54fe67aa1e"
         }
     },
     "bin": "mcli.exe",
