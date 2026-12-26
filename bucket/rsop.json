@@ -1,16 +1,16 @@
 {
-    "version": "0.14.0",
+    "version": "0.14.1",
     "description": "A stateless OpenPGP (SOP) CLI tool based on rPGP and rpgpie.",
     "homepage": "https://codeberg.org/heiko/rsop",
     "license": "CC0-1.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/rsop-0.14.0/rsop-0.14.0-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "6cbf4c63f44246f0d18449d45e696f7cd84e0ba6b90fb5a007e308efb037105f"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/rsop-0.14.1/rsop-0.14.1-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "86aae6383c5f3af55057aae0b3606fa743c0a933d85d27200f386b3d1f93ec00"
         },
         "arm64": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/rsop-0.14.0/rsop-0.14.0-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "5499502db65a0e502dcdc5c3ba96c70689f68bf6dcc8e097ce02e2d2c49e62eb"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/rsop-0.14.1/rsop-0.14.1-aarch64-pc-windows-msvc.tar.gz",
+            "hash": "35e4594536e1e01ce21aea2d3526d156e8669f34d9bb4e4f84eaa2738d0501dd"
         }
     },
     "bin": "rsop.exe",
