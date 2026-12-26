@@ -1,12 +1,12 @@
 {
-    "version": "0.15.0",
+    "version": "0.15.1",
     "description": "A cross-platform MPEG-TS editing and diagnostic toolkit.",
     "homepage": "https://github.com/nilaoda/TSCutter.GUI",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nilaoda/TSCutter.GUI/releases/download/v0.15.0/TSCutter.GUI_Beta_win-x64_0.15.0.zip",
-            "hash": "20b57df8e0e359350a2928a098f7dfb6827097fbe608266d4b6b931a7382b88a"
+            "url": "https://github.com/nilaoda/TSCutter.GUI/releases/download/v0.15.1/TSCutter.GUI_Beta_win-x64_0.15.1.zip",
+            "hash": "1a00966cad378b712ef0b1dd05f185c6ca4a8e890cda1f32b43f1858e4eedc0a"
         }
     },
     "shortcuts": [
