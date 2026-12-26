@@ -1,12 +1,12 @@
 {
-    "version": "2.13.16",
+    "version": "2.13.17",
     "description": "（Flutter版）Songloft 跨平台音乐播放器，连接面向个人用户的自托管音乐服务器",
     "homepage": "https://songloft.hanxi.cc/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/songloft-org/songloft-player-flutter/releases/download/v2.13.16/songloft-windows-x64.zip",
-            "hash": "225a808423f35340f70885ac2ddeb145cf626371d00aa957e754423d80d4da5e"
+            "url": "https://github.com/songloft-org/songloft-player-flutter/releases/download/v2.13.17/songloft-windows-x64.zip",
+            "hash": "15da5ae4cdeafdb8733f03052552401ea31fde1ceff42f42710c291c2c6a1642"
         }
     },
     "shortcuts": [
