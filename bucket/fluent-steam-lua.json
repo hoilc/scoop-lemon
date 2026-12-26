@@ -1,12 +1,12 @@
 {
-    "version": "1.5.8",
+    "version": "2.0.0",
     "description": "A modern, lightweight Steam Lua library manager built with WPF + Fluent Design.",
     "homepage": "https://github.com/huanyuejue/Fluent-Steam-Lua",
     "license": "Zlib",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/huanyuejue/Fluent-Steam-Lua/releases/download/1.5.8/Fluent-Steam-Lua-1.5.8-loose-file.zip",
-            "hash": "d3fa887ab54fbfe10290c3bffd91c7dbc6e7053a9824406e51c7aba2a968737c"
+            "url": "https://github.com/huanyuejue/Fluent-Steam-Lua/releases/download/2.0.0/Fluent-Steam-Lua-2.0.0-loose-file.zip",
+            "hash": "7780595868acd514e850d8705b3275403dfb4e762755e4b7f6d4571cc23b3b23"
         }
     },
     "shortcuts": [
