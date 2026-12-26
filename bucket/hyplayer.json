@@ -1,17 +1,17 @@
 {
     "##": "The shortcut will be created when adding the Appx package",
-    "version": "2.1.39.43",
+    "version": "2.1.39.45",
     "description": "基于UWP的第三方网易云音乐播放器",
     "homepage": "https://github.com/HyPlayer/HyPlayer",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/HyPlayer/HyPlayer/releases/download/actions-build-signed/HyPlayer.Package_2.1.39.43_x64.msix#/HyPlayer.msix",
-            "hash": "6f36736064d4ffb6d9588a0624b100693fdae0a1a812b92d34ad7c84324aad82"
+            "url": "https://github.com/HyPlayer/HyPlayer/releases/download/actions-build-signed/HyPlayer.Package_2.1.39.45_x64.msix#/HyPlayer.msix",
+            "hash": "9674abdac9af0d298ac2f29a250d2886f1841c943cd08b9ab0f805c11e2ae60b"
         },
         "arm64": {
-            "url": "https://github.com/HyPlayer/HyPlayer/releases/download/actions-build-signed/HyPlayer.Package_2.1.39.43_arm64.msix#/HyPlayer.msix",
-            "hash": "2751f4c0dd6c6c13939f07ba18795992b3d86f781f05a9480fb4576aee873e00"
+            "url": "https://github.com/HyPlayer/HyPlayer/releases/download/actions-build-signed/HyPlayer.Package_2.1.39.45_arm64.msix#/HyPlayer.msix",
+            "hash": "549d4a0801d44d0f773f33c4384f651f73534e471fb641f4acfc4a92f27592b6"
         }
     },
     "installer": {
