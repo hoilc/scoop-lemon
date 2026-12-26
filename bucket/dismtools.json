@@ -1,12 +1,12 @@
 {
-    "version": "0.8.2_upd1",
+    "version": "0.8.2_upd2",
     "description": "A front-end for DISM that lets you manage your Windows Imaging (WIM) files and a whole lot more.",
     "homepage": "https://github.com/CodingWonders/DISMTools",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CodingWonders/DISMTools/releases/download/v0.8.2_upd1/DISMTools.zip",
-            "hash": "7dfb7685610dd753d11d3f5ae17a95ccbf2ca0c9a6215ae67ff80edc4c8f977f"
+            "url": "https://github.com/CodingWonders/DISMTools/releases/download/v0.8.2_upd2/DISMTools.zip",
+            "hash": "8f03e0cc03d2339935543e64293edb6c72a67ad14fa67132e54d2ff9fa5b64dc"
         }
     },
     "shortcuts": [
