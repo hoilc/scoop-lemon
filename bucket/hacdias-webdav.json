@@ -1,20 +1,20 @@
 {
-    "version": "6.0.0",
+    "version": "6.0.1",
     "description": "A simple and standalone WebDAV server.",
     "homepage": "https://github.com/hacdias/webdav",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hacdias/webdav/releases/download/v6.0.0/windows-amd64-webdav.zip",
-            "hash": "51b1c44f2ca4e2ff2b8d4f45d078c85f1a38ededc4388a9933404603792fb201"
+            "url": "https://github.com/hacdias/webdav/releases/download/v6.0.1/windows-amd64-webdav.zip",
+            "hash": "68f9d719ccf391888bb03c625bd99c7568a8dc525c2e5cfc36f6f65af245a31b"
         },
         "32bit": {
-            "url": "https://github.com/hacdias/webdav/releases/download/v6.0.0/windows-386-webdav.zip",
-            "hash": "3c3debd8b40a8fe459a7485c2f07d51eb029de786fe154b094ac7c2fea1d6295"
+            "url": "https://github.com/hacdias/webdav/releases/download/v6.0.1/windows-386-webdav.zip",
+            "hash": "d506b49bbf687b245581a2392b004b733edd1d455e6f0e0c5f7431c209391367"
         },
         "arm64": {
-            "url": "https://github.com/hacdias/webdav/releases/download/v6.0.0/windows-arm64-webdav.zip",
-            "hash": "43ffb37b8801274ab4dff7bb9450daf36b8633cb4b364f714eddfc5eb0679fd5"
+            "url": "https://github.com/hacdias/webdav/releases/download/v6.0.1/windows-arm64-webdav.zip",
+            "hash": "aa8683fd2baa7eeeb58ce6246576492d1c7a44340bb1aa18b6a65366000f50fe"
         }
     },
     "bin": "webdav.exe",
