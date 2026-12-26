@@ -1,12 +1,12 @@
 {
-    "version": "2.1.1",
+    "version": "2.2.0",
     "description": "A desktop application that simplifies audio plugins management and installation.",
     "homepage": "https://owlplug.com/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DropSnorz/OwlPlug/releases/download/2.1.1/OwlPlug-2.1.1-win-x64.msi",
-            "hash": "8c6f42f3e91e11521ce4d832d10dca32cb4e9542229a9cfbbf8710d5eba0a7dc"
+            "url": "https://github.com/DropSnorz/OwlPlug/releases/download/2.2.0/OwlPlug-2.2.0-win-x64.msi",
+            "hash": "4eaa790fa95b30160db8da3ea85ca2264974ee0d8daf76e7837c1ac5160ac9b9"
         }
     },
     "extract_dir": "OwlPlug",
