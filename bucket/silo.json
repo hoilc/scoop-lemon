@@ -1,16 +1,16 @@
 {
-    "version": "2026-12-16T00-00-00Z",
+    "version": "2026-12-26T00-00-00Z",
     "description": "A conservatively maintained MinIO fork.",
     "homepage": "https://silo.pigsty.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-16T00-00-00Z/silo_20261216000000.0.0_windows_amd64.zip",
-            "hash": "e633d87ea912d1d1bcaabe1fc4bb858fb557a50cd2d20d4fcefc19dfd997ff03"
+            "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-26T00-00-00Z/silo_20261226000000.0.0_windows_amd64.zip",
+            "hash": "9b230da46e92441df65f0332ab7f2d2f4911bb265033349d9df203a061ab0a11"
         },
         "arm64": {
-            "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-16T00-00-00Z/silo_20261216000000.0.0_windows_arm64.zip",
-            "hash": "f48c415e49936905528d34fd4abe42b283da50a7787050a70cf299d03ffd5c37"
+            "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-26T00-00-00Z/silo_20261226000000.0.0_windows_arm64.zip",
+            "hash": "e6cb2cacac2ace2e89b2727133a4e33e30ec577c35db1e92328ca132dfddfe87"
         }
     },
     "bin": "silo.exe",
