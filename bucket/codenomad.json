@@ -1,12 +1,12 @@
 {
-    "version": "2.1.1",
+    "version": "2.1.2",
     "description": "The AI coding cockpit for OpenCode.",
     "homepage": "https://github.com/NeuralNomadsAI/CodeNomad",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v2.1.1/CodeNomad-windows-x64-2.1.1-setup.exe#/dl.exe",
-            "hash": "991a55ffdb6f1926dda966ca4ddc37ffce32e7c6ebe958d46910028b0abaa486"
+            "url": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v2.1.2/CodeNomad-windows-x64-2.1.2-setup.exe#/dl.exe",
+            "hash": "548e69fc59679fb540bb633ec3e36a794ac9f094c52e27bd12eb98f4960f1f67"
         }
     },
     "pre_install": "Expand-7zipArchive -Path \"$dir\\dl.exe\" -DestinationPath \"$dir\" -Removal -Switches '-tzip'",
