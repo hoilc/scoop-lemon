@@ -1,25 +1,19 @@
 {
-    "version": "0.16.2.g250731ac-20261222",
+    "version": "0.16.2.g400c61be-20261226",
     "description": "(Nightly Build) A customisable music player.",
     "homepage": "https://github.com/fooyin/fooyin",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/fooyin/fooyin/actions/runs/51011593798/windows-portable-amd64.zip",
-            "hash": "22225d90c40f1fbe568acc0cf57397b4dc7fc2b1206b5b04caeee77db386e50d"
+            "url": "https://github.com/fooyin/fooyin/releases/download/nightly/fooyin-0.16.2.g400c61be-windows-x64-portable.zip",
+            "hash": "eb409ecc5cb0e0e943b171af71d55369b40f15057dafaae455f2723340babf32",
+            "extract_dir": "fooyin-0.16.2.g400c61be-windows-x64-portable"
         },
         "arm64": {
-            "url": "https://nightly.link/fooyin/fooyin/actions/runs/51011593798/windows-portable-arm64.zip",
-            "hash": "113196e5548ea5f678e020aaf350e30ef61a6bb90cd660ab5c9409367171bace"
+            "url": "https://github.com/fooyin/fooyin/releases/download/nightly/fooyin-0.16.2.g400c61be-windows-arm64-portable.zip",
+            "hash": "bc9a540e85d1a6a40d7394657c9c2f2c9a1301bcac4dc67999c313e3971b61c4",
+            "extract_dir": "fooyin-0.16.2.g400c61be-windows-arm64-portable"
         }
-    },
-    "installer": {
-        "script": [
-            "Remove-Item \"$dir\\fooyin-*.exe\" -ErrorAction SilentlyContinue",
-            "$zipfile = Get-ChildItem \"$dir\" 'fooyin-*.zip' | Select-Object -First 1",
-            "if (!$zipfile) { error 'Failed to find portable package file.' ; exit }",
-            "Expand-7zipArchive -Path $zipfile.FullName -Destination \"$dir\" -Removal -ExtractDir $zipfile.BaseName"
-        ]
     },
     "shortcuts": [
         [
@@ -34,16 +28,18 @@
     ],
     "checkver": {
         "url": "https://github.com/fooyin/fooyin/releases/tag/nightly",
-        "regex": "(?sm)Built from commit.*?on\\s*(?<year>\\d{4})-(?<month>\\d{2})-(?<day>\\d{2}).*?/actions/runs/(?<run>\\d+).*?/download/nightly/fooyin-(?<main>[^-]+?)-windows-x64-portable",
+        "regex": "(?sm)Built from commit.*?on\\s*(?<year>\\d{4})-(?<month>\\d{2})-(?<day>\\d{2}).*?/download/nightly/fooyin-(?<main>[^-]+?)-windows-x64-portable",
         "replace": "${main}-${year}${month}${day}"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://nightly.link/fooyin/fooyin/actions/runs/$matchRun/windows-portable-amd64.zip"
+                "url": "https://github.com/fooyin/fooyin/releases/download/nightly/fooyin-$matchMain-windows-x64-portable.zip",
+                "extract_dir": "fooyin-$matchMain-windows-x64-portable"
             },
             "arm64": {
-                "url": "https://nightly.link/fooyin/fooyin/actions/runs/$matchRun/windows-portable-arm64.zip"
+                "url": "https://github.com/fooyin/fooyin/releases/download/nightly/fooyin-$matchMain-windows-arm64-portable.zip",
+                "extract_dir": "fooyin-$matchMain-windows-arm64-portable"
             }
         }
     }
