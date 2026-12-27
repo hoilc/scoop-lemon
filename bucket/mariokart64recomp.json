@@ -1,12 +1,12 @@
 {
-    "version": "0.9.2",
+    "version": "1.0.0",
     "description": "MarioKart 64: Recompiled is a project that uses N64: Recompiled to statically recompile MarioKart 64 into a native port with many new features and enhancements.",
     "homepage": "https://github.com/sonicdcer/MarioKart64Recomp",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sonicdcer/MarioKart64Recomp/releases/download/v0.9.2/MarioKart64Recompiled-v0.9.2-Windows-RelWithDebInfo.zip",
-            "hash": "4b41226ad7d4c6012878194fa88fe1a83c1fa8f425dfbaa2a7ea87eb01c1c2b4"
+            "url": "https://github.com/sonicdcer/MarioKart64Recomp/releases/download/1.0.0/MarioKart64Recompiled-Windows-RelWithDebInfo.zip",
+            "hash": "e9b4133c70afa37f00cebead06a168858f0ad5744a8a844fd3657f60873dd46f"
         }
     },
     "shortcuts": [
@@ -27,7 +27,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/sonicdcer/MarioKart64Recomp/releases/download/v$version/MarioKart64Recompiled-v$version-Windows-RelWithDebInfo.zip"
+                "url": "https://github.com/sonicdcer/MarioKart64Recomp/releases/download/$version/MarioKart64Recompiled-Windows-RelWithDebInfo.zip"
             }
         }
     }
