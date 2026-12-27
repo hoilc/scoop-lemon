@@ -1,12 +1,12 @@
 {
-    "version": "0.7.31",
+    "version": "0.7.32",
     "description": "A CLI that lets AI coding agents message, watch, and spawn each other across terminals with integration for Claude Code, Codex, Gemini, and more.",
     "homepage": "https://github.com/aannoo/hcom",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aannoo/hcom/releases/download/v0.7.31/hcom-x86_64-pc-windows-msvc.zip",
-            "hash": "c88b645d1e091c81cac79e982bd1ad96a595bda6786f4cd1d9f2ed9187551acf"
+            "url": "https://github.com/aannoo/hcom/releases/download/v0.7.32/hcom-x86_64-pc-windows-msvc.zip",
+            "hash": "4ee1fcbe8386259555cd70cce03f2e5a86480198aa46b4e7056ed4fe0d679439"
         }
     },
     "bin": "hcom.exe",
