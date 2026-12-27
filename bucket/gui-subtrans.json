@@ -1,12 +1,12 @@
 {
-    "version": "1.9.0",
+    "version": "1.9.1",
     "description": "GUI for LLM-Subtrans, an open source subtitle translator that uses LLMs as a translation service.",
     "homepage": "https://github.com/machinewrapped/llm-subtrans",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/machinewrapped/llm-subtrans/releases/download/v1.9.0/gui-subtrans-1.9.0.zip",
-            "hash": "a4f341caff3d8c976559b2c0c27ed81050c92d7b3619dbe7e2204505c7f3d572"
+            "url": "https://github.com/machinewrapped/llm-subtrans/releases/download/v1.9.1/gui-subtrans-1.9.1.zip",
+            "hash": "c8c58482bfc1f4faaa981f6029f0053342bb9cab38494e5029c340a055fc8cdb"
         }
     },
     "extract_dir": "gui-subtrans",
