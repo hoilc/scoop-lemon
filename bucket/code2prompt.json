@@ -1,12 +1,12 @@
 {
-    "version": "4.2.0",
+    "version": "4.4.0",
     "description": "A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting.",
     "homepage": "https://github.com/mufeedvh/code2prompt",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mufeedvh/code2prompt/releases/download/v4.2.0/code2prompt-x86_64-pc-windows-msvc.exe#/code2prompt.exe",
-            "hash": "e3285c8b7319659c9e6fda4b63a1cb5d83e07b1688df83ed224fdb801d9da7d1"
+            "url": "https://github.com/mufeedvh/code2prompt/releases/download/v4.4.0/code2prompt-x86_64-pc-windows-msvc.exe#/code2prompt.exe",
+            "hash": "2ed5277c9260053df223f1f1e6b8c1cdae92f0113d330185b48bfaff3e1ee8b6"
         }
     },
     "bin": "code2prompt.exe",
