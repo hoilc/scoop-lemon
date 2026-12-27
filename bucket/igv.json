@@ -1,10 +1,10 @@
 {
-    "version": "2.19.9",
+    "version": "3.0.0",
     "description": "Integrative Genomics Viewer is a high-performance, easy-to-use, interactive tool for the visual exploration of genomic data.",
     "homepage": "https://igv.org/",
     "license": "MIT",
-    "url": "https://data.broadinstitute.org/igv/projects/downloads/2.19/IGV_Win_2.19.9-WithJava-installer.exe#/dl.7z",
-    "hash": "dee736b413750ba2d6c34a9e8536913390cea39e7f617bfd7ad76bcd6ece934c",
+    "url": "https://data.broadinstitute.org/igv/projects/downloads/3.0/IGV_Win_3.0.0-installer.exe#/dl.7z",
+    "hash": "e613454fbb24b8edb500b824995133222796c65b7f089878481b6c63840ddcf1",
     "shortcuts": [
         [
             "igv.bat",
@@ -19,6 +19,6 @@
         "regex": "Repository/\\d+/v([\\d.]+)<"
     },
     "autoupdate": {
-        "url": "https://data.broadinstitute.org/igv/projects/downloads/$majorVersion.$minorVersion/IGV_Win_$version-WithJava-installer.exe#/dl.7z"
+        "url": "https://data.broadinstitute.org/igv/projects/downloads/$majorVersion.$minorVersion/IGV_Win_$version-installer.exe#/dl.7z"
     }
 }
