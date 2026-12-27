@@ -10,10 +10,7 @@
         }
     },
     "bin": "tui-test.exe",
-    "checkver": {
-        "url": "https://github.com/microsoft/tui-test/releases.atom",
-        "regex": "Repository/\\d+/(.+?)<"
-    },
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
