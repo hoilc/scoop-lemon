@@ -1,12 +1,12 @@
 {
-    "version": "1.36.2",
+    "version": "1.37.0",
     "description": "iCloud Photos Downloader is a command-line tool to download photos from iCloud.",
     "homepage": "https://github.com/icloud-photos-downloader/icloud_photos_downloader",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-windows-amd64.exe#/icloudpd.exe",
-            "hash": "41a3767accdb72d336faa0ef61c1739fd309c6cd1b0ea0f44ba598df3398349f"
+            "url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-windows-amd64.exe#/icloudpd.exe",
+            "hash": "4e74a5f049b58f48b2f0c5f7c43ec8e79986f9ebe6273d432a714cadb14c4e1f"
         }
     },
     "bin": "icloudpd.exe",
