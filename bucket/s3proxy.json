@@ -1,10 +1,10 @@
 {
-    "version": "4.3.0",
+    "version": "4.4.0",
     "description": "Access other storage backends via the S3 API.",
     "homepage": "https://github.com/gaul/s3proxy",
     "license": "Apache-2.0",
-    "url": "https://github.com/gaul/s3proxy/releases/download/s3proxy-4.3.0/s3proxy#/s3proxy.jar",
-    "hash": "b3142e1af25654ff68c41d2e7b10d6821e099ffa0690c184e1257497f51229f9",
+    "url": "https://github.com/gaul/s3proxy/releases/download/s3proxy-4.4.0/s3proxy#/s3proxy.jar",
+    "hash": "372f891cb135c72d3938ddbd5b22da51faea494f8ba8190dc28c71a92e616f9a",
     "pre_install": "@($manifest.bin) | ForEach-Object { $n = [IO.Path]::GetFileNameWithoutExtension($_); Set-Content -Encoding ASCII -Path \"$dir\\$n.bat\" -Value \"@java -jar `\"%~dp0$n.jar`\" %*\" }",
     "bin": "s3proxy.bat",
     "suggest": {
