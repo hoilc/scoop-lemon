@@ -1,13 +1,13 @@
 {
-    "version": "2.0.4",
+    "version": "2.1.0",
     "description": "A command-line tool to easily kill processes running on a specified port.",
     "homepage": "https://github.com/jkfran/killport",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jkfran/killport/releases/download/v2.0.4/killport-x86_64-pc-windows-gnu.tar.gz",
+            "url": "https://github.com/jkfran/killport/releases/download/v2.1.0/killport-x86_64-pc-windows-gnu.tar.gz",
             "extract_dir": "killport-x86_64-pc-windows-gnu",
-            "hash": "d4c3777765c00fd7cebb8b8eeb3b85134dcbe7f63e991706e73cb0fd2e6d68a3"
+            "hash": "58dd0ea7fd6f0d407af723834714356e204dca270a4c1cb1b2867a2c35e5ba67"
         }
     },
     "bin": "killport.exe",
