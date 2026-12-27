@@ -1,13 +1,12 @@
 {
-    "version": "0.3.3",
+    "version": "1.0.0",
     "description": "A cross-platform clipboard manager with history, tags, sync, privacy protection, and fast daily workflows.",
     "homepage": "https://github.com/jimuzhe/tiez-clipboard",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/v0.3.3/TieZ_0.3.3-portable.zip",
-            "extract_dir": "TieZ_0.3.3-portable",
-            "hash": "74a4cc2561b5ee48fc3788794d157ab45802e1e8fffaae49cfa3574c66e39548"
+            "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/v1.0.0/TieZ_1.0.0_x64_portable.zip",
+            "hash": "38f80e80df81e1c7b2e051b9c2248d9ae712373922262780a0d561f85c2f255c"
         }
     },
     "shortcuts": [
@@ -25,8 +24,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/v$version/TieZ_$version-portable.zip",
-                "extract_dir": "TieZ_$version-portable"
+                "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/v$version/TieZ_$version_x64_portable.zip"
             }
         }
     }
