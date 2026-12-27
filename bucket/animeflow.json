@@ -1,12 +1,12 @@
 {
-    "version": "2.8.1",
+    "version": "2.8.2",
     "description": "一个跨平台的动漫视频播放应用，支持多数据源、支持实时视频4k超分辨率",
     "homepage": "https://github.com/openAnimeFlow/AnimeFlow",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.1/AnimeFlow-windows-2.8.1.zip",
-            "hash": "0c73f93a22b0ad3e9d4852b4d10b84945fa085cbc39f53ccaec01e95ff87168d"
+            "url": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.2/AnimeFlow-windows-2.8.2.zip",
+            "hash": "f063cd928a516b233e7bc6c8b3400fbcfe242a5b1f676136c6ceb94fb3153eba"
         }
     },
     "shortcuts": [
