@@ -1,16 +1,16 @@
 {
-    "version": "4.0.0",
+    "version": "4.0.1",
     "description": "A modern port scanner.",
     "homepage": "https://github.com/bee-san/RustScan",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bee-san/RustScan/releases/download/4.0.0/x86_64-windows-rustscan.zip",
-            "hash": "c6be41ba395807722756babe3d7a6fdc8ee377cc4ac02415a22bf747349b5408"
+            "url": "https://github.com/bee-san/RustScan/releases/download/4.0.1/x86_64-windows-rustscan.zip",
+            "hash": "1ed964316435aeb04b2ff18f29bacc819762103ee2b2e88ded048cbc103201af"
         },
         "32bit": {
-            "url": "https://github.com/bee-san/RustScan/releases/download/4.0.0/x86-windows-rustscan.zip",
-            "hash": "1052d89bc9f3e2971883c53d291f977536ff53af9dd1c3b782b6478ba351075a"
+            "url": "https://github.com/bee-san/RustScan/releases/download/4.0.1/x86-windows-rustscan.zip",
+            "hash": "83b8c7827969f70546b9a9f20dbd73badf703613349bb64d4ae2625d38ee70b9"
         }
     },
     "bin": "rustscan.exe",
