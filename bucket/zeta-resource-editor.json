@@ -1,10 +1,10 @@
 {
-    "version": "2.3.104.0",
+    "version": "2.3.105.0",
     "description": "A free application that enables you to edit standard Microsoft .NET string resources from multiple different resource files together inside one single data grid.",
     "homepage": "https://www.zeta-resource-editor.com/",
     "license": "MIT",
     "url": "https://zeta.li/zre-download-setup#/dl.7z",
-    "hash": "eb7d7f10222375c45456f728a0aca750b1fda8f6c294093e1242734c100de7cf",
+    "hash": "c5d8d01ae24339419f0b7452e0cac7a858195044edd36ad66eebd1ae23ac0f75",
     "shortcuts": [
         [
             "ZetaResourceEditor.exe",
