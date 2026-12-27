@@ -1,12 +1,12 @@
 {
-    "version": "b1339-75c49f8",
+    "version": "b1346-a70c685",
     "description": "(CPU Backend) stable-diffusion.cpp enables inference of Stable Diffusion and Flux in pure C/C++.",
     "homepage": "https://github.com/leejet/stable-diffusion.cpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1339-75c49f8/sd-master-75c49f8-bin-win-cpu-x64.zip",
-            "hash": "7e7fce3e20fe49ae822219771f47fd70ca797c6f50d63825a608944448a7e2d9"
+            "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1346-a70c685/sd-master-a70c685-bin-win-cpu-x64.zip",
+            "hash": "f119061f0b7f8d8f4ad4b95bd1a2528b4511edc870246d38254f7b8dbb3497c8"
         }
     },
     "bin": [
