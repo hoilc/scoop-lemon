@@ -1,12 +1,12 @@
 {
-    "version": "0.31.2",
+    "version": "0.31.3",
     "description": "A command-line utility for monitoring GPU and NPU hardware.",
     "homepage": "https://github.com/lablup/all-smi",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lablup/all-smi/releases/download/v0.31.2/all-smi-windows-x86_64.zip",
-            "hash": "78dd258bfe40f8d7263ebac9897825f007108c688e057ea095ea3e8d3696cd25"
+            "url": "https://github.com/lablup/all-smi/releases/download/v0.31.3/all-smi-windows-x86_64.zip",
+            "hash": "7eb6339274e63eff05e000a2e76d4f4e9d60e0d7849a19f423769bca5771af1e"
         }
     },
     "bin": "all-smi.exe",
