@@ -1,12 +1,12 @@
 {
-    "version": "0.56.0",
+    "version": "0.57.0",
     "description": "Sampling CPU profiler for Ruby.",
     "homepage": "https://github.com/rbspy/rbspy",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rbspy/rbspy/releases/download/v0.56.0/rbspy-x86_64-pc-windows-msvc.exe.zip",
-            "hash": "147e8ef1da3538d440ad4f376061c735b28b863a068745ce99ff3b20cff4e499"
+            "url": "https://github.com/rbspy/rbspy/releases/download/v0.57.0/rbspy-x86_64-pc-windows-msvc.exe.zip",
+            "hash": "4191069364943b272dc351aab45e54e48b9b311a7b57d3a6644aac0a70a3100a"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'rbspy-*.exe' | Select-Object -First 1 | Rename-Item -NewName 'rbspy.exe'",
