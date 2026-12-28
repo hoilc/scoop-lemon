@@ -1,12 +1,12 @@
 {
-    "version": "1.1.4",
+    "version": "1.1.5",
     "description": "Official command-line interface for Floci — the free, open-source local cloud emulator for AWS, GCP, and Azure.",
     "homepage": "https://floci.io/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/floci-io/floci-cli/releases/download/1.1.4/floci-windows-amd64.exe#/floci.exe",
-            "hash": "36d59ec38322e521e44bea03724960a56e2bc3a45d30337b419de7cf5dff67bc"
+            "url": "https://github.com/floci-io/floci-cli/releases/download/1.1.5/floci-windows-amd64.exe#/floci.exe",
+            "hash": "2d837b4045ad02738ef551f430b6b5304bc3961e4b0b2b6f9a82854579fa7805"
         }
     },
     "bin": "floci.exe",
