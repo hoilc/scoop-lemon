@@ -1,12 +1,12 @@
 {
-    "version": "1.21.0",
+    "version": "1.22.0",
     "description": "A user-friendly and efficient tool for the effortless deployment and configuration of resources on remote machines.",
     "homepage": "https://spot.umputun.dev/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/umputun/spot/releases/download/v1.21.0/spot_v1.21.0_win_x86_64.zip",
-            "hash": "92d7e29c23fb4f42d5bad77712e7e54bbe86f95a40eec387ec45809fae694a9a"
+            "url": "https://github.com/umputun/spot/releases/download/v1.22.0/spot_v1.22.0_win_x86_64.zip",
+            "hash": "3975c79f64531ff0286bad69452e0f46c9b4031eb96fed27b51af13f121fcce7"
         }
     },
     "bin": [
