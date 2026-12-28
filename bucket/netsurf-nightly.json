@@ -1,10 +1,10 @@
 {
-    "version": "7603",
+    "version": "7608",
     "description": "A free, open source web browser.",
     "homepage": "https://www.netsurf-browser.org/",
     "license": "GPL-2.0-only",
-    "url": "https://ci.netsurf-browser.org/builds/windows/NetSurf-gcc-7603.exe#/dl.7z",
-    "hash": "22ed53809c28d56814fb097e0f9e2a0c642d98cab31d170395d23817cdd44cd9",
+    "url": "https://ci.netsurf-browser.org/builds/windows/NetSurf-gcc-7608.exe#/dl.7z",
+    "hash": "715e5c8145db6ea8ed06b5069311ddf4d6855f830c2e729e7a24aa9d0d12a3ec",
     "shortcuts": [
         [
             "NetSurf.exe",
