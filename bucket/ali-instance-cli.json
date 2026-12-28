@@ -1,5 +1,5 @@
 {
-    "version": "1.1.0.93",
+    "version": "1.1.0.101",
     "description": "Session Manager CLI (ali-instance-cli) is an Alibaba Cloud CLI tool that connects to ECS instances through Session Manager.",
     "homepage": "https://www.alibabacloud.com/help/ecs/user-guide/connect-to-an-instance-by-using-ali-instance-cli/",
     "license": "Proprietary",
