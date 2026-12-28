@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://aliyun-client-assist.oss-accelerate.aliyuncs.com/session-manager/windows/ali-instance-cli.exe",
-            "hash": "9e6add1e1105c328210665476217fcb99f92f4d7f4ca19a9d5a978ab16feb078"
+            "hash": "5d748b271192adf6ec763d2b8fb6c0e8b5ce71fc645b2f3031406898c760d7d0"
         }
     },
     "bin": "ali-instance-cli.exe",
