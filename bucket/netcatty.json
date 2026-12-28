@@ -1,13 +1,13 @@
 {
-    "version": "2.0.0",
+    "version": "2.0.1-rc.3",
     "description": "A beautiful, feature-rich SSH workspace built with Electron, React, and xterm.js.",
     "homepage": "https://netcatty.app/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/binaricat/Netcatty/releases/download/v2.0.0/Netcatty-2.0.0-win-x64.exe#/dl.7z",
+            "url": "https://github.com/binaricat/Netcatty/releases/download/v2.0.1-rc.3/Netcatty-2.0.1-rc.3-win-x64.exe#/dl.7z",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
-            "hash": "d1f32488197e2c76cc66deb71d7d4fb184dba3c0dc0992295a97f728c42787f2"
+            "hash": "bf0c78dcecce0254d53e4a835d74f32620578493a10130522b72f568fa3e0b5d"
         }
     },
     "shortcuts": [
