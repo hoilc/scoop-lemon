@@ -1,12 +1,12 @@
 {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "A fast, native rich-text editor with colorful spaces, split views, and local-first notes.",
     "homepage": "https://github.com/Ciao1019/ArcMD",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Ciao1019/ArcMD/releases/download/v1.0.0/arcmd-1.0.0-windows-amd64.zip",
-            "hash": "a300d142d323d5ad14718ef30100bdb3e7b902788b8d723ecd7139864f97b639"
+            "url": "https://github.com/Ciao1019/ArcMD/releases/download/v1.0.1/arcmd-1.0.1-windows-amd64.zip",
+            "hash": "653f34b973bd44dbd305a5df7653cf792446bc6438f1a8fdbbda99f4323a5bf7"
         }
     },
     "bin": "ArcMD.exe",
