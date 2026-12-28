@@ -1,16 +1,16 @@
 {
-    "version": "0.36.0",
+    "version": "0.36.1",
     "description": "Manage your kubeconfig more easily.",
     "homepage": "https://kubecm.cloud/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunny0826/kubecm/releases/download/v0.36.0/kubecm_v0.36.0_Windows_x86_64.tar.gz",
-            "hash": "4b1886760b68c35b2a25a981b0fc2ab3310843e20af6bfed2c6f5abdcfb58b4a"
+            "url": "https://github.com/sunny0826/kubecm/releases/download/v0.36.1/kubecm_v0.36.1_Windows_x86_64.tar.gz",
+            "hash": "6490911e5c96a92db26eda3eda5432c8d6e7071f00eb06c51661f219e22d5eb9"
         },
         "32bit": {
-            "url": "https://github.com/sunny0826/kubecm/releases/download/v0.36.0/kubecm_v0.36.0_Windows_i386.tar.gz",
-            "hash": "da478df12d39ff1ec820f0de63fd4d6f9a5daafeddd27a58b59e5a5809de6192"
+            "url": "https://github.com/sunny0826/kubecm/releases/download/v0.36.1/kubecm_v0.36.1_Windows_i386.tar.gz",
+            "hash": "8d555fc6291d2cfd2ff7b03dea6039fb1400352d17b7c689b31eb531a5efaaca"
         }
     },
     "bin": "kubecm.exe",
