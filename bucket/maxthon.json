@@ -1,16 +1,16 @@
 {
-    "version": "7.5.3.5200",
+    "version": "7.5.3.5400",
     "description": "A state-of-the-art,multi-platform web browser that offers users a seamless browsing and sharing experience.",
     "homepage": "https://www.maxthon.com/",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://pub.mxfast.net/file/mx-pub/inst/win/7.5.3.5200/maxthon_portable_7.5.3.5200_x64.zip",
-            "hash": "2f5db71ac4b12459579834d56e919c7a09891ab791d90d5a21fd49d86d99129b"
+            "url": "https://github.com/maxthon/Maxthon/releases/download/7.5.3.5400/maxthon_portable_7.5.3.5400_beta_x64.zip",
+            "hash": "03e7a843ab5491ccf44202490bb46556e841015cb1e5c2583da2b7be65ea5799"
         },
         "32bit": {
-            "url": "https://pub.mxfast.net/file/mx-pub/inst/win/7.5.3.5200/maxthon_portable_7.5.3.5200_x86.zip",
-            "hash": "03834762d787b56b6c8e7623858c0e5b18b18581208061a545d4bdd0babdba78"
+            "url": "https://github.com/maxthon/Maxthon/releases/download/7.5.3.5400/maxthon_portable_7.5.3.5400_beta_x86.zip",
+            "hash": "d9777850424fbcd550177c8d48ab073b9d339c169fc2a9157e23b6f6f10fdf2f"
         }
     },
     "shortcuts": [
@@ -31,10 +31,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://pub.mxfast.net/file/mx-pub/inst/win/$version/maxthon_portable_$version$matchSuffix_x64$matchAnothersuffix.zip"
+                "url": "https://github.com/maxthon/Maxthon/releases/download/$version/maxthon_portable_$version$matchSuffix_x64$matchAnothersuffix.zip"
             },
             "32bit": {
-                "url": "https://pub.mxfast.net/file/mx-pub/inst/win/$version/maxthon_portable_$version$matchSuffix_x86$matchAnothersuffix.zip"
+                "url": "https://github.com/maxthon/Maxthon/releases/download/$version/maxthon_portable_$version$matchSuffix_x86$matchAnothersuffix.zip"
             }
         }
     }
