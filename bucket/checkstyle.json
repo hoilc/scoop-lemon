@@ -1,10 +1,10 @@
 {
-    "version": "14.5.0",
+    "version": "14.6.0",
     "description": "A development tool to help programmers write Java code that adheres to a coding standard.",
     "homepage": "https://checkstyle.org/cmdline.html",
     "license": "LGPL-2.1-only",
-    "url": "https://github.com/checkstyle/checkstyle/releases/download/checkstyle-14.5.0/checkstyle-14.5.0-all.jar#!/checkstyle.jar",
-    "hash": "7c0244e749b5265b0ee0c5af17b9eedfe89cb67224b7b25403953d0fa98f2b01",
+    "url": "https://github.com/checkstyle/checkstyle/releases/download/checkstyle-14.6.0/checkstyle-14.6.0-all.jar#!/checkstyle.jar",
+    "hash": "4d412c8a0e3f20bd050ff7fa9e402ec18465daf7d67de5c466ddd9591e910891",
     "pre_install": [
         "Set-Content -Encoding ASCII -Path \"$dir\\checkstyle-gui.bat\" -Value '@start javaw.exe -cp \"%~dp0checkstyle.jar\" com.puppycrawl.tools.checkstyle.gui.Main'",
         "@($manifest.bin) | ForEach-Object { $n = [IO.Path]::GetFileNameWithoutExtension($_); Set-Content -Encoding ASCII -Path \"$dir\\$n.bat\" -Value \"@java -jar `\"%~dp0$n.jar`\" %*\" }"
