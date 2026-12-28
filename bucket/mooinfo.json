@@ -1,12 +1,12 @@
 {
-    "version": "1.2.0",
+    "version": "1.2.1",
     "description": "A graphical system and hardware information viewer based on OSHI.",
     "homepage": "https://github.com/rememberber/MooInfo",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rememberber/MooInfo/releases/download/v1.2.0/MooInfo-1.2.0-windows-x64.zip",
-            "hash": "3d4a9efe93699662c0bc429474acc38ed02ae04567b469c11b64cad7e3b50364"
+            "url": "https://github.com/rememberber/MooInfo/releases/download/v1.2.1/MooInfo-1.2.1-windows-x64.zip",
+            "hash": "c75b220453ba5e7f71c3150231500ad1c0c2f3e0a6f3b00c6d7b17f6fbb38b0c"
         }
     },
     "extract_dir": "MooInfo",
