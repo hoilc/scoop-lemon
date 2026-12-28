@@ -1,16 +1,16 @@
 {
-    "version": "4.1.1",
+    "version": "4.2.0",
     "description": "(CLI Version) A cross-platform software to find duplicated video (and image) files on hard disk based on similarity.",
     "homepage": "https://github.com/0x90d/videoduplicatefinder",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/0x90d/videoduplicatefinder/releases/download/v4.1.1/CLI-win-x64.zip",
-            "hash": "8acf6fde3b357f69b379b7a92398bd1a2655260dffb5db116a776ebbd0dcf022"
+            "url": "https://github.com/0x90d/videoduplicatefinder/releases/download/v4.2.0/CLI-win-x64.zip",
+            "hash": "854762fc18bb89ed518ba5f458d83679b809c8ab128730a7b6a216a45633a1ab"
         },
         "arm64": {
-            "url": "https://github.com/0x90d/videoduplicatefinder/releases/download/v4.1.1/CLI-win-arm64.zip",
-            "hash": "3c3fe32730a91ef78ee037639adba2bedf19c57f97d05c98f033921f58bd961f"
+            "url": "https://github.com/0x90d/videoduplicatefinder/releases/download/v4.2.0/CLI-win-arm64.zip",
+            "hash": "5e1d11078c14fc8650f006c708bdb80994bed6b529d69ccb501a85dcc07f126c"
         }
     },
     "bin": "vdf-cli.exe",
