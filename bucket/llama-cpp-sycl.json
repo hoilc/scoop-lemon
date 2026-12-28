@@ -1,12 +1,12 @@
 {
-    "version": "b13740",
+    "version": "b13742",
     "description": "(SYCL Backend) llama.cpp enables LLM inference with minimal setup and state-of-the-art performance on a wide range of hardware.",
     "homepage": "https://github.com/ggml-org/llama.cpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13740/llama-b13740-bin-win-sycl-x64.zip",
-            "hash": "f613738f2b5fcfbbdeacd0af9cde8a9082b53e62cc94bf0bb23e3779d9cc70d5"
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13742/llama-b13742-bin-win-sycl-x64.zip",
+            "hash": "41e97a64892b98ca6da79100d8fd6f56135d03fe1958ec29858e2ae78e6d991c"
         }
     },
     "bin": [
