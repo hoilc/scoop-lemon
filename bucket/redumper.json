@@ -1,23 +1,23 @@
 {
-    "version": "790",
+    "version": "792",
     "description": "A low level CD dumper utility.",
     "homepage": "https://github.com/superg/redumper",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/superg/redumper/releases/download/b790/redumper-b790-windows-x64.zip",
-            "extract_dir": "redumper-b790-windows-x64\\bin",
-            "hash": "eefbecdea139a474606dab1f86a33f4107a6af6571ef5640e52e5cd4eba98feb"
+            "url": "https://github.com/superg/redumper/releases/download/b792/redumper-b792-windows-x64.zip",
+            "extract_dir": "redumper-b792-windows-x64\\bin",
+            "hash": "23fd8874b2e1bc981e20e36d1091920fcb1cefb43e09888d5e7109fa0e17ea79"
         },
         "32bit": {
-            "url": "https://github.com/superg/redumper/releases/download/b790/redumper-b790-windows-x86.zip",
-            "extract_dir": "redumper-b790-windows-x86\\bin",
-            "hash": "e5aeb5f373f88c0a7ce6a68887841e68a4af6d27393a2ed7a18f21c18f881f2a"
+            "url": "https://github.com/superg/redumper/releases/download/b792/redumper-b792-windows-x86.zip",
+            "extract_dir": "redumper-b792-windows-x86\\bin",
+            "hash": "8c5f0e0815309f49afefc90e9c453327948c133f8685274af645d0fa5d743e6a"
         },
         "arm64": {
-            "url": "https://github.com/superg/redumper/releases/download/b790/redumper-b790-windows-arm64.zip",
-            "extract_dir": "redumper-b790-windows-arm64\\bin",
-            "hash": "5a8992a27ab11f010d81b644d09f834d47d947000a3299e206e5dd1cd2832b19"
+            "url": "https://github.com/superg/redumper/releases/download/b792/redumper-b792-windows-arm64.zip",
+            "extract_dir": "redumper-b792-windows-arm64\\bin",
+            "hash": "aa4fd70e8ec516dac54c6f191a6a5b33adf060360eea9df78e1ebb6f605f7a70"
         }
     },
     "bin": "redumper.exe",
