@@ -1,12 +1,12 @@
 {
-    "version": "0.9.0",
+    "version": "0.9.1",
     "description": "A TUI for Jujutsu/jj.",
     "homepage": "https://github.com/blazingjj/blazingjj",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/blazingjj/blazingjj/releases/download/v0.9.0/blazingjj-v0.9.0-x86_64-pc-windows-msvc.zip",
-            "hash": "2b57d678a850af907ffd04b9b420faaf313719d26473c96530e87f9c1cd17d29"
+            "url": "https://github.com/blazingjj/blazingjj/releases/download/v0.9.1/blazingjj-v0.9.1-x86_64-pc-windows-msvc.zip",
+            "hash": "5915d7c59f7741d64d6f1c36855d0e29abef355718e57d3cff5e5e7f8e5e8f3c"
         }
     },
     "bin": "blazingjj.exe",
