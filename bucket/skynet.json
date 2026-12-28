@@ -1,12 +1,12 @@
 {
-    "version": "24",
+    "version": "25",
     "description": "A fast, lightweight TUI coding agent — a single static binary, no runtime.",
     "homepage": "https://github.com/NeonMedusa/SkyNet",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/NeonMedusa/SkyNet/releases/download/v24/SkyNet.exe",
-            "hash": "6a9486d40b1dcff94e101375383dd319b9de691e21a3787d8afef2beca5363ab"
+            "url": "https://github.com/NeonMedusa/SkyNet/releases/download/v25/SkyNet.exe",
+            "hash": "35267b267cec205f8cf8ee54983aeb08302c0e187b39002896091428ac4ec762"
         }
     },
     "bin": "SkyNet.exe",
