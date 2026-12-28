@@ -1,12 +1,12 @@
 {
-    "version": "2.4.0",
+    "version": "2.4.1",
     "description": "A powerful open-source clipboard manager.",
     "homepage": "https://github.com/ayangweb/EcoPaste",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ayangweb/EcoPaste/releases/download/v2.4.0/ecopaste-2.4.0-windows-x64-setup.exe#/dl.7z",
-            "hash": "f3152d05d2fe51c4139c3653d04c85ac41237493c48f8dfac57f5bd065ac6d1c"
+            "url": "https://github.com/ayangweb/EcoPaste/releases/download/v2.4.1/ecopaste-2.4.1-windows-x64-setup.exe#/dl.7z",
+            "hash": "affb0da387aaac3f8132faec11930dbd5da5ed77a56b2fcd72830d6b1bb8f151"
         }
     },
     "shortcuts": [
