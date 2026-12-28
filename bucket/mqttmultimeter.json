@@ -1,20 +1,20 @@
 {
-    "version": "1.10.0.318",
+    "version": "2026.12.0",
     "description": "A cross-platform MQTT client for MQTT debugging and message inspection based on the MQTTnet library.",
     "homepage": "https://github.com/chkr1011/mqttMultimeter",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chkr1011/mqttMultimeter/releases/download/v1.10.0.318/mqttMultimeter-windows-x64.zip",
-            "hash": "01bef003ea259070812f1f216a02318a473bc275abcf799eeb40c406e9d0f17a"
+            "url": "https://github.com/chkr1011/mqttMultimeter/releases/download/v2026.12.0/mqttMultimeter-windows-x64.zip",
+            "hash": "d86ab4bd67d8f5fe3d13d940c795e46afe7c5d3f6731b69f47572b30cddb8bc0"
         },
         "32bit": {
-            "url": "https://github.com/chkr1011/mqttMultimeter/releases/download/v1.10.0.318/mqttMultimeter-windows-x86.zip",
-            "hash": "4666a9365d0aa09ac2f5e0f62cdcafdb2b2de784ee39950780ccf5ac9c9b4643"
+            "url": "https://github.com/chkr1011/mqttMultimeter/releases/download/v2026.12.0/mqttMultimeter-windows-x86.zip",
+            "hash": "40d9433c467ff09d04f3ac52b8236b5d25646ff4461cdfb4fc5eddffc9093f55"
         },
         "arm64": {
-            "url": "https://github.com/chkr1011/mqttMultimeter/releases/download/v1.10.0.318/mqttMultimeter-windows-arm64.zip",
-            "hash": "27a9bbbccde79c5756706ed52b7c7a3b0539021c340b4137a9d4bd1320928ea8"
+            "url": "https://github.com/chkr1011/mqttMultimeter/releases/download/v2026.12.0/mqttMultimeter-windows-arm64.zip",
+            "hash": "95b60f57bfaab8adb0dbbe4df01fa83201c5ed60c99ad570cb09fcc3d36ad781"
         }
     },
     "shortcuts": [
