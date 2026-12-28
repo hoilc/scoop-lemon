@@ -1,10 +1,10 @@
 {
-    "version": "3.0.7",
+    "version": "3.0.6",
     "description": "Clean your memory with one click.",
     "homepage": "https://v2.kilho.net/en/memorycleaner",
     "license": "Freeware",
-    "url": "https://down.kilho.net/MemoryCleaner-3.0.7.zip",
-    "hash": "3a410750ffecd176ba3d2af61cfec677a268e1cd461f6c9740839ceb36a06624",
+    "url": "https://down.kilho.net/MemoryCleaner-3.0.6.zip",
+    "hash": "3442be5cc95c5a485cdb4108b18f041351c67e8a37066e54d298f66d1b08385c",
     "shortcuts": [
         [
             "MemoryCleaner.exe",
