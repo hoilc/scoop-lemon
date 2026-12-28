@@ -5,8 +5,8 @@
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.25/CodexPlusPlus-2.9.25-windows-x64-setup.exe#/dl.7z",
-            "hash": "35047f0bb5c3d1962d6e9ffef0a312e6fb7c56d43ee61371a40bfb4c1fb77575"
+            "url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.25/CodexPlusPlus-2.9.25-windows-x64.zip",
+            "hash": "bb2939412797ae7d96e2c3d6554aef32c978465cb8ec12badccff0fde844b89b"
         }
     },
     "shortcuts": [
@@ -15,12 +15,11 @@
             "Codex++"
         ]
     ],
-    "post_install": "Remove-Item \"$dir\\uninstall*\", \"$dir\\`$*\" -Force -Recurse -ErrorAction SilentlyContinue",
     "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v$version/CodexPlusPlus-$version-windows-x64-setup.exe#/dl.7z"
+                "url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v$version/CodexPlusPlus-$version-windows-x64.zip"
             }
         }
     }
