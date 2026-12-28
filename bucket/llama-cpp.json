@@ -1,16 +1,16 @@
 {
-    "version": "b13735",
+    "version": "b13740",
     "description": "(CPU Backend) llama.cpp enables LLM inference with minimal setup and state-of-the-art performance on a wide range of hardware.",
     "homepage": "https://github.com/ggml-org/llama.cpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13735/llama-b13735-bin-win-cpu-x64.zip",
-            "hash": "00c6c040dd4937e81dd1a0c9960a2e7c26d6b72eb80c0c69d4c42e1f679c21fc"
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13740/llama-b13740-bin-win-cpu-x64.zip",
+            "hash": "5fc0537b356147381349d69fdfbb1fff3530669b38c3c9d992ccb17a0314a5e2"
         },
         "arm64": {
-            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13735/llama-b13735-bin-win-cpu-arm64.zip",
-            "hash": "a524589a0ca44e1f4c99a08d9c0070dced51bdf915c4e1d02c38f9050bfedfe7"
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13740/llama-b13740-bin-win-cpu-arm64.zip",
+            "hash": "63c767f66afb81b3e3f0843c939d4a1cb110f4b22953641111fc8adc02f6daf2"
         }
     },
     "bin": [
