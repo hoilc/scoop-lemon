@@ -1,12 +1,12 @@
 {
-    "version": "0.16.3",
+    "version": "0.16.4",
     "description": "The command line tool (wkg) to package up Wasm Components",
     "homepage": "https://github.com/bytecodealliance/wasm-pkg-tools",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bytecodealliance/wasm-pkg-tools/releases/download/v0.16.3/wkg-x86_64-pc-windows-gnu#/wkg.exe",
-            "hash": "e2d01c3b06efa28ced9694a0dd5dc8ab3c82e2659d867d9ebf6c78faaccbcdfe"
+            "url": "https://github.com/bytecodealliance/wasm-pkg-tools/releases/download/v0.16.4/wkg-x86_64-pc-windows-gnu#/wkg.exe",
+            "hash": "eb1b8320ee2f347cc532491ac8ed1b2ada73e9769deec59c853f16664a6c6768"
         }
     },
     "bin": "wkg.exe",
