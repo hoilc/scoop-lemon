@@ -1,18 +1,18 @@
 {
-    "version": "0.16.2.g400c61be-20261227",
+    "version": "0.16.2.gbde563b5-20261228",
     "description": "(Nightly Build) A customisable music player.",
     "homepage": "https://github.com/fooyin/fooyin",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/fooyin/fooyin/releases/download/nightly/fooyin-0.16.2.g400c61be-windows-x64-portable.zip",
-            "hash": "d35a46a0e181a1555295f976a52bfbd11aac353660400c5ed415fdc88a7d2e96",
-            "extract_dir": "fooyin-0.16.2.g400c61be-windows-x64-portable"
+            "url": "https://github.com/fooyin/fooyin/releases/download/nightly/fooyin-0.16.2.gbde563b5-windows-x64-portable.zip",
+            "hash": "6e9f423bcb5a989c31f84e5f51b2c5964eeb1e3b8ce692d103cd3639219301d0",
+            "extract_dir": "fooyin-0.16.2.gbde563b5-windows-x64-portable"
         },
         "arm64": {
-            "url": "https://github.com/fooyin/fooyin/releases/download/nightly/fooyin-0.16.2.g400c61be-windows-arm64-portable.zip",
-            "hash": "85c662707ce75f034f49fdf0af67ebfd58adf38ee1e2a8320ed070efcabedac1",
-            "extract_dir": "fooyin-0.16.2.g400c61be-windows-arm64-portable"
+            "url": "https://github.com/fooyin/fooyin/releases/download/nightly/fooyin-0.16.2.gbde563b5-windows-arm64-portable.zip",
+            "hash": "0ac0a870677937b977248b30e3bc76ef1ec84866aecaad0c482618e5aca875f7",
+            "extract_dir": "fooyin-0.16.2.gbde563b5-windows-arm64-portable"
         }
     },
     "shortcuts": [
