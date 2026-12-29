@@ -1,12 +1,12 @@
 {
-    "version": "11267",
+    "version": "11272",
     "description": "(Nightly Build) A feature-rich free astronomy software developed by KDE.",
     "homepage": "https://kstars.kde.org/",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/education/kstars/master/windows/kstars-master-11267-windows-cl-msvc2026-x86_64.7z",
-            "hash": "832c9619e734d97139d7e90cca2acf48c46efec8ad7bf0f1d2a7db8749d6ffad"
+            "url": "https://cdn.kde.org/ci-builds/education/kstars/master/windows/kstars-master-11272-windows-cl-msvc2026-x86_64.7z",
+            "hash": "64e97733f2ae9a5626356a9edc0ece7bc1beb4e2c402c93f5f4d768b327dd558"
         }
     },
     "shortcuts": [
