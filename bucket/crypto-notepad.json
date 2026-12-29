@@ -1,10 +1,10 @@
 {
-    "version": "2.2.2",
+    "version": "2.2.3",
     "description": "Simple notepad for Windows with encryption features.",
     "homepage": "https://crypto-notepad.github.io/",
     "license": "MIT",
-    "url": "https://github.com/Crypto-Notepad/Crypto-Notepad/releases/download/v2.2.2/Crypto.Notepad.zip",
-    "hash": "32763b1c12b666ac14f0693c72a7f5d60faf0aaa50e56215cc42b4dae45e5048",
+    "url": "https://github.com/Crypto-Notepad/Crypto-Notepad/releases/download/v2.2.3/Crypto.Notepad.zip",
+    "hash": "86cbbd426b4dbeb13ff21e273b58e6eff8628888fffe6560a5b2d3fabdef8ced",
     "shortcuts": [
         [
             "Crypto Notepad.exe",
