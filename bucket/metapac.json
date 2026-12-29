@@ -1,16 +1,16 @@
 {
-    "version": "0.10.3",
+    "version": "0.10.4",
     "description": "Multi-backend declarative package manager.",
     "homepage": "https://github.com/ripytide/metapac",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/metapac-0.10.3/metapac-0.10.3-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "3053a860e0faf7796d6b1532a47259ebfd8900d4e3383badf766d01b214b8c8c"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/metapac-0.10.4/metapac-0.10.4-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "809247b93992f375a345d8b535f5bd899d77d5f608f3dcbcd273f208cc6c9247"
         },
         "arm64": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/metapac-0.10.3/metapac-0.10.3-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "599859aefce8d69cfe5ac55582411bac82a39af724f0c9e02440a0a0c1187a5b"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/metapac-0.10.4/metapac-0.10.4-aarch64-pc-windows-msvc.tar.gz",
+            "hash": "e02ce0edad9416de9539300f1521986061fa0ea868476778624e7c5678c5f910"
         }
     },
     "bin": "metapac.exe",
