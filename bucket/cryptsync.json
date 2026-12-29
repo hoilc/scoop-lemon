@@ -1,16 +1,16 @@
 {
-    "version": "1.4.12",
+    "version": "1.4.13",
     "description": "A small utility that synchronizes two folders while encrypting the contents in one folder. That means one of the two folders has all files unencrypted (the files you work with) and the other folder has all the files encrypted.",
     "homepage": "https://tools.stefankueng.com/CryptSync.html",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/stefankueng/CryptSync/releases/download/1.4.12/CryptSync64-1.4.12.msi",
-            "hash": "7f3f26c7e7e9cc809482644c0781345aa3df8259b19801076654914ecc2f4e62"
+            "url": "https://github.com/stefankueng/CryptSync/releases/download/1.4.13/CryptSync64-1.4.13.msi",
+            "hash": "a9d3672d1b679e442456c48837ec37be81e4036f273248f3f20adeec01d14ab2"
         },
         "32bit": {
-            "url": "https://github.com/stefankueng/CryptSync/releases/download/1.4.12/CryptSync-1.4.12.msi",
-            "hash": "382d064baec16b019bfdbcad5b75fa0eff8896add4399f1f3c314bdc66d73751"
+            "url": "https://github.com/stefankueng/CryptSync/releases/download/1.4.13/CryptSync-1.4.13.msi",
+            "hash": "14f5cbac57832ab89ae21818f5abd8ea60d1b077135c480bc3885279cf42728b"
         }
     },
     "extract_dir": "PFiles\\CryptSync",
