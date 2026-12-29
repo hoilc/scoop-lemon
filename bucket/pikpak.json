@@ -1,5 +1,5 @@
 {
-    "version": "2.18.0",
+    "version": "2.18.1",
     "description": "极速秒存的私人云盘，在电脑上轻松使用",
     "homepage": "https://mypikpak.com/",
     "license": "Proprietary",
@@ -7,7 +7,7 @@
         "64bit": {
             "url": "https://download.mypikpak.net/desktop/official_PikPak.exe#/dl.7z",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
-            "hash": "22e37f9d822776f6fb58bd8fbbd4dd7ca6742c58a37365302d1842a2f352e692"
+            "hash": "c31d8b7b50a7b86754f08690f065a415dfe97bd30ba89b114d982eddf4be157a"
         }
     },
     "shortcuts": [
