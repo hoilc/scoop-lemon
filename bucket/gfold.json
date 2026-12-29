@@ -1,12 +1,12 @@
 {
-    "version": "2026.9.0",
+    "version": "2026.12.1",
     "description": "A CLI tool that helps you keep track of multiple Git repositories.",
     "homepage": "https://github.com/nickgerace/gfold",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nickgerace/gfold/releases/download/2026.9.0/gfold-windows-x86-64.exe#/gfold.exe",
-            "hash": "68cb70476fb1c75cf906e42656e501bb5122c638299f3a7c5cac202449653937"
+            "url": "https://github.com/nickgerace/gfold/releases/download/2026.12.1/gfold-windows-x86-64.exe#/gfold.exe",
+            "hash": "b6529e127c170481f05744a875cbd240f9e95ea25a8061eb87b0373fea25a6d8"
         }
     },
     "bin": "gfold.exe",
