@@ -1,16 +1,16 @@
 {
-    "version": "0.56.0-alpha.0",
+    "version": "0.56.0-beta.0",
     "description": "A dashboard tool that you can use to display a variety of observability data.",
     "homepage": "https://perses.dev/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/perses/perses/releases/download/v0.56.0-alpha.0/perses_0.56.0-alpha.0_windows_amd64.tar.gz",
-            "hash": "b791468216fec2fa8f07c7af605a7a66dcb09bc7fdf0f2a602e7fc4f49229bb9"
+            "url": "https://github.com/perses/perses/releases/download/v0.56.0-beta.0/perses_0.56.0-beta.0_windows_amd64.tar.gz",
+            "hash": "7027bf84bc3d5b4a784c5215677aa3c5df3e576b2f406b62a1acaff5792ab206"
         },
         "arm64": {
-            "url": "https://github.com/perses/perses/releases/download/v0.56.0-alpha.0/perses_0.56.0-alpha.0_windows_arm64.tar.gz",
-            "hash": "41a752d22a3621ff9b4ea8746f8e67448760f8eb40a115fbce28663277fc91f3"
+            "url": "https://github.com/perses/perses/releases/download/v0.56.0-beta.0/perses_0.56.0-beta.0_windows_arm64.tar.gz",
+            "hash": "860eb7d61b599844bdeb96fda65aaa5531a8bc643cbbaab0b9901767588c280d"
         }
     },
     "bin": [
