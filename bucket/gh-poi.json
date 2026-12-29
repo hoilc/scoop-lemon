@@ -1,20 +1,20 @@
 {
-    "version": "0.18.8",
+    "version": "0.18.9",
     "description": "A GitHub CLI extension that cleans up your local branches safely.",
     "homepage": "https://github.com/seachicken/gh-poi",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/seachicken/gh-poi/releases/download/v0.18.8/windows-amd64.exe#/gh-poi.exe",
-            "hash": "4f797cd4f9dc0b75894d5de720ec07e0cb87f4713954482f0faaf7b81bd41424"
+            "url": "https://github.com/seachicken/gh-poi/releases/download/v0.18.9/windows-amd64.exe#/gh-poi.exe",
+            "hash": "48650b9876583b988e8efa3657fea0476c929d726de299343b8fe87635f9fa00"
         },
         "32bit": {
-            "url": "https://github.com/seachicken/gh-poi/releases/download/v0.18.8/windows-386.exe#/gh-poi.exe",
-            "hash": "4c99dc194addb8cc259648d804efaed6e6da6da3a8113e87f643a9154768166a"
+            "url": "https://github.com/seachicken/gh-poi/releases/download/v0.18.9/windows-386.exe#/gh-poi.exe",
+            "hash": "94368260e898a9caf2a7073cbdce99655db5bc894a8fcf2e3ebb6830cb7de12a"
         },
         "arm64": {
-            "url": "https://github.com/seachicken/gh-poi/releases/download/v0.18.8/windows-arm64.exe#/gh-poi.exe",
-            "hash": "ef015aced219db9409dd3218ab2d03d0471d13a7275eb51ecce9c1f522bc1027"
+            "url": "https://github.com/seachicken/gh-poi/releases/download/v0.18.9/windows-arm64.exe#/gh-poi.exe",
+            "hash": "0ddd026d00210063b13c5fc7910c07721fcc79da0536599d849165ae27a3b767"
         }
     },
     "bin": "gh-poi.exe",
