@@ -1,12 +1,12 @@
 {
-    "version": "1.8",
+    "version": "1.9",
     "description": "A BPF-based tool for tunneling UDP traffic over ICMP, serving as an alternative to udp2raw's ICMP mode.",
     "homepage": "https://github.com/hrimfaxi/tutuicmptunnel",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hrimfaxi/tutuicmptunnel/releases/download/1.8/tutuicmptunnel-win32-mingw64-binaries.zip",
-            "hash": "a42b379e1d4eccb65b6e8e6ca30fe965d9a6e1c61a09e96e7504f5104097d3a9"
+            "url": "https://github.com/hrimfaxi/tutuicmptunnel/releases/download/1.9/tutuicmptunnel-win32-mingw64-binaries.zip",
+            "hash": "bdf4f1800c6a94c51f20edf53d3418414a1fc5164bd99f35737af64d6589eb0a"
         }
     },
     "bin": [
