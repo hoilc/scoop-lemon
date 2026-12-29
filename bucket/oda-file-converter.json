@@ -1,12 +1,12 @@
 {
-    "version": "27.11",
+    "version": "27.12",
     "description": "ODA File Converter is a tool for converting between different versions of .dwg and .dxf files.",
     "homepage": "https://www.opendesign.com/guestfiles/oda_file_converter",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://www.opendesign.com/guestfiles/get?filename=ODAFileConverter_QT6_vc16_amd64dll_27.11.msi#/dl.msi",
-            "hash": "1ce13e0e51f76b8d27e6fd0773a24a1e0dd5913d09f2010c0df902f2493a8c70"
+            "url": "https://www.opendesign.com/guestfiles/get?filename=ODAFileConverter_QT6_vc16_amd64dll_27.12.msi#/dl.msi",
+            "hash": "c134e30578fb8a68a36d5326c1b0816625fcbe6d03a87e4309f14113c299c373"
         }
     },
     "bin": "ODAFileConverter.exe",
