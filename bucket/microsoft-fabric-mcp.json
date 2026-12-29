@@ -1,16 +1,16 @@
 {
-    "version": "1.9.0",
+    "version": "1.10.0",
     "description": "A local-first MCP server providing AI agents with comprehensive access to Microsoft Fabric's public APIs, item definitions, and best practices.",
     "homepage": "https://github.com/microsoft/mcp/blob/main/servers/Fabric.Mcp.Server/README.md",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/microsoft/mcp/releases/download/Fabric.Mcp.Server-1.9.0/Fabric.Mcp.Server-win-x64.zip",
-            "hash": "8cbdfb9b346a39c4b5885a0bef485724489402d29ed796abdc7a85d9d5081565"
+            "url": "https://github.com/microsoft/mcp/releases/download/Fabric.Mcp.Server-1.10.0/Fabric.Mcp.Server-win-x64.zip",
+            "hash": "3192e21dbc59ce9c8d35dbe9b3907d24550f0bb525df89becbda90d62fae6344"
         },
         "arm64": {
-            "url": "https://github.com/microsoft/mcp/releases/download/Fabric.Mcp.Server-1.9.0/Fabric.Mcp.Server-win-arm64.zip",
-            "hash": "04937e97ae808e64062b6efea5a976c9f1587cc92945b2b90274b45ef43d5dc7"
+            "url": "https://github.com/microsoft/mcp/releases/download/Fabric.Mcp.Server-1.10.0/Fabric.Mcp.Server-win-arm64.zip",
+            "hash": "b2562a68a33441521acaa4f914635e4ffcc93912b0d2185097b8eb62258625a6"
         }
     },
     "bin": "fabmcp.exe",
