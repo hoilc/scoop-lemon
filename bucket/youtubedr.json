@@ -1,16 +1,16 @@
 {
-    "version": "2.11.1",
+    "version": "2.12.0",
     "description": "A tool to download YouTube videos.",
     "homepage": "https://github.com/kkdai/youtube",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kkdai/youtube/releases/download/v2.11.1/youtubedr_2.11.1_windows_amd64.tar.gz",
-            "hash": "8002284be3164db4cc14ae23182f357c16568483847171c782523bcf06de6321"
+            "url": "https://github.com/kkdai/youtube/releases/download/v2.12.0/youtubedr_2.12.0_windows_amd64.tar.gz",
+            "hash": "a4d2171304debf7140ca9853cf0db52362272a46fa4b2311a72ef38390d32f3a"
         },
         "arm64": {
-            "url": "https://github.com/kkdai/youtube/releases/download/v2.11.1/youtubedr_2.11.1_windows_arm64.tar.gz",
-            "hash": "eec32cbe6ec3006980ebe0aa71c4592dc1b63514b565137fcfecc5b6cf8bc156"
+            "url": "https://github.com/kkdai/youtube/releases/download/v2.12.0/youtubedr_2.12.0_windows_arm64.tar.gz",
+            "hash": "5bfaf8372e2df613d8854e6097d41633b5e87df4a16bf20a936a67133b857876"
         }
     },
     "bin": "youtubedr.exe",
