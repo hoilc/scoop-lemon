@@ -1,16 +1,16 @@
 {
-    "version": "1.4.2",
+    "version": "1.4.3",
     "description": "A terminal UI wrapper for Trivy that lets you run Trivy scans without remembering all the command arguments.",
     "homepage": "https://github.com/owenrumney/lazytrivy",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/owenrumney/lazytrivy/releases/download/v1.4.2/lazytrivy-windows-amd64.exe#/lazytrivy.exe",
-            "hash": "ae5a086e35212a3482ffb583ff306e578874d8a9b9c232e6536371862da0bb1f"
+            "url": "https://github.com/owenrumney/lazytrivy/releases/download/v1.4.3/lazytrivy-windows-amd64.exe#/lazytrivy.exe",
+            "hash": "da8222f63cb23565717939de616d1de3c19ef1368e7acc1563352a48e102f221"
         },
         "arm64": {
-            "url": "https://github.com/owenrumney/lazytrivy/releases/download/v1.4.2/lazytrivy-windows-arm64.exe#/lazytrivy.exe",
-            "hash": "40e3036f6bceffbe08ea9c5c3f309e11a40cb5e54971534d742f4757c0397573"
+            "url": "https://github.com/owenrumney/lazytrivy/releases/download/v1.4.3/lazytrivy-windows-arm64.exe#/lazytrivy.exe",
+            "hash": "91b991895245d0b5b50b65d31bb794b5a9ab6a1e85e8bb80ece16472bef1f53f"
         }
     },
     "bin": "lazytrivy.exe",
