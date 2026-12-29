@@ -1,11 +1,11 @@
 {
-    "version": "1.40",
+    "version": "1.41",
     "description": "A one-stop solution for your 8BitDo devices. | 为您的八位堂设备提供一站式解决方案",
     "homepage": "https://app.8bitdo.com/Ultimate-Software-V2/",
     "license": "Proprietary",
-    "url": "https://support.8bitdo.com/bd-uploads/files/ultimate_soft/8BitDo_Ultimate_Software_V2_Windows_V1.40.zip",
-    "extract_dir": "8BitDo_Ultimate_Software_V2_Windows_V1.40",
-    "hash": "b1ae79c5925d9cdbe8576f75f70605c8d0ff5e355bf152c2588185363c36f7e1",
+    "url": "https://support.8bitdo.com/bd-uploads/files/ultimate_soft/8BitDo_Ultimate_Software_V2_Windows_V1.41.zip",
+    "extract_dir": "8BitDo_Ultimate_Software_V2_Windows_V1.41",
+    "hash": "a9ed7fcf1aa427ef160547a229c320da2a707730fb6d1c7a0b7869681a7d1079",
     "shortcuts": [
         [
             "8BitDo Ultimate Software V2.exe",
