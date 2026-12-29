@@ -1,12 +1,12 @@
 {
-    "version": "0.15.0",
+    "version": "0.15.1",
     "description": "A CLI for web search, page fetch, and monitors for AI agents, usable from the terminal or over MCP.",
     "homepage": "https://github.com/keenableai/keenable-cli",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/keenable-cli-x86_64-pc-windows-msvc.zip",
-            "hash": "572488ca712f7d0811f840271ca365ec18af6a6704163e0f20fce77886c485db"
+            "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli-x86_64-pc-windows-msvc.zip",
+            "hash": "d2991bc0c86b0958c5c91056576c237b2cb6e10505059955e7a3650f4699fe16"
         }
     },
     "bin": "keenable.exe",
