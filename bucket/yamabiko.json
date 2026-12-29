@@ -1,13 +1,13 @@
 {
-    "version": "313.43",
+    "version": "313.70",
     "description": "A client for tsubasa tunnels, with split routing and a desktop panel.",
     "homepage": "https://github.com/AFK-in-RL/yamabiko",
     "license": "PolyForm-Noncommercial-1.0.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AFK-in-RL/yamabiko/releases/download/v313.43/yamabiko-313.43-windows-amd64.zip",
-            "extract_dir": "yamabiko-313.43-windows-amd64",
-            "hash": "3269d23a4a67e0bd94c3d85f4c27d379eaa93f26bf5d6efc30fc02610792690f"
+            "url": "https://github.com/AFK-in-RL/yamabiko/releases/download/v313.70/yamabiko-313.70-windows-amd64.zip",
+            "extract_dir": "yamabiko-313.70-windows-amd64",
+            "hash": "fe93badbfd6259752abbdf657b86591fae7acb816c8efd13d451ef10d47b2593"
         }
     },
     "bin": "yamabiko.exe",
