@@ -1,12 +1,12 @@
 {
-    "version": "2.5.53",
+    "version": "2.5.54",
     "description": "Active Directory data ingestor for BloodHound Community Edition written in Rust.",
     "homepage": "https://github.com/g0h4n/RustHound-CE",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/g0h4n/RustHound-CE/releases/download/v2.5.53/rusthound-ce-Windows-msvc-x86_64.zip",
-            "hash": "0eafa02dd9bf9317fbe214227c8f67c9c7920ebd37d0a616db0e20a0e59155a9"
+            "url": "https://github.com/g0h4n/RustHound-CE/releases/download/v2.5.54/rusthound-ce-Windows-msvc-x86_64.zip",
+            "hash": "86c0d39d586b07836b4e1ab5370f58f4c5af94b23e6121577639a6b9b7139e3e"
         }
     },
     "bin": "rusthound-ce.exe",
