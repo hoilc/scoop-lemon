@@ -1,17 +1,17 @@
 {
-    "version": "7.0.1",
+    "version": "7.0.2",
     "description": "Connect to remote ffmpeg servers.",
     "homepage": "https://github.com/steelbrain/ffmpeg-over-ip",
     "license": "MIT|GPL-3.0-only",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/steelbrain/ffmpeg-over-ip/releases/download/v7.0.1/windows-amd64-ffmpeg-over-ip-client.zip",
-                "https://github.com/steelbrain/ffmpeg-over-ip/releases/download/v7.0.1/windows-amd64-ffmpeg-over-ip-server.zip"
+                "https://github.com/steelbrain/ffmpeg-over-ip/releases/download/v7.0.2/windows-amd64-ffmpeg-over-ip-client.zip",
+                "https://github.com/steelbrain/ffmpeg-over-ip/releases/download/v7.0.2/windows-amd64-ffmpeg-over-ip-server.zip"
             ],
             "hash": [
-                "20f151300ad267061ab30b12bfbd0508c099afb4fe5d8f323378777fb404932d",
-                "0c0c3f69995553acb81513dda31dd5a3472fd3ea582808f3e2b3ce77fc104614"
+                "be748c14c7dc1b5ce8b7d52ad07396f8cc2e447b584fdd7f366e157cb3e15750",
+                "8a6b8eb82e6c8206e007e866ac158db863a7358bd4fc5343dda00b4e5a114ecd"
             ]
         }
     },
