@@ -1,16 +1,16 @@
 {
-    "version": "0.0.22",
+    "version": "0.0.24",
     "description": "A Model Context Protocol (MCP) server that enables AI assistants to interact with Azure Kubernetes Service (AKS) clusters.",
     "homepage": "https://github.com/Azure/aks-mcp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Azure/aks-mcp/releases/download/v0.0.22/aks-mcp-windows-amd64.exe#/aks-mcp.exe",
-            "hash": "d0274045fa525a983c1328d371a51b5cdfde313f672cb59c15682ad5c37f67ea"
+            "url": "https://github.com/Azure/aks-mcp/releases/download/v0.0.24/aks-mcp-windows-amd64.exe#/aks-mcp.exe",
+            "hash": "508f6f25a0036eaa75769791c71b5384742dbe91d51910d5c917ecc3590bb754"
         },
         "arm64": {
-            "url": "https://github.com/Azure/aks-mcp/releases/download/v0.0.22/aks-mcp-windows-arm64.exe#/aks-mcp.exe",
-            "hash": "7fc6edb113f3c29787bb7c42e0655b42f2d68212ec2d32938813bd926afcb097"
+            "url": "https://github.com/Azure/aks-mcp/releases/download/v0.0.24/aks-mcp-windows-arm64.exe#/aks-mcp.exe",
+            "hash": "25c4700538564a43895e9b38af9deff697c1068feb78947c7ece13c98539aa7c"
         }
     },
     "bin": "aks-mcp.exe",
