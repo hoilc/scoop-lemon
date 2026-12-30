@@ -1,16 +1,16 @@
 {
-    "version": "2.2.0",
+    "version": "2.2.1",
     "description": "A tunnel solution that allows you to expose local http, tcp or websocket connections to the public internet.",
     "homepage": "https://portr.dev/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/amalshaji/portr/releases/download/v2.2.0/portr_2.2.0_Windows_x86_64.zip",
-            "hash": "36b5fbc624ec901a27ae5942ace9a14f3fa30a58b2d78529da429aa5a8e6d102"
+            "url": "https://github.com/amalshaji/portr/releases/download/v2.2.1/portr_2.2.1_Windows_x86_64.zip",
+            "hash": "563f3433fdee6eda4ff728f810d9dc62952ab01a085c4a88036c29580914ce8a"
         },
         "arm64": {
-            "url": "https://github.com/amalshaji/portr/releases/download/v2.2.0/portr_2.2.0_Windows_arm64.zip",
-            "hash": "e220d1c6503e8d47d376704d71ff56f69b2d4f19e344b192a93af66edd763c56"
+            "url": "https://github.com/amalshaji/portr/releases/download/v2.2.1/portr_2.2.1_Windows_arm64.zip",
+            "hash": "095c6f3fe7b82353f73b0eed4bab2d22631fdb0b07a0e924cbb8a3eab574e407"
         }
     },
     "bin": "portr.exe",
