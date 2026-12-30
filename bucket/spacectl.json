@@ -1,16 +1,16 @@
 {
-    "version": "1.30.0",
+    "version": "1.31.0",
     "description": "A utility wrapping Spacelift's GraphQL API for easy programmatic access in command-line contexts.",
     "homepage": "https://spacelift.io/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/spacelift-io/spacectl/releases/download/v1.30.0/spacectl_1.30.0_windows_amd64.zip",
-            "hash": "7d9a6b019ccf856bf2828d498dff169d8e746e27343fb2569f94696b484ac9ad"
+            "url": "https://github.com/spacelift-io/spacectl/releases/download/v1.31.0/spacectl_1.31.0_windows_amd64.zip",
+            "hash": "54ffe143cbcaba0ec0011c2d94d9a847ebfef857721da1596074429f8bf58737"
         },
         "arm64": {
-            "url": "https://github.com/spacelift-io/spacectl/releases/download/v1.30.0/spacectl_1.30.0_windows_arm64.zip",
-            "hash": "987106bb4f931ff8033630306c6aadd11abe544c582fbad642b9d85436b334c5"
+            "url": "https://github.com/spacelift-io/spacectl/releases/download/v1.31.0/spacectl_1.31.0_windows_arm64.zip",
+            "hash": "5e34e7ba1b082a35903b981c318202e2efa882e861962f6b08514dc3717e9d8a"
         }
     },
     "bin": "spacectl.exe",
