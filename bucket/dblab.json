@@ -1,12 +1,12 @@
 {
-    "version": "0.56.0",
+    "version": "0.57.0",
     "description": "An interactive client for PostgreSQL, MySQL and SQLite3.",
     "homepage": "https://github.com/danvergara/dblab",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/danvergara/dblab/releases/download/v0.56.0/dblab_0.56.0_windows_amd64.tar.gz",
-            "hash": "1c5a111074d20fd5f8684e4c0396c46fee5865604b6a10e447f70255b830b7b6"
+            "url": "https://github.com/danvergara/dblab/releases/download/v0.57.0/dblab_0.57.0_windows_amd64.tar.gz",
+            "hash": "72c459e97f49038278f75655a43a2fb08f6d8337e8559d972e7bcf361847b683"
         }
     },
     "bin": "dblab.exe",
