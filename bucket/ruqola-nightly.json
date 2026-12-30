@@ -1,12 +1,12 @@
 {
-    "version": "13929",
+    "version": "13933",
     "description": "(Nightly Build) A Rocket.Chat client developed by KDE.",
     "homepage": "https://apps.kde.org/ruqola/",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/network/ruqola/master/windows/ruqola-master-13929-windows-cl-msvc2026-x86_64.7z",
-            "hash": "5bbd2d345cb13ead1546cba2cbb09b952eeac1153e18df29a080488e150e997d"
+            "url": "https://cdn.kde.org/ci-builds/network/ruqola/master/windows/ruqola-master-13933-windows-cl-msvc2026-x86_64.7z",
+            "hash": "c69b6fa7ef8baf2b4135aa76132d0870ca3f2a86aa0585c0554eee997106493b"
         }
     },
     "shortcuts": [
