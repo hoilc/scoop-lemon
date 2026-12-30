@@ -1,10 +1,10 @@
 {
-    "version": "9.3.13",
+    "version": "9.3.14",
     "description": "The CLI for Simple Java Mail, a mailing library with a super clean API.",
     "homepage": "https://www.simplejavamail.org/",
     "license": "Apache-2.0",
-    "url": "https://repo1.maven.org/maven2/org/simplejavamail/cli-module/9.3.13/cli-module-9.3.13-standalone-cli.zip",
-    "hash": "sha1:1c0f217536a67b0228bf0e98fa41d75d27dfef14",
+    "url": "https://repo1.maven.org/maven2/org/simplejavamail/cli-module/9.3.14/cli-module-9.3.14-standalone-cli.zip",
+    "hash": "sha1:8fbc1445241afd0b8d3c76eb2f64e7dce8cd9859",
     "bin": "bin\\sjm.bat",
     "suggest": {
         "JDK": [
