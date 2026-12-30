@@ -1,16 +1,16 @@
 {
-    "version": "2.68.0",
+    "version": "2.69.0",
     "description": "A CLI client for reporting DevOps change events to Kosli and querying them.",
     "homepage": "https://github.com/kosli-dev/cli",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kosli-dev/cli/releases/download/v2.68.0/kosli_2.68.0_windows_amd64.zip",
-            "hash": "22a3a5372ab760bf26a35835bb410a78a28026f4f81850f9c185060ae6ca0b03"
+            "url": "https://github.com/kosli-dev/cli/releases/download/v2.69.0/kosli_2.69.0_windows_amd64.zip",
+            "hash": "803105187c8b62073208f299b036cf8740e9860c972943fa4315fcdb770cd01c"
         },
         "arm64": {
-            "url": "https://github.com/kosli-dev/cli/releases/download/v2.68.0/kosli_2.68.0_windows_arm64.zip",
-            "hash": "08cecc049b3da2a99b6c557e06547d46f655117ae4c681944f7686b1cd514597"
+            "url": "https://github.com/kosli-dev/cli/releases/download/v2.69.0/kosli_2.69.0_windows_arm64.zip",
+            "hash": "b7ede01a7933fb47c3778423e0f391be43055b050c6fae4fb1add2f7d94d46dc"
         }
     },
     "bin": "kosli.exe",
