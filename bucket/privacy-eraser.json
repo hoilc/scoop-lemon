@@ -1,10 +1,10 @@
 {
-    "version": "6.33",
+    "version": "6.33.4",
     "description": "Privacy Eraser is an easy to use solution for protecting your privacy by deleting your browsing history and other computer activities.",
     "homepage": "https://www.cybertronsoft.com/products/privacy-eraser/",
     "license": "Liteware",
     "url": "https://www.cybertronsoft.com/download/privacy-eraser-portable.zip",
-    "hash": "3779a8fd42cc2db9da7189b6a3871714bbafc675d20c44642267a997746f7856",
+    "hash": "6d7b3ae4fca65790501ad9fae9c0bdba7758b335b69485314d9421fb34564684",
     "architecture": {
         "64bit": {
             "shortcuts": [
