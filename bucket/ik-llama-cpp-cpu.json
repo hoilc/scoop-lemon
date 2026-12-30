@@ -1,12 +1,12 @@
 {
-    "version": "b6058-c493b05",
+    "version": "b6089-6d081a1",
     "description": "(Thireus's Build / CPU AVX2) ik_llama.cpp is a fork of llama.cpp with better CPU and hybrid GPU/CPU performance.",
     "homepage": "https://github.com/ikawrakow/ik_llama.cpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Thireus/ik_llama.cpp/releases/download/main-b6058-c493b05/ik_llama-main-b6058-c493b05-bin-win-cpu-x64-avx2.zip",
-            "hash": "49ae6b683a1ae1a266f84f9b4983fdc386ddc24af49ecde69527d4276d31ffd2"
+            "url": "https://github.com/Thireus/ik_llama.cpp/releases/download/main-b6089-6d081a1/ik_llama-main-b6089-6d081a1-bin-win-cpu-x64-avx2.zip",
+            "hash": "c5afa3751f4f814973ca97d98c2f434291aa9f843c8fd2327c3fa807b419161a"
         }
     },
     "bin": [
