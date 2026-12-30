@@ -1,5 +1,5 @@
 {
-    "version": "9.26",
+    "version": "9.27",
     "description": "An AMD VCE hardware codec based command line video encoder.",
     "homepage": "https://github.com/rigaya/VCEEnc",
     "license": {
@@ -9,12 +9,12 @@
     "architecture": {
         "64bit": {
             "pre_install": "Get-ChildItem \"$dir\" 'VCEEncC64.exe' | Select-Object -First 1 | Rename-Item -NewName 'VCEEncC.exe'",
-            "url": "https://github.com/rigaya/VCEEnc/releases/download/9.26/VCEEncC_9.26_x64.7z",
-            "hash": "56897025b6048b20254bf8261a127d45b064896d5920cdfd84c4ca029fde4839"
+            "url": "https://github.com/rigaya/VCEEnc/releases/download/9.27/VCEEncC_9.27_x64.7z",
+            "hash": "cd6a083cb20b7d0fa7c1638aab12271d71068e51505ccceb1489bccd7a30c7dd"
         },
         "32bit": {
-            "url": "https://github.com/rigaya/VCEEnc/releases/download/9.26/VCEEncC_9.26_Win32.7z",
-            "hash": "5ccad1f8e54e6b6cfef0eb513f65314c2ff8b25282cf90d6a59da2ff92f5b256"
+            "url": "https://github.com/rigaya/VCEEnc/releases/download/9.27/VCEEncC_9.27_Win32.7z",
+            "hash": "d8c0c55882534cd869b05ccc04dfca0a6e6685311bd37143b1ea612393f6fff5"
         }
     },
     "bin": "VCEEncC.exe",
