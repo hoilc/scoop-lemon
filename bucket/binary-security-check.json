@@ -1,12 +1,12 @@
 {
-    "version": "2.0.2",
+    "version": "2.0.3",
     "description": "An analyzer of security features in executable binaries.",
     "homepage": "https://codeberg.org/koutheir/binary-security-check",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://codeberg.org/koutheir/binary-security-check/releases/download/v2.0.2/binary-security-check-v2.0.2-x86_64-windows.tar.xz",
-            "hash": "ace4754cac8cd08599a120934b0c8458c00084eb506cce5d1da81e6d08bf052e"
+            "url": "https://codeberg.org/koutheir/binary-security-check/releases/download/v2.0.3/binary-security-check-v2.0.3-x86_64-windows.tar.xz",
+            "hash": "63953fe40456a811887a74a488efd7ecdb750470d98469ccd9043ba925d14ccc"
         }
     },
     "bin": "binary-security-check.exe",
