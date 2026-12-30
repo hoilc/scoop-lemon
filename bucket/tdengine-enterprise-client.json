@@ -1,12 +1,12 @@
 {
-    "version": "3.4.4.9",
+    "version": "3.4.5.0",
     "description": "(Enterprise Version) A big data platform designed and optimized for the Internet of Things (IoT).",
     "homepage": "https://www.taosdata.com/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://downloads.taosdata.com/tdengine-tsdb-enterprise/3.4.4.9/tdengine-tsdb-enterprise-client-3.4.4.9-windows-x64.exe#/setup.exe",
-            "hash": "5b9b26b7b5b4ad325622fc3bff1e631749583a2e1b5e0f4be00e5e8e19ffc1ad"
+            "url": "https://downloads.taosdata.com/tdengine-tsdb-enterprise/3.4.5.0/tdengine-tsdb-enterprise-client-3.4.5.0-windows-x64.exe#/setup.exe",
+            "hash": "6b1f0720f21104aa646f4c6819a04c30ed4c9219360b5515adafe44165b8e03f"
         }
     },
     "installer": {
