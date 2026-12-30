@@ -1,12 +1,12 @@
 {
-    "version": "1.2.22",
+    "version": "1.2.23",
     "description": "面向 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad 的免费看剧开源影视客户端，支持全端多彩实时弹幕与电视自定义 TVBox 路线",
     "homepage": "https://github.com/7788dev/PandaTv",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.22/Panda-1.2.22-Setup.exe#/dl.7z",
-            "hash": "c57c38ea6528b23bab7419696469de22f508a64a09ff34047a37d21441dac389",
+            "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.23/Panda-1.2.23-Setup.exe#/dl.7z",
+            "hash": "4bd187e9d87de51abecf70bc4cffb1df17afd667d2d2891c0ce079520135d718",
             "pre_install": "Expand-7zipArchive -Path \"$dir\\`$PLUGINSDIR\\app-64.7z\" -DestinationPath \"$dir\" -Removal"
         }
     },
