@@ -1,16 +1,16 @@
 {
-    "version": "2026.5.2",
+    "version": "2026.5.3",
     "description": "Android Logs Events And Protobuf Parser",
     "homepage": "https://github.com/abrignoni/ALEAPP",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/abrignoni/ALEAPP/releases/download/v2026.5.2/ALEAPP-2026.5.2-windows-x64-portable.zip",
-            "hash": "5993593f4335371b705dcd48df901eadd42bc9d764432d50616f96849cbe0c9c"
+            "url": "https://github.com/abrignoni/ALEAPP/releases/download/v2026.5.3/ALEAPP-2026.5.3-windows-x64-portable.zip",
+            "hash": "de690412c664302b2ce892a1115114349e80adf8fb0c181facab4016cfc506b6"
         },
         "arm64": {
-            "url": "https://github.com/abrignoni/ALEAPP/releases/download/v2026.5.2/ALEAPP-2026.5.2-windows-arm64-portable.zip",
-            "hash": "46e1cd040b99f6cfb2aac55d0be8f26aa77142c537acfc65fd8b1ed439ebe23c"
+            "url": "https://github.com/abrignoni/ALEAPP/releases/download/v2026.5.3/ALEAPP-2026.5.3-windows-arm64-portable.zip",
+            "hash": "f448068017384427bd1c27816ce93f0b1154fc03972decbbe34ef8d542d9ea53"
         }
     },
     "bin": "aleapp.exe",
