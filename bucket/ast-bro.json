@@ -1,16 +1,16 @@
 {
-    "version": "4.14.0",
+    "version": "4.14.1",
     "description": "A fast, AST-based code navigation toolkit that maps file shapes, public APIs, and call graphs across coding languages.",
     "homepage": "https://github.com/aeroxy/ast-bro",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/ast-bro-4.14.0/ast-bro-4.14.0-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "0eecd9311b0035e0557b90b7248a626ab3c78461e5def7ecf972b209fcc7b39a"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/ast-bro-4.14.1/ast-bro-4.14.1-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "fdea495243c92871789307e1db889257465a67f38e59fd176a850a8144bf9897"
         },
         "arm64": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/ast-bro-4.14.0/ast-bro-4.14.0-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "e24c5069ea9a936872e8f8f9596ca9e403a034fd784e9f78570013b15bae0728"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/ast-bro-4.14.1/ast-bro-4.14.1-aarch64-pc-windows-msvc.tar.gz",
+            "hash": "97b80ec1e55a49b584d758d5ecef69f583d663c270a3f0c0cffb9759ea7a6470"
         }
     },
     "bin": "ast-bro.exe",
