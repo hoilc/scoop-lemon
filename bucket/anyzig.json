@@ -1,20 +1,20 @@
 {
-    "version": "2026_11_12",
+    "version": "2026_12_29",
     "description": "A universal zig executable that lets you run any version of zig.",
     "homepage": "https://github.com/marler8997/anyzig",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/marler8997/anyzig/releases/download/v2026_11_12/anyzig-x86_64-windows.zip",
-            "hash": "8ce418f582baa55283cf81051e64a5fa7503114506a42aa47d0f355ca335f09a"
+            "url": "https://github.com/marler8997/anyzig/releases/download/v2026_12_29/anyzig-x86_64-windows.zip",
+            "hash": "da4fcc1acd02b78b12ba7899bfe806832adefb0f5c5910a32ec59ac620ed652b"
         },
         "32bit": {
-            "url": "https://github.com/marler8997/anyzig/releases/download/v2026_11_12/anyzig-x86-windows.zip",
-            "hash": "2ce6aada50a2b9ee3a7cfddf5163b30abba32895ced3c5fe015697d8ecdb2a8e"
+            "url": "https://github.com/marler8997/anyzig/releases/download/v2026_12_29/anyzig-x86-windows.zip",
+            "hash": "cfad589be112d16c894ef42fe75119a2112573187b82fc95fc63529c10112486"
         },
         "arm64": {
-            "url": "https://github.com/marler8997/anyzig/releases/download/v2026_11_12/anyzig-aarch64-windows.zip",
-            "hash": "87941385f02441297df1ec5f2b3ad4c753010f002bfe7bc51cf661045175075b"
+            "url": "https://github.com/marler8997/anyzig/releases/download/v2026_12_29/anyzig-aarch64-windows.zip",
+            "hash": "3bccbfc75baa40089517508ab451b3f50012bbf676f77292158f6082cf3b3782"
         }
     },
     "bin": "zig.exe",
