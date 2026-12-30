@@ -1,13 +1,13 @@
 {
-    "version": "1.9.14",
+    "version": "1.9.15",
     "description": "面向多账号隔离、代理绑定和本地环境管理的指纹浏览器",
     "homepage": "https://github.com/black-ant/Ant-Browser",
     "license": "PolyForm-Noncommercial-1.0.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/black-ant/Ant-Browser/releases/download/v1.9.14/AntBrowser-1.9.14-windows-amd64-portable.zip",
-            "extract_dir": "AntBrowser-1.9.14-windows-amd64-portable",
-            "hash": "1fa939a5e6a2d42cf8352d350d4c669b264043b3cd4b8f0351eb6b4d6c56a39e"
+            "url": "https://github.com/black-ant/Ant-Browser/releases/download/v1.9.15/AntBrowser-1.9.15-windows-amd64-portable.zip",
+            "extract_dir": "AntBrowser-1.9.15-windows-amd64-portable",
+            "hash": "457d0baf71138af1f844d07227b18749d978480a1f10cb776efd4f9f754390e8"
         }
     },
     "shortcuts": [
