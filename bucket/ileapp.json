@@ -1,16 +1,16 @@
 {
-    "version": "2026.5.2",
+    "version": "2026.5.3",
     "description": "iOS Logs, Events, And Plist Parser",
     "homepage": "https://github.com/abrignoni/iLEAPP",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/abrignoni/iLEAPP/releases/download/v2026.5.2/iLEAPP-2026.5.2-windows-x64-portable.zip",
-            "hash": "708205fce2e54a4e63d4ac811b0fd86731813509d2349775d128d2b9d507ff34"
+            "url": "https://github.com/abrignoni/iLEAPP/releases/download/v2026.5.3/iLEAPP-2026.5.3-windows-x64-portable.zip",
+            "hash": "7db406a5c44e79d1cf4c1587a53f40573e60d76208cd5a23da9ae3ab2ae5e48d"
         },
         "arm64": {
-            "url": "https://github.com/abrignoni/iLEAPP/releases/download/v2026.5.2/iLEAPP-2026.5.2-windows-arm64-portable.zip",
-            "hash": "5d6eb8147238b50b0ebac32c0edb8290e86e4f879e40b88e56df09998b2e4ab6"
+            "url": "https://github.com/abrignoni/iLEAPP/releases/download/v2026.5.3/iLEAPP-2026.5.3-windows-arm64-portable.zip",
+            "hash": "47a2c89e8685c4ec5bfe157bdaaf2a01582d88e2294be48acdf54c5943680942"
         }
     },
     "bin": "ileapp.exe",
