@@ -1,16 +1,16 @@
 {
-    "version": "4.2.9",
+    "version": "4.2.10",
     "description": "One command to publish an APK to every major Chinese Android app store. | 一行命令，将 APK 发布到所有主流安卓应用商店",
     "homepage": "https://apkgo.com.cn",
     "license": "PolyForm-Noncommercial-1.0.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/KevinGong2013/apkgo/releases/download/v4.2.9/apkgo_Windows_x86_64.zip",
-            "hash": "61591c3a4746898e60afed9b99b659b1c34829c673cbd9a05beb0ec5eb303c46"
+            "url": "https://github.com/KevinGong2013/apkgo/releases/download/v4.2.10/apkgo_Windows_x86_64.zip",
+            "hash": "f74562f094782e62dc9f2b24119b75e07cce4089d0931a02021f32d80a072ec2"
         },
         "arm64": {
-            "url": "https://github.com/KevinGong2013/apkgo/releases/download/v4.2.9/apkgo_Windows_arm64.zip",
-            "hash": "4c24a331afbf611525128c0b38749e448e882ad821e2832e203f3d5dc1b23fcb"
+            "url": "https://github.com/KevinGong2013/apkgo/releases/download/v4.2.10/apkgo_Windows_arm64.zip",
+            "hash": "bc7e0a3defb22279d20881f0d9bda1ad5bb1ab72c76850f3fd1f2945627f90dc"
         }
     },
     "bin": "apkgo.exe",
