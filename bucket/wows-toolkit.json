@@ -1,17 +1,17 @@
 {
-    "version": "1.1.6",
+    "version": "1.1.7",
     "description": "Swiss army knife for World of Warships: browsing replays, extracting game files, and viewing armor models.",
     "homepage": "https://landaire.net/wows-toolkit/",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/landaire/wows-toolkit/releases/download/v1.1.6/wows_toolkit_v1.1.6_windows.zip",
-                "https://github.com/landaire/wows-toolkit/releases/download/v1.1.6/wows_toolkit_tools_v1.1.6_win64.zip"
+                "https://github.com/landaire/wows-toolkit/releases/download/v1.1.7/wows_toolkit_v1.1.7_windows.zip",
+                "https://github.com/landaire/wows-toolkit/releases/download/v1.1.7/wows_toolkit_tools_v1.1.7_win64.zip"
             ],
             "hash": [
-                "027abfd65b25bb7fd1f60492a2b6ed4e84186871047b8898992856be1df5282e",
-                "bb97f5788bc990d28ffb087b346599e3705ddf8da1db9cace5ba965ad8e65c2d"
+                "913083f773ffdba4ca5491b72e5ba0149cb456e393c562f7a089c9c9995482eb",
+                "fd6489dd9e6c64eba7ef548dc47902acd6a8cb0e091e56e5dfe88c1dd9b49aa8"
             ]
         }
     },
