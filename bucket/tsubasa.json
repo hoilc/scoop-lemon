@@ -1,13 +1,13 @@
 {
-    "version": "313.71",
+    "version": "313.90",
     "description": "A UDP tunnel and VPN for lossy long-distance paths.",
     "homepage": "https://github.com/AFK-in-RL/tsubasa",
     "license": "PolyForm-Noncommercial-1.0.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AFK-in-RL/tsubasa/releases/download/v313.71/tsubasa-313.71-windows-amd64.zip",
-            "extract_dir": "tsubasa-313.71-windows-amd64",
-            "hash": "817f45c04423a780562dd8430f69d304ddf254a374da77e9b3052add47db6b37"
+            "url": "https://github.com/AFK-in-RL/tsubasa/releases/download/v313.90/tsubasa-313.90-windows-amd64.zip",
+            "extract_dir": "tsubasa-313.90-windows-amd64",
+            "hash": "258f1ed408e7f48ac1b54dbfc0136f1416d24130a410d91355814961fccddd35"
         }
     },
     "bin": [
