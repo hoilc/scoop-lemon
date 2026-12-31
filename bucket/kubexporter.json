@@ -1,20 +1,20 @@
 {
-    "version": "0.11.0",
+    "version": "0.11.1",
     "description": "A tool for exporting Kubernetes resources as YAML or JSON files.",
     "homepage": "https://github.com/bakito/kubexporter",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bakito/kubexporter/releases/download/v0.11.0/kubexporter_0.11.0_windows_amd64.zip",
-            "hash": "eee3c225ebe3f326ab6c5463f52892601f0beacb9937b907bf972c6cbb45e70e"
+            "url": "https://github.com/bakito/kubexporter/releases/download/v0.11.1/kubexporter_0.11.1_windows_amd64.zip",
+            "hash": "7f8db08ef0175a6693267c93bf940e71979a8a64474c4918f2378a6b9abb9f37"
         },
         "32bit": {
-            "url": "https://github.com/bakito/kubexporter/releases/download/v0.11.0/kubexporter_0.11.0_windows_386.zip",
-            "hash": "ae5fc78f51137ce7d019f880cad0b496807f9bb416d39737d7c6ca1c0d0392a5"
+            "url": "https://github.com/bakito/kubexporter/releases/download/v0.11.1/kubexporter_0.11.1_windows_386.zip",
+            "hash": "554f069f8579fd0d4558c97a44fdea750ecde3cf5696ef2b8d0acf00350e11fa"
         },
         "arm64": {
-            "url": "https://github.com/bakito/kubexporter/releases/download/v0.11.0/kubexporter_0.11.0_windows_arm64.zip",
-            "hash": "416fc383060d46398e1c768b20cd2bfabdbb7896f89d9982443feb8e93d00bc1"
+            "url": "https://github.com/bakito/kubexporter/releases/download/v0.11.1/kubexporter_0.11.1_windows_arm64.zip",
+            "hash": "3f07e0da6d0dc0556187463726612e58d67bbf8b70e25e695149c87601e79db2"
         }
     },
     "bin": [
