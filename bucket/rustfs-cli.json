@@ -1,12 +1,12 @@
 {
-    "version": "0.1.40",
+    "version": "0.1.41",
     "description": "A S3-compatible command-line client written in Rust.",
     "homepage": "https://github.com/rustfs/cli",
     "license": "Apache-2.0|MIT",
     "architecture": {
         "64bit": {
-            "url": "https://dl.rustfs.com/artifacts/rustfs-cli/release/rustfs-cli-windows-amd64-v0.1.40.zip",
-            "hash": "d9026a1ee62bd6721b56fcc94ead99ec6f1d5f3a569f9e21a8977017558c0022"
+            "url": "https://dl.rustfs.com/artifacts/rustfs-cli/release/rustfs-cli-windows-amd64-v0.1.41.zip",
+            "hash": "676a79deec822dce4db59438ad2cc63c0408a41dc8770dafa474cc5aef5f7bde"
         }
     },
     "bin": "rc.exe",
