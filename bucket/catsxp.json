@@ -1,16 +1,16 @@
 {
-    "version": "6.12.4",
+    "version": "6.12.5",
     "description": "猫眼浏览器是一款以简约安全为目标Chrome内核增强版浏览器",
     "homepage": "https://www.catsxp.com",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://b2.catsxp.com/catsxp_portable/win_x64/portable_x64_release_160_6_12_4.zip",
-            "hash": "31e310f605ab0689f28d26bd5aafd175247333ee6df7916baa892627aff5e59a"
+            "url": "https://b2.catsxp.com/catsxp_portable/win_x64/portable_x64_release_160_6_12_5.zip",
+            "hash": "864711adb9edf240dd6ba15233716b7ae81b8224eab07fe1a01ba5e9ccaf2a8b"
         },
         "32bit": {
-            "url": "https://b2.catsxp.com/catsxp_portable/win_x86/portable_x86_release_160_6_12_4.zip",
-            "hash": "224bf83ee8e5509d894beaa3b8e1351885f38e49b044a07ab48a6bfeff9d8bcc"
+            "url": "https://b2.catsxp.com/catsxp_portable/win_x86/portable_x86_release_160_6_12_5.zip",
+            "hash": "c1d9914e22e34ffb89cc2141b4c86dc5e327383e0704c997c3573e71ebe93866"
         }
     },
     "shortcuts": [
