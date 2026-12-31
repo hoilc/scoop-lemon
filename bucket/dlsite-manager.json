@@ -1,12 +1,12 @@
 {
-    "version": "4.1.0",
+    "version": "4.1.2",
     "description": "A desktop library manager for DLsite works.",
     "homepage": "https://github.com/AcrylicShrimp/dlsite-manager",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AcrylicShrimp/dlsite-manager/releases/download/v4.1.0/dlsite-manager_4.1.0_x64-setup.exe#/dl.7z",
-            "hash": "b68f5bc3ebb3fa65edc26628a0619b01bfee13f0f61a79c02d81f39cb9671295"
+            "url": "https://github.com/AcrylicShrimp/dlsite-manager/releases/download/v4.1.2/dlsite-manager_4.1.2_x64-setup.exe#/dl.7z",
+            "hash": "3d18bdf54d87301fbf89980a13f2a72ca5d11540c96f187ed0c5462d62a81df4"
         }
     },
     "shortcuts": [
