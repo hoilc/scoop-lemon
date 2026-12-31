@@ -1,16 +1,16 @@
 {
-    "version": "2.6.20",
+    "version": "2.6.21",
     "description": "Netcat with automated NAT traversal, secure P2P, and advanced features for shell access, file transfer, and network proxying.",
     "homepage": "https://github.com/threatexpert/gonc",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/threatexpert/gonc/releases/download/v2.6.20/gonc_windows_amd64.exe#/gonc.exe",
-            "hash": "f59fb1332abd06befb0858f59bb8ecf75c5fd4be2b28453719a7a64cc6b3ff37"
+            "url": "https://github.com/threatexpert/gonc/releases/download/v2.6.21/gonc_windows_amd64.exe#/gonc.exe",
+            "hash": "67dd28919cd12996779e114df314f1ee71acf6e122afddb44b8e1ea4646123f6"
         },
         "arm64": {
-            "url": "https://github.com/threatexpert/gonc/releases/download/v2.6.20/gonc_windows_arm64.exe#/gonc.exe",
-            "hash": "414f1d64f407a810831416d29c752bb7e9ea91c7ae5e10f6b6d16d0d5a493891"
+            "url": "https://github.com/threatexpert/gonc/releases/download/v2.6.21/gonc_windows_arm64.exe#/gonc.exe",
+            "hash": "ac764a34c2f1fb51061debae97f29583c6b6f47505548657a8e1c83ce56c5a35"
         }
     },
     "bin": "gonc.exe",
