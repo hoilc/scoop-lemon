@@ -1,12 +1,12 @@
 {
-    "version": "0.4.7",
+    "version": "0.4.9",
     "description": "A CLI for building OPA policies into OCI images.",
     "homepage": "https://www.openpolicycontainers.com/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/opcr-io/policy/releases/download/v0.4.7/policy_windows_amd64.zip",
-            "hash": "b8081868cd7088c9cff545dfd9a04a60502eefc1360706b1407813f99f049f59"
+            "url": "https://github.com/opcr-io/policy/releases/download/v0.4.9/policy_windows_amd64.zip",
+            "hash": "1198ba702fba452dc102c4bd0e8a91ff3b0833aa0e9013e45ee089e0f16018f0"
         }
     },
     "bin": "policy.exe",
