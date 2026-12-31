@@ -1,10 +1,10 @@
 {
-    "version": "1.2304.79",
+    "version": "1.2304.80",
     "description": "The free and open-source nerd font fused with JetBrains Mono & Maple Mono.",
     "homepage": "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono",
     "license": "OFL-1.1",
-    "url": "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono/releases/download/1.2304.79/JetBrainsMapleMono-NF-XX-XX-XX.zip",
-    "hash": "5aef50bdaee16d4adf36207b4f0e4eefb87a4f9636aeb75959ae32c8133b2c75",
+    "url": "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono/releases/download/1.2304.80/JetBrainsMapleMono-NF-XX-XX-XX.zip",
+    "hash": "5412e33743ce228ec7656ab56d265c1bdfbdd4a196878daa6d906adc2129cd7d",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono/releases/download/$version/JetBrainsMapleMono-NF-XX-XX-XX.zip"
