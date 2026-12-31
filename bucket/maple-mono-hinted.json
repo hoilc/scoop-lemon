@@ -1,10 +1,10 @@
 {
-    "version": "8.0-beta.4",
+    "version": "8.0",
     "description": "(For Low Resolution Screen) Open source monospace font with round corner for IDE and command line.",
     "homepage": "https://github.com/subframe7536/Maple-font",
     "license": "OFL-1.1",
-    "url": "https://github.com/subframe7536/maple-font/releases/download/v8.0-beta.4/MapleMono-TTF-AutoHint.zip",
-    "hash": "7bbc8f5dce89d54d1b7ef5584217403828740b24a8f032eef40dbaa31e848173",
+    "url": "https://github.com/subframe7536/maple-font/releases/download/v8.0/MapleMono-TTF-AutoHint.zip",
+    "hash": "4ee320282bbc5326858e5d749906bb1d9dbe050c00a4aadb0668174bcbd32cc4",
     "checkver": {
         "url": "https://github.com/subframe7536/Maple-font/releases.atom",
         "regex": "Repository/\\d+/v(.+?)<"
