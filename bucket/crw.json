@@ -1,31 +1,31 @@
 {
-    "version": "0.61.4",
+    "version": "0.62.0",
     "description": "fastCRW is a fast, lightweight Firecrawl/Tavily alternative in Rust: web scraper, crawler and search API with an MCP server for AI agents.",
     "homepage": "https://fastcrw.com",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/us/crw/releases/download/v0.61.4/crw-win32-x64.zip",
-                "https://github.com/us/crw/releases/download/v0.61.4/crw-mcp-win32-x64.zip",
-                "https://github.com/us/crw/releases/download/v0.61.4/crw-server-win32-x64.zip"
+                "https://github.com/us/crw/releases/download/v0.62.0/crw-win32-x64.zip",
+                "https://github.com/us/crw/releases/download/v0.62.0/crw-mcp-win32-x64.zip",
+                "https://github.com/us/crw/releases/download/v0.62.0/crw-server-win32-x64.zip"
             ],
             "hash": [
-                "e73b5b15c0160da51f74406c58422e73d7ef6ddb04610e268e80023fe3d2bb82",
-                "d63d38002c21be397f7e4518808cc75ecf819c96c544427abceac22d2906036a",
-                "ea7881638c99135374cc291cb84392f103128be9e7a39010c298cee4741d8e7e"
+                "97846abd571908dfcf836f0a43a1a67db96f502cb1e07a85b93d87b65ab727a0",
+                "c5ac7015b94fa0b4f8b17f8da6323fe642e13e4accda67a209622d9f5ee7faca",
+                "b7fd6a5c6c1743117143dc36ecc84bc29c82624e51b45f4a1a2e1cdfee82a177"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/us/crw/releases/download/v0.61.4/crw-win32-arm64.zip",
-                "https://github.com/us/crw/releases/download/v0.61.4/crw-mcp-win32-arm64.zip",
-                "https://github.com/us/crw/releases/download/v0.61.4/crw-server-win32-arm64.zip"
+                "https://github.com/us/crw/releases/download/v0.62.0/crw-win32-arm64.zip",
+                "https://github.com/us/crw/releases/download/v0.62.0/crw-mcp-win32-arm64.zip",
+                "https://github.com/us/crw/releases/download/v0.62.0/crw-server-win32-arm64.zip"
             ],
             "hash": [
-                "8610be80c263683d2fad3f5386188b2348be7737065afb901726121fe0295b98",
-                "79784738915141f9c6fe044704d085b9af18a005aa69f95453bfa20592765efa",
-                "bc9d8dab81a51e35310cc8e5fe30e3f86fcabc837c6c0fa5846d1d7e899c03fd"
+                "f06bf7d6648b3a6345a7fb28b4ded25f8dd7f6249529129f7db5c537ca3f7033",
+                "fe53311c6c29c8cb61a297208b45bde046d4b42f81cc072ab94f8a16f73460d8",
+                "0f2f11b5cec9fa621e27dc8d962943a03b045f0e14a758e811ab5c68cec65321"
             ]
         }
     },
