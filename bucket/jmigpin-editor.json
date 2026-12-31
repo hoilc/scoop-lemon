@@ -1,12 +1,12 @@
 {
-    "version": "3.14.0",
+    "version": "3.15.0",
     "description": "A source code editor in pure Go.",
     "homepage": "https://github.com/jmigpin/editor",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jmigpin/editor/releases/download/v3.14.0/editor3.14.0-win-amd64.zip",
-            "hash": "d58e8205eb6cf2f7db5e47fb0d15e07dbcd9d39e294d0a2155e6eaccec0b6f56"
+            "url": "https://github.com/jmigpin/editor/releases/download/v3.15.0/editor3.15.0-win-amd64.zip",
+            "hash": "ba838dfbcd9c03ed295809f61b6f7771395623fa7a6ff551740b9315878ae799"
         }
     },
     "pre_install": "Rename-Item -Path \"$dir\\editor_win.exe\" -NewName 'editor.exe' -ErrorAction SilentlyContinue",
