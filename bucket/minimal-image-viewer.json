@@ -1,12 +1,12 @@
 {
-    "version": "2.1.0",
+    "version": "2.1.1",
     "description": "Minimal Image Viewer is a fast, secure, and minimalist C++ image viewer for Windows.",
     "homepage": "https://github.com/deminimis/minimalimageviewer",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/deminimis/minimalimageviewer/releases/download/v2.1.0/MinimalImageViewer.exe",
-            "hash": "64f2009976feee95843e3572cbc93ec2fe22e2e142775eb0699c69a80f5e2904"
+            "url": "https://github.com/deminimis/minimalimageviewer/releases/download/v2.1.1/MinimalImageViewer.exe",
+            "hash": "1329cb766037c33d689643964dcb8a73f356e1638f68da77450ead26b4dda97a"
         }
     },
     "bin": "MinimalImageViewer.exe",
