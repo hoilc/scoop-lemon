@@ -1,17 +1,17 @@
 {
-    "version": "0.31.0",
+    "version": "0.32.0",
     "description": "A fast, encrypted, deduplicated backups in Rust — with friendly YAML config, a desktop GUI, and support for S3, custom REST and SFTP storage.",
     "homepage": "https://vykar.borgbase.com/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/borgbase/vykar/releases/download/v0.31.0/vykar-v0.31.0-x86_64-pc-windows-msvc.zip",
-                "https://github.com/borgbase/vykar/releases/download/v0.31.0/Vykar-Windows-x64.exe#/vykar-gui.exe"
+                "https://github.com/borgbase/vykar/releases/download/v0.32.0/vykar-v0.32.0-x86_64-pc-windows-msvc.zip",
+                "https://github.com/borgbase/vykar/releases/download/v0.32.0/Vykar-Windows-x64.exe#/vykar-gui.exe"
             ],
             "hash": [
-                "185d5bd39b91e02662fe3397328ad7867e3fb8a9ef81762cbf783327d1014071",
-                "b86d87e741abbc795232c37f67811f41bd3f218d245849b3145481e70424ea41"
+                "1dede5035ff1d2be5192291a7b08dac9dd367c7979c1cd539140d4c30f3d151d",
+                "a4c2d675f3e920ce1bc5d77b062c4433bcc8096488bbb1696735108216ab2af3"
             ]
         }
     },
