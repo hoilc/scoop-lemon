@@ -1,27 +1,27 @@
 {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "description": "A parallel web updated through physical media.",
     "homepage": "https://sneakerweb.org",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://sneakerweb.org/assets/downloads/1.4.0/x86_64-pc-windows-msvc/sneakerweb.exe",
-            "hash": "85d8116c4e75ce9d03abee049ecdba7aaa04275d60b198871f52b451bbcb31d0"
+            "url": "https://sneakerweb.org/assets/downloads/1.4.1/x86_64-pc-windows-gnu/sneakerweb.exe",
+            "hash": "1cfe1cf91e379d8696a71d0e9b13b499614368286622fccca79ee0fb4a9b6d48"
         },
         "32bit": {
-            "url": "https://sneakerweb.org/assets/downloads/1.4.0/i686-pc-windows-gnu/sneakerweb.exe",
-            "hash": "322edc4b64be341365211de5e7c38625bea1e5c78e9f70b82ff5e9fd7958e7d0"
+            "url": "https://sneakerweb.org/assets/downloads/1.4.1/i686-pc-windows-gnu/sneakerweb.exe",
+            "hash": "05d2444c5e7dc0b9ef78cba7bf1bd35c77f822697f9fea3fe3a738c641aa6418"
         }
     },
     "bin": "sneakerweb.exe",
     "checkver": {
         "url": "https://sneakerweb.org/downloads",
-        "regex": "/downloads/([\\d.]+)/x86_64-pc-windows"
+        "regex": "/downloads/([\\d.]+)/x86_64-pc-windows-gnu/"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://sneakerweb.org/assets/downloads/$version/x86_64-pc-windows-msvc/sneakerweb.exe"
+                "url": "https://sneakerweb.org/assets/downloads/$version/x86_64-pc-windows-gnu/sneakerweb.exe"
             },
             "32bit": {
                 "url": "https://sneakerweb.org/assets/downloads/$version/i686-pc-windows-gnu/sneakerweb.exe"
