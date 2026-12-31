@@ -1,16 +1,16 @@
 {
-    "version": "2.9.0-build.8",
+    "version": "2.10.0-build.1",
     "description": "A privacy-first, cross-device clipboard synchronization tool.",
     "homepage": "https://uniclipboard.app/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/UniClipboard/UniClipboard/releases/download/desktop/v2.9.0-build.8/uniclipboard-2.9.0-build.8-windows-amd64-portable.zip",
-            "hash": "c4ef2387177511d14866f5e86cb707e6f85f81b0db809cdac59b2c7fe8e6adc7"
+            "url": "https://github.com/UniClipboard/UniClipboard/releases/download/desktop/v2.10.0-build.1/uniclipboard-2.10.0-build.1-windows-amd64-portable.zip",
+            "hash": "bf069851f4a17f1349f16830ba35bca4351839938d5224e8cb8e8f608279784e"
         },
         "arm64": {
-            "url": "https://github.com/UniClipboard/UniClipboard/releases/download/desktop/v2.9.0-build.8/uniclipboard-2.9.0-build.8-windows-arm64-portable.zip",
-            "hash": "0c4795024860e4d90fa6608d2642e004aa3b3cd323d681b8b802215cd8b83c58"
+            "url": "https://github.com/UniClipboard/UniClipboard/releases/download/desktop/v2.10.0-build.1/uniclipboard-2.10.0-build.1-windows-arm64-portable.zip",
+            "hash": "7da1f3c966b3efb6f2cbc89d392bed5c63ead2f130aec267b5028c01905f79c3"
         }
     },
     "bin": [
