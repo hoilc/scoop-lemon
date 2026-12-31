@@ -1,16 +1,16 @@
 {
-    "version": "0.6.0",
+    "version": "0.7.0",
     "description": "The Command Line Interface to interact with OVHcloud KMS services.",
     "homepage": "https://github.com/ovh/okms-cli",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ovh/okms-cli/releases/download/v0.6.0/okms-cli-windows-x86_64.zip",
-            "hash": "6614cf116cfc8770c3693e993c34eda871a64d0e9b1028098a61d9e7f4460c7f"
+            "url": "https://github.com/ovh/okms-cli/releases/download/v0.7.0/okms-cli-windows-x86_64.zip",
+            "hash": "efa6c1c210e794b8dde70de16671694477b71afdf9592558b98df17961636009"
         },
         "arm64": {
-            "url": "https://github.com/ovh/okms-cli/releases/download/v0.6.0/okms-cli-windows-arm64.zip",
-            "hash": "c541b1fa6496929ff2c402e01bb0dd1a1feb7774335f6805e3a7e3656c38701d"
+            "url": "https://github.com/ovh/okms-cli/releases/download/v0.7.0/okms-cli-windows-arm64.zip",
+            "hash": "51c6133a09d3e7a95dd8aa3459227c22b76f6fdbefd00f798273dd5d8ad5c625"
         }
     },
     "bin": "okms.exe",
