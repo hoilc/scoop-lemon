@@ -1,13 +1,13 @@
 {
-    "version": "3.4.0",
+    "version": "3.4.1",
     "description": "A powerful open-source XSS scanner and utility focused on automation.",
     "homepage": "https://github.com/hahwul/dalfox",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-windows-x86_64.zip",
-            "extract_dir": "dalfox-v3.4.0-windows-x86_64",
-            "hash": "eec1ee17572ebbe62b938181f714c5790abc45e95b3357cf0f0901871bb24b4c"
+            "url": "https://github.com/hahwul/dalfox/releases/download/v3.4.1/dalfox-v3.4.1-windows-x86_64.zip",
+            "extract_dir": "dalfox-v3.4.1-windows-x86_64",
+            "hash": "a53d75dfa4b9483e14ed9f885a40fc3288b5bd443aa9cf477431224a7c678548"
         }
     },
     "bin": "dalfox.exe",
