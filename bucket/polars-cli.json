@@ -1,15 +1,20 @@
 {
-    "version": "0.9.0",
+    "version": "0.10.0",
     "description": "A CLI interface for running SQL queries with Polars as backend",
     "homepage": "https://pola.rs/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pola-rs/polars-cli/releases/download/0.9.0/polars-cli-0.9.0-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "6c504b9e466a16abfbc9fbecdc059c0a5dbc88794abec241fd4ef9d6ceffea57"
+            "url": "https://github.com/pola-rs/polars-cli/releases/download/0.10.0/polars-cli-x86_64-pc-windows-msvc.zip",
+            "hash": "1d019f98b39ff823e9e5f7edb0f9a2b3eb774aab9af90a798be3b8d54364ffbe",
+            "extract_dir": "polars-cli-x86_64-pc-windows-msvc"
+        },
+        "arm64": {
+            "url": "https://github.com/pola-rs/polars-cli/releases/download/0.10.0/polars-cli-aarch64-pc-windows-msvc.zip",
+            "hash": "68a46212095ea158a6f72ce91a5f965902b92fc0158e268577a58b715f439447",
+            "extract_dir": "polars-cli-aarch64-pc-windows-msvc"
         }
     },
-    "pre_install": "Get-ChildItem \"$dir\" 'polars' | Select-Object -First 1 | Rename-Item -NewName 'polars.exe'",
     "bin": "polars.exe",
     "checkver": {
         "github": "https://github.com/pola-rs/polars-cli"
@@ -17,7 +22,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/pola-rs/polars-cli/releases/download/$version/polars-cli-$version-x86_64-pc-windows-msvc.tar.gz"
+                "url": "https://github.com/pola-rs/polars-cli/releases/download/$version/polars-cli-x86_64-pc-windows-msvc.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/pola-rs/polars-cli/releases/download/$version/polars-cli-aarch64-pc-windows-msvc.zip"
             }
         }
     }
