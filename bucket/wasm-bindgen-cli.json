@@ -1,13 +1,13 @@
 {
-    "version": "0.2.131",
+    "version": "0.2.132",
     "description": "A CLI tool that facilitate high-level interactions between Wasm modules and JavaScript.",
     "homepage": "https://wasm-bindgen.github.io/wasm-bindgen/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rustwasm/wasm-bindgen/releases/download/0.2.131/wasm-bindgen-0.2.131-x86_64-pc-windows-msvc.tar.gz",
-            "extract_dir": "wasm-bindgen-0.2.131-x86_64-pc-windows-msvc",
-            "hash": "35616827d8492f35aaca103a83ef0fe8a8f6b09b0f3996b892a79b80e5aebae2"
+            "url": "https://github.com/rustwasm/wasm-bindgen/releases/download/0.2.132/wasm-bindgen-0.2.132-x86_64-pc-windows-msvc.tar.gz",
+            "extract_dir": "wasm-bindgen-0.2.132-x86_64-pc-windows-msvc",
+            "hash": "f3d052c0278859568b04c5e7a23594b8eae7a2f009c7ac5a33299e447ac938b5"
         }
     },
     "bin": [
