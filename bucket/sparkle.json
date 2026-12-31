@@ -1,16 +1,16 @@
 {
-    "version": "1.26.11",
+    "version": "1.26.12",
     "description": "Another Mihomo GUI.",
     "homepage": "https://github.com/xishang0128/sparkle",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-windows-1.26.11-x64-portable.7z",
-            "hash": "bdd0dc2b96dde5ac311808ae0a7b1ba0b5ee70593d2e3c8b6a1e7bbd2671c2f9"
+            "url": "https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-windows-1.26.12-x64-portable.7z",
+            "hash": "f3d5b61b1d1e875de4b6c800e0b73358ec0c3c871835ff898b4846ee0aa4c6a4"
         },
         "arm64": {
-            "url": "https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-windows-1.26.11-arm64-portable.7z",
-            "hash": "f63ff5e3c830b433e719cd378208f0a7dbca346e7a6a18ff95bf57e3dfc32567"
+            "url": "https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-windows-1.26.12-arm64-portable.7z",
+            "hash": "338c3dee849866872c9d164b78ae654132805bcdd643755d798e07145a40b25b"
         }
     },
     "shortcuts": [
