@@ -1,12 +1,12 @@
 {
-    "version": "3.4.4.2",
+    "version": "3.4.5.0",
     "description": "(OSS Version) An open-source big data platform designed and optimized for the Internet of Things (IoT).",
     "homepage": "https://www.taosdata.com/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://downloads.taosdata.com/tdengine-tsdb-oss/3.4.4.2/tdengine-tsdb-oss-client-3.4.4.2-windows-x64.exe#/setup.exe",
-            "hash": "8d90482966317c5baa40b174ff0940d493f54658a3ee6884bdc2af585ef51610"
+            "url": "https://downloads.taosdata.com/tdengine-tsdb-oss/3.4.5.0/tdengine-tsdb-oss-client-3.4.5.0-windows-x64.exe#/setup.exe",
+            "hash": "df5394ff94ef77e6f4ffaa399001197562c19b676770246d0ae291a238a3c586"
         }
     },
     "installer": {
