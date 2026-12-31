@@ -1,16 +1,16 @@
 {
-    "version": "1.2.2",
+    "version": "1.2.2.2-8626c31c",
     "description": "A lightweight application to encode uncompressed WAVE-format audio files into MPEG-4-format files complying with the ISO/IEC 23003-3 (MPEG-D) Unified Speech and AudioCoding (USAC, also known as Extended High-Efficiency AAC) standard.",
     "homepage": "https://gitlab.com/ecodis/exhale",
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://www.rarewares.org/files/aac/exhale-v1.2.2-x64.zip",
-            "hash": "ec5946c062360a5b54edb461dddbc7cb991d2a2d1c8fc1d53eb061313281e51a"
+            "url": "https://www.rarewares.org/files/aac/exhale-v1.2.2.2-8626c31c-x64.zip",
+            "hash": "f53cfd4efb42d0f992dae5925291a4074d1a9de9666cbe10cbf2c638343d25c9"
         },
         "32bit": {
-            "url": "https://www.rarewares.org/files/aac/exhale-v1.2.2-win32.zip",
-            "hash": "11aa764872cc7bdf21c283d14ed21a1bcb1abcc284afcf92425bdc143b4d6dcc"
+            "url": "https://www.rarewares.org/files/aac/exhale-v1.2.2.2-8626c31c-win32.zip",
+            "hash": "dadd501e51fa2e816b56fa46332e57f2e1c8f6338a180f2a35900c4c773f337f"
         }
     },
     "bin": "exhale.exe",
