@@ -1,12 +1,12 @@
 {
-    "version": "2.14.0",
+    "version": "2.15.0",
     "description": "A cross-platform and ultrafast toolkit for FASTA/Q file manipulation.",
     "homepage": "https://github.com/shenwei356/seqkit",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/shenwei356/seqkit/releases/download/v2.14.0/seqkit_windows_amd64.exe.tar.gz",
-            "hash": "f4501cff43292059d8a49b93289a365cd433626cac6d5a704541f080ad56773f"
+            "url": "https://github.com/shenwei356/seqkit/releases/download/v2.15.0/seqkit_windows_amd64.exe.tar.gz",
+            "hash": "50198b6f1e50158f34f7437c1c18920e2c2d3ccb785da84594cbebcf0dfbbfd6"
         }
     },
     "bin": "seqkit.exe",
