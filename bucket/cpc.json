@@ -1,16 +1,16 @@
 {
-    "version": "5.0.0",
+    "version": "5.1.0",
     "description": "A text calculator with support for units and conversion.",
     "homepage": "https://github.com/probablykasper/cpc",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/probablykasper/cpc/releases/download/v5.0.0/cpc-v5.0.0-windows-x64.zip",
-            "hash": "ebc4a49225aa6c0f8e01eaa886a0e751e05c7d832194c161105a9e03eacfd324"
+            "url": "https://github.com/probablykasper/cpc/releases/download/v5.1.0/cpc-v5.1.0-windows-x64.zip",
+            "hash": "e6362cd10f6657ced826c82ea0cd1422c0f8202bf530cf5964bcfd5a2223780b"
         },
         "arm64": {
-            "url": "https://github.com/probablykasper/cpc/releases/download/v5.0.0/cpc-v5.0.0-windows-aarch64.zip",
-            "hash": "272442b83a38809c3d78aa6bb3bbb758731fcd01409a37e9d6ab529ac61169ea"
+            "url": "https://github.com/probablykasper/cpc/releases/download/v5.1.0/cpc-v5.1.0-windows-aarch64.zip",
+            "hash": "4c65627cfc26e2c75d18ee40af42450e1c0fd579aeb7c55707afcd8c80a2a9dc"
         }
     },
     "bin": "cpc.exe",
