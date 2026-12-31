@@ -1,12 +1,12 @@
 {
-    "version": "5.38.1",
+    "version": "6.0.0",
     "description": "A tiny, portable, and fully isolated crypto VM for building privacy-preserving applications, smart contracts, and secure data workflows.",
     "homepage": "https://dev.zenroom.org",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dyne/Zenroom/releases/download/v5.38.1/zenroom-win64.zip",
-            "hash": "4fdd539674343d9999c2c9781431fbcaf5aa457b1cc7400f64dc80bb772f7443",
+            "url": "https://github.com/dyne/Zenroom/releases/download/v6.0.0/zenroom-win64.zip",
+            "hash": "21b14a5a1cbf729990d825681bf0a6ecf79a7c3004aa9530dd6ad6712942bb54",
             "extract_dir": "zenroom-win64"
         }
     },
