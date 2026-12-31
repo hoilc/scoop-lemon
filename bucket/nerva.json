@@ -1,12 +1,12 @@
 {
-    "version": "1.94.33",
+    "version": "1.94.36",
     "description": "A fast service fingerprinting CLI for 170+ protocols (TCP/UDP/SCTP).",
     "homepage": "https://github.com/praetorian-inc/nerva",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/praetorian-inc/nerva/releases/download/v1.94.33/nerva_1.94.33_windows_amd64.zip",
-            "hash": "953d461e48e65f660cda270371370e248e84b075c5d97af77391c4bb0accdae7"
+            "url": "https://github.com/praetorian-inc/nerva/releases/download/v1.94.36/nerva_1.94.36_windows_amd64.zip",
+            "hash": "74d3c3b4db9a4c25ef9dd17b7f4df132ab4bbecb2574a0ef7d733fba6c93c183"
         }
     },
     "bin": "nerva.exe",
