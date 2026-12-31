@@ -1,12 +1,12 @@
 {
-    "version": "0.13.1",
+    "version": "0.14.0",
     "description": "A simple, extendable and embeddable scripting language.",
     "homepage": "https://sagiegurari.github.io/duckscript/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sagiegurari/duckscript/releases/download/0.13.1/duckscript-v0.13.1-x86_64-pc-windows-msvc.zip",
-            "hash": "95247ed3251e4924d60e7c8ed3e615fbdcb6dcbda1ce516162bd3ca6c6cf0b9e"
+            "url": "https://github.com/sagiegurari/duckscript/releases/download/0.14.0/duckscript-v0.14.0-x86_64-pc-windows-msvc.zip",
+            "hash": "c02797ad31181a4b4c374f5344a592c3d865ed47eeb5092f85541688f3375e49"
         }
     },
     "bin": "duck.exe",
