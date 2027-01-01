@@ -1,12 +1,12 @@
 {
-    "version": "1.6.8",
+    "version": "1.6.9",
     "description": "An Iwara batch downloader featuring a modern Fluent-style UI. | 图形化 Iwara 视频下载器",
     "homepage": "https://github.com/Moeary/IwaraTool",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Moeary/IwaraTool/releases/download/v1.6.8/IwaraTool-Windows-AMD64-v1.6.8.zip",
-            "hash": "0f61062faa859c139a33ba7770130891dd2b27d0aaa173d913c948118a4f1469"
+            "url": "https://github.com/Moeary/IwaraTool/releases/download/v1.6.9/IwaraTool-Windows-AMD64-v1.6.9.zip",
+            "hash": "007fc4a4da74ae1fe39a5186c6d4610965c587dd1488e8db108b47a35d6b078a"
         }
     },
     "shortcuts": [
