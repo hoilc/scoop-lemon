@@ -1,16 +1,16 @@
 {
-    "version": "0.5.2",
+    "version": "0.5.3",
     "description": "A tool to identify unexpected exposures in SSH.",
     "homepage": "https://github.com/runZeroInc/sshamble",
     "license": "BSD-2-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/runZeroInc/sshamble/releases/download/v0.5.2/sshamble-v0.5.2-windows-amd64.zip",
-            "hash": "b9283f2a411f346f88b75048a2a8a04d558fb771286aa954d5badd5fd92f75e6"
+            "url": "https://github.com/runZeroInc/sshamble/releases/download/v0.5.3/sshamble-v0.5.3-windows-amd64.zip",
+            "hash": "453caba52af08888505bfb4bb42a7d1a36f0076c6c03925928f6e68df0fc960e"
         },
         "arm64": {
-            "url": "https://github.com/runZeroInc/sshamble/releases/download/v0.5.2/sshamble-v0.5.2-windows-arm64.zip",
-            "hash": "1c994f033dbc73e5a3775fc160d15868fee1ca27025361742a3dc3c0feb93d7b"
+            "url": "https://github.com/runZeroInc/sshamble/releases/download/v0.5.3/sshamble-v0.5.3-windows-arm64.zip",
+            "hash": "93d256f3f411beda7f3db05662dd0492e56bd6694b24a9a234d129d625fc827f"
         }
     },
     "extract_dir": "sshamble",
