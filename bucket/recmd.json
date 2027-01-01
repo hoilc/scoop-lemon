@@ -1,10 +1,10 @@
 {
-    "version": "2026.11.0",
+    "version": "2027.1.1",
     "description": "A powerful command line Registry tool searching, multi-hive support, plugins and more.",
     "homepage": "https://github.com/EricZimmerman/RECmd",
     "license": "MIT",
     "url": "https://download.ericzimmermanstools.com/RECmd.zip",
-    "hash": "d9adf7ae3210b0a26263c2c675b6766ed5b9e9e308eaea887606b19af557a56d",
+    "hash": "8055f58a41551f561c038862b6e02da78193f1605a0d17b94b9edf84a2eac55e",
     "extract_dir": "RECmd",
     "bin": "RECmd.exe",
     "checkver": {
