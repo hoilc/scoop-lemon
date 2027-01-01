@@ -1,0 +1,40 @@
+{
+    "version": "0.2.5",
+    "description": "A media player for local files and media servers",
+    "homepage": "https://github.com/WhiteBr1ck/MyPlayerGO",
+    "license": "GPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/WhiteBr1ck/MyPlayerGO/releases/download/v0.2.5/MyPlayerGO-0.2.5-windows-x64-portable.zip",
+            "hash": "032920293fd469a3f15566bf1d861ad54dce17671eae4f2ae147480d73322d10"
+        }
+    },
+    "suggest": {
+        "Microsoft Edge WebView2": "extras/webview2"
+    },
+    "extract_dir": "MyPlayerGO",
+    "bin": "MyPlayerGO.exe",
+    "shortcuts": [
+        [
+            "MyPlayerGO.exe",
+            "MyPlayerGO"
+        ]
+    ],
+    "persist": "data",
+    "pre_uninstall": [
+        "if (Test-Path -LiteralPath \"$dir/datadir.txt\" -PathType Leaf) {",
+        "    Copy-Item -LiteralPath \"$dir/datadir.txt\" -Destination \"$persist_dir/datadir.txt\" -Force -ErrorAction Stop",
+        "} elseif (Test-Path -LiteralPath \"$persist_dir/datadir.txt\" -PathType Leaf) {",
+        "    Remove-Item -LiteralPath \"$persist_dir/datadir.txt\" -Force -ErrorAction Stop",
+        "}"
+    ],
+    "post_install": "if (Test-Path -LiteralPath \"$persist_dir/datadir.txt\" -PathType Leaf) { Copy-Item -LiteralPath \"$persist_dir/datadir.txt\" -Destination $dir -ErrorAction Stop }",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/WhiteBr1ck/MyPlayerGO/releases/download/v$version/MyPlayerGO-$version-windows-x64-portable.zip"
+            }
+        }
+    }
+}
