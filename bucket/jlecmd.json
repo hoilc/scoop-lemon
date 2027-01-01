@@ -1,10 +1,10 @@
 {
-    "version": "2026.11.0",
+    "version": "2027.1.1",
     "description": "JLECmd, or Jump List Explorer Command line edition, is a tool to decode information contained in custom and automatic destinations jump list files found on Windows operating systems.",
     "homepage": "https://github.com/EricZimmerman/JLECmd",
     "license": "MIT",
     "url": "https://download.ericzimmermanstools.com/JLECmd.zip",
-    "hash": "4c5a5a3de67366a9984e0a8ed4cfbc1c4d240c1808ac1e5a24574e2487b203fc",
+    "hash": "4df5cc0f516fcd4151f55794bb3b0e5db1843f0b67975643795de06a3dd4b80e",
     "bin": "JLECmd.exe",
     "checkver": {
         "url": "https://raw.githubusercontent.com/EricZimmerman/ericzimmerman.github.io/master/docs/index.md",
