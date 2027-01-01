@@ -1,10 +1,10 @@
 {
-    "version": "2026.11.0",
+    "version": "2027.1.1",
     "description": "Find and process SQLite files according to your needs with maps.",
     "homepage": "https://github.com/EricZimmerman/SQLECmd",
     "license": "MIT",
     "url": "https://download.ericzimmermanstools.com/net/SQLECmd.zip",
-    "hash": "5268c883fdc98aefb461792607893280f17960ca6d07d6c229fb52f5f2534b1a",
+    "hash": "2636e8de38bb12a98c1bbc24af20f62da42616e43f517e944bd5b6ae52db7f31",
     "extract_dir": "SQLECmd",
     "bin": "SQLECmd.exe",
     "checkver": {
