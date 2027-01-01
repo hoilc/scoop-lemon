@@ -1,12 +1,12 @@
 {
-    "version": "2026.10.0",
+    "version": "2027.1.1",
     "description": "A graphical $MFT viewer",
     "homepage": "https://ericzimmerman.github.io/",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": "https://download.ericzimmermanstools.com/net/MFTExplorer.zip",
-            "hash": "f5d160d5a20d0d8a4432068504c3f7daf20412515877782f3549787e4887b065"
+            "hash": "f9d0c0d277cb6e4a37f00c28b29f53975d9987bbb9925506df73bb8c886d0e1f"
         }
     },
     "extract_dir": "MFTExplorer",
