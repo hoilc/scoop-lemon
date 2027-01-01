@@ -1,16 +1,16 @@
 {
-    "version": "13.12.0",
+    "version": "13.12.1",
     "description": "CycloneDX Generator is a CLI tool to create a valid and compliant CycloneDX Bill of Materials (BOM).",
     "homepage": "https://cyclonedx.github.io/cdxgen/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CycloneDX/cdxgen/releases/download/v13.12.0/cdxgen-windows-amd64.exe#/cdxgen.exe",
-            "hash": "c0abdda5316bb82f860fccd6cd4db9e12d1af7ce46397115dc39802e87d3e525"
+            "url": "https://github.com/CycloneDX/cdxgen/releases/download/v13.12.1/cdxgen-windows-amd64.exe#/cdxgen.exe",
+            "hash": "b3782aa302a5594331a36cfeb00e97fd0e5c8050c093ae2792bbb3bfb07d3089"
         },
         "arm64": {
-            "url": "https://github.com/CycloneDX/cdxgen/releases/download/v13.12.0/cdxgen-windows-arm64.exe#/cdxgen.exe",
-            "hash": "225ed9a9a2516d6f8890e9778398fcb490334138dd5b3b527932c4565e169865"
+            "url": "https://github.com/CycloneDX/cdxgen/releases/download/v13.12.1/cdxgen-windows-arm64.exe#/cdxgen.exe",
+            "hash": "63a3c568e08209a0936820bfbc859666b87233772c19ea07a4faaf5fd5a1ead1"
         }
     },
     "bin": "cdxgen.exe",
