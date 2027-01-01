@@ -1,10 +1,10 @@
 {
-    "version": "2026.11.0",
+    "version": "2027.1.1",
     "description": "An AppCompatCache (shimcache) parser.",
     "homepage": "https://github.com/EricZimmerman/AppCompatCacheParser",
     "license": "MIT",
     "url": "https://download.ericzimmermanstools.com/AppCompatCacheParser.zip",
-    "hash": "e3ea0a689e25a8a0550a2afe9fc7946443d9d1f2acb7ecb1641556d63d94cb12",
+    "hash": "cacab8c5fda558ffc90d593ef1031b70fb8e2f19f02be576b8cd90c2abe5b85b",
     "bin": "AppCompatCacheParser.exe",
     "checkver": {
         "url": "https://raw.githubusercontent.com/EricZimmerman/ericzimmerman.github.io/master/docs/index.md",
