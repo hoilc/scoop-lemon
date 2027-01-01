@@ -1,16 +1,16 @@
 {
-    "version": "2026-12-15",
+    "version": "2027-01-01",
     "description": "A fast, hermetic, multi-language build system, and a direct successor to the original Buck build system (\"Buck1\").",
     "homepage": "https://buck2.build",
     "license": "Apache-2.0|MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/facebook/buck2/releases/download/2026-12-15/buck2-x86_64-pc-windows-msvc.exe.zst",
-            "hash": "f0620811dc799e027e76eafb910e0d139d0abfa83f62db862aa93e11cf727749"
+            "url": "https://github.com/facebook/buck2/releases/download/2027-01-01/buck2-x86_64-pc-windows-msvc.exe.zst",
+            "hash": "cfcdeb82bdc1a49afc1684656e026af7958d055ca7f4c4c6839642afacd8704c"
         },
         "arm64": {
-            "url": "https://github.com/facebook/buck2/releases/download/2026-12-15/buck2-aarch64-pc-windows-msvc.exe.zst",
-            "hash": "b9be0fde78a7b5033af1b47222e36b77f2e1be86ab72dc30cd754df84559e732"
+            "url": "https://github.com/facebook/buck2/releases/download/2027-01-01/buck2-aarch64-pc-windows-msvc.exe.zst",
+            "hash": "92f7ddaaeeef89cbe721f812041201a0bf6962d3c3d634c5d50f6ac688ee9fd5"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'buck2-*.exe' | Select-Object -First 1 | Rename-Item -NewName 'buck2.exe'",
