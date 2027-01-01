@@ -1,10 +1,10 @@
 {
-    "version": "2026.12.0",
+    "version": "2027.1.1",
     "description": "A C# based (Windows Event Log) evtx parser with lots of extras.",
     "homepage": "https://github.com/EricZimmerman/evtx",
     "license": "MIT",
     "url": "https://download.ericzimmermanstools.com/EvtxECmd.zip",
-    "hash": "f2c4ef276dac0bd6bb554475bf2a5e602a340a55bb427cf1b0407f6c24fe9d62",
+    "hash": "1d5c206a95a045dc3b9e45678d741f4ff0b911be6df9584cfe2dfc452d9517e7",
     "extract_dir": "EvtxeCmd",
     "bin": "EvtxECmd.exe",
     "checkver": {
