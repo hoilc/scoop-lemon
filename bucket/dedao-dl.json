@@ -1,12 +1,12 @@
 {
-    "version": "1.3.9",
+    "version": "1.3.10",
     "description": "得到 APP 课程下载工具，可在终端查看文章内容，可生成 PDF，音频文件，markdown 文稿",
     "homepage": "https://github.com/yann0917/dedao-dl",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yann0917/dedao-dl/releases/download/v1.3.9/dedao-dl-windows-amd64.zip",
-            "hash": "9e0c29088033a11134de0efea3e9793a59e23ce6927f1c48c0591726fa7923cc"
+            "url": "https://github.com/yann0917/dedao-dl/releases/download/v1.3.10/dedao-dl-windows-amd64.zip",
+            "hash": "a6ba8f9833e901091574dee76c405a8f166342aefa4d83ce79ec548ec034db16"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\" 'dedao-dl?*.exe' | Select-Object -First 1 | Rename-Item -NewName 'dedao-dl.exe'",
