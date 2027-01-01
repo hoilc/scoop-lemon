@@ -1,10 +1,10 @@
 {
-    "version": "8.0",
+    "version": "8.1",
     "description": "Open source monospace/nerd font with round corner for IDE and command line.",
     "homepage": "https://github.com/subframe7536/Maple-font",
     "license": "OFL-1.1",
-    "url": "https://github.com/subframe7536/maple-font/releases/download/v8.0/MapleMono-NF-unhinted.zip",
-    "hash": "7766fccdbe4320e70c9ef77511c9e037feaa9ce58b7101e86992620b8d0bb7af",
+    "url": "https://github.com/subframe7536/maple-font/releases/download/v8.1/MapleMono-NF-unhinted.zip",
+    "hash": "c6d04513ec70c8da45045f210811474e71a481cf356a3c9b8931a57c30d14302",
     "checkver": {
         "url": "https://github.com/subframe7536/Maple-font/releases.atom",
         "regex": "Repository/\\d+/v(.+?)<"
