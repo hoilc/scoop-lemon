@@ -1,12 +1,12 @@
 {
-    "version": "2026.10.0",
+    "version": "2027.1.1",
     "description": "A standalone, zero dependency viewer for .doc, .docx, .xls, .xlsx, .txt, .log, .rtf, .otd, .htm, .html, .mht, .csv, and .pdf.",
     "homepage": "https://ericzimmerman.github.io/",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": "https://download.ericzimmermanstools.com/net/EZViewer.zip",
-            "hash": "715caf7b2d2cfa187a965b5531c4aa8783d272a2df5903a560205b92346c5303"
+            "hash": "740760f13efec4548cee5f00c79b629b64ffaeceae998f80c31f09b6eeac1ca5"
         }
     },
     "extract_dir": "EZViewer",
