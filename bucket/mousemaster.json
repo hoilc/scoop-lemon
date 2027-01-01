@@ -1,17 +1,17 @@
 {
-    "version": "96",
+    "version": "97",
     "description": "Efficiently control your mouse with keyboard inputs for a completely mouseless experience.",
     "homepage": "https://github.com/petoncle/mousemaster",
     "license": "Freeware",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/petoncle/mousemaster/releases/download/96/mousemaster.exe",
-                "https://github.com/petoncle/mousemaster/releases/download/96/neo-mousekeys-ijkl.properties#/mousemaster.properties"
+                "https://github.com/petoncle/mousemaster/releases/download/97/mousemaster.exe",
+                "https://github.com/petoncle/mousemaster/releases/download/97/neo-mousekeys-ijkl.properties#/mousemaster.properties"
             ],
             "hash": [
-                "4a1425f0185bab0329d0d7a1ef26d940e8548a69857a4175c19879d5ba796bc3",
-                "98a0139f00459dbf823f734ebab677dac61d0eb0f452220da729fc9405921541"
+                "5958b9cda1a3e9a00aaddb408c6bd3c239a67267b02f2b73018bdbc790b72d74",
+                "7c1efdbc834b7429070b01f669b01b605096ab0aba29b8da8ec79fc9a7e83f3b"
             ]
         }
     },
