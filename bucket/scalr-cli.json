@@ -1,20 +1,20 @@
 {
-    "version": "0.19.0",
+    "version": "0.20.0",
     "description": "A command-line tool for Scalr, a remote operations backend for Terraform and OpenTofu.",
     "homepage": "https://github.com/Scalr/scalr-cli",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Scalr/scalr-cli/releases/download/v0.19.0/scalr-cli_0.19.0_windows_amd64.zip",
-            "hash": "c997488304c7462ac7cdce1f93737b76a0ef385abe548aca84ab0b82cbb52e11"
+            "url": "https://github.com/Scalr/scalr-cli/releases/download/v0.20.0/scalr-cli_0.20.0_windows_amd64.zip",
+            "hash": "646c2d84cca11fd7751704b6d8aa6f085cb08df8e86dce56ca1add3dc839ff36"
         },
         "32bit": {
-            "url": "https://github.com/Scalr/scalr-cli/releases/download/v0.19.0/scalr-cli_0.19.0_windows_386.zip",
-            "hash": "975beaa2292c3b248e009d1cecee4e07f1d9580853273b680d43c75402b88412"
+            "url": "https://github.com/Scalr/scalr-cli/releases/download/v0.20.0/scalr-cli_0.20.0_windows_386.zip",
+            "hash": "f1a274997486f3908364dceb655b967e19f220c31d9047a7eceea16c5b8da4d2"
         },
         "arm64": {
-            "url": "https://github.com/Scalr/scalr-cli/releases/download/v0.19.0/scalr-cli_0.19.0_windows_arm64.zip",
-            "hash": "a05face39af164c9778474ebe3aa742693a3d042b2e85b840faae1e5c37a91d6"
+            "url": "https://github.com/Scalr/scalr-cli/releases/download/v0.20.0/scalr-cli_0.20.0_windows_arm64.zip",
+            "hash": "aca11209d186c350f204a0967640f13bce5b2ac186f966833906fb4090051c74"
         }
     },
     "bin": "scalr.exe",
