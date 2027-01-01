@@ -1,20 +1,20 @@
 {
-    "version": "1.30.3.3",
+    "version": "1.31.0",
     "description": "A local proxy tool that supports multiple methods to bypass SNI blocking, designed specifically for complex network environments.",
     "homepage": "https://github.com/SnishaperTeam/SniShaper",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SnishaperTeam/SniShaper/releases/download/v1.30.3.3/snishaper-windows-amd64.zip",
-            "hash": "23ebac179678b9b92d8353382e542e0446bac5320c852efc517d8d52140d8c30"
+            "url": "https://github.com/SnishaperTeam/SniShaper/releases/download/v1.31.0/snishaper-windows-amd64.zip",
+            "hash": "070abc5e379796b3909221bbc6f50d57d62f3b3a1340e4da13b8b828b1502324"
         },
         "32bit": {
-            "url": "https://github.com/SnishaperTeam/SniShaper/releases/download/v1.30.3.3/snishaper-windows-386.zip",
-            "hash": "08547feceaa29f47edf3c45bb3846be6d6ea4e63974ab4ed04d8aac6cb843eb9"
+            "url": "https://github.com/SnishaperTeam/SniShaper/releases/download/v1.31.0/snishaper-windows-386.zip",
+            "hash": "1e9571964de6e216e92f4df37519f9caba28da36c88513992f79ea3e45c9c435"
         },
         "arm64": {
-            "url": "https://github.com/SnishaperTeam/SniShaper/releases/download/v1.30.3.3/snishaper-windows-arm64.zip",
-            "hash": "6947d57160ad239959decb57ac9038683c220a09320767c683ffff0c7772f817"
+            "url": "https://github.com/SnishaperTeam/SniShaper/releases/download/v1.31.0/snishaper-windows-arm64.zip",
+            "hash": "0cb6fae19fe5f43cfeae6c799fea6adf33d2a006c5c33bfaaf5b56a60f35f469"
         }
     },
     "shortcuts": [
