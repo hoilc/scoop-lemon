@@ -1,12 +1,12 @@
 {
-    "version": "2026.10.0",
+    "version": "2027.1.1",
     "description": "A GUI parser for Microsoft shim databases.",
     "homepage": "https://ericzimmerman.github.io/",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": "https://download.ericzimmermanstools.com/net/SDBExplorer.zip",
-            "hash": "5279f85cb87f3485a7a3ee71147cfd61cfe51ed5a8d45a12ee48f620eac66109"
+            "hash": "6a3d57d4ec48838e6c627c0dafdd38c69bef68493adecdb8e4d15f92c2dd64c5"
         }
     },
     "extract_dir": "SDBExplorer",
