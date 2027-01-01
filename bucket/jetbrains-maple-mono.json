@@ -1,10 +1,10 @@
 {
-    "version": "1.2304.80",
+    "version": "1.2304.81",
     "description": "The free and open-source font fused with JetBrains Mono & Maple Mono.",
     "homepage": "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono",
     "license": "OFL-1.1",
-    "url": "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono/releases/download/1.2304.80/JetBrainsMapleMono-XX-XX-XX-XX.zip",
-    "hash": "166e40c0f18e993be19b5d9b1586775dff77232ed385c34eb3b6b622969883e3",
+    "url": "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono/releases/download/1.2304.81/JetBrainsMapleMono-XX-XX-XX-XX.zip",
+    "hash": "33297e87e9270f6c1cae67dd53120360fb5b902f35a4e15e0cc0cdb0f6e379c1",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono/releases/download/$version/JetBrainsMapleMono-XX-XX-XX-XX.zip"
