@@ -1,12 +1,12 @@
 {
-    "version": "0.3.82",
+    "version": "0.3.83",
     "description": "A command-line tool for PDF text extraction, markdown conversion, search, merge, split, image extraction, and more.",
     "homepage": "https://oxide.fyi/",
     "license": "Apache-2.0|MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yfedoseev/pdf_oxide/releases/download/v0.3.82/pdf_oxide-windows-x86_64-0.3.82.zip",
-            "hash": "7c626415f462fb2aaad4427c875a85d590435a0991dc69d8c06d8dd6f604109f"
+            "url": "https://github.com/yfedoseev/pdf_oxide/releases/download/v0.3.83/pdf_oxide-windows-x86_64-0.3.83.zip",
+            "hash": "020e925b3a100d4e43b8c9eb63b97af127b59cd2b58b4e1be3f13eab33b6c1a1"
         }
     },
     "bin": [
