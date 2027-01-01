@@ -1,18 +1,18 @@
 {
-    "version": "12.1.4.12",
+    "version": "12.1.4.14",
     "description": "LunaTranslator is a Visual Novel translate tool, support clipboard / OCR/ HOOK, support 40+ translate engines.",
     "homepage": "https://github.com/HIllya51/LunaTranslator",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/HIllya51/LunaTranslator/releases/download/v12.1.4.12/LunaTranslator_x64.zip",
+            "url": "https://github.com/HIllya51/LunaTranslator/releases/download/v12.1.4.14/LunaTranslator_x64.zip",
             "extract_dir": "LunaTranslator_x64",
-            "hash": "3141fd435e6418b040fef09297a170eb9814722550a3bbdacc2927d7a97e83ce"
+            "hash": "bfdf5d7475f5b71a788f3aa1b85fadb6794477366fbbbb346f4bccca1b327fc9"
         },
         "32bit": {
-            "url": "https://github.com/HIllya51/LunaTranslator/releases/download/v12.1.4.12/LunaTranslator_x86_winxp.zip",
+            "url": "https://github.com/HIllya51/LunaTranslator/releases/download/v12.1.4.14/LunaTranslator_x86_winxp.zip",
             "extract_dir": "LunaTranslator_x86_winxp",
-            "hash": "c48e689c3bbd4dec8726b35ff33c914b7f7a7b84a6ed5fe45cbd5596a8b7e066"
+            "hash": "dfcebaa01f0edc70a959b6b45ca9a2735422f410272d5d6beba11ad3bb147423"
         }
     },
     "shortcuts": [
