@@ -1,10 +1,10 @@
 {
-    "version": "2026.11.0",
+    "version": "2027.1.1",
     "description": "A Prefetch parser for Windows.",
     "homepage": "https://github.com/EricZimmerman/PECmd",
     "license": "MIT",
     "url": "https://download.ericzimmermanstools.com/PECmd.zip",
-    "hash": "605d95d30f6a1d1487f415e60a55803af4f29b40c6639267730a9c0320be38b0",
+    "hash": "3962a0b105616d5a31bbd1dea989c0757699b40a27b0b44452c42ccf08a62983",
     "bin": "PECmd.exe",
     "checkver": {
         "url": "https://raw.githubusercontent.com/EricZimmerman/ericzimmerman.github.io/master/docs/index.md",
