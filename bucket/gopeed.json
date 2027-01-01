@@ -1,12 +1,12 @@
 {
-    "version": "2.0.0",
+    "version": "2.1.0",
     "description": "A high-speed downloader developed by Golang+Flutter, which supports (HTTP, BitTorrent, Magnet) protocol.",
     "homepage": "https://github.com/monkeyWie/gopeed",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/monkeyWie/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-windows-amd64.zip",
-            "hash": "db6c7a282a8eb8f2a0b918a8d87cff9354e474f0aa5a4b243e122b96cbede4da"
+            "url": "https://github.com/monkeyWie/gopeed/releases/download/v2.1.0/Gopeed-v2.1.0-windows-amd64.zip",
+            "hash": "2894a99f2e37b95e7a0f9b3a3eb3d428361ad7f2e9a9712d3c3b6c1d6e2603c3"
         }
     },
     "pre_install": [
