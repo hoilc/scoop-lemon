@@ -1,16 +1,16 @@
 {
-    "version": "1.9.1",
+    "version": "1.9.2",
     "description": "A generic DTLS wrapper for UDP sessions.",
     "homepage": "https://github.com/Snawoot/dtlspipe",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Snawoot/dtlspipe/releases/download/v1.9.1/dtlspipe.windows-amd64.exe#/dtlspipe.exe",
-            "hash": "4c9e5cd39c9193135695d4aa5cb63d7388dcfa966028e5ea9c679f294f387256"
+            "url": "https://github.com/Snawoot/dtlspipe/releases/download/v1.9.2/dtlspipe.windows-amd64.exe#/dtlspipe.exe",
+            "hash": "51dd47e476379ce4a9bfe5bd3ac5393636e151c13c65ba26f52773c6f2e05f93"
         },
         "32bit": {
-            "url": "https://github.com/Snawoot/dtlspipe/releases/download/v1.9.1/dtlspipe.windows-386.exe#/dtlspipe.exe",
-            "hash": "900fa4ba9163a4f761e471aba76da19045610ded8b60051a64c0544272a40bf2"
+            "url": "https://github.com/Snawoot/dtlspipe/releases/download/v1.9.2/dtlspipe.windows-386.exe#/dtlspipe.exe",
+            "hash": "8f32545bfe3b0783ba029dcb88bc41938954fa5885d8c3da3942db3d4a025d08"
         }
     },
     "bin": "dtlspipe.exe",
