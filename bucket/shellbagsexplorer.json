@@ -1,12 +1,12 @@
 {
-    "version": "2026.11.0",
+    "version": "2027.1.1",
     "description": "A GUI for browsing Windows shellbags data.",
     "homepage": "https://ericzimmerman.github.io/",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": "https://download.ericzimmermanstools.com/net/ShellBagsExplorer.zip",
-            "hash": "02671c3776e3d4e8bbc8b46c63ea4010ea1242a10816c15391c60275af6a8b24"
+            "hash": "2353723653289312ba91d312d1854c3013ce0d74eee5892554536828e7016a4b"
         }
     },
     "extract_dir": "ShellBagsExplorer",
