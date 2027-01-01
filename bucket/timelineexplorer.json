@@ -1,12 +1,12 @@
 {
-    "version": "2026.11.0",
+    "version": "2027.1.1",
     "description": "A GUI based Jump List viewer.",
     "homepage": "https://ericzimmerman.github.io/",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": "https://download.ericzimmermanstools.com/net/TimelineExplorer.zip",
-            "hash": "2bf8c834c815adcc0a56d840cda765171d606a77f06ce6605a5579edd4f19bca"
+            "hash": "ced4e155e1a48ce91290749db213338fc08a0dcbe49c18644facca11efeb5878"
         }
     },
     "extract_dir": "TimelineExplorer",
