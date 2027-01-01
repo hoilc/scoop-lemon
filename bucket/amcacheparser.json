@@ -1,10 +1,10 @@
 {
-    "version": "2026.11.0",
+    "version": "2027.1.1",
     "description": "An Amcache.hve parser with lots of extra features.",
     "homepage": "https://github.com/EricZimmerman/AmcacheParser",
     "license": "MIT",
     "url": "https://download.ericzimmermanstools.com/net/AmcacheParser.zip",
-    "hash": "4ef9cbc349f86d9e7931bf009d9095f9fc369b00acdc87b5b8df32133fd79c8f",
+    "hash": "b833220ef63f695e4a5a14292ac80b869ce7bf24a81d15df2a5aabefea95caf7",
     "bin": "AmcacheParser.exe",
     "checkver": {
         "url": "https://raw.githubusercontent.com/EricZimmerman/ericzimmerman.github.io/master/docs/index.md",
