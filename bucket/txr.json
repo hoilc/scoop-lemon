@@ -1,16 +1,16 @@
 {
-    "version": "307",
+    "version": "308",
     "description": "A general-purpose, multi-paradigm programming language.",
     "homepage": "https://www.nongnu.org/txr/",
     "license": "BSD-2-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://www.kylheku.com/txr-downloads/txr-307/txr-307-Win64.exe#/dl.7z",
-            "hash": "79850b780f0d5eb3c532d9bc73f53dd7f71b4b206f9bce98d270d4d1ae2c69b1"
+            "url": "https://www.kylheku.com/txr-downloads/txr-308/txr-308-Win64.exe#/dl.7z",
+            "hash": "117d65128181dc496bed40331dc6600840d41337c2e5f71a1b5127442b1937c6"
         },
         "32bit": {
-            "url": "https://www.kylheku.com/txr-downloads/txr-307/txr-307-Win32.exe#/dl.7z",
-            "hash": "188910416739264be920312a85c54e25077fc9b406ebb9788ef5c7da7341fe46"
+            "url": "https://www.kylheku.com/txr-downloads/txr-308/txr-308-Win32.exe#/dl.7z",
+            "hash": "9a6d66b8b7f5c504f0923a213faa5968049883004bbf48e7f13b39991a7b14a5"
         }
     },
     "extract_dir": "txr",
