@@ -21,6 +21,14 @@
         ]
     ],
     "persist": "data",
+    "pre_uninstall": [
+        "if (Test-Path -LiteralPath \"$dir/datadir.txt\" -PathType Leaf) {",
+        "    Copy-Item -LiteralPath \"$dir/datadir.txt\" -Destination \"$persist_dir/datadir.txt\" -Force -ErrorAction Stop",
+        "} elseif (Test-Path -LiteralPath \"$persist_dir/datadir.txt\" -PathType Leaf) {",
+        "    Remove-Item -LiteralPath \"$persist_dir/datadir.txt\" -Force -ErrorAction Stop",
+        "}"
+    ],
+    "post_install": "if (Test-Path -LiteralPath \"$persist_dir/datadir.txt\" -PathType Leaf) { Copy-Item -LiteralPath \"$persist_dir/datadir.txt\" -Destination $dir -ErrorAction Stop }",
     "checkver": "github",
     "autoupdate": {
         "architecture": {
