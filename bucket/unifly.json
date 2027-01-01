@@ -1,12 +1,12 @@
 {
-    "version": "0.18.0",
+    "version": "0.19.0",
     "description": "An elegant UniFi network management CLI and TUI.",
     "homepage": "https://hyperb1iss.github.io/unifly/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hyperb1iss/unifly/releases/download/v0.18.0/unifly-windows-amd64.exe#/unifly.exe",
-            "hash": "861523af7f34bd0bf087cd4971456faad5f609387378a50b5fec87c1751ab665"
+            "url": "https://github.com/hyperb1iss/unifly/releases/download/v0.19.0/unifly-windows-amd64.exe#/unifly.exe",
+            "hash": "c7aa40666d9c7619f60129e47659943442315763c6419bc5e462ceb641d44a76"
         }
     },
     "bin": "unifly.exe",
