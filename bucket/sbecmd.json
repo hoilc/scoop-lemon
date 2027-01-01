@@ -1,10 +1,10 @@
 {
-    "version": "2026.11.0",
+    "version": "2027.1.1",
     "description": "A ShellBags Explorer, command line edition, for exporting shellbag data.",
     "homepage": "https://github.com/EricZimmerman/SBECmd",
     "license": "MIT",
     "url": "https://download.ericzimmermanstools.com/SBECmd.zip",
-    "hash": "58526daf374dfdde3a13a8d3dd4a7746f0173231fb2f077b6b9c29bff0b882dc",
+    "hash": "c74300d049bce42d01577efc8ee62860685d24fac43e7919f361549397e730e0",
     "bin": "SBECmd.exe",
     "checkver": {
         "url": "https://raw.githubusercontent.com/EricZimmerman/ericzimmerman.github.io/master/docs/index.md",
