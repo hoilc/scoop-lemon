@@ -1,10 +1,10 @@
 {
-    "version": "8.0",
+    "version": "8.1",
     "description": "开源圆角的等宽和控制台字体",
     "homepage": "https://github.com/subframe7536/Maple-font",
     "license": "OFL-1.1",
-    "url": "https://github.com/subframe7536/maple-font/releases/download/v8.0/MapleMono-NF-CN-unhinted.zip",
-    "hash": "c96e84e50c552ab5e3db7b44c94f772aa63e636d44b7a07f3e3311fd8396485b",
+    "url": "https://github.com/subframe7536/maple-font/releases/download/v8.1/MapleMono-NF-CN-unhinted.zip",
+    "hash": "48f84ca84e97db4da9205b855b6d56a641aa1993703ac71b78be3c5a832308c7",
     "checkver": {
         "url": "https://github.com/subframe7536/Maple-font/releases.atom",
         "regex": "Repository/\\d+/v(.+?)<"
