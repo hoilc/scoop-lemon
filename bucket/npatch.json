@@ -1,10 +1,10 @@
 {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "description": "A rootless Xposed framework that patches Xposed modules directly into target APKs, powered by the Vector core.",
     "homepage": "https://github.com/7723mod/NPatch",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/7723mod/NPatch/releases/download/v1.1.0/jar-v1.1.0-857-release.jar#/npatch.jar",
-    "hash": "903f5899f710fe920d2a48035f91d0b2a1f86eee86fcff53618ea9f9bd0b6a3d",
+    "url": "https://github.com/7723mod/NPatch/releases/download/v1.1.1/jar-v1.1.1-906-release.jar#/npatch.jar",
+    "hash": "7bb56f51e51530448237bee1a9a16a7a5d4d80a82f4ee4af7dcb25bb9f5db812",
     "pre_install": "@($manifest.bin) | ForEach-Object { $n = [IO.Path]::GetFileNameWithoutExtension($_); Set-Content -Encoding ASCII -Path \"$dir\\$n.bat\" -Value \"@java -jar `\"%~dp0$n.jar`\" %*\" }",
     "bin": "npatch.bat",
     "suggest": {
