@@ -1,13 +1,13 @@
 {
-    "version": "1.2026.12.12",
+    "version": "1.2027.01.01",
     "description": "Scan Tailor Experimental is an interactive post-processing tool for scanned pages.",
     "homepage": "https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/releases/download/1.2026.12.12/scantailor-experimental-1.2026.12.12-qt5_win64.zip",
-            "extract_dir": "scantailor-experimental-1.2026.12.12-qt5_win64",
-            "hash": "6aa93badc10dfed6e860c9d4e8fa22e7ba6d8ab1bbbce9d4a4d8549b3eb28411"
+            "url": "https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/releases/download/1.2027.01.01/scantailor-experimental-1.2027.01.01-qt5_win64.zip",
+            "extract_dir": "scantailor-experimental-1.2027.01.01-qt5_win64",
+            "hash": "20d88aab8d01df24b15ef587efd87ee55fd56583049cb19b46a7976b06e0d69a"
         }
     },
     "shortcuts": [
