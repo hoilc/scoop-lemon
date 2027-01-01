@@ -1,16 +1,16 @@
 {
-    "version": "2.9.0",
+    "version": "2.9.1",
     "description": "Publishes localhost services to the agentic web through self-hostable, trustless relays with x402 payments.",
     "homepage": "https://gosuda.github.io/portal-tunnel/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gosuda/portal-tunnel/releases/download/v2.9.0/portal-windows-amd64.exe#/portal.exe",
-            "hash": "f9b3300ebaafeb273411a213f985746a0dcdfb0ada792d1d5bb216a8378762e7"
+            "url": "https://github.com/gosuda/portal-tunnel/releases/download/v2.9.1/portal-windows-amd64.exe#/portal.exe",
+            "hash": "49a3ab54c2f2c1b714c23cfac5b666e103b90239770d3f9dc2221276ee0c804c"
         },
         "arm64": {
-            "url": "https://github.com/gosuda/portal-tunnel/releases/download/v2.9.0/portal-windows-arm64.exe#/portal.exe",
-            "hash": "87ae7aa6da8fed16abe6aa4655fe6f6c88bb63bb47b2ff794fa2544e3857e561"
+            "url": "https://github.com/gosuda/portal-tunnel/releases/download/v2.9.1/portal-windows-arm64.exe#/portal.exe",
+            "hash": "ed13d11c94cdafda471f296f3821b0ea7aed1087f3f32d677d0eda51f09897e3"
         }
     },
     "bin": "portal.exe",
