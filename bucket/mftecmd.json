@@ -1,10 +1,10 @@
 {
-    "version": "2026.11.1",
+    "version": "2027.1.1",
     "description": "A command line $MFT parser.",
     "homepage": "https://github.com/EricZimmerman/MFTECmd",
     "license": "MIT",
     "url": "https://download.ericzimmermanstools.com/MFTECmd.zip",
-    "hash": "f8021a85bfadf3d35d0a8cb6146bcb712f90390a3ae6a63712f36db3adba77eb",
+    "hash": "09ad5984d0ecdd159be8f4a2bb3fb894ffca9fd7d1affe7a12163b251cc17dd6",
     "bin": "MFTECmd.exe",
     "checkver": {
         "url": "https://raw.githubusercontent.com/EricZimmerman/ericzimmerman.github.io/master/docs/index.md",
