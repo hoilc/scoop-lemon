@@ -1,10 +1,10 @@
 {
-    "version": "2026.10.1",
+    "version": "2027.1.1",
     "description": "A single purpose tool to replay transaction logs in Registry hives.",
     "homepage": "https://github.com/EricZimmerman/RECmd",
     "license": "MIT",
     "url": "https://download.ericzimmermanstools.com/rla.zip",
-    "hash": "5a294f389d2642183aac9d3e54f3956f98d23c87a6e414a9216a59215ee7d5b2",
+    "hash": "df84308144372be6ee738f3b2dbe58a1f0e0f3c77ec0a19cbfccb50f9e2b6468",
     "bin": "rla.exe",
     "checkver": {
         "url": "https://raw.githubusercontent.com/EricZimmerman/ericzimmerman.github.io/master/docs/index.md",
