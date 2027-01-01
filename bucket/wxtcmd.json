@@ -1,10 +1,10 @@
 {
-    "version": "2026.11.0",
+    "version": "2027.1.1",
     "description": "A Windows 10 Timeline database parser.",
     "homepage": "https://github.com/EricZimmerman/WxTCmd",
     "license": "MIT",
     "url": "https://download.ericzimmermanstools.com/net/WxTCmd.zip",
-    "hash": "99084980339677b2dd393ea818c1d1eaf62cc8490fd423406e187fab2df5d124",
+    "hash": "d63ba20564a62eaced189b44cb27c021271b1e96fcc087d1a5404e9ffb835079",
     "bin": "WxTCmd.exe",
     "checkver": {
         "url": "https://raw.githubusercontent.com/EricZimmerman/ericzimmerman.github.io/master/docs/index.md",
