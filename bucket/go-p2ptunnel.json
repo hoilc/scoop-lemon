@@ -1,16 +1,16 @@
 {
-    "version": "0.2.39",
+    "version": "0.2.41",
     "description": "基于p2p的tcp内网加密穿透隧道工具",
     "homepage": "https://github.com/chenjia404/go-p2ptunnel",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chenjia404/go-p2ptunnel/releases/download/v0.2.39/go-p2ptunnel_0.2.39_windows_amd64.zip",
-            "hash": "sha512:342e8dbb594b60e0b4edac96994c0e28db01901af73c9bdb8fb198fc50924ed89eedd451659b0b2f3c9ccb6de911a51a9bb83cf015cc0e637b9bda6e5e99bd85"
+            "url": "https://github.com/chenjia404/go-p2ptunnel/releases/download/v0.2.41/go-p2ptunnel_0.2.41_windows_amd64.zip",
+            "hash": "sha512:dbf4b2246d2bd8754f7cdf74357b2c93054fb63606178e46ccdbce95085c7c64a27695d4b66bc1d8d0df9edb7521ad2a123c36de3a7baf37c0c3642e1c212338"
         },
         "32bit": {
-            "url": "https://github.com/chenjia404/go-p2ptunnel/releases/download/v0.2.39/go-p2ptunnel_0.2.39_windows_386.zip",
-            "hash": "sha512:7856eb17ab8a2f648dc81c7958f4a9cd1ce41bc6a8cf0375c5dd67ac8ca7e4515ec222d0a8d9e7613c4e2d3fa15a64ea8d480c2e76fbdccc708970563bad3556"
+            "url": "https://github.com/chenjia404/go-p2ptunnel/releases/download/v0.2.41/go-p2ptunnel_0.2.41_windows_386.zip",
+            "hash": "sha512:b84ec0ab50a7358cf0f0e6d9b4eb427f4bcbb33468d4696a64c7ff2e3e723a60ec09870950c49b44be7aab4d15ba90a938821a2e04eada45556ecab2b5daed36"
         }
     },
     "bin": "go-p2ptunnel.exe",
