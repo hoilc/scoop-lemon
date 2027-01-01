@@ -1,10 +1,10 @@
 {
-    "version": "2026.11.0",
+    "version": "2027.1.1",
     "description": "A RecentFileCache parser for Windows.",
     "homepage": "https://github.com/EricZimmerman/RecentFileCacheParser",
     "license": "MIT",
     "url": "https://download.ericzimmermanstools.com/RecentFileCacheParser.zip",
-    "hash": "b7b20a589091648c8522c49dfaddf5af52b765ab2bf0c3142eea022fcf0df566",
+    "hash": "be5f35180296bb3f932119321df95c251e2a49e6748d1a21b9d015e640c2fa94",
     "bin": "RecentFileCacheParser.exe",
     "checkver": {
         "url": "https://raw.githubusercontent.com/EricZimmerman/ericzimmerman.github.io/master/docs/index.md",
