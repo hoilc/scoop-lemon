@@ -1,13 +1,13 @@
 {
-    "version": "tf3-b11c768-s12502M-d6619M",
+    "version": "tf3-b11c768-s12652M-d6659M",
     "description": "Strongest confidently-rated neural networks for KataGo.",
     "homepage": "https://katagotraining.org/",
     "license": {
         "identifier": "MIT",
         "url": "https://katagotraining.org/network_license/"
     },
-    "url": "https://media.katagotraining.org/uploaded/networks/models/kata1/kata1-tf3-b11c768-s12502M-d6619M.bin.gz#/model.dontautoexpand",
-    "hash": "cfe9842343f43ca2317301c7f53262fbae8f5309bc909576c45d1321a12b7c33",
+    "url": "https://media.katagotraining.org/uploaded/networks/models/kata1/kata1-tf3-b11c768-s12652M-d6659M.bin.gz#/model.dontautoexpand",
+    "hash": "cd572caa3b23b68dc3c13ca516642855e600e8c43679b30c3a791db6e31be6a5",
     "pre_install": "Get-ChildItem \"$dir\" 'model.dontautoexpand' | Select-Object -First 1 | Rename-Item -NewName 'model.bin.gz'",
     "checkver": {
         "url": "https://katagotraining.org/networks/",
