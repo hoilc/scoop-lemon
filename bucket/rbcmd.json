@@ -1,10 +1,10 @@
 {
-    "version": "2026.11.0",
+    "version": "2027.1.1",
     "description": "A Recycle Bin artifact (INFO2/$I) parser for Windows.",
     "homepage": "https://github.com/EricZimmerman/RBCmd",
     "license": "MIT",
     "url": "https://download.ericzimmermanstools.com/RBCmd.zip",
-    "hash": "976f82e17d2532a6522b33a3c1cf107c304fe99ffaffd9f570eb79f2cfc6cc20",
+    "hash": "282b87c258d95562bdf2f23a7a420733a5d38d552f640c2fbdd81f4ce637e50d",
     "bin": "RBCmd.exe",
     "checkver": {
         "url": "https://raw.githubusercontent.com/EricZimmerman/ericzimmerman.github.io/master/docs/index.md",
