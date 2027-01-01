@@ -1,10 +1,10 @@
 {
-    "version": "2026.11.0",
+    "version": "2027.1.1",
     "description": "Process SRUDB.dat and (optionally) SOFTWARE hive for network, process, and energy info.",
     "homepage": "https://github.com/EricZimmerman/Srum",
     "license": "MIT",
     "url": "https://download.ericzimmermanstools.com/SrumECmd.zip",
-    "hash": "e2cf313d01b07d98991c85abe1968ad3a2431c27cc76670fd9c36888a859aa87",
+    "hash": "de0fcbbbe14c2a83d7f2f9a0cc465e86103ca4fe14c474295e39bdb6f5002381",
     "bin": "SrumECmd.exe",
     "checkver": {
         "url": "https://raw.githubusercontent.com/EricZimmerman/ericzimmerman.github.io/master/docs/index.md",
