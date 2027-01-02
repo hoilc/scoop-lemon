@@ -1,12 +1,12 @@
 {
-    "version": "3107",
+    "version": "3108",
     "description": "(Nightly Build) An RSS feed reader developed by KDE.",
     "homepage": "https://apps.kde.org/akregator/",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/pim/akregator/master/windows/akregator-master-3107-windows-cl-msvc2026-x86_64.7z",
-            "hash": "fbccc823faf1048b88c208a8a91325bb231e30aff761ff4cf67e42733d1a86c7"
+            "url": "https://cdn.kde.org/ci-builds/pim/akregator/master/windows/akregator-master-3108-windows-cl-msvc2026-x86_64.7z",
+            "hash": "cd39141b4c3e055c4dc760e659244f971aec88076fe0e90e1cd05fa227843037"
         }
     },
     "shortcuts": [
