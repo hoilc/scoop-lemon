@@ -1,5 +1,5 @@
 {
-    "version": "0.6.1",
+    "version": "0.6.2",
     "description": "An SSH client with FinalShell's layout and vertical session tabs, written in Go. | 布局和 FinalShell 一样、会话标签竖着排的 SSH 客户端，用 Go 编写",
     "homepage": "https://github.com/TooonyChen/finallyshell",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/TooonyChen/finallyshell/releases/download/v0.6.1/finallyshell-0.6.1-windows-amd64.zip",
-            "hash": "7a2138d6fe69072bb8112307baf05b7028663e471a15ea16add65a762d4a7745"
+            "url": "https://github.com/TooonyChen/finallyshell/releases/download/v0.6.2/finallyshell-0.6.2-windows-amd64.zip",
+            "hash": "aacb2e0ad42100172631b9c5603aa24babb1da48a8204c5dd51d13bb395f34ac"
         }
     },
     "shortcuts": [
