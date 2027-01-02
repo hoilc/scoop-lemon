@@ -1,16 +1,16 @@
 {
-    "version": "2.7.0",
+    "version": "2.7.2",
     "description": "Lightweight 5MB Ollama alternative with native SafeTensors support.",
     "homepage": "https://github.com/Michael-A-Kuykendall/shimmy",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/shimmy-2.7.0/shimmy-2.7.0-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "4dac95c4963a6551423d6181d165db001c082847bc17c7e598a5d64760d522d7"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/shimmy-2.7.2/shimmy-2.7.2-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "43b98a600c2bd0de65f08cd7b509950f8f7163ed4a064166c1c833664a8f2364"
         },
         "arm64": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/shimmy-2.7.0/shimmy-2.7.0-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "fe743dade7f18e9b8804fceddfd30fbe1878f325e30651ce29086136a7e6beae"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/shimmy-2.7.2/shimmy-2.7.2-aarch64-pc-windows-msvc.tar.gz",
+            "hash": "7d78a5efd41333f1db07b4e0e0f0c71ad83d4cce922378eee31ebc88030c16d4"
         }
     },
     "bin": "shimmy.exe",
