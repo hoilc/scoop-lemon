@@ -1,12 +1,12 @@
 {
-    "version": "0.2.5",
+    "version": "0.2.6",
     "description": "A media player for local files and media servers",
     "homepage": "https://github.com/WhiteBr1ck/MyPlayerGO",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/WhiteBr1ck/MyPlayerGO/releases/download/v0.2.5/MyPlayerGO-0.2.5-windows-x64-portable.zip",
-            "hash": "032920293fd469a3f15566bf1d861ad54dce17671eae4f2ae147480d73322d10"
+            "url": "https://github.com/WhiteBr1ck/MyPlayerGO/releases/download/v0.2.6/MyPlayerGO-0.2.6-windows-x64-portable.zip",
+            "hash": "877750d370de5eb39ba085270a9690dce5115cdb16bd1b72aa08625c25ce403b"
         }
     },
     "suggest": {
