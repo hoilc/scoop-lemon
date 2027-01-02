@@ -1,12 +1,12 @@
 {
-    "version": "6.9.2",
+    "version": "6.12.0",
     "description": "A modern, secure VPN application built with Flutter that provides internet freedom and privacy protection.",
     "homepage": "https://github.com/UnboundTechCo/defyxVPN",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.9.2/DefyxVPN-Windows-Portable-x64.zip",
-            "hash": "4b83714431efd32440b92611a7c6ac33647119a78d282f84d3eb77140226b706"
+            "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.12.0/DefyxVPN-Windows-Portable-x64.zip",
+            "hash": "dff4b6b500bb6a789e58121745b2d7a90c92dd082a8e1d2fc60a2174b5328f96"
         }
     },
     "shortcuts": [
