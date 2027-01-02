@@ -1,5 +1,5 @@
 {
-    "version": "2026.12.0",
+    "version": "2026.12.1",
     "description": "A modern object-oriented programming language with functional features.",
     "homepage": "https://objeck.org/",
     "license": {
@@ -8,14 +8,14 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/objeck/objeck-lang/releases/download/v2026.12.0/objeck-windows-x64_2026.12.0.zip",
+            "url": "https://github.com/objeck/objeck-lang/releases/download/v2026.12.1/objeck-windows-x64_2026.12.1.zip",
             "extract_dir": "objeck-lang-x64",
-            "hash": "9649cc9927e7f9f225c4925af04df4cf7972f387fb8dd66af8eb1847d0a172cb"
+            "hash": "5a3e7dbedf247cf668107428fa5a37f6bd91fbdde5bf8ca793a54f7649ac41e4"
         },
         "arm64": {
-            "url": "https://github.com/objeck/objeck-lang/releases/download/v2026.12.0/objeck-windows-arm64_2026.12.0.zip",
+            "url": "https://github.com/objeck/objeck-lang/releases/download/v2026.12.1/objeck-windows-arm64_2026.12.1.zip",
             "extract_dir": "objeck-lang-arm64",
-            "hash": "1e55f8ba1aef0fa68d3be65bbcc673d2c11e81ed45d050d7c46fd958062cfd77"
+            "hash": "a2c5de93b785de58613b68812b7c87302f6eb99f74990a77099053d50be80adc"
         }
     },
     "shortcuts": [
