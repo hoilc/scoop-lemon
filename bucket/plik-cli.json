@@ -1,16 +1,16 @@
 {
-    "version": "1.6.0",
+    "version": "1.6.1",
     "description": "CLI client for Plik, a temporary file upload system.",
     "homepage": "https://plik.root.gg",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/root-gg/plik/releases/download/1.6.0/plik-1.6.0-windows-amd64.exe#/plik.exe",
-            "hash": "8baa584a047962c0b03c5a57865978eba5f610d2cf9902c37e0de4ff6d3f95c1"
+            "url": "https://github.com/root-gg/plik/releases/download/1.6.1/plik-1.6.1-windows-amd64.exe#/plik.exe",
+            "hash": "ec37434ed0d8d7cc6d9dbe4bcb1fdf7e9a04b8b8a187ac9d4991fa7474f9ff51"
         },
         "32bit": {
-            "url": "https://github.com/root-gg/plik/releases/download/1.6.0/plik-1.6.0-windows-386.exe#/plik.exe",
-            "hash": "cfb88cd3db354c85b7aaeb0b3444b71f9186518d6d46357d60bf75c8886e3502"
+            "url": "https://github.com/root-gg/plik/releases/download/1.6.1/plik-1.6.1-windows-386.exe#/plik.exe",
+            "hash": "51499e755d297314cf43e8374ea4b2987906c37b472f332b305a62396ca6e14b"
         }
     },
     "bin": "plik.exe",
