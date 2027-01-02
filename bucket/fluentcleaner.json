@@ -1,13 +1,13 @@
 {
-    "version": "27.01.02",
+    "version": "27.01.03",
     "description": "A real WinUI desktop cleaner with terminal control and multi-database support.",
     "homepage": "https://github.com/builtbybel/FluentCleaner",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/builtbybel/FluentCleaner/releases/download/27.01.02/FluentCleaner-win-x64.zip",
+            "url": "https://github.com/builtbybel/FluentCleaner/releases/download/27.01.03/FluentCleaner-win-x64.zip",
             "extract_dir": "FluentCleaner-win-x64",
-            "hash": "1770d44a3e471f6f504a72b53f5fd7f39abbeecde295ac0f637f015a5f4955cd"
+            "hash": "0511a1d22446330b2d424c8dad0d96b091567f29488cb40a8f4b443cd7076442"
         }
     },
     "shortcuts": [
