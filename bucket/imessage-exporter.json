@@ -1,12 +1,12 @@
 {
-    "version": "5.0.1",
+    "version": "6.0.0",
     "description": "Export iMessage data + run iMessage Diagnostics.",
     "homepage": "https://github.com/ReagentX/imessage-exporter",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ReagentX/imessage-exporter/releases/download/5.0.1/imessage-exporter-x86_64-pc-windows-gnu.tar.gz",
-            "hash": "712a2e154d485f941f11f4005f9ed1a42d4a38d23f93236e90c3c1c2c75875c3"
+            "url": "https://github.com/ReagentX/imessage-exporter/releases/download/6.0.0/imessage-exporter-x86_64-pc-windows-gnu.tar.gz",
+            "hash": "3175dfb818d31f5497d55f405afafc8335c08db347a0d553815de87c676e76e5"
         }
     },
     "bin": "imessage-exporter.exe",
