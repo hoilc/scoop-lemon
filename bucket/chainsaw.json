@@ -1,12 +1,12 @@
 {
-    "version": "2.18.3",
+    "version": "2.18.4",
     "description": "Rapidly search and hunt through Windows forensic artefacts.",
     "homepage": "https://github.com/WithSecureLabs/chainsaw",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/WithSecureLabs/chainsaw/releases/download/v2.18.3/chainsaw_x86_64-pc-windows-msvc.zip",
-            "hash": "eb45abbfa866bb5e79201fe5896900e46e9793b3019c843c2b685bfe7d8036e9"
+            "url": "https://github.com/WithSecureLabs/chainsaw/releases/download/v2.18.4/chainsaw_x86_64-pc-windows-msvc.zip",
+            "hash": "3f92a6296ec59583d45cf77c0b7f213b7adbf8c40c9b1dd1c2bb981422e11e3e"
         }
     },
     "extract_dir": "chainsaw",
