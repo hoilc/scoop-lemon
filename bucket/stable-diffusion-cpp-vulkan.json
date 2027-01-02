@@ -1,12 +1,12 @@
 {
-    "version": "b1352-400a530",
+    "version": "b1359-46b35a9",
     "description": "(Vulkan Backend) stable-diffusion.cpp enables inference of Stable Diffusion and Flux in pure C/C++.",
     "homepage": "https://github.com/leejet/stable-diffusion.cpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1352-400a530/sd-master-400a530-bin-win-vulkan-x64.zip",
-            "hash": "8deed846e8ca3d3aff009f64bbde37b23719b9484e8fd091382640bfecce694a"
+            "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1359-46b35a9/sd-master-46b35a9-bin-win-vulkan-x64.zip",
+            "hash": "f2eefbef3e47e7e536aa47ce2a4262adbcde9c18cd98871e74ce0f8431941891"
         }
     },
     "bin": [
