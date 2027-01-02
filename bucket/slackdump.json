@@ -1,20 +1,20 @@
 {
-    "version": "4.6.1",
+    "version": "4.6.2",
     "description": "Save or export your private and public Slack messages, threads, files, and users locally without admin privileges.",
     "homepage": "https://github.com/rusq/slackdump",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rusq/slackdump/releases/download/v4.6.1/slackdump_Windows_x86_64.zip",
-            "hash": "2b8b1ccac4f8248604a1191afd3eb30d4403ba15075beea43b2f06988443d0e2"
+            "url": "https://github.com/rusq/slackdump/releases/download/v4.6.2/slackdump_Windows_x86_64.zip",
+            "hash": "8fe184aa53f1d92d306b15173b59fd446e828656817ead0ed56a91c5b2a682c5"
         },
         "32bit": {
-            "url": "https://github.com/rusq/slackdump/releases/download/v4.6.1/slackdump_Windows_i386.zip",
-            "hash": "136902d9e1ae89ea9a949bc54cfa6712e71db7b8fbad67bc6f53b99261a61d62"
+            "url": "https://github.com/rusq/slackdump/releases/download/v4.6.2/slackdump_Windows_i386.zip",
+            "hash": "4434c5189a07d588213a9247b07f41dfa5c3fe03b8b9790f7b805dec89e19c54"
         },
         "arm64": {
-            "url": "https://github.com/rusq/slackdump/releases/download/v4.6.1/slackdump_Windows_arm64.zip",
-            "hash": "fea224320eeac9a90dac039d9f8df7d9b9e6850e32dd63074d3ca53e2e82eb83"
+            "url": "https://github.com/rusq/slackdump/releases/download/v4.6.2/slackdump_Windows_arm64.zip",
+            "hash": "7a5c9a3cea477cac5c531af79ada2b689e76b26098cdedc10a5636b3f89ebb49"
         }
     },
     "bin": "slackdump.exe",
