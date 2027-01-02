@@ -1,12 +1,12 @@
 {
-    "version": "3.0.1",
+    "version": "3.0.2",
     "description": "Windows multi-NIC bandwidth aggregator | 专为 Windows 平台打造的多网卡带宽并发聚合下载加速工具，用于在多连接下载场景中实现更稳定的带宽叠加体验",
     "homepage": "https://github.com/Hypostasis-Cat/HypoMux",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Hypostasis-Cat/HypoMux/releases/download/v3.0.1/HypoMux_Setup_3.0.1.exe#/dl.7z",
-            "hash": "8e7544a8fb159d58d60a402fc04f3ee3cbdbd617363fa3b630af63244b638320"
+            "url": "https://github.com/Hypostasis-Cat/HypoMux/releases/download/v3.0.2/HypoMux_Setup_3.0.2.exe#/dl.7z",
+            "hash": "61ddaedb3cffff0e2f2bc012cb9d3be89162377cd8b22dfc2859516bce327d48"
         }
     },
     "extract_dir": "$PLUGINSDIR\\payload",
