@@ -1,12 +1,12 @@
 {
-    "version": "3.7.198",
+    "version": "3.7.199",
     "description": "Unofficial fork of SumatraPDF, a document reader (PDF, EPUB, MOBI, and more) with improvements for Chinese ebooks, offline lookup, themes, and smart PDF dark mode.",
     "homepage": "https://github.com/dengxibo/sumatrapdf-plus",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dengxibo/sumatrapdf-plus/releases/download/3.7.198/SumatraPDF-Plus-portable.zip",
-            "hash": "f61c64595c1d463f6db377229cafaadbd7bffb022c3469f3cd2469eda01ba6c6"
+            "url": "https://github.com/dengxibo/sumatrapdf-plus/releases/download/3.7.199/SumatraPDF-Plus-portable.zip",
+            "hash": "ccbe6272ab3b931156396111499ad7655481af5fe848b4da8bfbe558150207e3"
         }
     },
     "shortcuts": [
