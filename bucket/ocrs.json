@@ -1,16 +1,16 @@
 {
-    "version": "0.14.0",
+    "version": "0.15.0",
     "description": "A CLI tool for extracting text from images, also known as OCR.",
     "homepage": "https://github.com/robertknight/ocrs",
     "license": "Apache-2.0|MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/ocrs-cli-0.14.0/ocrs-cli-0.14.0-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "c1ed35a8aefaaa4aaddb3ad2635b16f4d3179c18e05b33c6e444e8d00d75f884"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/ocrs-cli-0.15.0/ocrs-cli-0.15.0-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "9a9f95d10d570a5b48c7cf2a84714e1b6afcc95b168e918b3e79aed936c8d843"
         },
         "arm64": {
-            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/ocrs-cli-0.14.0/ocrs-cli-0.14.0-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "3cdb7686fbc39f3eb5c5c5cd2c88fbe80e2cfee583b2932d2db25144833c139e"
+            "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/ocrs-cli-0.15.0/ocrs-cli-0.15.0-aarch64-pc-windows-msvc.tar.gz",
+            "hash": "b32770ca3afc05eaf35799d2a027d178650b911d89bb99173515f9f78b61b5fe"
         }
     },
     "bin": "ocrs.exe",
